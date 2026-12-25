@@ -43,15 +43,16 @@
 <g><circle cx="161.2" cy="228.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>solution 12: Δ 0.945076</title></g>
 <g><circle cx="168.8" cy="233.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>solution 13: Δ 0.919840</title></g>
 <g><circle cx="176.4" cy="237.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>solution 14: Δ 0.896706</title></g>
-<g><circle cx="184.0" cy="241.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>solution 15: Δ 0.875388</title></g>
+<g><circle cx="184.0" cy="241.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>solution 15: Δ 0.875386</title></g>
 <g><circle cx="191.6" cy="245.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>solution 16: Δ 0.855646</title></g>
+<g><circle cx="199.2" cy="248.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>solution 17: Δ 0.837304</title></g>
 <text x="830.0" y="26.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">forecast</text>
 <circle cx="769.0" cy="22" r="4.5" fill="#eb6834"/>
 <text x="753.0" y="26.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">solved</text>
 <circle cx="704.7" cy="22" r="4.5" fill="#2a78d6"/>
-<circle cx="191.6" cy="245.1" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
-<line x1="196.1" y1="236.2" x2="221.6" y2="185.1" stroke="#0b0b0b" stroke-width="1"/>
-<text x="225.6" y="189.1" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">solution 16: 0.8556</text>
+<circle cx="199.2" cy="248.5" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="203.7" y1="239.6" x2="229.2" y2="188.5" stroke="#0b0b0b" stroke-width="1"/>
+<text x="233.2" y="192.5" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">solution 17: 0.8373</text>
 <text x="826.0" y="299.3" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">solution 100: 0.405 to 0.419</text>
 <text x="16.0" y="476.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The scalar field at the center, for three of them</text>
 <text x="16.0" y="492.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Later solutions swing faster and wider, and toward a zigzag. The span is one echo of solution 1. Time runs to the right, toward the collapse at t = 0.</text>
@@ -88,6 +89,6 @@
 <circle cx="570.2" cy="472" r="4.5" fill="#2a78d6"/>
 <text x="16.0" y="854.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/inner_conv/data/ladder_law_states.csv, ladder_inf_forecast.csv, ladder_inf_center.csv</text>
 <text x="16.0" y="838.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="838.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solutions 1 to 11 pass the tests of size and order; 12 to 16 are good to about 4 decimals; no form of the forecast is proved</text>
+<text x="30.0" y="838.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solutions 1 to 11 have 6 decimals of Δ or more, 12 to 17 have 3 or 4; no forecast is proved</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="854" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>
