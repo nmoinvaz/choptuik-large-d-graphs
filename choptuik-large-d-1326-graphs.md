@@ -4,9 +4,9 @@ Tap a graph to enlarge it.
 
 ## The solutions at infinite dimension
 
-Dots are solved. The line is a forecast from solutions 2 to 14, not a proof. Below it: the scalar field at the center for solutions 1, 4 and 16.
+Dots are solved, now 1 to 31. The line is a forecast from solutions 2 to 20, fixed before 21 was solved. It is not a proof. Below it: the scalar field at the center for solutions 1, 4 and 16.
 
-![Echo period of solutions 1 to 17 at infinite D, with a forecast to 100, and the field at the center](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-at-infinite-D-2.svg)
+![Echo period of solutions 1 to 31 at infinite D, with a forecast to 100, and the field at the center](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-at-infinite-D-3.svg)
 
 ## The solutions by dimension
 
