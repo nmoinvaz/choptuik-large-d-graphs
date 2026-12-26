@@ -14,6 +14,12 @@ Each curve is one solution. A mark with a hole is not final. New: solution 3 rea
 
 ![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-11.svg)
 
+## Solution 1 at every dimension, and toward 3
+
+The critical solution itself. Top: all dimensions solved, 3.0000056 to 100,000. Middle and bottom: the same curve enlarged twice toward D = 3. The period rises to 3.4668 near D 3.76, falls to 1.917 near D 3.0011, and rises again to 2.966 at the last point. Whether it settles at D = 3 is open.
+
+![Echo period of solution 1 at every D, then from D 3 to 4, then from D 3 to 3.1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-1-toward-3-dimensions-1.svg)
+
 ## The echo-free solutions
 
 A second kind of solution. The field repeats nothing: it drifts at a steady rate r, so there is no echo period to plot. The solutions are counted from the slowest drift: 1, 2, 3 and so on.
@@ -37,5 +43,15 @@ With t = (√(r² + 8) − r)/2, that is r = 2/t − t:
 The left side, and that only odd powers of t follow it, have a proof by hand. An independent reader found no wrong step in it; one estimate was written out after that and has not been read again. The decimals are fitted. The terms shrink at first and grow later, so this is a very good approximation and not an exact equation. Every solution from number 40 to 100,000 is solved. With the four numbers above r is off by at most 3 parts in 10¹², and with seven numbers by at most 1 part in 10¹⁸, both at number 40. Solution 100,000 has r = 447.2108049688.
 
 ![Correct digits of the drift rate by solution number, for four versions of the formula](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-formula-accuracy-1.svg)
+
+### The same formula in every dimension
+
+With 1/R² = 1/r² − 1/(D − 2), t = (√(R² + 8) − R)/2 and q = 1 − r²/(D − 2):
+
+4/t² + t²/2 − 3/2 = 2j + g₁(q)/r + g₃(q)/r³ + g₅(q)/r⁵ + g₇(q)/r⁷
+
+g₁ = 0.9102721693 (1 + q), and g₃ to g₇ are polynomials in q. That makes 20 fitted numbers for every solution and every dimension. r is off by at most 1.3% at solution 3, 0.02% at solution 6 and 0.006% at solution 8, from D 3.1 to 502. The left side and the odd powers have a proof by hand for large r, which nobody else has read yet. At one fixed D it is only tested. Solution 2 is too low for the formula.
+
+![Drift rate of solutions 1 to 8 by dimension: solved points on the lines of the formula](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-formula-every-dimension-1.svg)
 
 Numbers and code: [github.com/nmoinvaz/choptuik-large-d](https://github.com/nmoinvaz/choptuik-large-d). The code, the computations and this note were produced by Claude (Anthropic) under my direction.
