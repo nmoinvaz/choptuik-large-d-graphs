@@ -16,7 +16,7 @@ Each curve is one solution. A mark with a hole is not final. New: solution 3 rea
 
 ## The echo-free solutions
 
-A second kind of solution. The field repeats nothing: it drifts at a steady rate r, so there is no echo period to plot. The solutions are counted from the slowest drift: echo-free 1, 2, 3 and so on.
+A second kind of solution. The field repeats nothing: it drifts at a steady rate r, so there is no echo period to plot. The solutions are counted from the slowest drift: 1, 2, 3 and so on.
 
 One formula covers them all, within 1% of every solved value. For solution j at dimension D:
 
@@ -24,9 +24,9 @@ One formula covers them all, within 1% of every solved value. For solution j at 
 
 Solution 1 is exact, with s = 1. For large r and large D, the formula without its 1.82 term is proved. That term is fitted to the solved values.
 
-Top: the first 100 at infinite dimension. Middle: solutions 1 to 8 from D 3.1 to 502. Bottom: the field at the center for echo-free 1, 2 and 3, beside echoing solution 1.
+Top: the first 100 at infinite dimension. Middle: solutions 1 to 8 from D 3.1 to 502. Bottom: the field at the center for solutions 1, 2 and 3, beside echoing solution 1.
 
-![Drift rate of the first 100 echo-free solutions at infinite D, of the first eight by dimension, and the field at the center beside an echoing one](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-solutions-3.svg)
+![Drift rate of the first 100 echo-free solutions at infinite D, of the first eight by dimension, and the field at the center beside an echoing one](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-solutions-4.svg)
 
 ### A more accurate formula at infinite D
 
