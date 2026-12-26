@@ -22,7 +22,7 @@ One formula covers them all, within 1% of every solved value. For solution j at 
 
 1/r² = 1/(D − 2) + 1/s, with s = 2j − 5/2 + 1.82 (1 − r²/(2(D − 2)))/r
 
-Solution 1 is exact, with s = 1. For large r the formula without its 1.82 term is proved; that term is not.
+Solution 1 is exact, with s = 1. For large r and large D, the formula without its 1.82 term is proved. That term is fitted to the solved values.
 
 Top: the first 100 at infinite dimension. Middle: solutions 1 to 8 from D 3.1 to 502. Bottom: the field at the center for echo-free 1, 2 and 3, beside echoing solution 1.
 
