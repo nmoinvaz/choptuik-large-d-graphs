@@ -4,9 +4,9 @@ Tap a graph to enlarge it.
 
 ## The solutions at infinite dimension
 
-Dots are solved: 1 to 50, and now 55, 60, 65, 70 and 75. The line is a forecast from solutions 15 to 50, fixed before 51 was solved. It is not a proof. Below it: the scalar field at the center for solutions 1, 4 and 16.
+Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from solutions 15 to 50, fixed before 51 was solved. At 100 it gave a period of 0.4075, and the solve gives 0.4076. The formula behind it is still only an estimate: it misses the frequency and amplitude marks we set for it. Below it: the scalar field at the center for solutions 1, 4 and 16.
 
-![Echo period of solutions 1 to 75 at infinite D, with a forecast to 100, and the field at the center](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-at-infinite-D-5.svg)
+![Echo period of solutions 1 to 100 at infinite D, with a forecast, and the field at the center](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-at-infinite-D-6.svg)
 
 ## The solutions by dimension
 
