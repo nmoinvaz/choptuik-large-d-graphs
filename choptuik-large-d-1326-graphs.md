@@ -34,7 +34,7 @@ With t = (√(r² + 8) − r)/2, that is r = 2/t − t:
 
 4/t² + t²/2 − 3/2 = 2j + 0.9102721693 t + 0.1013234477 t³ − 0.0113637369 t⁵ + 0.0001833520 t⁷ + …
 
-The left side, and that only odd powers of t follow it, have a proof by hand. An independent reader is checking it. The decimals are fitted. The terms shrink at first and grow later, so this is a very good approximation and not an exact equation. Solution 100,000 has r = 447.2108049688, and four fitted numbers give it to 30 digits.
+The left side, and that only odd powers of t follow it, have a proof by hand. An independent reader found no wrong step in it; one estimate was written out after that and has not been read again. The decimals are fitted. The terms shrink at first and grow later, so this is a very good approximation and not an exact equation. Every solution from number 40 to 100,000 is solved. With the four numbers above r is off by at most 3 parts in 10¹², and with seven numbers by at most 1 part in 10¹⁸, both at number 40. Solution 100,000 has r = 447.2108049688.
 
 ![Correct digits of the drift rate by solution number, for four versions of the formula](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-formula-accuracy-1.svg)
 
