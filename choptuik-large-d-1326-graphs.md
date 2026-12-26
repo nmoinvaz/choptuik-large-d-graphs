@@ -28,4 +28,14 @@ Top: the first 100 at infinite dimension. Middle: solutions 1 to 8 from D 3.1 to
 
 ![Drift rate of the first 100 echo-free solutions at infinite D, of the first eight by dimension, and the field at the center beside an echoing one](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-solutions-3.svg)
 
+### A more accurate formula at infinite D
+
+With t = (√(r² + 8) − r)/2, that is r = 2/t − t:
+
+4/t² + t²/2 − 3/2 = 2j + 0.9102721693 t + 0.1013234477 t³ − 0.0113637369 t⁵ + 0.0001833520 t⁷ + …
+
+The left side, and that only odd powers of t follow it, have a proof by hand. An independent reader is checking it. The decimals are fitted. The terms shrink at first and grow later, so this is a very good approximation and not an exact equation. Solution 100,000 has r = 447.2108049688, and four fitted numbers give it to 30 digits.
+
+![Correct digits of the drift rate by solution number, for four versions of the formula](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-formula-accuracy-1.svg)
+
 Numbers and code: [github.com/nmoinvaz/choptuik-large-d](https://github.com/nmoinvaz/choptuik-large-d). The code, the computations and this note were produced by Claude (Anthropic) under my direction.
