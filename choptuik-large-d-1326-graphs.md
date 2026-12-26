@@ -16,8 +16,8 @@ Each curve is one solution. A mark with a hole is not final. New: solution 3 rea
 
 ## The echo-free solutions
 
-A second kind of solution. The field repeats nothing: it drifts at a steady rate r, so there is no echo period to plot. The first 100 at infinite dimension, labeled by that rate. Dots are solved, the line is the rule r² = 2j − 5/2 for number j. Below it: the field at the center for the first three, beside echoing solution 1.
+A second kind of solution. The field repeats nothing: it drifts at a steady rate r, so there is no echo period to plot. The first 100 at infinite dimension, labeled by that rate. Dots are solved, the line is the rule r² = 2j − 5/2 for number j. Below it: the first eight at 21 dimensions from D 3.1 to 502, then the field at the center for the first three, beside echoing solution 1.
 
-![Drift rate of the first 100 echo-free solutions at infinite D, and the field at the center beside an echoing one](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-solutions-1.svg)
+![Drift rate of the first 100 echo-free solutions at infinite D, of the first eight by dimension, and the field at the center beside an echoing one](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-solutions-2.svg)
 
 Numbers and code: [github.com/nmoinvaz/choptuik-large-d](https://github.com/nmoinvaz/choptuik-large-d). The code, the computations and this note were produced by Claude (Anthropic) under my direction.
