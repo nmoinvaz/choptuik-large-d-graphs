@@ -10,9 +10,9 @@ Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from s
 
 ## The solutions by dimension
 
-Each curve is one solution. A mark with a hole is not final. New: solution 3 reaches D 3.005. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. Solution 4 reaches D 8.5 (its mark at D 8 is not final), solution 5 D 10.5, solution 6 D 12, solution 7 D 17, and solutions 8 and 9 D 22. Solutions 10 and 11 are solved down to D 56. A curve stops where solving stopped, not where the solution ends.
+Each curve is one solution. A mark with a hole is not final. New: solution 3 reaches D 3.0026 (its mark at D 3.0021 is not final). Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. Solution 4 reaches D 8, solution 5 D 10, solution 6 D 11, solution 7 D 16, solutions 8 and 9 D 20, and solutions 10 and 11 D 38. Solutions 10 and 11 are solved down to D 56. A curve stops where solving stopped, not where the solution ends.
 
-![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-11.svg)
+![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-12.svg)
 
 ## Solution 1 at every dimension, and toward 3
 
