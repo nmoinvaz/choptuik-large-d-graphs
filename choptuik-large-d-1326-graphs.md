@@ -1,4 +1,4 @@
-# Critical collapse in D dimensions: graphs of the echoing solutions
+# Critical collapse in D dimensions: graphs of the solutions
 
 Tap a graph to enlarge it.
 
@@ -13,5 +13,11 @@ Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from s
 Each curve is one solution. A mark with a hole is not final. New: solution 3 reaches D 3.067, where its period is 14.98 and about at its highest. Solution 4 reaches D 9, solution 5 D 12.5, solution 6 D 14, solution 7 D 22, and solutions 8 and 9 D 31. Solutions 10 and 11 are solved down to D 56. A curve stops where solving stopped, not where the solution ends.
 
 ![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-8.svg)
+
+## The echo-free solutions
+
+A second kind of solution. The field repeats nothing: it drifts at a steady rate r, so there is no echo period to plot. The first 100 at infinite dimension, labeled by that rate. Dots are solved, the line is the rule r² = 2j − 5/2 for number j. Below it: the field at the center for the first three, beside echoing solution 1.
+
+![Drift rate of the first 100 echo-free solutions at infinite D, and the field at the center beside an echoing one](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-solutions-1.svg)
 
 Numbers and code: [github.com/nmoinvaz/choptuik-large-d](https://github.com/nmoinvaz/choptuik-large-d). The code, the computations and this note were produced by Claude (Anthropic) under my direction.
