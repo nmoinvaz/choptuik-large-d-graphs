@@ -6,7 +6,7 @@ Tap a graph to enlarge it.
 
 The echo period and the critical exponent of Choptuik's solution at every D solved, from 3.0000056 to 100,000. The shaded ranges were published by others. Below them are the error of each period, the range that each solver, formula and proof covers, and how both quantities approach their limits.
 
-![Solution 1 at every D: echo period, critical exponent, error, ranges covered, and the approach to the limits](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-1-whole-range-4.svg)
+![Solution 1 at every D: echo period, critical exponent, error, ranges covered, and the approach to the limits](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-1-whole-range-5.svg)
 
 ## The solutions at infinite dimension
 
