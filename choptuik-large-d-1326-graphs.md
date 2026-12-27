@@ -20,6 +20,12 @@ Each curve is one solution. A mark with a hole is not final. New: solution 3 rea
 
 ![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-13.svg)
 
+## Every point, by the method that solved it
+
+All 4,216 points of the 11 solutions, including the newest ones. The color is the method. A ring is a point that is not final, and gray points are fitted between solves. The bottom panel gives each solution its own lane, so points of two methods at the same dimension don't hide each other. Near D = 3 almost everything comes from Reiterer and Trubowitz's equations, for solutions 4 and up most points come from the power series, and the new grid in pieces takes solutions 4 and 5 lower.
+
+![Echo period of every solution against the dimension D, colored by method, and one lane per solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-method-1.svg)
+
 ## Solution 1 at every dimension, and toward 3
 
 The critical solution itself. Top: all dimensions solved, 3.0000056 to 100,000. Middle and bottom: the same curve enlarged twice toward D = 3. The period rises to 3.4668 near D 3.76, falls to 1.917 near D 3.0011, and rises again to 2.966 at the last point. Whether it settles at D = 3 is open.
