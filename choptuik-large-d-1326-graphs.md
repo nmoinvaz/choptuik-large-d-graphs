@@ -16,15 +16,15 @@ Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from s
 
 ## The solutions by dimension
 
-Each curve is one solution. A mark with a hole is not final. New: solution 3 reaches D 3.0017. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. Solution 4 reaches D 8, solution 5 D 10, solution 6 D 11, solution 7 D 14.75, solutions 8 and 9 D 19, solution 10 D 27 and solution 11 D 30. Solutions 10 and 11 are solved down to D 56. A curve stops where solving stopped, not where the solution ends.
+Each curve is one solution. A mark with a hole is not final. Solution 3 reaches D 3.0017. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. New: solution 4 reaches D 5.18, solution 5 D 7, solution 6 D 8.25, solution 7 D 12.2, solution 8 D 17.6, solution 9 D 19, solution 10 D 21 and solution 11 D 25. A curve stops where solving stopped, not where the solution ends.
 
-![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-13.svg)
+![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-14.svg)
 
 ## Every point, by the method that solved it
 
-All 4,216 points of the 11 solutions, including the newest ones. The color is the method. A ring is a point that is not final, and gray points are fitted between solves. The bottom panel gives each solution its own lane, so points of two methods at the same dimension don't hide each other. Near D = 3 almost everything comes from Reiterer and Trubowitz's equations, for solutions 4 and up most points come from the power series, and the new grid in pieces takes solutions 4 and 5 lower.
+All 4,357 points of the 11 solutions, including the newest ones. The color is the method. A ring is a point that is not final, and gray points are fitted between solves. The bottom panel gives each solution its own lane, so points of two methods at the same dimension don't hide each other. Near D = 3 almost everything comes from Reiterer and Trubowitz's equations, for solutions 4 and up most points come from the power series, and a grid in the logarithm of the radius gives the lowest points of solutions 4 to 10.
 
-![Echo period of every solution against the dimension D, colored by method, and one lane per solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-method-1.svg)
+![Echo period of every solution against the dimension D, colored by method, and one lane per solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-method-3.svg)
 
 ## Solution 1 at every dimension, and toward 3
 
