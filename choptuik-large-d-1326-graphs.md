@@ -2,6 +2,10 @@
 
 Tap a graph to enlarge it.
 
+## Ideas: how to mark the published range
+
+![Three ways to mark the range published by others](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/published-range-ideas-1.svg)
+
 ## Solution 1 over the whole range
 
 The echo period and the critical exponent of Choptuik's solution at every D solved, from 3.0000056 to 100,000. The shaded ranges were published by others. Below them are the error of each period, the range that each solver, formula and proof covers, and how both quantities approach their limits.
