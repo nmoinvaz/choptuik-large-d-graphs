@@ -55,7 +55,9 @@ Each solution shrinks to a singular point. The light that leaves that point form
 
 At D = 4 this is the result of [Martín-García and Gundlach (2003)](https://arxiv.org/abs/gr-qc/0304070), and solution 1 repeats their ε. [Ecker, Ecker, Grumiller and Jechtl (2026)](https://arxiv.org/abs/2602.10185) asked for the other dimensions. A second program agrees in seven cases, from D 3.3 to 10. At D 12 its 64-bit numbers are too short to give a result.
 
-![How smooth the scalar field is at the Cauchy horizon against the dimension D, and the size of the wave along the horizon for solutions 1 to 11](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/cauchy-horizon-3.svg)
+**Why solution 1's wave looks different.** Its echo is much shorter: 3.5 at most, against 9 for solution 2 and 15 for solution 3. The bottom panel shows the same dots against the length of the echo. Above 2.5 all solutions follow one curve, 0.44 exp(−2π²/echo), within 23%. Solution 1 leaves it only near D = 3. For echoes shorter than about 2.4 the curve ends, and we don't know why.
+
+![How smooth the scalar field is at the Cauchy horizon against the dimension D, and the size of the wave along the horizon for solutions 1 to 11, against D and against the length of the echo](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/cauchy-horizon-4.svg)
 
 ## The echo-free solutions
 
