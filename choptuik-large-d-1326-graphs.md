@@ -2,11 +2,11 @@
 
 Tap a graph to enlarge it.
 
-## Proposed first graph for the README
+## Solution 1 over the whole range
 
-The critical solution's echo period and critical exponent by dimension. The curves join solved points, and the dashed lines are the limits at infinite dimension. The widest gap between solved exponents is D 61 to 250.
+The echo period and the critical exponent of Choptuik's solution at every D solved, from 3.0000056 to 100,000. Below them are the error of each period, the range that each solver, formula and proof covers, and how both quantities approach their limits.
 
-![Echo period and critical exponent of the critical solution against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/period-and-exponent-by-dimension-1.svg)
+![Solution 1 at every D: echo period, critical exponent, error, ranges covered, and the approach to the limits](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-1-whole-range-1.svg)
 
 ## The solutions at infinite dimension
 
