@@ -32,16 +32,16 @@ The critical solution itself. Top: all dimensions solved, 3.0000056 to 100,000. 
 
 ![Echo period of solution 1 at every D, then from D 3 to 4, then from D 3 to 3.1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-1-toward-3-dimensions-1.svg)
 
-## Solution 1 at its Cauchy horizon
+## Solutions 1 to 4 at the Cauchy horizon
 
-The solution shrinks to a singular point. The light that leaves that point forms the Cauchy horizon: past it, the equations no longer say what happens. We followed solution 1 there in 22 dimensions, from D = 3.11 to 100.
+Each solution shrinks to a singular point. The light that leaves that point forms the Cauchy horizon: past it, the equations no longer say what happens. We followed four solutions there: solution 1 from D = 3.11 to 100, solution 2 from 7 to 80, solution 3 at 47 and 54, and solution 4 from 30 to 37. More are running.
 
-- Top: the field's slope across the horizon goes like (distance to the horizon) to the power ε. ε lies on the line (D − 4)/2 to about 2 in a million. Below D = 4 it is negative, so the slope and the curvature grow without bound. From D = 4 up they stay finite.
-- Bottom: the size of the wave that runs along the horizon. It is largest near D = 4.25 and nearly level from D = 50 up.
+- Top: the field's slope across the horizon goes like (distance to the horizon) to the power ε. For every solution ε lies almost exactly on the line (D − 4)/2. Below D = 4 it is negative, so the slope and the curvature grow without bound. From D = 4 up they stay finite.
+- Bottom: the size of the wave that runs along the horizon. It is small for every solution, and nearly level for solutions 1 and 2 at high D. Filled dots were solved on two grids that agree, hollow ones on one grid so far.
 
-At D = 4 this repeats [Martín-García and Gundlach (2003)](https://arxiv.org/abs/gr-qc/0304070), who found the same ε. [Ecker, Ecker, Grumiller and Jechtl (2026)](https://arxiv.org/abs/2602.10185) asked for the other dimensions. Those values come from one program so far.
+At D = 4 solution 1 repeats [Martín-García and Gundlach (2003)](https://arxiv.org/abs/gr-qc/0304070), who found the same ε. [Ecker, Ecker, Grumiller and Jechtl (2026)](https://arxiv.org/abs/2602.10185) asked for the other dimensions. Those values come from one program so far.
 
-![The exponent at the Cauchy horizon against the dimension D, on the line (D - 4)/2, and the size of the wave along the horizon](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/cauchy-horizon-1.svg)
+![The exponent at the Cauchy horizon against the dimension D, on the line (D - 4)/2, and the size of the wave along the horizon for solutions 1 to 4](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/cauchy-horizon-2.svg)
 
 ## The echo-free solutions
 
