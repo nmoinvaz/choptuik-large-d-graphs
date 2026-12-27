@@ -2,6 +2,12 @@
 
 Tap a graph to enlarge it.
 
+## Proposed first graph for the README
+
+The critical solution's echo period and critical exponent by dimension. The curves join solved points, and the dashed lines are the limits at infinite dimension. The widest gap between solved exponents is D 61 to 250.
+
+![Echo period and critical exponent of the critical solution against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/period-and-exponent-by-dimension-1.svg)
+
 ## The solutions at infinite dimension
 
 Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from solutions 15 to 50, fixed before 51 was solved. At 100 it gave a period of 0.4075, and the solve gives 0.4076. The formula behind it is still only an estimate: it misses the frequency and amplitude marks we set for it. Below it: the scalar field at the center for solutions 1, 4 and 16.
