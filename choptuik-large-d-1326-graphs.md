@@ -32,6 +32,17 @@ The critical solution itself. Top: all dimensions solved, 3.0000056 to 100,000. 
 
 ![Echo period of solution 1 at every D, then from D 3 to 4, then from D 3 to 3.1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-1-toward-3-dimensions-1.svg)
 
+## Solution 1 at its Cauchy horizon
+
+The solution shrinks to a singular point. The light that leaves that point forms the Cauchy horizon: past it, the equations no longer say what happens. We followed solution 1 there in 22 dimensions, from D = 3.11 to 100.
+
+- Top: the field's slope across the horizon goes like (distance to the horizon) to the power ε. ε lies on the line (D − 4)/2 to about 2 in a million. Below D = 4 it is negative, so the slope and the curvature grow without bound. From D = 4 up they stay finite.
+- Bottom: the size of the wave that runs along the horizon. It is largest near D = 4.25 and nearly level from D = 50 up.
+
+At D = 4 this repeats [Martín-García and Gundlach (2003)](https://arxiv.org/abs/gr-qc/0304070), who found the same ε. [Ecker, Ecker, Grumiller and Jechtl (2026)](https://arxiv.org/abs/2602.10185) asked for the other dimensions. Those values come from one program so far.
+
+![The exponent at the Cauchy horizon against the dimension D, on the line (D - 4)/2, and the size of the wave along the horizon](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/cauchy-horizon-1.svg)
+
 ## The echo-free solutions
 
 A second kind of solution. The field repeats nothing: it drifts at a steady rate r, so there is no echo period to plot. The solutions are counted from the slowest drift: 1, 2, 3 and so on.
