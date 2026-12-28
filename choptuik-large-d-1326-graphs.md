@@ -44,6 +44,15 @@ Solution 2 is less stable: its waves of the field with two lobes grow too, at ra
 
 ![Rates of growth and decay of disturbances of solutions 1 and 2, by dimension and by number of lobes](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/disturbances-1.svg)
 
+## The shift by two, at infinite dimension
+
+Put a field on a solution, so weak that it does not bend spacetime. It can grow at certain rates. Add 2 to each, and you have the rates at which the solution itself can be disturbed (apart from a shift of time). The rule is proved at infinite D.
+
+- Top: solutions 1, 2 and 3. Two programs computed the two kinds of dots, and they agree to within 3 billionths.
+- Bottom: ten solutions. Solution n has 2n − 1 growing disturbances: 1, 3, 5 and so on. The counts are numerical.
+
+![Rates of a weak field on each solution, and of the solution itself, 2 higher](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shift-by-two-1.svg)
+
 ## Every point, by the method that solved it
 
 All 4,387 points of the 11 solutions, including the newest ones. The color is the method. A ring is a point that is not final, and gray points are fitted between solves. The bottom panel gives each solution its own lane, so points of two methods at the same dimension don't hide each other. Near D = 3 almost everything comes from Reiterer and Trubowitz's equations, for solutions 4 and up most points come from the power series, and a grid in the logarithm of the radius gives the lowest points of solutions 4 to 10.
