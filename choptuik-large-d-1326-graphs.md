@@ -8,6 +8,16 @@ The echo period and the critical exponent of Choptuik's solution at every D solv
 
 ![Solution 1 at every D: echo period, critical exponent, error, ranges covered, and the approach to the limits](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-1-whole-range-11.svg)
 
+## Two kinds of collapse, seen from the center
+
+A solution has one center, and the field there behaves in one of two ways. Without an echo it climbs steadily as the collapse
+comes closer and never turns back. With an echo it swings up and down, and each swing takes a fixed share of the time that is left.
+
+The bottom right counts how far the wave turns at the light cone. Each next solution without an echo adds about half a turn. With an
+echo it adds 1.5 turns at first and 1.08 near solution 100, falling toward 1. The two rows of dots are the two families.
+
+![The field at the center without and with an echo, and the turns of the wave at the light cone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-centers.svg)
+
 ## The solutions at infinite dimension
 
 Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from solutions 15 to 50, fixed before 51 was solved. At 100 it gave a period of 0.4075, and the solve gives 0.4076. The formula behind it is still only an estimate: it misses the frequency and amplitude marks we set for it.
