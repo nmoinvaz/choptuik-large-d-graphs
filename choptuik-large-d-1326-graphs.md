@@ -83,6 +83,14 @@ The dots bend, and the bend makes the forecast sharper:
 Solution 12 has eleven ways to grow. All eleven landed where solutions 9 to 11 said they would. The worst one is off by 0.085% of the gap
 between two dots. The limit, set beforehand, was 0.2%.
 
+### Solution 15: the forecast holds, and a pair meets in the mirror
+
+![Fourteen growth rates of solution 15 with their mirror twins, and the seventh pair enlarged](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/mirror-pair-15.svg)
+
+- **The forecast held four solutions ahead.** All 14 dots are within 0.64% of the gap between two dots. The limit, set beforehand, was 1%.
+- **Every dot has a twin** on the other side of the mirror line, because a swing rate is only fixed up to the solution's own echo.
+- **The seventh dot lands almost on the mirror.** There it meets its twin, and the two sit side by side on the line instead of above and below it.
+
 ## Wrong in a pattern
 
 ![The period rule's miss for solutions 5 to 40 on one curve, and five calculations with and without the pattern](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/misses-follow-a-pattern-2.svg)
