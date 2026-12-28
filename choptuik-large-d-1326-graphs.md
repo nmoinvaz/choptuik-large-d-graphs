@@ -27,6 +27,14 @@ The formulas, with s = −ln|t| and k the solution's number:
 - **Bottom:** with an echo there are two settings, and both must be right. Each point is one solve, and its color is the direction of the miss. The solutions are the five white dots where all six colors meet.
 - **What is missing:** a formula for where the white dots sit. We find them by solving.
 
+## Solution 11: a forecast that held
+
+![Ten growth rates of solution 11: forecast rings and solved dots, then the same ten as targets](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-11-forecast.svg)
+
+- **Top:** a disturbance of solution 11 can grow in ten ways. The rings are where solutions 8 to 10 said they would be, the dots are what the solver found.
+- **Bottom:** the same ten as targets. All ten hit inside the limit set in advance, and the first and last hit the center.
+- **What it says:** every next solution adds exactly one more way to grow, at the top right end. A second check of the count is still running.
+
 ## Solution 1 over the whole range
 
 The echo period and the critical exponent of Choptuik's solution at every D solved, from 3.0000056 to 100,000. New: the exponent is solved down to D 3.0000097. It is lowest, 0.0681, near D 3.0000111 and rises again below that. The outlined ranges were published by others. Below them are the error of each period, the range that each solver, formula and proof covers, and how both quantities approach their limits.
