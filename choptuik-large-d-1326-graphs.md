@@ -29,11 +29,19 @@ The formulas, with s = −ln|t| and k the solution's number:
 
 ## Solution 11: a forecast that held
 
-![Ten growth rates of solution 11: forecast rings and solved dots, then the same ten as targets](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-11-forecast.svg)
+![Ten growth rates of solution 11: forecast rings and solved dots, and how far off each forecast was](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-11-forecast-2.svg)
 
-- **Top:** a disturbance of solution 11 can grow in ten ways. The rings are where solutions 8 to 10 said they would be, the dots are what the solver found.
-- **Bottom:** the same ten as targets. All ten hit inside the limit set in advance, and the first and last hit the center.
-- **What it says:** every next solution adds exactly one more way to grow, at the top right end. A second check of the count is still running.
+- **Rings** are only marks: they show where solutions 8 to 10 said a dot should be. **Dots** are what the solver found. Nothing moves in this picture.
+- **Bars:** all ten are under the limit set in advance.
+
+What one dot stands for:
+
+![Dots 1, 5 and 10 as disturbances: how fast each grows and how fast it swings](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-11-waves.svg)
+
+- **Farther right:** the disturbance grows faster. **Higher up:** it swings faster.
+- In the same stretch of time dot 1 swings once, dot 5 five times and dot 10 ten times.
+- A swing rate is only fixed up to the solution's own echo. Dots 7 to 10 are drawn at the copy that lies on the line.
+- It is evidence, not a proof: why the dots line up is not known.
 
 ## Solution 1 over the whole range
 
