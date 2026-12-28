@@ -10,9 +10,13 @@ The echo period and the critical exponent of Choptuik's solution at every D solv
 
 ## The solutions at infinite dimension
 
-Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from solutions 15 to 50, fixed before 51 was solved. At 100 it gave a period of 0.4075, and the solve gives 0.4076. The formula behind it is still only an estimate: it misses the frequency and amplitude marks we set for it. Below it: the scalar field at the center for solutions 1, 4 and 16.
+Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from solutions 15 to 50, fixed before 51 was solved. At 100 it gave a period of 0.4075, and the solve gives 0.4076. The formula behind it is still only an estimate: it misses the frequency and amplitude marks we set for it.
 
-![Echo period of solutions 1 to 100 at infinite D, with a forecast, and the field at the center](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-at-infinite-D-7.svg)
+The second panel shows where the period goes: by our law the limit is zero, reached very slowly. The dashed line is an estimate, about 0.30 at solution 200, 0.19 at 500 and 0.1 at 2,000. Nothing above 100 is solved yet, and the law is derived by hand, not proved. Solutions up to 500 are being solved now.
+
+The third panel is the scalar field at the center for solutions 1, 4 and 16.
+
+![Echo period of solutions 1 to 100 at infinite D, with a forecast, and the field at the center](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-at-infinite-D-8.svg)
 
 ## The solutions by dimension
 
