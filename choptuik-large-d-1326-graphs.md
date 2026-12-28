@@ -19,8 +19,8 @@ It describes solutions 1 to 5 but doesn't predict them: leave one of them out of
 ![Steepness of every solution's curve against solution number over D minus 2, with the calculated rule leveling off at 1.5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/steepness.svg)
 
 Toward low D all solutions first follow one common curve, and higher solutions follow it further. The calculated rule for high solutions levels off at
-1.5, so halving D − 2 makes the period at most 2.8 times longer. Close to D = 3 each solution leaves the common curve, passes a highest point and
-comes down again. This is a calculated limit, not a proof.
+1.5, so halving D − 2 makes the period at most 2.8 times longer. Close to D = 3 solutions 1, 2 and 3 leave the common curve, pass a highest point and
+come down again. This is a calculated limit, not a proof.
 
 ## Even steps at low D
 
