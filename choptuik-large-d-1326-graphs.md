@@ -2,12 +2,6 @@
 
 Tap a graph to enlarge it.
 
-## Solution 1 over the whole range
-
-The echo period and the critical exponent of Choptuik's solution at every D solved, from 3.0000056 to 100,000. New: the exponent is solved down to D 3.0000097. It is lowest, 0.0681, near D 3.0000111 and rises again below that. The outlined ranges were published by others. Below them are the error of each period, the range that each solver, formula and proof covers, and how both quantities approach their limits.
-
-![Solution 1 at every D: echo period, critical exponent, error, ranges covered, and the approach to the limits](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-1-whole-range-11.svg)
-
 ## Two kinds of collapse, seen from the center
 
 A solution has one center, and the field there behaves in one of two ways. Without an echo it climbs steadily as the collapse
@@ -17,6 +11,12 @@ The bottom right counts how far the wave turns at the light cone. Each next solu
 echo it adds 1.5 turns at first and 1.08 near solution 100, falling toward 1. The two rows of dots are the two families.
 
 ![The field at the center without and with an echo, and the turns of the wave at the light cone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-centers.svg)
+
+## Solution 1 over the whole range
+
+The echo period and the critical exponent of Choptuik's solution at every D solved, from 3.0000056 to 100,000. New: the exponent is solved down to D 3.0000097. It is lowest, 0.0681, near D 3.0000111 and rises again below that. The outlined ranges were published by others. Below them are the error of each period, the range that each solver, formula and proof covers, and how both quantities approach their limits.
+
+![Solution 1 at every D: echo period, critical exponent, error, ranges covered, and the approach to the limits](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-1-whole-range-11.svg)
 
 ## The solutions at infinite dimension
 
