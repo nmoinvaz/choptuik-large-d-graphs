@@ -4,13 +4,20 @@ Tap a graph to enlarge it.
 
 ## Two kinds of collapse, seen from the center
 
-![The field at the center without and with an echo, and the turns of the wave at the light cone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-centers.svg)
+![The field at the center without and with an echo, and the turns of the wave at the light cone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-centers-2.svg)
 
 A solution has one center, and the field there behaves in one of two ways. Without an echo it climbs steadily as the collapse
 comes closer and never turns back. With an echo it swings up and down, and each swing takes a fixed share of the time that is left.
 
 The bottom right counts how far the wave turns at the light cone. Each next solution without an echo adds about half a turn. With an
 echo it adds 1.5 turns at first and 1.08 near solution 100, falling toward 1. The two rows of dots are the two families.
+
+The formulas, with s = −ln|t| and k the solution's number:
+
+- **Field without an echo:** exactly s for solution 1.
+- **Field with an echo:** 1.006 sin(3.822 s) − 0.018 sin(3 · 3.822 s) for solution 1, within 0.0024. The numbers come from the solver.
+- **Turns without an echo:** k/2 − 5/8 + 0.4/√k. The first two terms are derived; the last one is a rounded short form.
+- **Turns with an echo:** k + √k (0.976 + 0.098 ln k) − 0.07. The k is derived, the rest is a fit to solutions 1 to 100, within 0.06.
 
 ## Solution 1 over the whole range
 
