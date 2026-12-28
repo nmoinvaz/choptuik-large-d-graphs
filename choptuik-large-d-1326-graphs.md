@@ -91,6 +91,14 @@ between two dots. The limit, set beforehand, was 0.2%.
 - **Every dot has a twin** on the other side of the mirror line, because a swing rate is only fixed up to the solution's own echo.
 - **The seventh dot lands almost on the mirror.** There it meets its twin, and the two sit side by side on the line instead of above and below it.
 
+What the mirror twin is:
+
+![A slow wave and a fast wave that meet once per half echo, and a wave that is its own twin](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/mirror-twin-explained.svg)
+
+- **A dot and its twin are the same disturbance.** The solution repeats itself, so a disturbance on it can only be compared once per half echo.
+  A slow wave and a fast one look the same at those moments.
+- **A dot on the mirror is its own twin:** it swings exactly in step with the echo.
+
 ## Wrong in a pattern
 
 ![The period rule's miss for solutions 5 to 40 on one curve, and five calculations with and without the pattern](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/misses-follow-a-pattern-2.svg)
