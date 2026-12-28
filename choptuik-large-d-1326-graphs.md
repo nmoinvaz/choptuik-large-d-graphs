@@ -70,7 +70,7 @@ between two dots. The limit, set beforehand, was 0.2%.
 
 ## Wrong in a pattern
 
-![The period rule's miss for solutions 5 to 40 on one curve, and five calculations with and without the pattern](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/misses-follow-a-pattern.svg)
+![The period rule's miss for solutions 5 to 40 on one curve, and five calculations with and without the pattern](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/misses-follow-a-pattern-2.svg)
 
 A rule gives the echo period of every solution, but it is a little off. The misses follow a curve, so three solutions tell how wrong the rule
 will be for the next one. On ten stored tests that takes the typical miss from 0.14% to 0.0016%. It does not help everywhere: the lower two
