@@ -10,6 +10,13 @@ A calculated rule gives the echo period of every solution to within a few percen
 pattern for all solutions at once. The diamonds were solved separately and kept out of the fit. From D 17.7 up, the formula hits all of
 them within 0.0025%. It gets worse toward low D and stops working near D 5.
 
+## Even steps at low D
+
+![Echo period against solution number at eight dimensions, with straight lines, and how far solution 1 is off its line](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/even-steps.svg)
+
+Pick a dimension, and each solution's echo period is about the same amount longer than the one before. Solution 1 keeps to these steps down to
+about D 6. Below that it goes its own way: at D 4 it is 15% under the line.
+
 ## Two kinds of collapse, seen from the center
 
 ![The field at the center without and with an echo, and the turns of the wave at the light cone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-centers-2.svg)
