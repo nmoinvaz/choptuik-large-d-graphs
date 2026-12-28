@@ -150,7 +150,7 @@ The step between two neighboring periods, times (D − 2)^1.5, is close to the s
 Put a field on a solution, so weak that it does not bend spacetime. It can grow at certain rates. Add 2 to each, and you have the rates at which the solution itself can be disturbed (apart from a shift of time). The rule is proved at infinite D.
 
 - Top: solutions 1, 2 and 3. Two programs computed the two kinds of dots, and they agree to within 3 billionths.
-- Bottom: ten solutions. Solution n has 2n − 1 growing disturbances: 1, 3, 5 and so on. The counts are numerical.
+- Bottom: eleven solutions. Solution n has 2n − 1 growing disturbances: 1, 3, 5 and so on. The counts are numerical.
 
 ![Rates of a weak field on each solution, and of the solution itself, 2 higher](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shift-by-two-2.svg)
 
