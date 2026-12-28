@@ -16,15 +16,15 @@ Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from s
 
 ## The solutions by dimension
 
-Each curve is one solution. A mark with a hole is not final. Solution 3 reaches D 3.0017. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. The lowest D solved so far: solution 4 at 5.18, solution 5 at 6.25, 6 at 8.25, 7 at 12.2, 8 at 17.6, 9 at 19, 10 at 21 and 11 at 25. A curve stops where solving stopped, not where the solution ends.
+Each curve is one solution. A mark with a hole is not final. Solution 3 reaches D 3.0017. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. The lowest D solved so far: solution 4 at 5.08, solution 5 at 6.25, 6 at 8, 7 at 10.9, 8 at 14.9, 9 at 19, 10 at 20.5 and 11 at 24. Solutions 8, 9 and 10 have one more point each, at 14.3, 18.6 and 20, that is not final. A curve stops where solving stopped, not where the solution ends.
 
-![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-15.svg)
+![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-16.svg)
 
 ## Every point, by the method that solved it
 
-All 4,363 points of the 11 solutions, including the newest ones. The color is the method. A ring is a point that is not final, and gray points are fitted between solves. The bottom panel gives each solution its own lane, so points of two methods at the same dimension don't hide each other. Near D = 3 almost everything comes from Reiterer and Trubowitz's equations, for solutions 4 and up most points come from the power series, and a grid in the logarithm of the radius gives the lowest points of solutions 4 to 10.
+All 4,387 points of the 11 solutions, including the newest ones. The color is the method. A ring is a point that is not final, and gray points are fitted between solves. The bottom panel gives each solution its own lane, so points of two methods at the same dimension don't hide each other. Near D = 3 almost everything comes from Reiterer and Trubowitz's equations, for solutions 4 and up most points come from the power series, and a grid in the logarithm of the radius gives the lowest points of solutions 4 to 10.
 
-![Echo period of every solution against the dimension D, colored by method, and one lane per solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-method-4.svg)
+![Echo period of every solution against the dimension D, colored by method, and one lane per solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-method-5.svg)
 
 ## Solution 1 at every dimension, and toward 3
 
@@ -37,27 +37,27 @@ The critical solution itself. Top: all dimensions solved, 3.0000056 to 100,000. 
 Each solution shrinks to a singular point. The light that leaves that point forms the Cauchy horizon: past it, the equations no longer say what happens. We follow the solutions there. More runs are under way.
 
 - Top: how smooth the field is across the horizon. It is a smooth part plus a part that goes like (distance to the horizon) to the power 1 + ε, with 1 + ε = (D − 2)/(2(1 − x)). Here x is the mean over an echo of the squared wave on the horizon. Below D = 4 the slope grows without bound. From D = 4 up it stays finite.
-- Bottom: the size of the wave that runs along the horizon, √x. For solutions 2 to 5 it nearly vanishes between D 26 and 31, then levels off. Filled dots were solved on two grids that agree, hollow ones on one grid so far.
+- Bottom: the size of the wave that runs along the horizon, √x. For solutions 2 to 5 it nearly vanishes between D 26 and 31, then levels off. At a filled dot two runs agree, at a hollow one there is one run so far. From D = 50 up, solutions 4 and higher count only when two starts of different accuracy agree. That rule took out earlier points that were wrong, and those dimensions are being solved again.
 
-| solution | D solved | dimensions | on two grids |
+| solution | D solved | dimensions | two runs agree |
 |---|---|---|---|
-| 1 | 3.075 to 150 | 28 | 25 |
-| 2 | 3.1975 to 120 | 27 | 24 |
-| 3 | 3.2 to 100 | 36 | 34 |
-| 4 | 8.5 to 46 | 17 | 9 |
-| 5 | 11 to 33.5 | 11 | 8 |
-| 6 | 13 to 46 | 7 | 1 |
-| 7 | 14.25 | 1 | 0 |
-| 8 | 21 to 46 | 7 | 2 |
-| 9 | 21 to 31 | 5 | 2 |
-| 10 | 25 to 47 | 5 | 3 |
-| 11 | 34 to 38 | 2 | 0 |
+| 1 | 3.075 to 150 | 29 | 26 |
+| 2 | 3.1975 to 120 | 27 | 27 |
+| 3 | 3.2 to 100 | 36 | 35 |
+| 4 | 8.5 to 46 | 22 | 21 |
+| 5 | 11 to 46 | 14 | 11 |
+| 6 | 13 to 46 | 11 | 9 |
+| 7 | 14.25 to 56 | 14 | 13 |
+| 8 | 17.6 to 96.5449 | 12 | 10 |
+| 9 | 19 to 96.5449 | 10 | 9 |
+| 10 | 21 to 96.5449 | 9 | 9 |
+| 11 | 25 to 96.5449 | 8 | 3 |
 
 At D = 4 this is the result of [Martín-García and Gundlach (2003)](https://arxiv.org/abs/gr-qc/0304070), and solution 1 repeats their ε. [Ecker, Ecker, Grumiller and Jechtl (2026)](https://arxiv.org/abs/2602.10185) asked for the other dimensions. A second program agrees in seven cases, from D 3.3 to 10. At D 12 its 64-bit numbers are too short to give a result.
 
 **Why solution 1's wave looks different.** Its echo is much shorter: 3.5 at most, against 9 for solution 2 and 15 for solution 3. The bottom panel shows the same dots against the length of the echo. Above 2.5 all solutions follow one curve, 0.44 exp(−2π²/echo), within 23%. Solution 1 leaves it only near D = 3. For echoes shorter than about 2.4 the curve ends, and we don't know why.
 
-![How smooth the scalar field is at the Cauchy horizon against the dimension D, and the size of the wave along the horizon for solutions 1 to 11, against D and against the length of the echo](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/cauchy-horizon-4.svg)
+![How smooth the scalar field is at the Cauchy horizon against the dimension D, and the size of the wave along the horizon for solutions 1 to 11, against D and against the length of the echo](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/cauchy-horizon-5.svg)
 
 ## The echo-free solutions
 
