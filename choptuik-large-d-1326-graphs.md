@@ -4,13 +4,23 @@ Tap a graph to enlarge it.
 
 ## One formula for every echoing solution
 
-![Echo period of solutions 1 to 50 against D from 4 up, from one formula, with every solved point, and how far off it is at each](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula-4.svg)
+![Echo period of solutions 1 to 50 against D from 4 up, from one formula, with every solved point, and how far off it is at each](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula-5.svg)
 
 One formula with 51 adjusted numbers now gives the echo period of solutions 1 to 50, at every solved point from D 4 up, within 0.01%.
 It also uses each solution's period at infinite dimension.
 Two points were solved without the formula seeing them: it missed solution 11 at D 21.5 by 0.006% and solution 6 at D 7.8 by 0.02%.
 
+The lines of solutions 12 and up stop on the left where the formula goes wrong: no point has been solved there yet.
+
 It describes solutions 1 to 5 but doesn't predict them: leave one of them out of the fit, and the formula misses it by 0.1% to 89%.
+
+## No solution's curve goes vertical
+
+![Steepness of every solution's curve against solution number over D minus 2, with the calculated rule leveling off at 1.5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/steepness.svg)
+
+Toward low D all solutions first follow one common curve, and higher solutions follow it further. The calculated rule for high solutions levels off at
+1.5, so halving D − 2 makes the period at most 2.8 times longer. Close to D = 3 each solution leaves the common curve, passes a highest point and
+comes down again. This is a calculated limit, not a proof.
 
 ## Even steps at low D
 
