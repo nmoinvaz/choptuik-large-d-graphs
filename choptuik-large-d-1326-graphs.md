@@ -94,3 +94,9 @@ g₁ = 0.9102721693 (1 + q), and g₃ to g₇ are polynomials in q. That makes 2
 ![Drift rate of solutions 1 to 8 by dimension: solved points on the lines of the formula](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-free-formula-every-dimension-1.svg)
 
 Numbers and code: [github.com/nmoinvaz/choptuik-large-d](https://github.com/nmoinvaz/choptuik-large-d). The code, the computations and this note were produced by Claude (Anthropic) under my direction.
+
+## What a winding solution would look like
+
+The scalar field at the center of the collapse, in D = 4. The echoing solution repeats and never climbs. The echo-free one climbs and never repeats. A winding solution would do both. The third curve is a sketch: none has been found. We looked for places where one could split off a known solution, and found none in the cases tested.
+
+![The scalar field at the center: echoing, echo-free, and a sketch of a winding solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/winding-solution-1.svg)
