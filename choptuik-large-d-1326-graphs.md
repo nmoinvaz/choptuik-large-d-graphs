@@ -51,6 +51,16 @@ The dots bend, and the bend makes the forecast sharper:
 - **Bottom left:** on a straight line the misses fill a thin ellipse. **Bottom right:** with the bend of solutions 8 to 10 added, the worst miss falls from 4.6% to 0.06%.
 - The bend was added after solution 11 was known. The first real test is solution 12, whose 11 pairs are now written down in advance.
 
+### The same curve in every solution
+
+![Ways to grow of solutions 3 to 11: each solution has its own values, and all lie on nearly one curve](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-same-curve.svg)
+
+- **The values change.** Every solution has its own, and solution k has k − 1 dots, one more than the solution before.
+- **The curve hardly changes.** The dots of solutions 3 to 10 lie within 5.3% of a step from the curve through solution 11's dots, and the
+  higher the solution, the closer (0.5% for solution 10).
+- As the number grows, the dots slide a little to the left along the curve and move closer together: a step is 1.28 long for solution 3 and
+  1.17 for solution 11.
+
 ## Solution 1 over the whole range
 
 The echo period and the critical exponent of Choptuik's solution at every D solved, from 3.0000056 to 100,000. New: the exponent is solved down to D 3.0000097. It is lowest, 0.0681, near D 3.0000111 and rises again below that. The outlined ranges were published by others. Below them are the error of each period, the range that each solver, formula and proof covers, and how both quantities approach their limits.
