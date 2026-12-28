@@ -4,13 +4,13 @@ Tap a graph to enlarge it.
 
 ## Two kinds of collapse, seen from the center
 
+![The field at the center without and with an echo, and the turns of the wave at the light cone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-centers.svg)
+
 A solution has one center, and the field there behaves in one of two ways. Without an echo it climbs steadily as the collapse
 comes closer and never turns back. With an echo it swings up and down, and each swing takes a fixed share of the time that is left.
 
 The bottom right counts how far the wave turns at the light cone. Each next solution without an echo adds about half a turn. With an
 echo it adds 1.5 turns at first and 1.08 near solution 100, falling toward 1. The two rows of dots are the two families.
-
-![The field at the center without and with an echo, and the turns of the wave at the light cone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-centers.svg)
 
 ## Solution 1 over the whole range
 
