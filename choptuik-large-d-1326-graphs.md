@@ -44,6 +44,15 @@ Solution 2 is less stable: its waves of the field with two lobes grow too, at ra
 
 ![Rates of growth and decay of disturbances of solutions 1 and 2, by dimension and by number of lobes](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/disturbances-1.svg)
 
+## Where the even spacing comes from
+
+Multiply the step between two neighboring periods by (D − 2)^1.5 and plot it against the solution's number divided by D − 2. The steps settle at 15.3.
+
+- The power 1.5 has a formal argument, not a proof. The number 15.3 is measured.
+- Where a curve crosses zero, the two solutions have the same period.
+
+![Steps between neighboring periods times (D − 2)^1.5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/step-scaling-1.svg)
+
 ## The shift by two, at infinite dimension
 
 Put a field on a solution, so weak that it does not bend spacetime. It can grow at certain rates. Add 2 to each, and you have the rates at which the solution itself can be disturbed (apart from a shift of time). The rule is proved at infinite D.
