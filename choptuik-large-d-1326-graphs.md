@@ -20,6 +20,30 @@ Each curve is one solution. A mark with a hole is not final. Solution 3 reaches 
 
 ![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-16.svg)
 
+## The spacing between the solutions
+
+- Top: the wave of four neighboring solutions in D = 8.5. Each one waits longer at the same level, a known static solution, and the echo grows by 0.923 each time.
+- Middle: the step from one solution to the next, in every dimension. Up to D of about 20 it is nearly the same for every pair.
+- Bottom: the same, enlarged. Between D = 44 and 93 the order turns over: from there on, the next solution has the shorter echo.
+
+Why the step has this size is not known. The dashed line is a fit.
+
+![Waves of solutions 3 to 6 at D 8.5, and the step in the echo period between neighboring solutions at every D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-spacing-1.svg)
+
+## Disturbances: what grows and what dies out
+
+A small push on a solution grows or dies out as the collapse goes on. Solution 1 has one kind that grows, the spherical one, and tuning to the threshold removes it. The other three kinds die out wherever they are computed. These are numerical results, not proofs.
+
+| kind, two lobes (l = 2) | left after one echo, D = 200 |
+|---|---|
+| waves of the field | 97% |
+| rotation | 18% |
+| gravitational waves | 3% |
+
+Solution 2 is less stable: its waves of the field with two lobes grow too, at rate 0.21. Marks with a hole are preliminary.
+
+![Rates of growth and decay of disturbances of solutions 1 and 2, by dimension and by number of lobes](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/disturbances-1.svg)
+
 ## Every point, by the method that solved it
 
 All 4,387 points of the 11 solutions, including the newest ones. The color is the method. A ring is a point that is not final, and gray points are fitted between solves. The bottom panel gives each solution its own lane, so points of two methods at the same dimension don't hide each other. Near D = 3 almost everything comes from Reiterer and Trubowitz's equations, for solutions 4 and up most points come from the power series, and a grid in the logarithm of the radius gives the lowest points of solutions 4 to 10.
