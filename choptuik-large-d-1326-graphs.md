@@ -61,6 +61,21 @@ The dots bend, and the bend makes the forecast sharper:
 - As the number grows, the dots slide a little to the left along the curve and move closer together: a step is 1.28 long for solution 3 and
   1.17 for solution 11.
 
+### Solution 12: the next forecast held too
+
+![Eleven growth rates of solution 12 at infinite D on their stored forecast, and how far off each one was](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-12-forecast-held.svg)
+
+Solution 12 has eleven ways to grow. All eleven landed where solutions 9 to 11 said they would. The worst one is off by 0.085% of the gap
+between two dots. The limit, set beforehand, was 0.2%.
+
+## Wrong in a pattern
+
+![The period rule's miss for solutions 5 to 40 on one curve, and five calculations with and without the pattern](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/misses-follow-a-pattern.svg)
+
+A rule gives the echo period of every solution, but it is a little off. The misses follow a curve, so three solutions tell how wrong the rule
+will be for the next one. On ten stored tests that takes the typical miss from 0.14% to 0.0016%. It does not help everywhere: the lower two
+rows gain nothing we can trust.
+
 ## Solution 1 over the whole range
 
 The echo period and the critical exponent of Choptuik's solution at every D solved, from 3.0000056 to 100,000. New: the exponent is solved down to D 3.0000097. It is lowest, 0.0681, near D 3.0000111 and rises again below that. The outlined ranges were published by others. Below them are the error of each period, the range that each solver, formula and proof covers, and how both quantities approach their limits.
