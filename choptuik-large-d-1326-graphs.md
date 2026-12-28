@@ -46,12 +46,18 @@ Solution 2 is less stable: its waves of the field with two lobes grow too, at ra
 
 ## Where the even spacing comes from
 
-Multiply the step between two neighboring periods by (D − 2)^1.5 and plot it against the solution's number divided by D − 2. The steps settle at 15.3.
+Multiply each period by √(D − 2) and plot it against the solution's number divided by D − 2. High solutions tend to one curve, the thick line. It is calculated, and no solved period goes into it.
 
-- The power 1.5 has a formal argument, not a proof. The number 15.3 is measured.
-- Where a curve crosses zero, the two solutions have the same period.
+- The thin lines are the same calculation for one solution at a time. They take two small numbers per solution from the solves at infinite D.
+- At the six dimensions tested so far they miss solutions 15, 20 and 30 by at most 0.16%. Those forecasts were stored before the solves.
+- The lines fail at the right end, most for low solutions.
+- The derivation is formal, not a proof.
 
-![Steps between neighboring periods times (D − 2)^1.5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/step-scaling-1.svg)
+![Period times √(D − 2) against the solution's number over D − 2](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/period-curve-1.svg)
+
+The step between two neighboring periods, times (D − 2)^1.5, is close to the slope of that curve. It levels off near 15.3 in the solved range and tends to 16 far to the right. Where a curve crosses zero, the two solutions have the same period.
+
+![Steps between neighboring periods times (D − 2)^1.5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/step-scaling-2.svg)
 
 ## The shift by two, at infinite dimension
 
