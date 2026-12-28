@@ -4,11 +4,13 @@ Tap a graph to enlarge it.
 
 ## One formula for every echoing solution
 
-![Echo period of solutions 4 to 50 against D from one formula, with solved points it had never seen, and how far off it is there](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula-3.svg)
+![Echo period of solutions 1 to 50 against D from 4 up, from one formula, with every solved point, and how far off it is at each](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula-4.svg)
 
-A calculated rule gives the echo period of every solution to within a few percent. Its misses follow a pattern, and 24 numbers describe that
-pattern for all solutions at once. The diamonds were solved separately and kept out of the fit. From D 17.7 up, the formula hits all of
-them within 0.0025%. It gets worse toward low D and stops working near D 5.
+One formula with 51 adjusted numbers now gives the echo period of solutions 1 to 50, at every solved point from D 4 up, within 0.01%.
+It also uses each solution's period at infinite dimension.
+Two points were solved without the formula seeing them: it missed solution 11 at D 21.5 by 0.006% and solution 6 at D 7.8 by 0.02%.
+
+It describes solutions 1 to 5 but doesn't predict them: leave one of them out of the fit, and the formula misses it by 0.1% to 89%.
 
 ## Even steps at low D
 
@@ -65,6 +67,12 @@ The dots bend, and the bend makes the forecast sharper:
 - **Top:** the dots of every solution bend the same way, a little more each time.
 - **Bottom left:** on a straight line the misses fill a thin ellipse. **Bottom right:** with the bend of solutions 8 to 10 added, the worst miss falls from 4.6% to 0.06%.
 - The bend was added after solution 11 was known. The first real test is solution 12, whose 11 pairs are now written down in advance.
+
+Where does the bend come from? The center alone does not give it:
+
+![Lag from one growth dot to the next for solutions 8, 11 and 15, solved and calculated from the center alone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/bend-center-alone.svg)
+
+The solved lag falls faster and faster along the dots. Calculated from the center alone, it rises and levels off.
 
 ### The same curve in every solution
 
