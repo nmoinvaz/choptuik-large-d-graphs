@@ -19,6 +19,14 @@ The formulas, with s = −ln|t| and k the solution's number:
 - **Turns without an echo:** k/2 − 5/8 + 0.4/√k. The first two terms are derived; the last one is a rounded short form.
 - **Turns with an echo:** k + √k (0.976 + 0.098 ln k) − 0.07. The k is derived, the rest is a fit to solutions 1 to 100, within 0.06.
 
+## Why the echoing solutions are harder to find
+
+![How the wave misses at the light cone: one setting without an echo, two with an echo](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-setting-or-two.svg)
+
+- **Top:** without an echo there is one setting. Slide along it, and every change of color is a solution.
+- **Bottom:** with an echo there are two settings, and both must be right. Each point is one solve, and its color is the direction of the miss. The solutions are the five white dots where all six colors meet.
+- **What is missing:** a formula for where the white dots sit. We find them by solving.
+
 ## Solution 1 over the whole range
 
 The echo period and the critical exponent of Choptuik's solution at every D solved, from 3.0000056 to 100,000. New: the exponent is solved down to D 3.0000097. It is lowest, 0.0681, near D 3.0000111 and rises again below that. The outlined ranges were published by others. Below them are the error of each period, the range that each solver, formula and proof covers, and how both quantities approach their limits.
