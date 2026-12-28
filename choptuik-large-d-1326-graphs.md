@@ -152,7 +152,7 @@ Put a field on a solution, so weak that it does not bend spacetime. It can grow 
 - Top: solutions 1, 2 and 3. Two programs computed the two kinds of dots, and they agree to within 3 billionths.
 - Bottom: ten solutions. Solution n has 2n − 1 growing disturbances: 1, 3, 5 and so on. The counts are numerical.
 
-![Rates of a weak field on each solution, and of the solution itself, 2 higher](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shift-by-two-1.svg)
+![Rates of a weak field on each solution, and of the solution itself, 2 higher](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shift-by-two-2.svg)
 
 ## Every point, by the method that solved it
 
