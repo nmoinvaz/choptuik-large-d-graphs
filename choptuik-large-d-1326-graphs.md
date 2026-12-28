@@ -4,10 +4,10 @@ Tap a graph to enlarge it.
 
 ## One formula for every echoing solution
 
-![Echo period of solutions 4 to 50 against D from one formula, with solved points it had never seen, and how far off it is there](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula.svg)
+![Echo period of solutions 4 to 50 against D from one formula, with solved points it had never seen, and how far off it is there](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula-2.svg)
 
 A calculated rule gives the echo period of every solution to within a few percent. Its misses follow a pattern, and 24 numbers describe that
-pattern for all solutions at once. The orange points were solved separately and kept out of the fit. From D 17.7 up, the formula hits all of
+pattern for all solutions at once. The white diamonds were solved separately and kept out of the fit. From D 17.7 up, the formula hits all of
 them within 0.0025%. It gets worse toward low D and stops working near D 5.
 
 ## Two kinds of collapse, seen from the center
