@@ -2,6 +2,14 @@
 
 Tap a graph to enlarge it.
 
+## One missing part of the forecasts
+
+![Left: at infinite D, how far two rules miss the average growth of the first two dots for solutions 2 to 15; the rule by solution number misses more and more, the rule by center size stays close to zero. Right: the same for solution 6 against D; center size is better far from the meeting and worse near it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/missing-part-1.svg)
+
+Our forecasts step from one solution to the next by its number. The misses all lean one way, so that is not enough. Using the size of the solution's center instead (it shrinks as one over the echo frequency) removes 80 to 90% of the miss at infinite D for solutions 9 to 15.
+
+Near the meeting of the two dots it does not help, so a second part is still missing there. This was found after looking at the data. The first real test is solution 20: the center rule says 2.006 for its average, the number rule 2.012.
+
 ## What is connected to what
 
 ![A map: the dial, solution number over D − 2, sets the light cone's energy. From there two green lines, derived, go to the echo period and the strength of the inner horizon; three blue lines, measured, go to the steady dot, the distance of the two dots and their average; two red dashed lines, gaps, go to the echo left at the inner horizon and to light rings](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/connections-1.svg)

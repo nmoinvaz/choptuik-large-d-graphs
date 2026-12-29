@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="570" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">One missing part of the forecasts: the size of the center</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">How far each rule misses the average growth of the first two dots. Zero is a perfect forecast.</text>
+<g><rect x="22.5" y="84.5" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>rule by solution number</title></g>
+<text x="42.0" y="94.0" font-size="13.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">rule by solution number</text>
+<g><circle cx="258.0" cy="90.0" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>rule by center size</title></g>
+<text x="272.0" y="94.0" font-size="13.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">rule by center size</text>
+<text x="265.0" y="120.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="700">Infinite D, higher solutions</text>
+<line x1="176.2" y1="134.0" x2="176.2" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="176.2" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="313.8" y1="134.0" x2="313.8" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="313.8" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="451.2" y1="134.0" x2="451.2" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="451.2" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15</text>
+<line x1="80.0" y1="464.0" x2="465.0" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="468.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.010</text>
+<line x1="80.0" y1="372.3" x2="465.0" y2="372.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="376.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="80.0" y1="280.7" x2="465.0" y2="280.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="284.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.010</text>
+<line x1="80.0" y1="189.0" x2="465.0" y2="189.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="193.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.020</text>
+<line x1="80.0" y1="464.0" x2="465.0" y2="464.0" stroke="#52514e" stroke-width="1"/>
+<line x1="80.0" y1="134.0" x2="80.0" y2="464.0" stroke="#52514e" stroke-width="1"/>
+<text x="272.5" y="498.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution number</text>
+<text x="23.7" y="299.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 23.7 299.0)">forecast minus solved</text>
+<line x1="80.0" y1="372.3" x2="465.0" y2="372.3" stroke="#52514e" stroke-width="1.6"/>
+<line x1="148.8" y1="420.0" x2="258.8" y2="420.0" stroke="#52514e" stroke-width="3"/>
+<text x="203.8" y="438.0" font-size="12.5" fill="#52514e" text-anchor="middle" font-weight="normal">fitted on 4 to 8</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.5" points="286.2,322.4 313.8,293.0 341.2,263.4 368.8,234.2 451.2,150.6"/>
+<g><rect x="115.8" y="222.9" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>solution 3: +0.01570</title></g>
+<g><rect x="280.8" y="316.9" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>solution 9: +0.00545</title></g>
+<g><rect x="308.2" y="287.5" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>solution 10: +0.00865</title></g>
+<g><rect x="335.8" y="257.9" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>solution 11: +0.01188</title></g>
+<g><rect x="363.2" y="228.7" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>solution 12: +0.01507</title></g>
+<g><rect x="445.8" y="145.1" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>solution 15: +0.02419</title></g>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.5" points="286.2,367.3 313.8,362.7 341.2,357.2 368.8,350.9 451.2,328.9"/>
+<g><circle cx="93.8" cy="393.6" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>solution 2: -0.00232</title></g>
+<g><circle cx="121.2" cy="373.3" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>solution 3: -0.00011</title></g>
+<g><circle cx="286.2" cy="367.3" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>solution 9: +0.00055</title></g>
+<g><circle cx="313.8" cy="362.7" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>solution 10: +0.00105</title></g>
+<g><circle cx="341.2" cy="357.2" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>solution 11: +0.00165</title></g>
+<g><circle cx="368.8" cy="350.9" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>solution 12: +0.00234</title></g>
+<g><circle cx="451.2" cy="328.9" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>solution 15: +0.00474</title></g>
+<text x="105.8" y="149.6" font-size="12" fill="#eb6834" text-anchor="start" font-weight="normal">solution 2 is off the chart, +0.059</text>
+<text x="765.0" y="120.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="700">Solution 6, from solutions 4 and 5</text>
+<line x1="602.0" y1="134.0" x2="602.0" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="602.0" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="670.2" y1="134.0" x2="670.2" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="670.2" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="738.4" y1="134.0" x2="738.4" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="738.4" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">200</text>
+<line x1="828.6" y1="134.0" x2="828.6" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="828.6" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">500</text>
+<line x1="896.8" y1="134.0" x2="896.8" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="896.8" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1000</text>
+<line x1="965.0" y1="134.0" x2="965.0" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="965.0" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2000</text>
+<line x1="580.0" y1="464.0" x2="965.0" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="574.0" y="468.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.010</text>
+<line x1="580.0" y1="372.3" x2="965.0" y2="372.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="574.0" y="376.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="580.0" y1="280.7" x2="965.0" y2="280.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="574.0" y="284.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.010</text>
+<line x1="580.0" y1="189.0" x2="965.0" y2="189.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="574.0" y="193.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.020</text>
+<line x1="580.0" y1="464.0" x2="965.0" y2="464.0" stroke="#52514e" stroke-width="1"/>
+<line x1="580.0" y1="134.0" x2="580.0" y2="464.0" stroke="#52514e" stroke-width="1"/>
+<text x="772.5" y="498.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="523.7" y="299.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 523.7 299.0)">forecast minus solved</text>
+<line x1="580.0" y1="372.3" x2="965.0" y2="372.3" stroke="#52514e" stroke-width="1.6"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.5" points="599.6,387.9 610.4,334.8 736.5,353.1 769.6,349.4 811.3,348.5 866.1,348.5 944.6,348.5"/>
+<g><rect x="594.1" y="382.4" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 48.82: -0.0017</title></g>
+<g><rect x="604.9" y="329.2" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 54.47: +0.0041</title></g>
+<g><rect x="731.0" y="347.6" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 196.24: +0.0021</title></g>
+<g><rect x="764.1" y="343.9" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 274.68: +0.0025</title></g>
+<g><rect x="805.8" y="343.0" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 419.34: +0.0026</title></g>
+<g><rect x="860.6" y="343.0" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 732.13: +0.0026</title></g>
+<g><rect x="939.1" y="343.0" width="11.0" height="11.0" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 1626.13: +0.0026</title></g>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.5" points="599.6,450.2 610.4,396.2 736.5,391.6 769.6,384.2 811.3,378.8 866.1,376.0 944.6,374.2"/>
+<g><circle cx="599.6" cy="450.2" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 48.82: -0.0085</title></g>
+<g><circle cx="610.4" cy="396.2" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 54.47: -0.0026</title></g>
+<g><circle cx="736.5" cy="391.6" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 196.24: -0.0021</title></g>
+<g><circle cx="769.6" cy="384.2" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 274.68: -0.0013</title></g>
+<g><circle cx="811.3" cy="378.8" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 419.34: -0.0007</title></g>
+<g><circle cx="866.1" cy="376.0" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 732.13: -0.0004</title></g>
+<g><circle cx="944.6" cy="374.2" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 1626.13: -0.0002</title></g>
+<text x="813.7" y="315.5" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">far from the meeting:</text>
+<text x="813.7" y="330.2" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">center size wins</text>
+<text x="595.9" y="288.0" font-size="12.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">near the meeting:</text>
+<text x="595.9" y="302.7" font-size="12.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">center size loses</text>
+<text x="16.0" y="558.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">mode_field.csv, chain_high.csv, mode_finite.py; two constants in each rule</text>
+<text x="16.0" y="542.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="542.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">found after looking at the data; below D 60 two runs of the same point differ by up to 0.004</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="558" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
