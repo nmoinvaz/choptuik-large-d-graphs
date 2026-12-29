@@ -51,7 +51,13 @@ gets there at a higher D. The front dot of solution 5 at its lowest D is known o
 Each dot is one way a solution can grow. Lowering D changes the blunt front of the curve into a sharp point. The outer part keeps its shape and only shrinks.
 If this goes on, the first two dots meet on the middle line. The first forecast, made from the points above D 45, was D 23, 30, 39 and 46 for solutions 2, 3, 4 and 5.
 
-**Solution 3: the two dots do meet.**
+**The two dots do meet, and the meetings are evenly spaced.** Solutions 2, 3 and 4 meet at D 19.2, 25.7 and 32.3.
+
+![Left: half the distance between the first two dots of solutions 2, 3 and 4 falling to zero and splitting below it. Right: the dimension of the meeting against the solution number, 19.2, 25.7, 32.3 on a straight line, forecast 38.8 for solution 5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-4.svg)
+
+All three pairs were forecast to split before the points below the line were solved. If the steps stay even, solution 5 meets at D 38.8. That one is not solved yet.
+
+Solution 3 in detail:
 
 ![Two panels against D for solution 3: the height of its two dots closing to zero at about D 25.7, and their growth rate splitting into two](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-3.svg)
 
@@ -62,8 +68,6 @@ If this goes on, the first two dots meet on the middle line. The first forecast,
 Lower D from right to left. The two dots are mirror images and grow at the same rate, 2.17. At about D 25.7 they meet on the middle line. Below it they are two separate steady rates, 2.29 and 2.05 at D 24.5.
 
 All four new points were forecast before they were solved: 0.408 (solved 0.409) at D 39.1, 0.256 to 0.288 (0.287) at D 32.5, 0.104 to 0.178 (0.160) at D 27.9, and two steady rates at D 24.5. The number of ways to grow stays at five. A third block of the D 24.5 solve is still to come.
-
-Solutions 2, 4 and 5 are being solved now to see whether they do the same.
 
 **Is an irregular spot a hidden partner?** (Nathan's question.) Here it is.
 
