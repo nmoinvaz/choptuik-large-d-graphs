@@ -20,11 +20,11 @@ Solutions 7 and 8 were the test: all 28 first moves agree within 0.1%. The paths
 
 ## Where the two lowest dots meet
 
-![Left: the dimension where the two lowest growth dots of solutions 2 to 7 meet, rising almost in a straight line from 19.2 to 52.9. Right: the step from one solution to the next, growing from 6.5 to 7.1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-7.svg)
+![Left: the dimension where the two lowest growth dots of solutions 2 to 9 meet, from 19.2 to 67.3, and the forecast 74.6 for solution 10. Right: the step from one solution to the next, growing from 6.5 and staying near 7.2 for solutions 8 and 9](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-8.svg)
 
-Every solution solved so far has a dimension where its two lowest dots meet. From one solution to the next it moves out by 6.5 to 7.1 dimensions, and the step seems to grow slowly.
+Every solution solved so far has a dimension where its two lowest dots meet. The step from one solution to the next grows from 6.5 to 7.2 dimensions and then seems to settle.
 
-Solutions 6 and 7 are new. The forecasts stored before the runs were 45.8 and 52.5; the solved values are 45.9 and 52.9.
+Solution 8 was the test. The forecast stored before its run was 60.1, and the solved value is 60.1. Solution 10 is next: its forecast is 74.6.
 
 ## Why the two lowest dots meet
 
