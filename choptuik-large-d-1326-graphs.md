@@ -40,6 +40,12 @@ Against the dimension every solution has its own curve. Against the energy on th
 
 Light rays bend inside the collapsing solution, and the lower D is, the more they bend: 1.37 turns at most at D 4, 4.1 at D 3.5. Between D 3.5 and 3.4 two rings of light appear together. On the blue one light stays and shrinks along with the solution. From the orange one it slips off. Two separate programs find the same rings at D 3.4, 3.3 and 3.2, and none at D 3.5, 3.8 and 4.
 
+### Waves grow on the light ring
+
+![Growth rate of a weak wave on solution 1 against its number of lobes: positive for every wave at D 3.4, 3.3 and 3.2, slightly positive up to 16 lobes at D 3.5, negative at D 3.8, 4 and 5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-waves-1.svg)
+
+A weak extra wave is placed on solution 1. At D 3.4, 3.3 and 3.2 it grows for every number of lobes tried, 2 to 64. With 64 lobes it sits on the blue ring and grows at the rate D/2 - 1, as forecast before the runs. The forecast missed one thing: at D 3.5, which has no ring, waves with up to 16 lobes still grow a little. At D 3.8, 4 and 5 none grows. The wave does not act back on the solution here, and no whole-number D lies where it was seen to grow.
+
 ## One formula for every echoing solution
 
 ![Echo period of solutions 1 to 50 against D from 4 up, from one formula, with every solved point, and how far off it is at each](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula-6.svg)
