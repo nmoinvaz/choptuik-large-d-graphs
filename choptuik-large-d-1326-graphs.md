@@ -22,6 +22,13 @@ Toward low D all solutions first follow one common curve, and higher solutions f
 1.5, so halving D − 2 makes the period at most 2.8 times longer. Close to D = 3 solutions 1, 2 and 3 leave the common curve, pass a highest point and
 come down again. This is a calculated limit, not a proof.
 
+## Low D: how far down each solution is solved
+
+![Echo period of solutions 1 to 11 from D 3 to 26, solved points, new points and the one formula below them, with the whole range on top](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/low-d-1.svg)
+
+Solutions 1, 2 and 3 are solved almost down to D = 3, and each passes a highest point on the way. The others stop higher, because each needs more memory
+and time the lower it goes. The dashed parts come from the one formula. No point is solved there yet.
+
 ## Even steps at low D
 
 ![Echo period against solution number at eight dimensions, with straight lines, and how far solution 1 is off its line](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/even-steps.svg)
