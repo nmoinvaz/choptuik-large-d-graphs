@@ -79,6 +79,13 @@ The dots look like a closed curve because their frequencies are folded at the ec
 Ellipses do enter in another place: for many echoes, the average of the background over one echo is an elliptic integral, the same function that gives the swing time of a pendulum.
 
 
+**Why the dots sit slightly off: the neighboring rings pull on them**
+
+![Solution 5's ring of growth dots with a copy above and below it, the pull of both copies on each dot, and four close-ups with the forecast, the net pull and the solved dot](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-copies-1.svg)
+
+The echo repeats the whole ring of dots, shifted up and down. The copy above and the copy below pull on every dot, and the two pulls almost cancel. What is left, about 0.1, is how far the dots sit from the simple forecast.
+In solution 5 the two nearest copies explain between half and four fifths of that distance, and all copies together 70% to 90%. Nothing is fitted. The front dot does not follow this picture. The rings of different solutions do not touch each other: each solution is separate.
+
 **The ladder's steps, forecast blind.** Solution 20 was the test: an agent calculated its ladder from the averaged echo before it had seen any solved dot.
 
 ![Solution 20's ladder of growth dots: blind forecast as crosses, nine well solved dots, and the size of the steps along the ladder](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ladder-20-1.svg)
