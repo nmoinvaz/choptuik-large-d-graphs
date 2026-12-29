@@ -49,13 +49,17 @@ gets there at a higher D. The front dot of solution 5 at its lowest D is known o
 ![Growth dots of solution 4 at infinite D, D 90 and D 55, as solved and rescaled, and the swing rate of the first pair of solutions 2 to 5 falling toward zero](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-at-low-d-1.svg)
 
 Each dot is one way a solution can grow. Lowering D changes the blunt front of the curve into a sharp point. The outer part keeps its shape and only shrinks.
-If this goes on, the first two dots meet on the middle line near D 23, 30, 39 and 46 for solutions 2, 3, 4 and 5. These four numbers were written down before the solves that will test them.
+If this goes on, the first two dots meet on the middle line. The first forecast, made from the points above D 45, was D 23, 30, 39 and 46 for solutions 2, 3, 4 and 5.
 
-**Solution 3, tested tonight.**
+**Solution 3: the two dots do meet.**
 
-![Height of solution 3's first pair of dots against D, solved down to D 32.5, with the first and the present forecast of where the two dots meet](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-2.svg)
+![Two panels against D for solution 3: the height of its two dots closing to zero at about D 25.7, and their growth rate splitting into two](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-3.svg)
 
-Both orange points were forecast before they were solved. At D 39.1 the forecast was 0.408 and the solve gave 0.409. At D 32.5 the forecast range was 0.256 to 0.288 and the solve gave 0.287. The meeting is now expected near D 26 (25.7 to 27.2 in eight of ten fits; the other two never meet). D 27.9 and 24.5 are being solved now and will decide it.
+Lower D from right to left. The two dots are mirror images and grow at the same rate, 2.17. At about D 25.7 they meet on the middle line. Below it they are two separate steady rates, 2.29 and 2.05 at D 24.5.
+
+All four new points were forecast before they were solved: 0.408 (solved 0.409) at D 39.1, 0.256 to 0.288 (0.287) at D 32.5, 0.104 to 0.178 (0.160) at D 27.9, and two steady rates at D 24.5. The number of ways to grow stays at five. A third block of the D 24.5 solve is still to come.
+
+Solutions 2, 4 and 5 are being solved now to see whether they do the same.
 
 ## What can be derived: how the front dot starts to move
 
