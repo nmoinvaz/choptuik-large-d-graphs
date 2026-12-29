@@ -40,6 +40,12 @@ D 3.5 lies just past the end of the ring. Light can no longer circle, but it sti
 
 *Removed on 29 December 2026: a graph that split the wave's growth into what it gains from the solution and what leaks out. A second program gets the same growth rates, but the split depends on how the wave's energy is defined, so it cannot name a cause.*
 
+**When in the echo does the wave gain?**
+
+![Three strips over one half echo at D 3.5. Counted one way the wave loses during 5 of 96 moments, a second way never, a third way during 46. The average is +0.28 for all three](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/gain-or-lose-1.svg)
+
+There is no single answer. The energy of a wave in a changing geometry can be counted in several fair ways, and they disagree about most moments near the start and the end of the half echo. They agree only on the average over a half echo. So the light trap opens and closes, but no moment can be named where the wave is drained.
+
 ## The two lowest dots meet, as a movie
 
 ![Animation: the growth dots of solution 4 as the dimension falls from infinity to 30.5; the two lowest run down to the middle line, meet near D 32.3 and part along it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-2.svg)
