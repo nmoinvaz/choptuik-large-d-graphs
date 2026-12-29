@@ -24,7 +24,7 @@ come down again. This is a calculated limit, not a proof.
 
 ## Low D: how far down each solution is solved
 
-![Echo period of solutions 1 to 11 from D 3 to 26, solved points, new points and the one formula below them, with the whole range on top](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/low-d-1.svg)
+![Echo period of solutions 1 to 11 from D 3 to 26, solved points and the one formula below them, with the whole range on top](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/low-d-2.svg)
 
 Solutions 1, 2 and 3 are solved almost down to D = 3, and each passes a highest point on the way. The others stop higher, because each needs more memory
 and time the lower it goes. The dashed parts come from the one formula. No point is solved there yet.
@@ -216,7 +216,7 @@ The third panel is the scalar field at the center for solutions 1, 4 and 16.
 
 Each curve is one solution. A mark with a hole is not final. Solution 3 reaches D 3.0017. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. The lowest D solved so far: solution 4 at 5.08, solution 5 at 6.25, 6 at 8, 7 at 10.9, 8 at 14.9, 9 at 19, 10 at 20.5 and 11 at 24. Solutions 8, 9 and 10 have one more point each, at 14.3, 18.6 and 20, that is not final. A curve stops where solving stopped, not where the solution ends.
 
-![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-16.svg)
+![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-17.svg)
 
 ## The spacing between the solutions
 
@@ -270,7 +270,7 @@ Put a field on a solution, so weak that it does not bend spacetime. It can grow 
 
 All 4,387 points of the 11 solutions, including the newest ones. The color is the method. A ring is a point that is not final, and gray points are fitted between solves. The bottom panel gives each solution its own lane, so points of two methods at the same dimension don't hide each other. Near D = 3 almost everything comes from Reiterer and Trubowitz's equations, for solutions 4 and up most points come from the power series, and a grid in the logarithm of the radius gives the lowest points of solutions 4 to 10.
 
-![Echo period of every solution against the dimension D, colored by method, and one lane per solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-method-5.svg)
+![Echo period of every solution against the dimension D, colored by method, and one lane per solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-method-6.svg)
 
 ## Solution 1 at every dimension, and toward 3
 
