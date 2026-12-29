@@ -31,6 +31,10 @@ and time the lower it goes. The dashed parts come from the one formula. No point
 
 ## The curve of growth dots changes shape at low D
 
+![Animation: the growth dots of solution 4 moving along their paths as D is turned down from infinity to 55 and back](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-1.svg)
+
+The slider is the dimension D, not time. Each dot moves along its own nearly straight path. The front dot slides left along the middle line and the others move toward it.
+
 ![Growth dots of solution 4 at infinite D, D 90 and D 55, as solved and rescaled, and the swing rate of the first pair of solutions 2 to 5 falling toward zero](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-at-low-d-1.svg)
 
 Each dot is one way a solution can grow. Lowering D changes the blunt front of the curve into a sharp point. The outer part keeps its shape and only shrinks.
