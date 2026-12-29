@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="832" viewBox="0 0 1000 832" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="832" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">What is unique at D 3.5: the ring of light is there on average, but the echo breaks it</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solution 1. Blue: as it is, with its echo. Orange: the same solution with the echo averaged out.</text>
+<line x1="126.5" y1="98.0" x2="126.5" y2="398.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="126.5" y="413.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.2</text>
+<line x1="356.8" y1="98.0" x2="356.8" y2="398.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="356.8" y="413.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.4</text>
+<line x1="587.2" y1="98.0" x2="587.2" y2="398.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="587.2" y="413.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.6</text>
+<line x1="817.5" y1="98.0" x2="817.5" y2="398.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="817.5" y="413.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.8</text>
+<line x1="92.0" y1="398.0" x2="852.0" y2="398.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="86.0" y="402.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.00</text>
+<line x1="92.0" y1="290.9" x2="852.0" y2="290.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="86.0" y="294.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.05</text>
+<line x1="92.0" y1="183.7" x2="852.0" y2="183.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="86.0" y="187.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.10</text>
+<line x1="92.0" y1="398.0" x2="852.0" y2="398.0" stroke="#52514e" stroke-width="1"/>
+<line x1="92.0" y1="98.0" x2="92.0" y2="398.0" stroke="#52514e" stroke-width="1"/>
+<text x="472.0" y="432.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="48.5" y="248.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 48.5 248.0)">distance from the center (light cone = 1)</text>
+<line x1="126.5" y1="498.0" x2="126.5" y2="728.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="126.5" y="743.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.2</text>
+<line x1="356.8" y1="498.0" x2="356.8" y2="728.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="356.8" y="743.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.4</text>
+<line x1="587.2" y1="498.0" x2="587.2" y2="728.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="587.2" y="743.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.6</text>
+<line x1="817.5" y1="498.0" x2="817.5" y2="728.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="817.5" y="743.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.8</text>
+<line x1="92.0" y1="710.3" x2="852.0" y2="710.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="86.0" y="714.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.5</text>
+<line x1="92.0" y1="621.8" x2="852.0" y2="621.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="86.0" y="625.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="92.0" y1="533.4" x2="852.0" y2="533.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="86.0" y="537.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.5</text>
+<line x1="92.0" y1="728.0" x2="852.0" y2="728.0" stroke="#52514e" stroke-width="1"/>
+<line x1="92.0" y1="498.0" x2="92.0" y2="728.0" stroke="#52514e" stroke-width="1"/>
+<text x="472.0" y="762.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="48.5" y="613.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 48.5 613.0)">growth rate of a wave</text>
+<rect x="428.8" y="98" width="187.1" height="300" fill="#1baf7a" fill-opacity="0.10"/>
+<rect x="428.8" y="498" width="187.1" height="230" fill="#1baf7a" fill-opacity="0.10"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.6" stroke-opacity="1" points="126.5,349.9 241.7,324.1 356.8,294.1 472.0,258.0 529.6,236.5 587.2,210.2"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.6" stroke-opacity="1" points="126.5,263.2 241.7,222.6 356.8,188.1 472.0,161.6 529.6,152.8 587.2,149.3"/>
+<circle cx="126.5" cy="349.9" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.2, holds light: 0.0224</title></circle>
+<circle cx="241.7" cy="324.1" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.3, holds light: 0.0345</title></circle>
+<circle cx="356.8" cy="294.1" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, holds light: 0.0485</title></circle>
+<circle cx="472.0" cy="258.0" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, holds light: 0.0653</title></circle>
+<circle cx="529.6" cy="236.5" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.55, holds light: 0.0754</title></circle>
+<circle cx="587.2" cy="210.2" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.6, holds light: 0.0876</title></circle>
+<circle cx="126.5" cy="263.2" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2.4"><title>D 3.2, light slips off: 0.0629</title></circle>
+<circle cx="241.7" cy="222.6" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2.4"><title>D 3.3, light slips off: 0.0819</title></circle>
+<circle cx="356.8" cy="188.1" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2.4"><title>D 3.4, light slips off: 0.0980</title></circle>
+<circle cx="472.0" cy="161.6" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2.4"><title>D 3.5, light slips off: 0.1103</title></circle>
+<circle cx="529.6" cy="152.8" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2.4"><title>D 3.55, light slips off: 0.1144</title></circle>
+<circle cx="587.2" cy="149.3" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2.4"><title>D 3.6, light slips off: 0.1161</title></circle>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.6" stroke-opacity="1" points="126.5,334.3 241.7,303.8 356.8,260.8 385.6,246.4 414.4,227.6"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.6" stroke-opacity="1" points="126.5,257.0 241.7,218.8 356.8,194.5 385.6,192.4 414.4,194.9"/>
+<circle cx="126.5" cy="334.3" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.2, holds light: 0.0297</title></circle>
+<circle cx="241.7" cy="303.8" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.3, holds light: 0.0440</title></circle>
+<circle cx="356.8" cy="260.8" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, holds light: 0.0640</title></circle>
+<circle cx="385.6" cy="246.4" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.425, holds light: 0.0707</title></circle>
+<circle cx="414.4" cy="227.6" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.45, holds light: 0.0795</title></circle>
+<circle cx="126.5" cy="257.0" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2.4"><title>D 3.2, light slips off: 0.0658</title></circle>
+<circle cx="241.7" cy="218.8" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2.4"><title>D 3.3, light slips off: 0.0836</title></circle>
+<circle cx="356.8" cy="194.5" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2.4"><title>D 3.4, light slips off: 0.0950</title></circle>
+<circle cx="385.6" cy="192.4" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2.4"><title>D 3.425, light slips off: 0.0959</title></circle>
+<circle cx="414.4" cy="194.9" r="6" fill="#ffffff" stroke="#2a78d6" stroke-width="2.4"><title>D 3.45, light slips off: 0.0948</title></circle>
+<line x1="438.2" y1="370.5" x2="448.2" y2="380.5" stroke="#2a78d6" stroke-width="2.4"/>
+<line x1="438.2" y1="380.5" x2="448.2" y2="370.5" stroke="#2a78d6" stroke-width="2.4"/>
+<line x1="467.0" y1="370.5" x2="477.0" y2="380.5" stroke="#2a78d6" stroke-width="2.4"/>
+<line x1="467.0" y1="380.5" x2="477.0" y2="370.5" stroke="#2a78d6" stroke-width="2.4"/>
+<line x1="812.5" y1="370.5" x2="822.5" y2="380.5" stroke="#2a78d6" stroke-width="2.4"/>
+<line x1="812.5" y1="380.5" x2="822.5" y2="370.5" stroke="#2a78d6" stroke-width="2.4"/>
+<line x1="639.7" y1="346.9" x2="649.7" y2="356.9" stroke="#eb6834" stroke-width="2.4"/>
+<line x1="639.7" y1="356.9" x2="649.7" y2="346.9" stroke="#eb6834" stroke-width="2.4"/>
+<line x1="697.3" y1="346.9" x2="707.3" y2="356.9" stroke="#eb6834" stroke-width="2.4"/>
+<line x1="697.3" y1="356.9" x2="707.3" y2="346.9" stroke="#eb6834" stroke-width="2.4"/>
+<line x1="812.5" y1="346.9" x2="822.5" y2="356.9" stroke="#eb6834" stroke-width="2.4"/>
+<line x1="812.5" y1="356.9" x2="822.5" y2="346.9" stroke="#eb6834" stroke-width="2.4"/>
+<text x="708.1" y="297.3" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">× searched, no ring</text>
+<text x="138.1" y="145.1" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">open dot: light slips off</text>
+<text x="138.1" y="384.1" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">filled dot: light is held</text>
+<text x="522.4" y="114.1" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="700">ring only on average</text>
+<text x="731.1" y="114.1" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="700">no ring at all</text>
+<text x="241.7" y="114.1" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="700">ring with the echo too</text>
+<text x="92.0" y="484.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">Do waves on it grow? (waves with two lobes around the sphere)</text>
+<line x1="92.0" y1="621.8" x2="852.0" y2="621.8" stroke="#52514e" stroke-width="1.4"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.6" stroke-opacity="1" points="126.5,515.0 356.8,548.6 472.0,587.5 529.6,606.1 587.2,623.6 644.7,640.0 702.3,655.3 817.5,682.7"/>
+<circle cx="126.5" cy="515.0" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.2: 0.6039</title></circle>
+<circle cx="356.8" cy="548.6" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.4: 0.4139</title></circle>
+<circle cx="472.0" cy="587.5" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.5: 0.1942</title></circle>
+<circle cx="529.6" cy="606.1" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.55: 0.0891</title></circle>
+<circle cx="587.2" cy="623.6" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.6: -0.0100</title></circle>
+<circle cx="644.7" cy="640.0" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.65: -0.1027</title></circle>
+<circle cx="702.3" cy="655.3" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.7: -0.1893</title></circle>
+<circle cx="817.5" cy="682.7" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.8: -0.3442</title></circle>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.6" stroke-opacity="1" points="126.5,523.3 241.7,528.4 356.8,564.1 472.0,603.4 529.6,621.5 587.2,638.3 644.7,653.9 702.3,668.3 817.5,693.8"/>
+<circle cx="126.5" cy="523.3" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.2: 0.5570</title></circle>
+<circle cx="241.7" cy="528.4" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.3: 0.5283</title></circle>
+<circle cx="356.8" cy="564.1" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.4: 0.3264</title></circle>
+<circle cx="472.0" cy="603.4" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.5: 0.1045</title></circle>
+<circle cx="529.6" cy="621.5" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.55: 0.0022</title></circle>
+<circle cx="587.2" cy="638.3" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.6: -0.0930</title></circle>
+<circle cx="644.7" cy="653.9" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.65: -0.1813</title></circle>
+<circle cx="702.3" cy="668.3" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.7: -0.2628</title></circle>
+<circle cx="817.5" cy="693.8" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.8: -0.4068</title></circle>
+<text x="115.0" y="641.3" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">above the line: grows</text>
+<text x="115.0" y="662.5" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">below the line: fades</text>
+<text x="829.5" y="680.7" font-size="13" fill="#eb6834" text-anchor="start" font-weight="700">without the echo</text>
+<text x="829.5" y="706.8" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="700">with the echo</text>
+<text x="16.0" y="820.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">dh370, float64</text>
+<text x="16.0" y="806.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Rings: light_rays.py and the averaged-ring search on stored states, D 3.2 to 3.8. Growth: half-echo map of ring_waves.py. One program; an independent second one is running.</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="820" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

@@ -4,13 +4,19 @@ Tap a graph to enlarge it.
 
 ## What happens at D 3.5
 
+![Top: where light can circle in solution 1. With the echo the two rings exist up to D 3.45 and none is found at 3.475. With the echo averaged out they last to D 3.6 and none is found at 3.65. Bottom: waves with two lobes grow up to D 3.55 with the echo and up to 3.59 without it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-35-2.svg)
+
+D 3.5 lies in a narrow band. Average the echo out, and solution 1 has a ring where light is held, up to D 3.6. With the echo, light no longer comes back to the same place, and the ring is gone between D 3.45 and 3.475. A wave is wide, so it still feels the average ring: it grows up to D 3.55. The last step is our reading of the picture, not a proof.
+
+**The balance of the wave's energy**
+
 ![Top: the feed of a test wave stays near 1.1 to 1.25 from D 3.4 to 3.8 while the leak through the light cone grows from 0.24 to 2.8; they balance near D 3.54. Bottom: the growth of the fastest wave falls from 0.70 at D 3.4 to 0.14 at D 3.5, zero at D 3.55 and -0.41 at D 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-35-1.svg)
 
-In solution 1 light can circle at D 3.4 and below, but not at D 3.5. A weak wave still grows at D 3.5. The energy balance shows why. The background feeds the wave about equally at every dimension from 3.4 to 3.8. The leak out through the light cone grows elevenfold. At D 3.5 the leak is still smaller than the feed, so the wave grows without a ring. At D 3.55 the two balance and growth ends.
+In solution 1 light can circle at D 3.45 and below, but not at D 3.475. A weak wave still grows at D 3.5. The energy balance shows why. The background feeds the wave about equally at every dimension from 3.4 to 3.8. The leak out through the light cone grows elevenfold. At D 3.5 the leak is still smaller than the feed, so the wave grows without a ring. At D 3.55 the two balance and growth ends.
 
 The echo is not the cause. With the background frozen at its average over an echo, the wave at D 3.5 grows faster, not slower.
 
-These are fresh runs, not reviewed yet. How the energy is split into feed and leak depends on how the wave's energy is defined; a second definition is being tested.
+These are fresh runs, not reviewed yet. How the energy is split into feed and leak depends on how the wave's energy is defined; a second definition and a second program are being run.
 
 ## Solution 20 landed where it was forecast
 
@@ -100,7 +106,7 @@ Against the dimension every solution has its own curve. Against the energy on th
 
 ![Paths of light in solution 1 at D 10, 4 and 3.4, the most turns a ray makes, and the two light rings against D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-ring-2.svg)
 
-Light rays bend inside the collapsing solution, and the lower D is, the more they bend: 1.37 turns at most at D 4, 4.1 at D 3.5. Between D 3.5 and 3.4 two rings of light appear together. On the blue one light stays and shrinks along with the solution. From the orange one it slips off. Two separate programs find the same rings at D 3.4, 3.3 and 3.2, and none at D 3.5, 3.8 and 4.
+Light rays bend inside the collapsing solution, and the lower D is, the more they bend: 1.37 turns at most at D 4, 4.1 at D 3.5. Between D 3.475 and 3.45 two rings of light appear together. On the blue one light stays and shrinks along with the solution. From the orange one it slips off. Two separate programs find the same rings at D 3.4, 3.3 and 3.2, and none at D 3.5, 3.8 and 4.
 
 ### Waves grow on the light ring
 
