@@ -29,6 +29,13 @@ come down again. This is a calculated limit, not a proof.
 Solutions 1, 2 and 3 are solved almost down to D = 3, and each passes a highest point on the way. The others stop higher, because each needs more memory
 and time the lower it goes. The dashed parts come from the one formula. No point is solved there yet.
 
+## The curve of growth dots changes shape at low D
+
+![Growth dots of solution 4 at infinite D, D 90 and D 55, as solved and rescaled, and the swing rate of the first pair of solutions 2 to 5 falling toward zero](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-at-low-d-1.svg)
+
+Each dot is one way a solution can grow. Lowering D changes the blunt front of the curve into a sharp point. The outer part keeps its shape and only shrinks.
+If this goes on, the first two dots meet on the middle line near D 23, 30, 39 and 46 for solutions 2, 3, 4 and 5. These four numbers were written down before the solves that will test them.
+
 ## Even steps at low D
 
 ![Echo period against solution number at eight dimensions, with straight lines, and how far solution 1 is off its line](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/even-steps.svg)
