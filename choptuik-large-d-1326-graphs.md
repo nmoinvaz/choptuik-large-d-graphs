@@ -2,6 +2,14 @@
 
 Tap a graph to enlarge it.
 
+## Solution 20 landed where it was forecast
+
+![Nineteen growth dots of solution 20 at infinite dimension on a nearly straight line; every solved dot sits inside its forecast ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-20-dots-1.svg)
+
+The rings were worked out from solutions 9, 10 and 11 alone and stored a day before. The solved dots came after. The largest miss is 0.03, and the lowest pair is off by 0.001.
+
+This is one block size. A count of the dots by a second method is still to run.
+
 ## Where every dot goes first
 
 ![Seven growth dots of solution 7. Gray paths worked out from infinite dimension run through the solved dots at D 682, 315 and 187, and pass beside those at D 128](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/first-moves-1.svg)
@@ -20,11 +28,11 @@ So the meeting needs something the weak wave leaves out. What it leaves out is t
 
 ## Two missing parts of the forecasts
 
-![Left: at infinite D, how far two rules miss the average growth of the first two dots for solutions 2 to 15; the rule by solution number misses more and more, the rule by center size stays close to zero. Right: the same for solution 6 against D; center size is better far from the meeting and worse near it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/missing-part-1.svg)
+![Left: at infinite D, how far two rules miss the average growth of the first two dots for solutions 2 to 20; the rule by solution number misses more and more, the rule by center size stays close to zero. Right: the same for solution 6 against D; center size is better far from the meeting and worse near it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/missing-part-2.svg)
 
-Our forecasts step from one solution to the next by its number. The misses all lean one way, so that is not enough. Using the size of the solution's center instead (it shrinks as one over the echo frequency) removes 80 to 90% of the miss at infinite D for solutions 9 to 15.
+Our forecasts step from one solution to the next by its number. The misses all lean one way, so that is not enough. Using the size of the solution's center instead (it shrinks as one over the echo frequency) removes 75 to 90% of the miss at infinite D for solutions 9 to 20.
 
-This was found after looking at the data. The first real test is solution 20: the center rule says 2.006 for its average, the number rule 2.012.
+This was found after looking at solutions 2 to 15. Solution 20 was the test. For its average the stored forecasts said 2.0057 by center size and 2.0115 by number; the solved value is 2.0043. The center rule is much closer, and still a little high.
 
 ![The measured pull against the height of the lowest dot for solutions 5 to 9: it rises to its largest value near height 0.45 and falls to almost nothing at height 1.1. Dashed predictions for solutions 7, 8 and 9 run through eleven ringed test dots](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/twin-pull-3.svg)
 
