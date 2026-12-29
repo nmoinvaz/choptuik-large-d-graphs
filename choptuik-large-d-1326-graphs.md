@@ -55,6 +55,10 @@ If this goes on, the first two dots meet on the middle line. The first forecast,
 
 ![Two panels against D for solution 3: the height of its two dots closing to zero at about D 25.7, and their growth rate splitting into two](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-3.svg)
 
+**What it means.** A dot is one way a small nudge grows. How far right it sits says how fast. How high it sits says whether the nudge swings while it grows.
+
+![Left: at D 39 a nudge swings once in about 8 echoes. Right: at D 24.5 it does not swing; one part pulls ahead and the other falls behind](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/swing-or-steady-1.svg)
+
 Lower D from right to left. The two dots are mirror images and grow at the same rate, 2.17. At about D 25.7 they meet on the middle line. Below it they are two separate steady rates, 2.29 and 2.05 at D 24.5.
 
 All four new points were forecast before they were solved: 0.408 (solved 0.409) at D 39.1, 0.256 to 0.288 (0.287) at D 32.5, 0.104 to 0.178 (0.160) at D 27.9, and two steady rates at D 24.5. The number of ways to grow stays at five. A third block of the D 24.5 solve is still to come.
