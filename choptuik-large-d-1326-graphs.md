@@ -18,6 +18,16 @@ The echo is not the cause. With the background frozen at its average over an ech
 
 These are fresh runs, not reviewed yet. How the energy is split into feed and leak depends on how the wave's energy is defined; a second definition and a second program are being run.
 
+## The two lowest dots meet, as a movie
+
+![Animation: the growth dots of solution 4 as the dimension falls from infinity to 30.5; the two lowest run down to the middle line, meet near D 32.3 and part along it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-2.svg)
+
+Each dot is one way a small disturbance grows: across is how fast it grows, up is how fast it swings. As D falls, the lowest dot and its mirror run into each other near D 32.3. After that neither swings, and one grows faster than the other.
+
+![Animation: the growth dots of solutions 2 to 10 moving together against the solution number divided by D - 2; the lowest two of each meet between 0.116 and 0.138](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-all-2.svg)
+
+On the scale "solution number divided by (D - 2)" all of them meet at nearly the same moment. Solution 8 is drawn only down to D 60.7, just before its meeting. [The same nine against D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-by-D-1.svg)
+
 ## Solution 20 landed where it was forecast
 
 ![Nineteen growth dots of solution 20 at infinite dimension on a nearly straight line; every solved dot sits inside its forecast ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-20-dots-1.svg)
@@ -143,14 +153,7 @@ and time the lower it goes. The dashed parts come from the one formula. No point
 
 ## The curve of growth dots changes shape at low D
 
-![Animation: the growth dots of solution 4 moving along their paths as D is turned down from infinity to 55 and back](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-1.svg)
-
-The slider is the dimension D, not time. Each dot moves along its own nearly straight path. The front dot slides left along the middle line and the others move toward it.
-
-![Animation: the growth dots of solutions 2 to 5 as D is turned down, and the height of the first pair of all four falling along one curve](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-all-1.svg)
-
-Solutions 2 to 5 all do it. What counts is the solution number divided by (D − 2): on that scale the first pair of all four comes down along nearly the same curve, so a higher solution
-gets there at a higher D. The front dot of solution 5 at its lowest D is known only to about 0.1. Solutions 6 and up have been checked at infinite D only.
+The movies of this are [near the top](#the-two-lowest-dots-meet-as-a-movie).
 
 ![Growth dots of solution 4 at infinite D, D 90 and D 55, as solved and rescaled, and the swing rate of the first pair of solutions 2 to 5 falling toward zero](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-at-low-d-1.svg)
 
