@@ -4,17 +4,21 @@ Tap a graph to enlarge it.
 
 ## What happens at D 3.5
 
-![Top: where light can circle in solution 1. With the echo the two rings exist up to D 3.45 and none is found at 3.475. With the echo averaged out they last to D 3.6 and none is found at 3.65. Bottom: waves with two lobes grow up to D 3.55 with the echo and up to 3.59 without it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-35-2.svg)
+![Animation: twelve rays of light started the same way at D 3.4, 3.5 and 3.8; at 3.4 they circle for ever, at 3.5 they leave after 1.2 turns, at 3.8 after 0.6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-at-35-1.svg)
 
-D 3.5 lies in a narrow band. Average the echo out, and solution 1 has a ring where light is held, up to D 3.6. With the echo, light no longer comes back to the same place, and the ring is gone between D 3.45 and 3.475. A wave is wide, so it still feels the average ring: it grows up to D 3.55. The last step is our reading of the picture, not a proof.
+The same twelve rays of light, started the same way. At D 3.4 they circle for ever. At D 3.5 they leave after about one turn, at D 3.8 sooner.
+
+![Top: the two places where light can circle in solution 1 run into each other between D 3.45 and 3.475 and are gone. Bottom: waves with two lobes grow up to D 3.55](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-35-3.svg)
+
+D 3.5 lies just past the end of the ring. Light can no longer circle, but it still takes its time to leave. A wave there gains more than it loses, so it grows, up to D 3.55.
+
+*Corrected on 29 December 2026: an earlier picture here showed a ring at D 3.5 "with the echo averaged out". That depends on how the average is taken, so it is not a property of the solution.*
 
 **The balance of the wave's energy**
 
 ![Top: the feed of a test wave stays near 1.1 to 1.25 from D 3.4 to 3.8 while the leak through the light cone grows from 0.24 to 2.8; they balance near D 3.54. Bottom: the growth of the fastest wave falls from 0.70 at D 3.4 to 0.14 at D 3.5, zero at D 3.55 and -0.41 at D 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-35-1.svg)
 
 In solution 1 light can circle at D 3.45 and below, but not at D 3.475. A weak wave still grows at D 3.5. The energy balance shows why. The background feeds the wave about equally at every dimension from 3.4 to 3.8. The leak out through the light cone grows elevenfold. At D 3.5 the leak is still smaller than the feed, so the wave grows without a ring. At D 3.55 the two balance and growth ends.
-
-The echo is not the cause. With the background frozen at its average over an echo, the wave at D 3.5 grows faster, not slower.
 
 These are fresh runs, not reviewed yet. How the energy is split into feed and leak depends on how the wave's energy is defined; a second definition and a second program are being run.
 
