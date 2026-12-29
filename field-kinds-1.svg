@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="518" viewBox="0 0 860 518" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="518" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The collapsing field here is the simplest kind: one number at each point</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">A sketch, seen from the side. Left, what collapses in our solutions. Right, light and radio waves.</text>
+<text x="225.0" y="102.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="700">Scalar field (ours)</text>
+<text x="635.0" y="102.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="700">Electromagnetic field</text>
+<circle cx="225" cy="262" r="128.0" fill="#ffffff"/><circle cx="225" cy="262" r="128.0" fill="#2a78d6" fill-opacity="0.27"/>
+<circle cx="225" cy="262" r="120.0" fill="#ffffff"/><circle cx="225" cy="262" r="120.0" fill="#2a78d6" fill-opacity="0.54"/>
+<circle cx="225" cy="262" r="112.0" fill="#ffffff"/><circle cx="225" cy="262" r="112.0" fill="#2a78d6" fill-opacity="0.70"/>
+<circle cx="225" cy="262" r="104.0" fill="#ffffff"/><circle cx="225" cy="262" r="104.0" fill="#2a78d6" fill-opacity="0.73"/>
+<circle cx="225" cy="262" r="96.0" fill="#ffffff"/><circle cx="225" cy="262" r="96.0" fill="#2a78d6" fill-opacity="0.62"/>
+<circle cx="225" cy="262" r="88.0" fill="#ffffff"/><circle cx="225" cy="262" r="88.0" fill="#2a78d6" fill-opacity="0.39"/>
+<circle cx="225" cy="262" r="80.0" fill="#ffffff"/><circle cx="225" cy="262" r="80.0" fill="#eb6834" fill-opacity="0.15"/>
+<circle cx="225" cy="262" r="72.0" fill="#ffffff"/><circle cx="225" cy="262" r="72.0" fill="#eb6834" fill-opacity="0.44"/>
+<circle cx="225" cy="262" r="64.0" fill="#ffffff"/><circle cx="225" cy="262" r="64.0" fill="#eb6834" fill-opacity="0.65"/>
+<circle cx="225" cy="262" r="56.0" fill="#ffffff"/><circle cx="225" cy="262" r="56.0" fill="#eb6834" fill-opacity="0.74"/>
+<circle cx="225" cy="262" r="48.0" fill="#ffffff"/><circle cx="225" cy="262" r="48.0" fill="#eb6834" fill-opacity="0.68"/>
+<circle cx="225" cy="262" r="40.0" fill="#ffffff"/><circle cx="225" cy="262" r="40.0" fill="#eb6834" fill-opacity="0.49"/>
+<circle cx="225" cy="262" r="32.0" fill="#ffffff"/><circle cx="225" cy="262" r="32.0" fill="#eb6834" fill-opacity="0.21"/>
+<circle cx="225" cy="262" r="24.0" fill="#ffffff"/><circle cx="225" cy="262" r="24.0" fill="#2a78d6" fill-opacity="0.33"/>
+<circle cx="225" cy="262" r="16.0" fill="#ffffff"/><circle cx="225" cy="262" r="16.0" fill="#2a78d6" fill-opacity="0.58"/>
+<circle cx="225" cy="262" r="8.0" fill="#ffffff"/><circle cx="225" cy="262" r="8.0" fill="#2a78d6" fill-opacity="0.72"/>
+<text x="225.0" y="267.0" font-size="20" fill="#0b0b0b" text-anchor="middle" font-weight="700">+</text>
+<text x="225.0" y="216.8" font-size="20" fill="#0b0b0b" text-anchor="middle" font-weight="700">−</text>
+<text x="225.0" y="160.5" font-size="20" fill="#0b0b0b" text-anchor="middle" font-weight="700">+</text>
+<circle cx="635" cy="262" r="128" fill="none" stroke="#52514e" stroke-width="1.6"/>
+<line x1="602.3" y1="139.5" x2="597.9" y2="141.1" stroke="#2a78d6" stroke-width="2"/>
+<path d="M596.0,141.8 L601.1,136.5 L603.3,142.5 Z" fill="#2a78d6"/>
+<line x1="563.1" y1="163.1" x2="555.6" y2="170.7" stroke="#2a78d6" stroke-width="2"/>
+<path d="M554.2,172.1 L556.6,165.1 L561.2,169.7 Z" fill="#2a78d6"/>
+<line x1="534.5" y1="202.8" x2="529.0" y2="217.0" stroke="#2a78d6" stroke-width="2"/>
+<path d="M528.2,218.9 L527.7,211.6 L533.6,213.9 Z" fill="#2a78d6"/>
+<line x1="522.0" y1="253.5" x2="522.0" y2="270.5" stroke="#2a78d6" stroke-width="2"/>
+<path d="M522.0,272.5 L518.8,265.9 L525.2,265.9 Z" fill="#2a78d6"/>
+<line x1="529.0" y1="307.0" x2="534.5" y2="321.2" stroke="#2a78d6" stroke-width="2"/>
+<path d="M535.3,323.0 L529.9,318.1 L535.9,315.7 Z" fill="#2a78d6"/>
+<line x1="555.6" y1="353.3" x2="563.1" y2="360.9" stroke="#2a78d6" stroke-width="2"/>
+<path d="M564.5,362.4 L557.6,359.9 L562.2,355.4 Z" fill="#2a78d6"/>
+<line x1="597.9" y1="382.9" x2="602.3" y2="384.5" stroke="#2a78d6" stroke-width="2"/>
+<path d="M604.2,385.2 L596.9,386.0 L599.1,379.9 Z" fill="#2a78d6"/>
+<line x1="615.9" y1="139.5" x2="613.3" y2="141.1" stroke="#2a78d6" stroke-width="2"/>
+<path d="M611.6,142.1 L615.5,135.9 L619.0,141.3 Z" fill="#2a78d6"/>
+<line x1="593.1" y1="163.1" x2="588.7" y2="170.7" stroke="#2a78d6" stroke-width="2"/>
+<path d="M587.7,172.4 L588.2,165.1 L593.8,168.3 Z" fill="#2a78d6"/>
+<line x1="576.4" y1="202.8" x2="573.1" y2="217.0" stroke="#2a78d6" stroke-width="2"/>
+<path d="M572.7,219.0 L571.0,211.8 L577.3,213.3 Z" fill="#2a78d6"/>
+<line x1="569.1" y1="253.5" x2="569.1" y2="270.5" stroke="#2a78d6" stroke-width="2"/>
+<path d="M569.1,272.5 L565.9,265.9 L572.3,265.9 Z" fill="#2a78d6"/>
+<line x1="573.1" y1="307.0" x2="576.4" y2="321.2" stroke="#2a78d6" stroke-width="2"/>
+<path d="M576.8,323.1 L572.2,317.4 L578.5,316.0 Z" fill="#2a78d6"/>
+<line x1="588.7" y1="353.3" x2="593.1" y2="360.9" stroke="#2a78d6" stroke-width="2"/>
+<path d="M594.1,362.7 L588.0,358.5 L593.6,355.3 Z" fill="#2a78d6"/>
+<line x1="613.3" y1="382.9" x2="615.9" y2="384.5" stroke="#2a78d6" stroke-width="2"/>
+<path d="M617.6,385.6 L610.3,384.8 L613.7,379.4 Z" fill="#2a78d6"/>
+<line x1="635.0" y1="163.1" x2="635.0" y2="170.7" stroke="#2a78d6" stroke-width="2"/>
+<path d="M635.0,172.7 L631.8,166.1 L638.2,166.1 Z" fill="#2a78d6"/>
+<line x1="635.0" y1="202.8" x2="635.0" y2="217.0" stroke="#2a78d6" stroke-width="2"/>
+<path d="M635.0,219.0 L631.8,212.4 L638.2,212.4 Z" fill="#2a78d6"/>
+<line x1="635.0" y1="253.5" x2="635.0" y2="270.5" stroke="#2a78d6" stroke-width="2"/>
+<path d="M635.0,272.5 L631.8,265.9 L638.2,265.9 Z" fill="#2a78d6"/>
+<line x1="635.0" y1="307.0" x2="635.0" y2="321.2" stroke="#2a78d6" stroke-width="2"/>
+<path d="M635.0,323.2 L631.8,316.6 L638.2,316.6 Z" fill="#2a78d6"/>
+<line x1="635.0" y1="353.3" x2="635.0" y2="360.9" stroke="#2a78d6" stroke-width="2"/>
+<path d="M635.0,362.9 L631.8,356.3 L638.2,356.3 Z" fill="#2a78d6"/>
+<line x1="654.1" y1="139.5" x2="656.7" y2="141.1" stroke="#2a78d6" stroke-width="2"/>
+<path d="M658.4,142.1 L651.0,141.3 L654.5,135.9 Z" fill="#2a78d6"/>
+<line x1="676.9" y1="163.1" x2="681.3" y2="170.7" stroke="#2a78d6" stroke-width="2"/>
+<path d="M682.3,172.4 L676.2,168.3 L681.8,165.1 Z" fill="#2a78d6"/>
+<line x1="693.6" y1="202.8" x2="696.9" y2="217.0" stroke="#2a78d6" stroke-width="2"/>
+<path d="M697.3,219.0 L692.7,213.3 L699.0,211.8 Z" fill="#2a78d6"/>
+<line x1="700.9" y1="253.5" x2="700.9" y2="270.5" stroke="#2a78d6" stroke-width="2"/>
+<path d="M700.9,272.5 L697.7,265.9 L704.1,265.9 Z" fill="#2a78d6"/>
+<line x1="696.9" y1="307.0" x2="693.6" y2="321.2" stroke="#2a78d6" stroke-width="2"/>
+<path d="M693.2,323.1 L691.5,316.0 L697.8,317.4 Z" fill="#2a78d6"/>
+<line x1="681.3" y1="353.3" x2="676.9" y2="360.9" stroke="#2a78d6" stroke-width="2"/>
+<path d="M675.9,362.7 L676.4,355.3 L682.0,358.5 Z" fill="#2a78d6"/>
+<line x1="656.7" y1="382.9" x2="654.1" y2="384.5" stroke="#2a78d6" stroke-width="2"/>
+<path d="M652.4,385.6 L656.3,379.4 L659.7,384.8 Z" fill="#2a78d6"/>
+<line x1="667.7" y1="139.5" x2="672.1" y2="141.1" stroke="#2a78d6" stroke-width="2"/>
+<path d="M674.0,141.8 L666.7,142.5 L668.9,136.5 Z" fill="#2a78d6"/>
+<line x1="706.9" y1="163.1" x2="714.4" y2="170.7" stroke="#2a78d6" stroke-width="2"/>
+<path d="M715.8,172.1 L708.8,169.7 L713.4,165.1 Z" fill="#2a78d6"/>
+<line x1="735.5" y1="202.8" x2="741.0" y2="217.0" stroke="#2a78d6" stroke-width="2"/>
+<path d="M741.8,218.9 L736.4,213.9 L742.3,211.6 Z" fill="#2a78d6"/>
+<line x1="748.0" y1="253.5" x2="748.0" y2="270.5" stroke="#2a78d6" stroke-width="2"/>
+<path d="M748.0,272.5 L744.8,265.9 L751.2,265.9 Z" fill="#2a78d6"/>
+<line x1="741.0" y1="307.0" x2="735.5" y2="321.2" stroke="#2a78d6" stroke-width="2"/>
+<path d="M734.7,323.0 L734.1,315.7 L740.1,318.1 Z" fill="#2a78d6"/>
+<line x1="714.4" y1="353.3" x2="706.9" y2="360.9" stroke="#2a78d6" stroke-width="2"/>
+<path d="M705.5,362.4 L707.8,355.4 L712.4,359.9 Z" fill="#2a78d6"/>
+<line x1="672.1" y1="382.9" x2="667.7" y2="384.5" stroke="#2a78d6" stroke-width="2"/>
+<path d="M665.8,385.2 L670.9,379.9 L673.1,386.0 Z" fill="#2a78d6"/>
+<circle cx="635" cy="134" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2.4"/>
+<circle cx="635" cy="390" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2.4"/>
+<text x="650.0" y="126.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">no arrow possible here</text>
+<text x="225.0" y="424.0" font-size="13.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">One number at each point, no direction.</text>
+<text x="225.0" y="444.0" font-size="13.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">It looks the same from every side,</text>
+<text x="225.0" y="464.0" font-size="13.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">so it can collapse perfectly round.</text>
+<text x="635.0" y="424.0" font-size="13.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">An arrow at each point.</text>
+<text x="635.0" y="444.0" font-size="13.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">Arrows on a sphere must vanish somewhere,</text>
+<text x="635.0" y="464.0" font-size="13.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">so a wave of it can never be perfectly round.</text>
+<text x="16.0" y="506.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Sketch, not computed.</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="506" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

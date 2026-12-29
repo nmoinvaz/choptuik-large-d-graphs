@@ -20,6 +20,12 @@ Green shows the metric held still at each moment, which is a guide and not a law
 
 The pulse comes from the field that is collapsing, not from gravitational waves: the solution is perfectly round, and a round collapse makes none. The field swings one way and then the other. Its energy makes the gravity, so gravity is strong in every swing and weak at every turn.
 
+**What kind of field it is**
+
+![A sketch. Left: a scalar field, one number at each point, drawn as round rings of plus and minus. Right: arrows on a sphere, which vanish at the two poles](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/field-kinds-1.svg)
+
+A scalar field: one number at each point, with no direction. It is not the electromagnetic field, which has an arrow at each point and so can never form a perfectly round wave. The light in these pictures is separate: test rays, too weak to act back on gravity.
+
 **Where the ring ends**
 
 ![Animation: twelve rays of light started the same way at D 3.4, 3.5 and 3.8; at 3.4 they circle for ever, at 3.5 they leave after 1.4 turns, at 3.8 after 0.65](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-at-35-2.svg)
