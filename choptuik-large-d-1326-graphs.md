@@ -10,6 +10,12 @@ The rings were worked out from solutions 9, 10 and 11 alone and stored a day bef
 
 This is one block size. A count of the dots by a second method is still to run.
 
+## The step between solutions turns around
+
+![The step in the echo period from one solution to the next, at four dimensions. At D 19 it falls with the solution number, at D 20 it falls to its lowest at solutions 9 and 10 and then rises, at D 21 and 22 it rises](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/step-turns-1.svg)
+
+Go up one solution at a time and the echo period grows by nearly the same step. Below D 20 the step shrinks slowly. Above D 20 it grows. At D 20 it does both, and the new point of solution 11 is what shows it.
+
 ## Where every dot goes first
 
 ![Seven growth dots of solution 7. Gray paths worked out from infinite dimension run through the solved dots at D 682, 315 and 187, and pass beside those at D 128](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/first-moves-1.svg)
@@ -331,9 +337,9 @@ The third panel is the scalar field at the center for solutions 1, 4 and 16.
 
 ## The solutions by dimension
 
-Each curve is one solution. A mark with a hole is not final. Solution 3 reaches D 3.0017. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. The lowest D solved so far: solution 4 at 5.08, solution 5 at 6.25, 6 at 7.8, 7 at 9.7, 8 at 12.1, 9 at 17.7, 10 at 18 and 11 at 21.5. Solution 4 has one more point, at 5, that is not final. A curve stops where solving stopped, not where the solution ends.
+Each curve is one solution. A mark with a hole is not final. Solution 3 reaches D 3.0017. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. The lowest D solved so far: solution 4 at 5, solution 5 at 6.25, 6 at 7.4, 7 at 9.7, 8 at 11.6, 9 at 17.7, 10 at 18 and 11 at 20. A curve stops where solving stopped, not where the solution ends.
 
-![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-17.svg)
+![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-18.svg)
 
 ## The spacing between the solutions
 
@@ -387,7 +393,7 @@ Put a field on a solution, so weak that it does not bend spacetime. It can grow 
 
 All 4,387 points of the 11 solutions, including the newest ones. The color is the method. A ring is a point that is not final, and gray points are fitted between solves. The bottom panel gives each solution its own lane, so points of two methods at the same dimension don't hide each other. Near D = 3 almost everything comes from Reiterer and Trubowitz's equations, for solutions 4 and up most points come from the power series, and a grid in the logarithm of the radius gives the lowest points of solutions 4 to 10.
 
-![Echo period of every solution against the dimension D, colored by method, and one lane per solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-method-6.svg)
+![Echo period of every solution against the dimension D, colored by method, and one lane per solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-method-7.svg)
 
 ## Solution 1 at every dimension, and toward 3
 
