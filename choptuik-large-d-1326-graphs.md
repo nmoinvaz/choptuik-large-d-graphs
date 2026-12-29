@@ -132,6 +132,10 @@ Solution 8 was the test. The forecast stored before its run was 60.1, and the so
 
 ## Why the two lowest dots meet
 
+![Swing of the two lowest dots, squared, against how long the echo is compared with infinite D. The points of solutions 5 to 11 lie on nearly one curve, which reaches zero where the echo is about 1.64 times as long](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/swing-and-echo-1.svg)
+
+The dots follow the echo. The longer a solution's echo gets as D falls, the smaller the swing of its two lowest dots. They meet when the echo is 1.57 to 1.65 times as long as at infinite D, for all nine solutions with a solved meeting. This is measured, not derived.
+
 ![Squared distance of the lowest growth dot from the zero line against the dimension, for solutions 2, 3 and 4. Solid lines, the solved rates, fall to zero near D 19, 26 and 32. Dashed lines, a weak wave the geometry ignores, stay above 0.6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/weak-field-1.svg)
 
 As the dimension falls, the two lowest dots of a solution move together and meet on the zero line. We tried the simplest cause: a weak wave on the same solution, which the geometry ignores. Its dots move closer too, but they stop well short of the line at every dimension we could test.
