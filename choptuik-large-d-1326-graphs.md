@@ -45,6 +45,12 @@ gets there at a higher D. The front dot of solution 5 at its lowest D is known o
 Each dot is one way a solution can grow. Lowering D changes the blunt front of the curve into a sharp point. The outer part keeps its shape and only shrinks.
 If this goes on, the first two dots meet on the middle line near D 23, 30, 39 and 46 for solutions 2, 3, 4 and 5. These four numbers were written down before the solves that will test them.
 
+**Solution 3, tested tonight.**
+
+![Height of solution 3's first pair of dots against D, solved down to D 40, with the first and the present forecast of where the two dots meet](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-1.svg)
+
+The first forecast said 0.476 at D 44 and 0.414 at D 40. The solves gave 0.480 and 0.423, so the pair closes a little more slowly. With these two points the meeting is now expected near D 27 (24 to 29 over twelve fits). D 37 to 28 are being solved.
+
 ## What can be derived: how the front dot starts to move
 
 ![Growth rate of the front dot against D: straight lines calculated from infinite D for solutions 1 to 7, and solved dots for solutions 1 to 5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/front-dot-1.svg)
