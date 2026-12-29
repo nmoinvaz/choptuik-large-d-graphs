@@ -93,11 +93,11 @@ Two programs that share no code agree on the growth rates to about 0.001. The th
 
 ### Why do the ripples stop near D 3.5?
 
-![rings and ripples](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/rings-and-ripples-1.svg)
+![rings and ripples](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/rings-and-ripples-2.svg)
 
 Solution 1 has two rings light can follow. They meet and vanish at D 3.463. Ripples lose their growth a little above that, and the finer the ripples, the closer to 3.463.
 
-The line is worked out from the two rings alone. From 16 to 128 ripples it misses the solved dots by 5 to 7 % of their distance from 3.463. A version with extra terms missed the 5 % mark I set for it, so this is not finished. An independent derivation is running.
+The line is worked out from the two rings alone. At 32, 64 and 128 ripples it misses the solved dots by 1.2, 0.7 and 2.2 % of their distance from 3.463, at 16 ripples by 3.9 %. This is the fifth form tried. Growth rates away from the dots still miss, by up to 0.14, so it is not finished. A test at 256 ripples and an independent derivation are running.
 
 ## The two lowest dots meet, as a movie
 
