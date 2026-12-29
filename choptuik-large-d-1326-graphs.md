@@ -6,7 +6,7 @@ Tap a graph to enlarge it.
 
 ![A map: the dial, solution number over D − 2, sets the light cone's energy. From there two green lines, derived, go to the echo period and the strength of the inner horizon; three blue lines, measured, go to the steady dot, the distance of the two dots and their average; two red dashed lines, gaps, go to the echo left at the inner horizon and to light rings](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/connections-1.svg)
 
-Green is derived, at least in its main part. Blue is measured but not derived. Red has no rule, or nobody has looked yet.
+Green is derived, at least in its main part. Blue is measured but not derived. Red has no rule, or we have not looked yet.
 
 ### The same growth rates against two axes
 
