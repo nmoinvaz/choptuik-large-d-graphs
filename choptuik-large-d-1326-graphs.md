@@ -589,3 +589,9 @@ Numbers and code: [github.com/nmoinvaz/choptuik-large-d](https://github.com/nmoi
 The scalar field at the center of the collapse, in D = 4. The echoing solution repeats and never climbs. The echo-free one climbs and never repeats. A winding solution would do both. The third curve is a sketch: none has been found. We looked for places where one could split off a known solution, and found none in the cases tested.
 
 ![The scalar field at the center: echoing, echo-free, and a sketch of a winding solution](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/winding-solution-1.svg)
+
+## Does a collapse pick solution 1?
+
+![collapse edge](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/collapse-edge-1.svg)
+
+Not decided yet. The test starts a collapse right at a solution and nudges it to find the edge between a black hole and none. Solution 1's own edge must be at zero, and the echo lengths put it there on both grids. The rule used so far caught a later, second collapse instead. The test near solution 2 is being rerun with a rule that looks at the first moment the collapse leaves the solution.

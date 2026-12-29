@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="522" viewBox="0 0 860 522" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="522" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The collapse test looked at the wrong moment</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solution 1 at D 12 with a little of its own field taken away. Each dot is one run. How long its second echo is.</text>
+<line x1="158.0" y1="102.0" x2="158.0" y2="432.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="158.0" y="447.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-3</text>
+<line x1="343.0" y1="102.0" x2="343.0" y2="432.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="343.0" y="447.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-2</text>
+<line x1="528.0" y1="102.0" x2="528.0" y2="432.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="528.0" y="447.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-1</text>
+<line x1="713.0" y1="102.0" x2="713.0" y2="432.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="713.0" y="447.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="84.0" y1="373.1" x2="824.0" y2="373.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="377.1" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2.20</text>
+<line x1="84.0" y1="255.2" x2="824.0" y2="255.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="259.2" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2.30</text>
+<line x1="84.0" y1="137.4" x2="824.0" y2="137.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="141.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2.40</text>
+<line x1="84.0" y1="432.0" x2="824.0" y2="432.0" stroke="#52514e" stroke-width="1"/>
+<line x1="84.0" y1="102.0" x2="84.0" y2="432.0" stroke="#52514e" stroke-width="1"/>
+<text x="454.0" y="466.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">field added to solution 1, in thousandths (left: taken away)</text>
+<text x="40.5" y="267.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 40.5 267.0)">length of the second echo</text>
+<line x1="84" y1="150.1" x2="824" y2="150.1" stroke="#0b0b0b" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="94.0" y="141.1" font-size="14" fill="#52514e" text-anchor="start" font-weight="700">solution 1's own echo, 2.389</text>
+<line x1="537.3" y1="166.8" x2="537.3" y2="432" stroke="#eb6834" stroke-width="2"/>
+<line x1="599.1" y1="166.8" x2="599.1" y2="432" stroke="#eb6834" stroke-width="2"/>
+<text x="611.2" y="355.4" font-size="14" fill="#eb6834" text-anchor="start" font-weight="700">the old rule put the edge here,</text>
+<text x="611.2" y="375.4" font-size="14" fill="#eb6834" text-anchor="start" font-weight="700">two grids, two places</text>
+<circle cx="134.9" cy="399.6" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.003125: 2.1775</title></circle>
+<circle cx="343.0" cy="312.7" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.002: 2.2512</title></circle>
+<circle cx="423.9" cy="277.9" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.0015625: 2.2807</title></circle>
+<circle cx="435.5" cy="272.9" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.0015: 2.2850</title></circle>
+<circle cx="496.2" cy="246.4" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.00117187: 2.3075</title></circle>
+<circle cx="514.3" cy="238.5" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.00107422: 2.3142</title></circle>
+<circle cx="528.0" cy="232.4" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.001: 2.3193</title></circle>
+<circle cx="532.3" cy="230.5" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000976562: 2.3210</title></circle>
+<circle cx="536.9" cy="228.5" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000952148: 2.3227</title></circle>
+<circle cx="537.1" cy="228.4" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000950623: 2.3227</title></circle>
+<circle cx="537.2" cy="228.4" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000950241: 2.3228</title></circle>
+<circle cx="537.2" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.00095: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.00094986: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949764: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949669: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949669: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949668: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949667: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949666: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949664: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949663: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949657: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949651: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949645: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949621: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949597: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949574: 2.3228</title></circle>
+<circle cx="537.3" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949478: 2.3228</title></circle>
+<circle cx="537.4" cy="228.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000949097: 2.3229</title></circle>
+<circle cx="537.7" cy="228.1" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000947571: 2.3230</title></circle>
+<circle cx="538.0" cy="228.0" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000946045: 2.3231</title></circle>
+<circle cx="539.1" cy="227.5" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000939941: 2.3235</title></circle>
+<circle cx="540.2" cy="227.0" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000933838: 2.3239</title></circle>
+<circle cx="541.4" cy="226.5" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000927734: 2.3243</title></circle>
+<circle cx="545.9" cy="224.5" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.00090332: 2.3260</title></circle>
+<circle cx="550.4" cy="222.5" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000878906: 2.3277</title></circle>
+<circle cx="565.0" cy="216.1" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.0008: 2.3332</title></circle>
+<circle cx="568.5" cy="214.5" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.00078125: 2.3345</title></circle>
+<circle cx="602.0" cy="199.6" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.0006: 2.3472</title></circle>
+<circle cx="639.0" cy="183.1" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.0004: 2.3612</title></circle>
+<circle cx="640.7" cy="182.3" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.000390625: 2.3618</title></circle>
+<circle cx="676.0" cy="166.5" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, -0.0002: 2.3752</title></circle>
+<circle cx="713.0" cy="149.9" r="7" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>N 320, 0: 2.3893</title></circle>
+<circle cx="343.0" cy="313.0" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.002: 2.2510</title></circle>
+<circle cx="407.8" cy="285.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.00165: 2.2745</title></circle>
+<circle cx="435.5" cy="273.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.0015: 2.2847</title></circle>
+<circle cx="472.5" cy="256.9" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.0013: 2.2985</title></circle>
+<circle cx="528.0" cy="232.6" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.001: 2.3192</title></circle>
+<circle cx="537.2" cy="228.2" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.00095: 2.3230</title></circle>
+<circle cx="551.1" cy="222.5" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000875: 2.3277</title></circle>
+<circle cx="553.4" cy="221.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.0008625: 2.3288</title></circle>
+<circle cx="569.6" cy="214.4" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000775: 2.3346</title></circle>
+<circle cx="574.2" cy="212.0" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.00075: 2.3367</title></circle>
+<circle cx="585.8" cy="206.8" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.0006875: 2.3411</title></circle>
+<circle cx="589.9" cy="205.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000665625: 2.3423</title></circle>
+<circle cx="593.9" cy="203.1" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.00064375: 2.3442</title></circle>
+<circle cx="597.4" cy="202.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000625: 2.3449</title></circle>
+<circle cx="598.0" cy="201.7" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000621875: 2.3454</title></circle>
+<circle cx="599.0" cy="201.2" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000616406: 2.3458</title></circle>
+<circle cx="599.0" cy="201.0" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000616064: 2.3460</title></circle>
+<circle cx="599.1" cy="200.8" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000615723: 2.3461</title></circle>
+<circle cx="599.1" cy="201.2" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000615637: 2.3458</title></circle>
+<circle cx="599.1" cy="200.8" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000615552: 2.3461</title></circle>
+<circle cx="599.1" cy="201.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000615466: 2.3458</title></circle>
+<circle cx="599.2" cy="201.5" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000615381: 2.3456</title></circle>
+<circle cx="599.2" cy="201.2" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000615039: 2.3459</title></circle>
+<circle cx="599.5" cy="200.7" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000613672: 2.3463</title></circle>
+<circle cx="599.7" cy="200.8" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000612305: 2.3461</title></circle>
+<circle cx="600.0" cy="201.2" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000610937: 2.3458</title></circle>
+<circle cx="601.0" cy="200.1" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000605469: 2.3468</title></circle>
+<circle cx="602.0" cy="199.8" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.0006: 2.3470</title></circle>
+<circle cx="603.2" cy="199.6" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.00059375: 2.3472</title></circle>
+<circle cx="608.9" cy="196.4" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.0005625: 2.3499</title></circle>
+<circle cx="614.7" cy="194.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.00053125: 2.3517</title></circle>
+<circle cx="616.2" cy="193.5" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000523438: 2.3523</title></circle>
+<circle cx="617.6" cy="192.7" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000515625: 2.3530</title></circle>
+<circle cx="618.0" cy="192.4" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000513672: 2.3533</title></circle>
+<circle cx="618.1" cy="192.6" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000513184: 2.3531</title></circle>
+<circle cx="618.2" cy="192.4" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512695: 2.3533</title></circle>
+<circle cx="618.2" cy="193.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512665: 2.3526</title></circle>
+<circle cx="618.2" cy="192.7" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512634: 2.3531</title></circle>
+<circle cx="618.2" cy="192.8" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512627: 2.3530</title></circle>
+<circle cx="618.2" cy="192.6" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512619: 2.3531</title></circle>
+<circle cx="618.2" cy="192.6" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512611: 2.3531</title></circle>
+<circle cx="618.2" cy="192.5" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512609: 2.3532</title></circle>
+<circle cx="618.2" cy="192.5" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512608: 2.3532</title></circle>
+<circle cx="618.2" cy="192.4" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512606: 2.3533</title></circle>
+<circle cx="618.2" cy="192.6" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512606: 2.3532</title></circle>
+<circle cx="618.2" cy="192.8" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3530</title></circle>
+<circle cx="618.2" cy="192.4" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3533</title></circle>
+<circle cx="618.2" cy="192.7" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3531</title></circle>
+<circle cx="618.2" cy="192.5" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3532</title></circle>
+<circle cx="618.2" cy="192.7" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3530</title></circle>
+<circle cx="618.2" cy="192.4" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3533</title></circle>
+<circle cx="618.2" cy="192.9" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3528</title></circle>
+<circle cx="618.2" cy="192.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3534</title></circle>
+<circle cx="618.2" cy="192.9" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3529</title></circle>
+<circle cx="618.2" cy="193.0" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3528</title></circle>
+<circle cx="618.2" cy="192.7" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512605: 2.3530</title></circle>
+<circle cx="618.2" cy="192.5" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512604: 2.3532</title></circle>
+<circle cx="618.2" cy="192.6" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512604: 2.3532</title></circle>
+<circle cx="618.2" cy="192.8" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512573: 2.3530</title></circle>
+<circle cx="618.2" cy="192.6" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512451: 2.3531</title></circle>
+<circle cx="618.2" cy="193.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512329: 2.3526</title></circle>
+<circle cx="618.2" cy="192.7" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000512207: 2.3530</title></circle>
+<circle cx="618.3" cy="192.9" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000511719: 2.3528</title></circle>
+<circle cx="618.7" cy="192.7" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000509766: 2.3531</title></circle>
+<circle cx="619.1" cy="192.1" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.000507813: 2.3536</title></circle>
+<circle cx="620.5" cy="191.3" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, -0.0005: 2.3542</title></circle>
+<circle cx="713.0" cy="150.2" r="4" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>N 640, 0: 2.3891</title></circle>
+<text x="709.0" y="125.6" font-size="14" fill="#52514e" text-anchor="middle" font-weight="700">the real edge: zero</text>
+<circle cx="90" cy="493" r="7" fill="#2a78d6"/>
+<text x="104.0" y="498.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">coarse grid</text>
+<circle cx="220" cy="493" r="4" fill="#1baf7a"/>
+<text x="234.0" y="498.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">fine grid (same places)</text>
+</svg>
