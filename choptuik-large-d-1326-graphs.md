@@ -2,6 +2,12 @@
 
 Tap a graph to enlarge it.
 
+## Light can circle in solution 1, below D of about 3.45
+
+![Paths of light in solution 1 at D 10, 4 and 3.4, the most turns a ray makes, and the two light rings against D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-ring-2.svg)
+
+Light rays bend inside the collapsing solution, and the lower D is, the more they bend: 1.37 turns at most at D 4, 4.1 at D 3.5. Between D 3.5 and 3.4 two rings of light appear together. On the blue one light stays and shrinks along with the solution. From the orange one it slips off. Two separate programs find the same rings at D 3.4, 3.3 and 3.2, and none at D 3.5, 3.8 and 4.
+
 ## One formula for every echoing solution
 
 ![Echo period of solutions 1 to 50 against D from 4 up, from one formula, with every solved point, and how far off it is at each](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula-6.svg)
