@@ -10,6 +10,10 @@ Tap a graph to enlarge it.
 
 Only on the edge between flying apart and becoming a black hole. There gravity gets stronger and weaker again and again, each time 5.6 times faster and smaller (in four dimensions). Matthew Choptuik found this in 1993. It is called the echo; two beats make one echo.
 
+![Gravity's strength against real time. Beat 1 lasts one second, beat 2 0.18 seconds, and they pile up at 1.22 seconds. Enlarging the last part 5.6 times gives the same picture, and again](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/how-many-beats-1.svg)
+
+It beats many times. Exactly on the edge the beats never stop, yet all of them fit into a short time. Close to the edge there are only a few before the ball flies apart or becomes a black hole. Each extra beat needs a start about 100 times closer to the edge.
+
 **What the echo does to light**
 
 ![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-2.svg)
