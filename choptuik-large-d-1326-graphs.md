@@ -14,6 +14,12 @@ At D 3.4 light falls inward while the trap is closed, so it is still close in wh
 
 Green shows the metric held still at each moment, which is a guide and not a law. The blue rays use the full moving solution. One program, not reviewed yet.
 
+**What makes the pulse**
+
+![Three strips at D 3.5 over four half echoes: the collapsing field swings one way and then the other; the strongest gravity is 0.74 in every swing and 0.49 at every turn; light can be held in every swing and can leak at every turn](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/what-pulses-1.svg)
+
+The pulse comes from the field that is collapsing, not from gravitational waves: the solution is perfectly round, and a round collapse makes none. The field swings one way and then the other. Its energy makes the gravity, so gravity is strong in every swing and weak at every turn.
+
 **Where the ring ends**
 
 ![Animation: twelve rays of light started the same way at D 3.4, 3.5 and 3.8; at 3.4 they circle for ever, at 3.5 they leave after 1.4 turns, at 3.8 after 0.65](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-at-35-2.svg)
