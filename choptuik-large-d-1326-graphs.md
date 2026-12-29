@@ -56,13 +56,21 @@ This is a calculation checked by numbers, not a written-out proof.
 
 ## The other dots: tones of an averaged background
 
-![Growth rate against frequency for the growth dots of solutions 2 to 6, with crosses from the averaged equation, and the distance between them for solutions 2 to 10](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dot-tones-1.svg)
+![Growth rate against frequency for the growth dots of solutions 2 to 6, with the averaged and the corrected tones, and how far each misses](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dot-tones-2.svg)
 
 An exact symmetry gives the same rate for every solution. The other dots have a different rate in each solution, so no exact symmetry makes them.
 Take the background of a solution and average its echo away. What is left looks the same at every scale, not only once per echo, and a weak field on it has separate tones, like a drum.
 Those tones land near the dots with nothing fitted: the right number above the front dot (checked for solutions 2 to 8), each within 0.07 to 0.14.
-What does not fit: the front dot is off by 0.2 to 0.3, the top dot of every solution stays 0.14 away, and there is one slower tone that the real solutions do not have.
+With the echo added back as a small correction, still nothing fitted, the distance falls to 0.01 to 0.025 (solutions 2 to 6).
+What does not fit: the front dot is off by 0.2 to 0.3 and the correction does not repair it, and there is one slower tone that the real solutions do not have.
 This is a numerical test of an approximation, not a proof.
+
+**Is it an ellipse?** No.
+
+![Growth dots of solution 10: folded and mirrored they look like an ellipse, at their real frequency they lie on a straight line](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/fold-1.svg)
+
+The dots look like a closed curve because their frequencies are folded at the echo's own frequency and mirrored. At their real frequency dots 2 to 9 of solution 10 lie within 0.016 of a straight line. The best ellipse through the folded dots misses by up to 0.67.
+Ellipses do enter in another place: for many echoes, the average of the background over one echo is an elliptic integral, the same function that gives the swing time of a pendulum.
 
 ## Even steps at low D
 
