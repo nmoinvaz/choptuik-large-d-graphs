@@ -2,6 +2,14 @@
 
 Tap a graph to enlarge it.
 
+## Where every dot goes first
+
+![Seven growth dots of solution 7. Gray paths worked out from infinite dimension run through the solved dots at D 682, 315 and 187, and pass beside those at D 128](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/first-moves-1.svg)
+
+Start at infinite dimension, the open circles. The solution there already tells which way each dot moves, and how fast, once the dimension becomes finite. The gray paths use nothing else. The solved dots were not used to make them.
+
+Solutions 7 and 8 were the test: all 28 first moves agree within 0.1%. The paths go off by D 128, so they do not reach the place where two dots meet.
+
 ## Why the two lowest dots meet
 
 ![Squared distance of the lowest growth dot from the zero line against the dimension, for solutions 2, 3 and 4. Solid lines, the solved rates, fall to zero near D 19, 26 and 32. Dashed lines, a weak wave the geometry ignores, stay above 0.6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/weak-field-1.svg)
@@ -22,7 +30,7 @@ This was found after looking at the data. The first real test is solution 20: th
 
 Near the zero line a second part appears. The lowest dot sits closer to the line than the dots above it say. This pull is strongest about halfway in and grows with the solution number.
 
-A rule built from solutions 5 and 6 alone gives the pull for higher ones. It was found after looking at some dots of solutions 7 and 8. It then predicted eight new ones, of solutions 7, 8 and 9, to 0.0034 or better, with a limit of 0.008 set beforehand. Solution 10 is next.
+A rule built from solutions 5 and 6 alone gives the pull for higher ones. It was found after looking at some dots of solutions 7 and 8. It then predicted ten new ones, of solutions 7, 8 and 9, to 0.0053 or better, with a limit of 0.008 set beforehand. Solution 10 is next.
 
 The likely cause is a pull between the dot and its mirror twin below the line. That is not proved: the simplest model, one strength for all the lowest dots, failed.
 
