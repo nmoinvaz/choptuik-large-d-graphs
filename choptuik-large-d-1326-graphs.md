@@ -16,9 +16,9 @@ It describes solutions 1 to 5 but doesn't predict them: leave one of them out of
 
 ## No solution's curve goes vertical
 
-![Steepness of every solution's curve against solution number over D minus 2, with the calculated rule leveling off at 1.5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/steepness.svg)
+![Steepness of every solution's curve against solution number over D minus 2, with the period law leveling off at 1.5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/steepness.svg)
 
-Toward low D all solutions first follow one common curve, and higher solutions follow it further. The calculated rule for high solutions levels off at
+Toward low D all solutions first follow one common curve, and higher solutions follow it further. The period law for high solutions levels off at
 1.5, so halving D − 2 makes the period at most 2.8 times longer. Close to D = 3 solutions 1, 2 and 3 leave the common curve, pass a highest point and
 come down again. This is a calculated limit, not a proof.
 
@@ -49,7 +49,7 @@ If this goes on, the first two dots meet on the middle line near D 23, 30, 39 an
 
 ![Height of solution 3's first pair of dots against D, solved down to D 40, with the first and the present forecast of where the two dots meet](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-1.svg)
 
-The first forecast said 0.476 at D 44 and 0.414 at D 40. The solves gave 0.480 and 0.423, so the pair closes a little more slowly. With these two points the meeting is now expected near D 27 (24 to 29 over twelve fits). D 37 to 28 are being solved.
+The first forecast said 0.476 at D 44 and 0.414 at D 40. The solves gave 0.480 and 0.423, so the pair closes a little more slowly. With these two points the meeting is now expected near D 27 (24 to 29 over twelve fits). **The two orange points are being rechecked:** the solutions they were taken from were a little too coarse (their periods are 0.0003 % and 0.003 % off). Accurate solutions at D 39.1, 32.5, 27.9 and 24.5 are being used now.
 
 ## What can be derived: how the front dot starts to move
 
