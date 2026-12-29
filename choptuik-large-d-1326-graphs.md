@@ -4,6 +4,12 @@ Tap a graph to enlarge it.
 
 ## What happens at D 3.5
 
+**When gravity has a heartbeat**
+
+![Animation. A ball of energy falls in on itself. Too little: it flies apart. Too much: it becomes a black hole. Exactly on the edge: gravity beats, between 0.26 and 0.53 of what a black hole needs, and each beat is 5.6 times shorter than the one before](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/heartbeat-1.svg)
+
+Only on the edge between flying apart and becoming a black hole. There gravity gets stronger and weaker again and again, each time 5.6 times faster and smaller (in four dimensions). Matthew Choptuik found this in 1993. It is called the echo; two beats make one echo.
+
 **What the echo does to light**
 
 ![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-2.svg)
