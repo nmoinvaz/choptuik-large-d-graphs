@@ -45,6 +45,15 @@ gets there at a higher D. The front dot of solution 5 at its lowest D is known o
 Each dot is one way a solution can grow. Lowering D changes the blunt front of the curve into a sharp point. The outer part keeps its shape and only shrinks.
 If this goes on, the first two dots meet on the middle line near D 23, 30, 39 and 46 for solutions 2, 3, 4 and 5. These four numbers were written down before the solves that will test them.
 
+## What can be derived: how the front dot starts to move
+
+![Growth rate of the front dot against D: straight lines calculated from infinite D for solutions 1 to 7, and solved dots for solutions 1 to 5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/front-dot-1.svg)
+
+At infinite D a solution can slide outward (in the squared radius) without changing. That sliding is the front dot, and it always grows at rate 2.
+At finite D space has a center, and two terms in the equations resist the sliding. Adding up those two terms on the infinite-D solution gives the first change of the rate:
++3.032/(D − 2) for solution 1, then −0.473, −3.663, −6.675 and −9.568 for solutions 2 to 5. For solution 1 this agrees with solves at finite D to 12 digits.
+This is a calculation checked by numbers, not a written-out proof.
+
 ## Even steps at low D
 
 ![Echo period against solution number at eight dimensions, with straight lines, and how far solution 1 is off its line](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/even-steps.svg)
