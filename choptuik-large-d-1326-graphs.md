@@ -18,6 +18,14 @@ Start at infinite dimension, the open circles. The solution there already tells 
 
 Solutions 7 and 8 were the test: all 28 first moves agree within 0.1%. The paths go off by D 128, so they do not reach the place where two dots meet.
 
+## Where the two lowest dots meet
+
+![Left: the dimension where the two lowest growth dots of solutions 2 to 7 meet, rising almost in a straight line from 19.2 to 52.9. Right: the step from one solution to the next, growing from 6.5 to 7.1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-7.svg)
+
+Every solution solved so far has a dimension where its two lowest dots meet. From one solution to the next it moves out by 6.5 to 7.1 dimensions, and the step seems to grow slowly.
+
+Solutions 6 and 7 are new. The forecasts stored before the runs were 45.8 and 52.5; the solved values are 45.9 and 52.9.
+
 ## Why the two lowest dots meet
 
 ![Squared distance of the lowest growth dot from the zero line against the dimension, for solutions 2, 3 and 4. Solid lines, the solved rates, fall to zero near D 19, 26 and 32. Dashed lines, a weak wave the geometry ignores, stay above 0.6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/weak-field-1.svg)
