@@ -4,6 +4,18 @@ Tap a graph to enlarge it.
 
 ## What happens at D 3.5
 
+**What the echo does to light**
+
+![Top: at D 3.5 the strongest gravity near the middle rises to 0.74 and falls to 0.49 once every half echo. Below, for D 3.4, 3.5 and 3.8: shaded areas where light can be held at each moment, with gaps where the trap is closed, and one light ray. At D 3.4 the ray stays; at D 3.5 and 3.8 it leaves](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-and-light-1.svg)
+
+An echo is a pulse: gravity near the middle gets stronger and weaker, once every half echo. While it is strong there is a place where light can circle (green). While it is weak there is none, and the trap is closed. That happens at every dimension shown.
+
+At D 3.4 light falls inward while the trap is closed, so it is still close in when the trap opens again. At D 3.5 it does not fall far enough and is already on its way out. One pulse lasts about as long as one turn of the light.
+
+Green shows the metric held still at each moment, which is a guide and not a law. The blue rays use the full moving solution. One program, not reviewed yet.
+
+**Where the ring ends**
+
 ![Animation: twelve rays of light started the same way at D 3.4, 3.5 and 3.8; at 3.4 they circle for ever, at 3.5 they leave after 1.4 turns, at 3.8 after 0.65](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-at-35-2.svg)
 
 The same twelve rays of light, started the same way. At D 3.4 they circle for ever. At D 3.5 they leave after 1.4 turns, at D 3.8 after 0.65.
