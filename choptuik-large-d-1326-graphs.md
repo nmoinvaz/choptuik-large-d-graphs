@@ -78,6 +78,13 @@ This is a numerical test of an approximation, not a proof.
 The dots look like a closed curve because their frequencies are folded at the echo's own frequency and mirrored. At their real frequency dots 2 to 9 of solution 10 lie within 0.016 of a straight line. The best ellipse through the folded dots misses by up to 0.67.
 Ellipses do enter in another place: for many echoes, the average of the background over one echo is an elliptic integral, the same function that gives the swing time of a pendulum.
 
+
+**The ladder's steps, forecast blind.** Solution 20 was the test: an agent calculated its ladder from the averaged echo before it had seen any solved dot.
+
+![Solution 20's ladder of growth dots: blind forecast as crosses, nine well solved dots, and the size of the steps along the ladder](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ladder-20-1.svg)
+
+All nine dots that are solved well lie within 0.005 to 0.015 of the forecast, where a step is about 1.15 long. The slow bend comes out too: the steps in frequency grow from 1.013 to 1.057. Nothing was fitted. Still open: the same steps from the elliptic integral alone, without the solved background, and the lower rungs.
+
 ## Even steps at low D
 
 ![Echo period against solution number at eight dimensions, with straight lines, and how far solution 1 is off its line](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/even-steps.svg)
