@@ -38,7 +38,11 @@ Solution 8 was the test. The forecast stored before its run was 60.1, and the so
 
 As the dimension falls, the two lowest dots of a solution move together and meet on the zero line. We tried the simplest cause: a weak wave on the same solution, which the geometry ignores. Its dots move closer too, but they stop well short of the line at every dimension we could test.
 
-So the meeting needs something the weak wave leaves out. What it leaves out is the reaction of the geometry. That this is all that is missing is not proved.
+So the meeting needs something the weak wave leaves out: the response of the geometry. We switched its parts off one at a time in solution 2.
+
+![Swing of the two lowest growth dots of solution 2 against the dimension. Blue: a weak wave alone, 0.91 to 0.98. Orange: with the geometry's response but without the part that adds up outward from the center, 0.69 and 0.73. Green: the solved rates, falling to zero at D 19.2](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-dots-meet-1.svg)
+
+One part does most of the work: the part that adds up outward from the center. Without it the two dots stay apart. Each of three other parts, left out alone, changes little. Leaving out a fourth, a change to the wave's own equation, loses the pair altogether. This is tested for solution 2 only, and it is not a proof.
 
 ## Two missing parts of the forecasts
 
