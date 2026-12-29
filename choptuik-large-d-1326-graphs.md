@@ -47,9 +47,9 @@ If this goes on, the first two dots meet on the middle line near D 23, 30, 39 an
 
 **Solution 3, tested tonight.**
 
-![Height of solution 3's first pair of dots against D, solved down to D 40, with the first and the present forecast of where the two dots meet](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-1.svg)
+![Height of solution 3's first pair of dots against D, solved down to D 32.5, with the first and the present forecast of where the two dots meet](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-2.svg)
 
-The first forecast said 0.476 at D 44 and 0.414 at D 40. The solves gave 0.480 and 0.423, so the pair closes a little more slowly. With these two points the meeting is now expected near D 27 (24 to 29 over twelve fits). **The two orange points are being rechecked:** the solutions they were taken from were a little too coarse (their periods are 0.0003 % and 0.003 % off). Accurate solutions at D 39.1, 32.5, 27.9 and 24.5 are being used now.
+Both orange points were forecast before they were solved. At D 39.1 the forecast was 0.408 and the solve gave 0.409. At D 32.5 the forecast range was 0.256 to 0.288 and the solve gave 0.287. The meeting is now expected near D 26 (25.7 to 27.2 in eight of ten fits; the other two never meet). D 27.9 and 24.5 are being solved now and will decide it.
 
 ## What can be derived: how the front dot starts to move
 
@@ -85,6 +85,12 @@ Ellipses do enter in another place: for many echoes, the average of the backgrou
 
 The echo repeats the whole ring of dots, shifted up and down. The copy above and the copy below pull on every dot, and the two pulls almost cancel. What is left, about 0.1, is how far the dots sit from the simple forecast.
 In solution 5 the two nearest copies explain between half and four fifths of that distance, and all copies together 70% to 90%. Nothing is fitted. The front dot does not follow this picture. The rings of different solutions do not touch each other: each solution is separate.
+
+**The leftover pull is a vector, and nearly the same one in every solution.**
+
+![Six panels, one for each place counted from the top of the ring, each with one arrow per solution from the simple forecast to the solved dot](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/pull-vectors-1.svg)
+
+Count the dots from the top of the ring. The top dot is pulled the same way in solutions 3 to 15: about 0.08 right and 0.11 down. Lower down the arrow turns, and the more dots a solution has, the later it turns.
 
 **The ladder's steps, forecast blind.** Solution 20 was the test: an agent calculated its ladder from the averaged echo before it had seen any solved dot.
 
