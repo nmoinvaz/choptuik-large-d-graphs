@@ -2,13 +2,17 @@
 
 Tap a graph to enlarge it.
 
-## One missing part of the forecasts
+## Two missing parts of the forecasts
 
 ![Left: at infinite D, how far two rules miss the average growth of the first two dots for solutions 2 to 15; the rule by solution number misses more and more, the rule by center size stays close to zero. Right: the same for solution 6 against D; center size is better far from the meeting and worse near it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/missing-part-1.svg)
 
 Our forecasts step from one solution to the next by its number. The misses all lean one way, so that is not enough. Using the size of the solution's center instead (it shrinks as one over the echo frequency) removes 80 to 90% of the miss at infinite D for solutions 9 to 15.
 
-Near the meeting of the two dots it does not help, so a second part is still missing there. This was found after looking at the data. The first real test is solution 20: the center rule says 2.006 for its average, the number rule 2.012.
+This was found after looking at the data. The first real test is solution 20: the center rule says 2.006 for its average, the number rule 2.012.
+
+![Left: a chain of dots above the zero line and its mirror image below, with the lowest dot and its twin pulling each other in. Right: the measured pull against the distance from the line for solutions 5, 6 and 8, largest near 0.5 and close to zero beyond 1.1; the second dots, used as a control, show almost none](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/twin-pull-1.svg)
+
+Near the zero line a second part appears. The lowest dot sits closer to the line than the dots above it say. The likely cause is a pull between the dot and its mirror twin below the line. The size of the pull is measured, and it grows a little with the solution number. Its cause is not proved: the simplest model, one strength for all the lowest dots, failed.
 
 ## What is connected to what
 
