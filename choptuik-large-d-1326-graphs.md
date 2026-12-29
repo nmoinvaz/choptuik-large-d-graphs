@@ -22,6 +22,14 @@ The beat has no special mass. What counts is how tightly the mass is packed, and
 
 We cannot make this in a lab. Our machines pack matter very densely, but only tiny amounts of it, and gravity needs a lot of mass in one place. The beat is seen in computer calculations.
 
+![Animation. Three everyday things beside the collapse: a ping-pong ball whose bounces get quicker, a swing that is fastest in the middle, and a pencil balanced on its tip](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/like-this-1.svg)
+
+What starts the beat is the drop. Nothing keeps pushing it. Like a ping-pong ball, it repeats by itself and gets quicker. The left column is a comparison, not a calculation.
+
+![A checklist. The Earth: not tight, held up, not on the edge, sits still. A neutron star: tight but held up, sits still. A dying giant star's core: tight and falling, not on the edge, can become a black hole. Our calculation, a field without atoms: all three, it beats](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/checklist-1.svg)
+
+Tight is not enough. Nothing may hold it up, and it must sit exactly on the edge. What beats is a field, not atoms.
+
 **What the echo does to light**
 
 ![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-2.svg)
