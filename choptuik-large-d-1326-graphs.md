@@ -6,9 +6,13 @@ Tap a graph to enlarge it.
 
 **What the echo does to light**
 
-![Animation at D 3.4, 3.5 and 3.8: a shaded ring where light could circle at that moment grows, shrinks to nothing and returns once every half echo, while twelve rays of light fly through. At D 3.4 they stay, at 3.5 and 3.8 they leave](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-trap-1.svg)
+![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-1.svg)
 
-An echo is a pulse: gravity near the middle gets stronger and weaker, once every half echo. While it is strong there is a place where light can circle (shaded). While it is weak there is none, and the trap is closed. That happens at every dimension shown, also where the light stays.
+Blue is light. Green and purple are the collapsing field, which swings one way and then the other in every echo. Gravity beats twice per echo. While it is strong there is a place where light can circle (between the orange circles). While it is weak there is none, and the trap is closed. That happens at every dimension shown, also where the light stays.
+
+![Top: at D 3.45 gravity near the middle beats once every half echo. Bottom: the distance of the circling light from the center moves with the same beat, between 0.048 and 0.088 of the light cone's distance](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-and-echo-2.svg)
+
+The ring is not an echo wave. The echo is a beat in time, and the ring is a path that light can follow. The path swells and shrinks with the beat.
 
 ![One ray started the same way at D 3.45, 3.475 and 3.5, distance from the center against time over two half echoes. All three dip toward the center the first time the trap closes. At 3.45 the ray comes back to where it started, at 3.475 it ends farther out, at 3.5 it leaves](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-ray-path-1.svg)
 
