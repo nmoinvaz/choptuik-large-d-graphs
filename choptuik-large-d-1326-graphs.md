@@ -50,6 +50,12 @@ Each dot is one way a small disturbance grows: across is how fast it grows, up i
 
 On the scale "solution number divided by (D - 2)" all of them meet at nearly the same moment. Solution 8 is drawn only down to D 60.7, just before its meeting. [The same nine against D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-by-D-1.svg)
 
+**What pulls the two dots together**
+
+![Swing of the two lowest dots of solution 2 against D. With the geometry held fixed it stays near 0.9 to 1.0; without the part of the response that adds up outward from the center 0.65 to 0.79; with everything it falls to zero at D 19.2](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/reaction-pair-1.svg)
+
+A weak disturbance alone (blue) never makes the dots meet. The geometry has to respond to it. One part of that response does nearly all the pulling: the part that adds up outward from the center. Without it (orange) the dots stay apart. Tested on solution 2 only.
+
 ## Solution 20 landed where it was forecast
 
 ![Nineteen growth dots of solution 20 at infinite dimension on a nearly straight line; every solved dot sits inside its forecast ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-20-dots-1.svg)
