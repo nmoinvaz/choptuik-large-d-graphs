@@ -46,6 +46,14 @@ D 3.5 lies just past the end of the ring. Light can no longer circle, but it sti
 
 There is no single answer. The energy of a wave in a changing geometry can be counted in several fair ways, and they disagree about most moments near the start and the end of the half echo. They agree only on the average over a half echo. So the light trap opens and closes, but no moment can be named where the wave is drained.
 
+**Do gravity's own ripples grow there too?**
+
+![Where the growth of a wave on solution 1 ends, against how many ups and downs it has around the sphere. The weak test wave: D 3.55 for 2, falling to 3.50 for 16. Gravity's own wave: D 3.48 for 2, 3.52 for 4, 3.50 for 16. The last light ring is at D 3.46](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-waves-1.svg)
+
+Yes. Each dot is the dimension where a wave of that shape stops growing. The purple one is a twist of the geometry itself, and every wave of either kind stops between D 3.48 and 3.55, just above the last light ring. Waves with many ups and downs behave alike, because short waves travel like light.
+
+Two programs that share no code agree on the growth rates to about 0.001. The third kind, where the field and the geometry move together, is not computed at these dimensions.
+
 ## The two lowest dots meet, as a movie
 
 ![Animation: the growth dots of solution 4 as the dimension falls from infinity to 30.5; the two lowest run down to the middle line, meet near D 32.3 and part along it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-2.svg)
