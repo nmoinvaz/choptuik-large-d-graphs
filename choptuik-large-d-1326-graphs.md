@@ -96,7 +96,13 @@ One part does most of the work: the part that adds up outward from the center. W
 
 Top: the parts added in turn. The second bar also holds the change of the wave's own equation. That everything together gives the solved value is expected, because all the parts together are the full equations.
 
-Bottom: the pull rule of the next section, tested on solution 10. Made from solutions 5 and 6 it misses. Made from 7, 8 and 9, the same rule is within 0.0017 at all six dimensions. The miss came from reaching too far, not from a part missing in the rule.
+Bottom: the pull rule of the next section, tested on solution 10. Made from solutions 5 and 6 it misses. Made from 7, 8 and 9, the same rule is within 0.0017 at all six dimensions. At a seventh, D 74, it is off by 0.0053.
+
+**Why the rule was off at solution 10** (29 December)
+
+![Left: the squared swing of the lowest dot against solution number over D minus 2, for solutions 5 to 11: one narrow bundle falling from about 1.2 to zero near 0.14. Right: solution 10's miss at D 74, 78 and 97: old rule 0.0148, 0.0097, 0.0086; read smoothly 0.0101, 0.0059, 0.0072; compared at equal strength as well 0.0040, 0.0040, 0.0013](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-rule-off-1.svg)
+
+Two things were wrong with the rule, and no part of the physics is missing. It compared solutions when their dots stood equally high, instead of when they are pulled equally hard. And it read roughly between the solved points of 5 and 6. Reaching from 6 out to 10 multiplied both errors. With both fixed, the same two solutions bring solution 10 under the pass mark at all three dimensions. This was found after seeing the misses, so new runs are now testing it.
 
 ## Two missing parts of the forecasts
 
