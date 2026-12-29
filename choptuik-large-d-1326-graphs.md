@@ -50,12 +50,6 @@ Each dot is one way a small disturbance grows: across is how fast it grows, up i
 
 On the scale "solution number divided by (D - 2)" all of them meet at nearly the same moment. Solution 8 is drawn only down to D 60.7, just before its meeting. [The same nine against D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-by-D-1.svg)
 
-**What pulls the two dots together**
-
-![Swing of the two lowest dots of solution 2 against D. With the geometry held fixed it stays near 0.9 to 1.0; without the part of the response that adds up outward from the center 0.65 to 0.79; with everything it falls to zero at D 19.2](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/reaction-pair-1.svg)
-
-A weak disturbance alone (blue) never makes the dots meet. The geometry has to respond to it. One part of that response does nearly all the pulling: the part that adds up outward from the center. Without it (orange) the dots stay apart. Tested on solution 2 only.
-
 ## Solution 20 landed where it was forecast
 
 ![Nineteen growth dots of solution 20 at infinite dimension on a nearly straight line; every solved dot sits inside its forecast ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-20-dots-1.svg)
@@ -94,9 +88,9 @@ As the dimension falls, the two lowest dots of a solution move together and meet
 
 So the meeting needs something the weak wave leaves out: the response of the geometry. We switched its parts off one at a time in solution 2.
 
-![Swing of the two lowest growth dots of solution 2 against the dimension. Blue: a weak wave alone, 0.91 to 0.98. Orange: with the geometry's response but without the part that adds up outward from the center, 0.69 and 0.73. Green: the solved rates, falling to zero at D 19.2](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-dots-meet-1.svg)
+![Swing of the two lowest growth dots of solution 2 against the dimension. Blue: a weak wave alone, 0.91 to 0.98. Orange: with the geometry's response but without the part that adds up outward from the center, 0.65 to 0.79. Green: the solved rates, falling to zero at D 19.2](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/reaction-pair-1.svg)
 
-One part does most of the work: the part that adds up outward from the center. Without it the two dots stay apart. Each of three other parts, left out alone, changes little. Leaving out a fourth, a change to the wave's own equation, loses the pair altogether. This is tested for solution 2 only, and it is not a proof.
+One part does most of the work: the part that adds up outward from the center. Without it the two dots stay apart. Each of three other parts, left out alone, changes little. Leaving out a fourth, a change to the wave's own equation, loses the pair altogether. With only that part and the fourth kept, the dots still meet, at D 17.5 in place of 19.2. This is tested for solution 2 only, and it is not a proof.
 
 ![Top: how far solution 2's two lowest dots stand from the zero line at D 20.5: 0.93 for light alone, 0.23 with the geometry's answer that adds up outward, 0.15 with everything, equal to the solved 0.15. Bottom: the pull rule's miss at solution 10 for six dimensions, up to 0.0099 when made from solutions 5 and 6 and at most 0.0017 when made from 7, 8 and 9](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/pull-parts-1.svg)
 
