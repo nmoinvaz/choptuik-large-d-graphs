@@ -65,6 +65,12 @@ All four new points were forecast before they were solved: 0.408 (solved 0.409) 
 
 Solutions 2, 4 and 5 are being solved now to see whether they do the same.
 
+**Is an irregular spot a hidden partner?** (Nathan's question.) Here it is.
+
+![Solution 3's growth rate against D: a smooth forecast of one rate misses by 0.12, the forecast of the pair misses by 0.01](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/hidden-partner-1.svg)
+
+The echo time of solution 3 shows no trace of the meeting: every point from D 16 to 49 fits a smooth curve within the points' own errors, about 1e-7 near D 25.7.
+
 ## What can be derived: how the front dot starts to move
 
 ![Growth rate of the front dot against D: straight lines calculated from infinite D for solutions 1 to 7, and solved dots for solutions 1 to 5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/front-dot-1.svg)
