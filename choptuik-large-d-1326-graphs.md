@@ -2,6 +2,14 @@
 
 Tap a graph to enlarge it.
 
+## Why the two lowest dots meet
+
+![Squared distance of the lowest growth dot from the zero line against the dimension, for solutions 2, 3 and 4. Solid lines, the solved rates, fall to zero near D 19, 26 and 32. Dashed lines, a weak wave the geometry ignores, stay above 0.6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/weak-field-1.svg)
+
+As the dimension falls, the two lowest dots of a solution move together and meet on the zero line. We tried the simplest cause: a weak wave on the same solution, which the geometry ignores. Its dots move closer too, but they stop well short of the line at every dimension we could test.
+
+So the meeting needs something the weak wave leaves out. What it leaves out is the reaction of the geometry. That this is all that is missing is not proved.
+
 ## Two missing parts of the forecasts
 
 ![Left: at infinite D, how far two rules miss the average growth of the first two dots for solutions 2 to 15; the rule by solution number misses more and more, the rule by center size stays close to zero. Right: the same for solution 6 against D; center size is better far from the meeting and worse near it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/missing-part-1.svg)
@@ -14,7 +22,7 @@ This was found after looking at the data. The first real test is solution 20: th
 
 Near the zero line a second part appears. The lowest dot sits closer to the line than the dots above it say. This pull is strongest about halfway in and grows with the solution number.
 
-A rule built from solutions 5 and 6 alone gives the pull for higher ones. It was found after looking at some dots of solutions 7 and 8. It then predicted three new ones to 0.002, with a limit of 0.008 set beforehand. Solutions 9 and 10 are next.
+A rule built from solutions 5 and 6 alone gives the pull for higher ones. It was found after looking at some dots of solutions 7 and 8. It then predicted eight new ones, of solutions 7, 8 and 9, to 0.0034 or better, with a limit of 0.008 set beforehand. Solution 10 is next.
 
 The likely cause is a pull between the dot and its mirror twin below the line. That is not proved: the simplest model, one strength for all the lowest dots, failed.
 
