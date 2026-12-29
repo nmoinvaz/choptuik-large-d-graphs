@@ -10,9 +10,9 @@ Tap a graph to enlarge it.
 
 An echo is a pulse: gravity near the middle gets stronger and weaker, once every half echo. While it is strong there is a place where light can circle (shaded). While it is weak there is none, and the trap is closed. That happens at every dimension shown, also where the light stays.
 
-![One ray started the same way at D 3.45, 3.475 and 3.5, distance from the center against time over two half echoes. All three dip toward the center while the trap is closed. At 3.45 the ray comes back to where it started, at 3.475 it ends farther out, at 3.5 it leaves](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-ray-path-1.svg)
+![One ray started the same way at D 3.45, 3.475 and 3.5, distance from the center against time over two half echoes. All three dip toward the center the first time the trap closes. At 3.45 the ray comes back to where it started, at 3.475 it ends farther out, at 3.5 it leaves](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-ray-path-1.svg)
 
-The same ray at three dimensions. While the trap is closed it moves inward, at all three. So a closed trap does not by itself lose the light. At D 3.45 the ray comes back to the same place every time. At D 3.475 and 3.5 it comes back a little farther out, and then it is gone.
+The same ray at three dimensions. The first time the trap closes, all three rays dip toward the center. So a closed trap does not by itself lose the light. At D 3.45 the ray comes back to the same place every time. At D 3.475 and 3.5 it comes back a little farther out, and then it is gone.
 
 **What makes the pulse**
 
