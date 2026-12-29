@@ -6,7 +6,7 @@ Tap a graph to enlarge it.
 
 **What the echo does to light**
 
-![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-1.svg)
+![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-2.svg)
 
 Blue is light. Green and purple are the collapsing field, which swings one way and then the other in every echo. Gravity beats twice per echo. While it is strong there is a place where light can circle (between the orange circles). While it is weak there is none, and the trap is closed. That happens at every dimension shown, also where the light stays.
 
