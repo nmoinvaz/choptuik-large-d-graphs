@@ -30,7 +30,7 @@ Solutions 7 and 8 were the test: all 28 first moves agree within 0.1%. The paths
 
 Every solution solved so far has a dimension where its two lowest dots meet. The step from one solution to the next grows from 6.5 to 7.2 dimensions and then seems to settle.
 
-Solution 8 was the test. The forecast stored before its run was 60.1, and the solved value is 60.1. Solution 10 is next: its forecast is 74.6.
+Solution 8 was the test. The forecast stored before its run was 60.1, and the solved value is 60.1. Solution 10's stored forecast was 74.6 ± 0.3. Its two dots have met at D 74 and stand apart at D 78.3; a straight line between the two runs puts the meeting at 74.5. The picture still shows the forecast.
 
 ## Why the two lowest dots meet
 
@@ -44,6 +44,12 @@ So the meeting needs something the weak wave leaves out: the response of the geo
 
 One part does most of the work: the part that adds up outward from the center. Without it the two dots stay apart. Each of three other parts, left out alone, changes little. Leaving out a fourth, a change to the wave's own equation, loses the pair altogether. This is tested for solution 2 only, and it is not a proof.
 
+![Top: how far solution 2's two lowest dots stand from the zero line at D 20.5: 0.93 for light alone, 0.23 with the geometry's answer that adds up outward, 0.15 with everything, equal to the solved 0.15. Bottom: the pull rule's miss at solution 10 for six dimensions, up to 0.0099 when made from solutions 5 and 6 and at most 0.0017 when made from 7, 8 and 9](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/pull-parts-1.svg)
+
+Top: the parts added in turn. The second bar also holds the change of the wave's own equation. That everything together gives the solved value is expected, because all the parts together are the full equations.
+
+Bottom: the pull rule of the next section, tested on solution 10. Made from solutions 5 and 6 it misses. Made from 7, 8 and 9, the same rule is within 0.0017 at all six dimensions. The miss came from reaching too far, not from a part missing in the rule.
+
 ## Two missing parts of the forecasts
 
 ![Left: at infinite D, how far two rules miss the average growth of the first two dots for solutions 2 to 20; the rule by solution number misses more and more, the rule by center size stays close to zero. Right: the same for solution 6 against D; center size is better far from the meeting and worse near it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/missing-part-2.svg)
@@ -56,7 +62,7 @@ This was found after looking at solutions 2 to 15. Solution 20 was the test. For
 
 Near the zero line a second part appears. The lowest dot sits closer to the line than the dots above it say. This pull is strongest about halfway in and grows with the solution number.
 
-A rule built from solutions 5 and 6 alone gives the pull for higher ones. It was found after looking at some dots of solutions 7 and 8. It then predicted eleven new ones, of solutions 7, 8 and 9, to 0.0053 or better, with a limit of 0.008 set beforehand. Close to the axis it comes out a little low. Solution 10 needs a more exact solve first.
+A rule built from solutions 5 and 6 alone gives the pull for higher ones. It was found after looking at some dots of solutions 7 and 8. It was then tested on 16 new ones, of solutions 7 to 10, with a limit of 0.008 set beforehand: 15 are inside. The one miss is solution 10 at D 96.5, off by 0.0095. Close to the axis the rule comes out a little low.
 
 The likely cause is a pull between the dot and its mirror twin below the line. That is not proved: the simplest model, one strength for all the lowest dots, failed.
 
