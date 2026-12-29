@@ -71,11 +71,11 @@ gets there at a higher D. The front dot of solution 5 at its lowest D is known o
 Each dot is one way a solution can grow. Lowering D changes the blunt front of the curve into a sharp point. The outer part keeps its shape and only shrinks.
 If this goes on, the first two dots meet on the middle line. The first forecast, made from the points above D 45, was D 23, 30, 39 and 46 for solutions 2, 3, 4 and 5.
 
-**The two dots do meet, and the meetings are evenly spaced.** Solutions 2, 3, 4 and 5 meet at D 19.2, 25.7, 32.3 and 39.0.
+**The two dots do meet, and the meetings are evenly spaced.** Solutions 2 to 6 meet at D 19.2, 25.7, 32.3, 39.0 and about 45.7.
 
-![Left: half the distance between the first two dots of solutions 2, 3, 4 and 5 falling to zero and splitting below it. Right: the dimension of the meeting against the solution number, 19.2, 25.7, 32.3 and 39.0, with the forecast 38.8 for solution 5 as a ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-5.svg)
+![Left: half the distance between the first two dots of solutions 2 to 6 falling to zero and splitting below it. Right: the dimension of the meeting against the solution number, 19.2, 25.7, 32.3, 39.0 and 45.7, with the forecasts 38.8 for solution 5 and 45.3 for solution 6 as rings](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-meet-6.svg)
 
-Every pair was forecast to split before the points below the line were solved. For solution 5 even steps said D 38.8, and the solved points give 39.0. Those points rest on one run each so far; second runs are on the way.
+Every pair was forecast to split before the points below the line were solved. For solution 5 even steps said D 38.8, and the solved points give 39.0. For solution 6 they said 45.3, and the solved points give 45.5 to 45.8. Second runs of both are on the way.
 
 Solution 3 in detail:
 
