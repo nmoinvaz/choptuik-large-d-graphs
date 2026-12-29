@@ -4,41 +4,41 @@ Tap a graph to enlarge it.
 
 ## What happens at D 3.5
 
-**When gravity has a heartbeat**
+**When gravity echoes**
 
-![Animation. A ball of energy falls in on itself. Too little: it flies apart. Too much: it becomes a black hole. Exactly on the edge: gravity beats, between 0.26 and 0.53 of what a black hole needs, and each beat is 5.6 times shorter than the one before](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/heartbeat-1.svg)
+![Animation. A ball of energy falls in on itself. Too little: it flies apart. Too much: it becomes a black hole. Exactly on the edge: gravity echoes, between 0.26 and 0.53 of what a black hole needs, and each echo is 31 times shorter than the one before](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/when-gravity-echoes-1.svg)
 
-Only on the edge between flying apart and becoming a black hole. There gravity gets stronger and weaker again and again, each time 5.6 times faster and smaller (in four dimensions). Matthew Choptuik found this in 1993. It is called the echo; two beats make one echo.
+Only on the edge between flying apart and becoming a black hole. There gravity gets stronger and weaker again and again. Matthew Choptuik found this in 1993 and called it echoes. Each echo is 31 times faster and smaller than the last (in four dimensions). Gravity peaks twice in each echo, once for each way the field swings.
 
-![Gravity's strength against real time. Beat 1 lasts one second, beat 2 0.18 seconds, and they pile up at 1.22 seconds. Enlarging the last part 5.6 times gives the same picture, and again](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/how-many-beats-1.svg)
+![Gravity's strength against real time. Echo 1 lasts one second, echo 2 0.032 seconds, and they pile up at 1.03 seconds. Enlarging the last part 31 times gives the same picture, and again](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/how-many-echoes-1.svg)
 
-It beats many times. Exactly on the edge the beats never stop, yet all of them fit into a short time. Close to the edge there are only a few before the ball flies apart or becomes a black hole. Each extra beat needs a start about 100 times closer to the edge.
+It echoes many times. Exactly on the edge the echoes never stop, yet all of them fit into a short time. Close to the edge there are only a few before the ball flies apart or becomes a black hole. Each extra echo needs a start about 10,000 times closer to the edge.
 
-![How strong gravity is at the surface, as a share of a black hole's: the Earth 1 part in 700 million, the Sun 1 part in 240,000, a neutron star about a third, the beating ball on the edge a quarter to a half, a black hole all of it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/how-tight-1.svg)
+![How strong gravity is at the surface, as a share of a black hole's: the Earth 1 part in 700 million, the Sun 1 part in 240,000, a neutron star about a third, the echoing ball on the edge a quarter to a half, a black hole all of it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/how-tight-2.svg)
 
-The beat has no special mass. What counts is how tightly the mass is packed, and that nothing holds it up. The Earth is held up by rock and is far from the edge, so it has no such beat.
+The echo has no special mass. What counts is how tightly the mass is packed, and that nothing holds it up. The Earth is held up by rock and is far from the edge, so it does not echo.
 
-![How far things are from the edge: lead nuclei smashed together at CERN are too weak by a 1 with 33 zeros, fuel crushed by lasers 29 zeros, a 1 kg ball of lead 25 zeros, the whole Earth 8 zeros](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/can-we-1.svg)
+![How far things are from the edge: lead nuclei smashed together at CERN are too weak by a 1 with 33 zeros, fuel crushed by lasers 29 zeros, a 1 kg ball of lead 25 zeros, the whole Earth 8 zeros](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/can-we-2.svg)
 
-We cannot make this in a lab. Our machines pack matter very densely, but only tiny amounts of it, and gravity needs a lot of mass in one place. The beat is seen in computer calculations.
+We cannot make this in a lab. Our machines pack matter very densely, but only tiny amounts of it, and gravity needs a lot of mass in one place. The echo is seen in computer calculations.
 
-![A checklist. The Earth: not tight, held up, not on the edge, sits still. A neutron star: tight but held up, sits still. A dying giant star's core: tight and falling, not on the edge, can become a black hole. Our calculation, a field without atoms: all three, it beats](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/checklist-1.svg)
+![A checklist. The Earth: not tight, held up, not on the edge, sits still. A neutron star: tight but held up, sits still. A dying giant star's core: tight and falling, not on the edge, can become a black hole. Our calculation, a field without atoms: all three, it echoes](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/checklist-2.svg)
 
-Tight is not enough. Nothing may hold it up, and it must sit exactly on the edge. What beats is a field, not atoms.
+Tight is not enough. Nothing may hold it up, and it must sit exactly on the edge. What echoes is a field, not atoms.
 
 **What the echo does to light**
 
-![The same ray of light at five dimensions beside the range of gravity's beat. At 3.4 (0.56 to 0.80) and 3.45 (0.52 to 0.77) it stays. At 3.5 (0.49 to 0.74) it is gone after 2.2 beats, at 3.8 (0.33 to 0.61) after 1.1, at 4 (0.26 to 0.53) after 1.0](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/beat-and-light-1.svg)
+![The same ray of light at five dimensions beside the range of gravity's echo. At 3.4 (0.56 to 0.80) and 3.45 (0.52 to 0.77) it stays. At 3.5 (0.49 to 0.74) it is gone after 1.1 echoes, at 3.8 (0.33 to 0.61) after 0.6, at 4 (0.26 to 0.53) after 0.5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-and-light-2.svg)
 
-Gravity bends light. Where gravity beats strongly enough, light can circle for ever: that path is the ring. The ring ends at 3.46 dimensions. In our own four dimensions the beat is weaker, there is no ring, and this ray is gone after one beat.
+Gravity bends light. The stronger gravity echoes, the longer light stays. Where it is strong enough, light can circle for ever: that path is the ring. The ring ends at 3.46 dimensions. In our own four dimensions the echo is weaker, there is no ring, and this ray is gone after half an echo.
 
-![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-2.svg)
+![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-3.svg)
 
-Blue is light. Green and purple are the collapsing field, which swings one way and then the other in every echo. Gravity beats twice per echo. While it is strong there is a place where light can circle (between the orange circles). While it is weak there is none, and the trap is closed. That happens at every dimension shown, also where the light stays.
+Blue is light. Green and purple are the collapsing field, which swings one way and then the other in every echo. Gravity peaks twice per echo. While it is strong there is a place where light can circle (between the orange circles). While it is weak there is none, and the trap is closed. That happens at every dimension shown, also where the light stays.
 
-![Top: at D 3.45 gravity near the middle beats once every half echo. Bottom: the distance of the circling light from the center moves with the same beat, between 0.048 and 0.088 of the light cone's distance](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-and-echo-2.svg)
+![Top: at D 3.45 gravity near the middle peaks once every half echo. Bottom: the distance of the circling light from the center moves in step with it, between 0.048 and 0.088 of the light cone's distance](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-and-echo-3.svg)
 
-The ring is not an echo wave. The echo is a beat in time, and the ring is a path that light can follow. The path swells and shrinks with the beat.
+The ring is not an echo wave. The echo is gravity getting stronger and weaker, and the ring is a path that light can follow. The path swells and shrinks with the echo.
 
 ![One ray started the same way at D 3.45, 3.475 and 3.5, distance from the center against time over two half echoes. All three dip toward the center the first time the trap closes. At 3.45 the ray comes back to where it started, at 3.475 it ends farther out, at 3.5 it leaves](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-ray-path-1.svg)
 

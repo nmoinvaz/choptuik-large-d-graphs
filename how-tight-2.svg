@@ -25,7 +25,7 @@
 <circle cx="795.9" cy="254" r="8" fill="#2a78d6"/>
 <text x="779.9" y="246.0" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">about a third</text>
 <text x="16.0" y="316.0" font-size="16" fill="#eb6834" text-anchor="start" font-weight="700">On the edge</text>
-<text x="16.0" y="335.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">nothing holds it: it beats</text>
+<text x="16.0" y="335.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">nothing holds it: it echoes</text>
 <line x1="300" y1="316" x2="790.0" y2="316" stroke="#e7e6e2" stroke-width="3"/>
 <line x1="790.0" y1="316" x2="805.8" y2="316" stroke="#eb6834" stroke-width="8" stroke-linecap="round" stroke-opacity="0.4"/>
 <circle cx="805.8" cy="316" r="8" fill="#eb6834"><animate attributeName="cx" dur="1.6s" repeatCount="indefinite" values="805.8;805.8;790.0;805.8" keyTimes="0;0.35;0.7;1"/></circle>

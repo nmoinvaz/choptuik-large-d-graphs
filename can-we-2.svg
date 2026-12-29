@@ -32,7 +32,7 @@
 <circle cx="696.0" cy="316" r="8" fill="#2a78d6"/>
 <text x="680.0" y="306.0" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">too weak by a 1 with 8 zeros</text>
 <text x="16.0" y="378.0" font-size="16" fill="#eb6834" text-anchor="start" font-weight="700">On the edge</text>
-<text x="16.0" y="397.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">where gravity beats</text>
+<text x="16.0" y="397.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">where gravity echoes</text>
 <line x1="330" y1="378" x2="814.4" y2="378" stroke="#e7e6e2" stroke-width="3"/>
 <circle cx="814.4" cy="378" r="8" fill="#eb6834"/>
 <text x="16.0" y="440.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">To reach the edge, 1 kg would have to fit in a ball about 300 billion times smaller than a proton.</text>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="616" viewBox="0 0 860 616" font-family="system-ui, sans-serif">
 <style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
 <rect width="860" height="616" fill="#ffffff"/>
-<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The echo is a beat, the ring is a path for light</text>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The echo is gravity pulsing, the ring is a path for light</text>
 <text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solution 1 at D 3.45, where light can circle for ever. Both panels run over the same two half echoes.</text>
-<text x="84.0" y="106.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="700">The echo: gravity near the middle beats</text>
+<text x="84.0" y="106.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="700">The echo: gravity gets stronger and weaker</text>
 <line x1="84.0" y1="120.0" x2="84.0" y2="270.0" stroke="#e7e6e2" stroke-width="1"/>
 <text x="84.0" y="285.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
 <line x1="204.0" y1="120.0" x2="204.0" y2="270.0" stroke="#e7e6e2" stroke-width="1"/>
