@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="755" viewBox="0 0 1000 755" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#2686bf"]{fill:#2686bf}[stroke="#2686bf"]{stroke:#2686bf}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec7627"]{fill:#d6671c}[stroke="#ec7627"]{stroke:#d6671c}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#3661c4"]{fill:#4570d3}[stroke="#3661c4"]{stroke:#4570d3}[fill="#1da886"]{fill:#1da886}[stroke="#1da886"]{stroke:#1da886}[fill="#ed9a06"]{fill:#c48205}[stroke="#ed9a06"]{stroke:#c48205}[fill="#e85c3c"]{fill:#df5533}[stroke="#e85c3c"]{stroke:#df5533}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="755" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The other dots are the tones of an averaged background</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Big dots: solved growth dots at infinite D. Crosses: the same equation with the echo averaged out of the background, nothing fitted. Mirrored dots are put back at their own frequency.</text>
+<line x1="144.7" y1="102.0" x2="144.7" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="144.7" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="331.3" y1="102.0" x2="331.3" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="331.3" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3</text>
+<line x1="518.0" y1="102.0" x2="518.0" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="518.0" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="70.0" y1="662.0" x2="630.0" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="666.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="70.0" y1="510.6" x2="630.0" y2="510.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="514.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="70.0" y1="359.3" x2="630.0" y2="359.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="363.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="70.0" y1="207.9" x2="630.0" y2="207.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="211.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="70.0" y1="662.0" x2="630.0" y2="662.0" stroke="#52514e" stroke-width="1"/>
+<line x1="70.0" y1="102.0" x2="70.0" y2="662.0" stroke="#52514e" stroke-width="1"/>
+<text x="350.0" y="696.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">growth rate</text>
+<text x="39.2" y="382.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 39.2 382.0)">frequency</text>
+<polyline fill="none" stroke="#4a3aa7" stroke-width="1.5" opacity="0.45" points="144.7,646.9 183.3,557.0"/>
+<polyline fill="none" stroke="#2686bf" stroke-width="1.5" opacity="0.45" points="144.7,621.5 175.8,534.5 286.1,448.9"/>
+<polyline fill="none" stroke="#84a83d" stroke-width="1.5" opacity="0.45" points="144.7,598.6 170.7,513.3 279.1,430.0 385.5,345.4"/>
+<polyline fill="none" stroke="#ec7627" stroke-width="1.5" opacity="0.45" points="144.7,577.6 166.8,493.6 274.0,411.7 378.6,328.9 483.4,245.3"/>
+<polyline fill="none" stroke="#e34948" stroke-width="1.5" opacity="0.45" points="144.7,558.1 163.7,475.0 270.0,394.1 373.1,312.7 476.7,230.6 580.0,147.7"/>
+<circle cx="144.7" cy="646.9" r="6.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.5"><title>solution 2: growth 2.0, frequency 4.1999</title></circle>
+<path d="M85.0 637.8L95.0 647.8M85.0 647.8L95.0 637.8" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="183.3" cy="557.0" r="6.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.5"><title>solution 2: growth 2.207, frequency 5.3873</title></circle>
+<path d="M165.4 544.9L175.4 554.9M165.4 554.9L175.4 544.9" stroke="#0b0b0b" stroke-width="2"/>
+<text x="187.3" y="537.0" font-size="16" fill="#4a3aa7" text-anchor="middle" font-weight="700">2</text>
+<circle cx="144.7" cy="621.5" r="6.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.5"><title>solution 3: growth 2.0, frequency 4.5356</title></circle>
+<path d="M91.5 613.1L101.5 623.1M91.5 623.1L101.5 613.1" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="175.8" cy="534.5" r="6.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.5"><title>solution 3: growth 2.167, frequency 5.6851</title></circle>
+<path d="M164.9 523.1L174.9 533.1M164.9 533.1L174.9 523.1" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="286.1" cy="448.9" r="6.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.5"><title>solution 3: growth 2.7578, frequency 6.816</title></circle>
+<path d="M265.9 436.0L275.9 446.0M265.9 446.0L275.9 436.0" stroke="#0b0b0b" stroke-width="2"/>
+<text x="290.1" y="428.9" font-size="16" fill="#2686bf" text-anchor="middle" font-weight="700">3</text>
+<circle cx="144.7" cy="598.6" r="6.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.5"><title>solution 4: growth 2.0, frequency 4.8384</title></circle>
+<path d="M96.9 590.6L106.9 600.6M96.9 600.6L106.9 590.6" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="170.7" cy="513.3" r="6.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.5"><title>solution 4: growth 2.1393, frequency 5.9645</title></circle>
+<path d="M165.2 502.4L175.2 512.4M165.2 512.4L175.2 502.4" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="279.1" cy="430.0" r="6.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.5"><title>solution 4: growth 2.7204, frequency 7.066</title></circle>
+<path d="M263.6 417.7L273.6 427.7M263.6 427.7L273.6 417.7" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="385.5" cy="345.4" r="6.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.5"><title>solution 4: growth 3.2904, frequency 8.1835</title></circle>
+<path d="M365.2 332.1L375.2 342.1M365.2 342.1L375.2 332.1" stroke="#0b0b0b" stroke-width="2"/>
+<text x="389.5" y="325.4" font-size="16" fill="#84a83d" text-anchor="middle" font-weight="700">4</text>
+<circle cx="144.7" cy="577.6" r="6.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.5"><title>solution 5: growth 2.0, frequency 5.1157</title></circle>
+<path d="M101.8 569.9L111.8 579.9M101.8 579.9L111.8 569.9" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="166.8" cy="493.6" r="6.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.5"><title>solution 5: growth 2.1184, frequency 6.2257</title></circle>
+<path d="M165.6 483.0L175.6 493.0M165.6 493.0L175.6 483.0" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="274.0" cy="411.7" r="6.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.5"><title>solution 5: growth 2.6928, frequency 7.3081</title></circle>
+<path d="M262.3 399.9L272.3 409.9M262.3 409.9L272.3 399.9" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="378.6" cy="328.9" r="6.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.5"><title>solution 5: growth 3.2531, frequency 8.4011</title></circle>
+<path d="M362.0 316.3L372.0 326.3M362.0 326.3L372.0 316.3" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="483.4" cy="245.3" r="6.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.5"><title>solution 5: growth 3.8145, frequency 9.5064</title></circle>
+<path d="M463.2 231.9L473.2 241.9M463.2 241.9L473.2 231.9" stroke="#0b0b0b" stroke-width="2"/>
+<text x="487.4" y="225.3" font-size="16" fill="#ec7627" text-anchor="middle" font-weight="700">5</text>
+<circle cx="144.7" cy="558.1" r="6.5" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>solution 6: growth 2.0, frequency 5.3729</title></circle>
+<path d="M105.9 550.5L115.9 560.5M105.9 560.5L115.9 550.5" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="163.7" cy="475.0" r="6.5" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>solution 6: growth 2.1018, frequency 6.4711</title></circle>
+<path d="M166.4 464.7L176.4 474.7M166.4 474.7L176.4 464.7" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="270.0" cy="394.1" r="6.5" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>solution 6: growth 2.6712, frequency 7.5401</title></circle>
+<path d="M261.4 382.9L271.4 392.9M261.4 392.9L271.4 382.9" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="373.1" cy="312.7" r="6.5" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>solution 6: growth 3.2238, frequency 8.6154</title></circle>
+<path d="M359.9 300.6L369.9 310.6M359.9 310.6L369.9 300.6" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="476.7" cy="230.6" r="6.5" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>solution 6: growth 3.7789, frequency 9.7003</title></circle>
+<path d="M459.6 217.8L469.6 227.8M459.6 227.8L469.6 217.8" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="580.0" cy="147.7" r="6.5" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>solution 6: growth 4.3319, frequency 10.7962</title></circle>
+<path d="M559.9 134.1L569.9 144.1M559.9 144.1L569.9 134.1" stroke="#0b0b0b" stroke-width="2"/>
+<text x="584.0" y="127.7" font-size="16" fill="#e34948" text-anchor="middle" font-weight="700">6</text>
+<text x="160.7" y="632.9" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">front dots: the echo itself (worst match)</text>
+<text x="700.0" y="122.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">How far each dot misses</text>
+<line x1="732.2" y1="147.0" x2="732.2" y2="397.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="732.2" y="412.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="781.1" y1="147.0" x2="781.1" y2="397.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="781.1" y="412.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="830.0" y1="147.0" x2="830.0" y2="397.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="830.0" y="412.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="878.9" y1="147.0" x2="878.9" y2="397.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="878.9" y="412.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="927.8" y1="147.0" x2="927.8" y2="397.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="927.8" y="412.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="720.0" y1="397.0" x2="940.0" y2="397.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="714.0" y="401.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.00</text>
+<line x1="720.0" y1="318.9" x2="940.0" y2="318.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="714.0" y="322.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.05</text>
+<line x1="720.0" y1="240.8" x2="940.0" y2="240.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="714.0" y="244.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.10</text>
+<line x1="720.0" y1="162.6" x2="940.0" y2="162.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="714.0" y="166.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.15</text>
+<line x1="720.0" y1="397.0" x2="940.0" y2="397.0" stroke="#52514e" stroke-width="1"/>
+<line x1="720.0" y1="147.0" x2="720.0" y2="397.0" stroke="#52514e" stroke-width="1"/>
+<text x="830.0" y="431.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution number</text>
+<text x="676.5" y="272.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 676.5 272.0)">distance</text>
+<polyline fill="none" stroke="#52514e" stroke-width="1.2" opacity="0.6" points="732.2,215.1 756.7,255.3 781.1,274.3 805.6,278.1 830.0,270.3 854.4,259.7 878.9,246.8"/>
+<circle cx="732.2" cy="215.1" r="4.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 2, dot 1: 0.1164</title></circle>
+<circle cx="756.7" cy="255.3" r="4.5" fill="#3661c4" stroke="#ffffff" stroke-width="1.2"><title>solution 3, dot 1: 0.0907</title></circle>
+<circle cx="781.1" cy="274.3" r="4.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 4, dot 1: 0.0785</title></circle>
+<circle cx="805.6" cy="278.1" r="4.5" fill="#1da886" stroke="#ffffff" stroke-width="1.2"><title>solution 5, dot 1: 0.0761</title></circle>
+<circle cx="830.0" cy="270.3" r="4.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 6, dot 1: 0.0811</title></circle>
+<circle cx="854.4" cy="259.7" r="4.5" fill="#ed9a06" stroke="#ffffff" stroke-width="1.2"><title>solution 7, dot 1: 0.0879</title></circle>
+<circle cx="878.9" cy="246.8" r="4.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 8, dot 1: 0.0961</title></circle>
+<text x="887.9" y="250.8" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">dot 1</text>
+<polyline fill="none" stroke="#52514e" stroke-width="1.2" opacity="0.6" points="756.7,189.0 781.1,223.1 805.6,247.3 830.0,265.6 854.4,278.4 878.9,285.3"/>
+<circle cx="756.7" cy="189.0" r="4.5" fill="#3661c4" stroke="#ffffff" stroke-width="1.2"><title>solution 3, dot 2: 0.1331</title></circle>
+<circle cx="781.1" cy="223.1" r="4.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 4, dot 2: 0.1113</title></circle>
+<circle cx="805.6" cy="247.3" r="4.5" fill="#1da886" stroke="#ffffff" stroke-width="1.2"><title>solution 5, dot 2: 0.0958</title></circle>
+<circle cx="830.0" cy="265.6" r="4.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 6, dot 2: 0.0841</title></circle>
+<circle cx="854.4" cy="278.4" r="4.5" fill="#ed9a06" stroke="#ffffff" stroke-width="1.2"><title>solution 7, dot 2: 0.0759</title></circle>
+<circle cx="878.9" cy="285.3" r="4.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 8, dot 2: 0.0715</title></circle>
+<text x="887.9" y="289.3" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">dot 2</text>
+<polyline fill="none" stroke="#52514e" stroke-width="1.2" opacity="0.6" points="781.1,182.9 805.6,211.8 830.0,234.2 854.4,252.3 878.9,265.8 903.3,275.4 927.8,285.8"/>
+<circle cx="781.1" cy="182.9" r="4.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 4, dot 3: 0.137</title></circle>
+<circle cx="805.6" cy="211.8" r="4.5" fill="#1da886" stroke="#ffffff" stroke-width="1.2"><title>solution 5, dot 3: 0.1185</title></circle>
+<circle cx="830.0" cy="234.2" r="4.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 6, dot 3: 0.1042</title></circle>
+<circle cx="854.4" cy="252.3" r="4.5" fill="#ed9a06" stroke="#ffffff" stroke-width="1.2"><title>solution 7, dot 3: 0.0926</title></circle>
+<circle cx="878.9" cy="265.8" r="4.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 8, dot 3: 0.084</title></circle>
+<circle cx="903.3" cy="275.4" r="4.5" fill="#e85c3c" stroke="#ffffff" stroke-width="1.2"><title>solution 9, dot 3: 0.0778</title></circle>
+<circle cx="927.8" cy="285.8" r="4.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 10, dot 3: 0.0712</title></circle>
+<text x="936.8" y="289.8" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">dot 3</text>
+<polyline fill="none" stroke="#52514e" stroke-width="1.2" opacity="0.6" points="805.6,181.1 830.0,205.9 854.4,225.3 878.9,243.2 903.3,257.5 927.8,270.1"/>
+<circle cx="805.6" cy="181.1" r="4.5" fill="#1da886" stroke="#ffffff" stroke-width="1.2"><title>solution 5, dot 4: 0.1382</title></circle>
+<circle cx="830.0" cy="205.9" r="4.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 6, dot 4: 0.1223</title></circle>
+<circle cx="854.4" cy="225.3" r="4.5" fill="#ed9a06" stroke="#ffffff" stroke-width="1.2"><title>solution 7, dot 4: 0.1099</title></circle>
+<circle cx="878.9" cy="243.2" r="4.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 8, dot 4: 0.0984</title></circle>
+<circle cx="903.3" cy="257.5" r="4.5" fill="#e85c3c" stroke="#ffffff" stroke-width="1.2"><title>solution 9, dot 4: 0.0893</title></circle>
+<circle cx="927.8" cy="270.1" r="4.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 10, dot 4: 0.0812</title></circle>
+<text x="936.8" y="274.1" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">dot 4</text>
+<polyline fill="none" stroke="#52514e" stroke-width="1.2" opacity="0.6" points="830.0,178.9 854.4,201.7 878.9,220.8 903.3,237.5 927.8,250.8"/>
+<circle cx="830.0" cy="178.9" r="4.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 6, dot 5: 0.1396</title></circle>
+<circle cx="854.4" cy="201.7" r="4.5" fill="#ed9a06" stroke="#ffffff" stroke-width="1.2"><title>solution 7, dot 5: 0.125</title></circle>
+<circle cx="878.9" cy="220.8" r="4.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 8, dot 5: 0.1128</title></circle>
+<circle cx="903.3" cy="237.5" r="4.5" fill="#e85c3c" stroke="#ffffff" stroke-width="1.2"><title>solution 9, dot 5: 0.1021</title></circle>
+<circle cx="927.8" cy="250.8" r="4.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 10, dot 5: 0.0936</title></circle>
+<text x="936.8" y="254.8" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">dot 5</text>
+<polyline fill="none" stroke="#52514e" stroke-width="1.2" opacity="0.6" points="854.4,178.9 878.9,198.6 903.3,217.3 927.8,234.0"/>
+<circle cx="854.4" cy="178.9" r="4.5" fill="#ed9a06" stroke="#ffffff" stroke-width="1.2"><title>solution 7, dot 6: 0.1396</title></circle>
+<circle cx="878.9" cy="198.6" r="4.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 8, dot 6: 0.127</title></circle>
+<circle cx="903.3" cy="217.3" r="4.5" fill="#e85c3c" stroke="#ffffff" stroke-width="1.2"><title>solution 9, dot 6: 0.115</title></circle>
+<circle cx="927.8" cy="234.0" r="4.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 10, dot 6: 0.1043</title></circle>
+<polyline fill="none" stroke="#52514e" stroke-width="1.2" opacity="0.6" points="878.9,177.3 903.3,196.8 927.8,214.7"/>
+<circle cx="878.9" cy="177.3" r="4.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 8, dot 7: 0.1406</title></circle>
+<circle cx="903.3" cy="196.8" r="4.5" fill="#e85c3c" stroke="#ffffff" stroke-width="1.2"><title>solution 9, dot 7: 0.1281</title></circle>
+<circle cx="927.8" cy="214.7" r="4.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 10, dot 7: 0.1167</title></circle>
+<polyline fill="none" stroke="#52514e" stroke-width="1.2" opacity="0.6" points="903.3,177.0 927.8,195.8"/>
+<circle cx="903.3" cy="177.0" r="4.5" fill="#e85c3c" stroke="#ffffff" stroke-width="1.2"><title>solution 9, dot 8: 0.1408</title></circle>
+<circle cx="927.8" cy="195.8" r="4.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 10, dot 8: 0.1288</title></circle>
+<polyline fill="none" stroke="#52514e" stroke-width="1.2" opacity="0.6" points="927.8,177.8"/>
+<circle cx="927.8" cy="177.8" r="4.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 10, dot 9: 0.1403</title></circle>
+<text x="700.0" y="482.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">Read it like a drum:</text>
+<text x="700.0" y="503.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="400">one background, many tones.</text>
+<text x="700.0" y="524.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="400">Solution 6 has six: the echo</text>
+<text x="700.0" y="545.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="400">itself and five higher ones.</text>
+<text x="700.0" y="566.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="400"></text>
+<text x="700.0" y="587.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="400">Dots 2 and up: closer with</text>
+<text x="700.0" y="608.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="400">every solution. The first dot</text>
+<text x="700.0" y="629.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="400">stops improving at 5, and the</text>
+<text x="700.0" y="650.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="400">top dot stays 0.14 away.</text>
+<text x="16.0" y="743.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">averaged_tones.csv</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="743" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

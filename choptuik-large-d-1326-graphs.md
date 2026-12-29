@@ -54,6 +54,16 @@ At finite D space has a center, and two terms in the equations resist the slidin
 +3.032/(D − 2) for solution 1, then −0.473, −3.663, −6.675 and −9.568 for solutions 2 to 5. For solution 1 this agrees with solves at finite D to 12 digits.
 This is a calculation checked by numbers, not a written-out proof.
 
+## The other dots: tones of an averaged background
+
+![Growth rate against frequency for the growth dots of solutions 2 to 6, with crosses from the averaged equation, and the distance between them for solutions 2 to 10](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dot-tones-1.svg)
+
+An exact symmetry gives the same rate for every solution. The other dots have a different rate in each solution, so no exact symmetry makes them.
+Take the background of a solution and average its echo away. What is left looks the same at every scale, not only once per echo, and a weak field on it has separate tones, like a drum.
+Those tones land near the dots with nothing fitted: the right number above the front dot (checked for solutions 2 to 8), each within 0.07 to 0.14.
+What does not fit: the front dot is off by 0.2 to 0.3, the top dot of every solution stays 0.14 away, and there is one slower tone that the real solutions do not have.
+This is a numerical test of an approximation, not a proof.
+
 ## Even steps at low D
 
 ![Echo period against solution number at eight dimensions, with straight lines, and how far solution 1 is off its line](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/even-steps.svg)
