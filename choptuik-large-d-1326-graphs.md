@@ -6,13 +6,13 @@ Tap a graph to enlarge it.
 
 **What the echo does to light**
 
-![Top: at D 3.5 the strongest gravity near the middle rises to 0.74 and falls to 0.49 once every half echo. Below, for D 3.4, 3.5 and 3.8: shaded areas where light can be held at each moment, with gaps where the trap is closed, and one light ray. At D 3.4 the ray stays; at D 3.5 and 3.8 it leaves](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/echo-and-light-1.svg)
+![Animation at D 3.4, 3.5 and 3.8: a shaded ring where light could circle at that moment grows, shrinks to nothing and returns once every half echo, while twelve rays of light fly through. At D 3.4 they stay, at 3.5 and 3.8 they leave](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-trap-1.svg)
 
-An echo is a pulse: gravity near the middle gets stronger and weaker, once every half echo. While it is strong there is a place where light can circle (green). While it is weak there is none, and the trap is closed. That happens at every dimension shown.
+An echo is a pulse: gravity near the middle gets stronger and weaker, once every half echo. While it is strong there is a place where light can circle (shaded). While it is weak there is none, and the trap is closed. That happens at every dimension shown, also where the light stays.
 
-At D 3.4 light falls inward while the trap is closed, so it is still close in when the trap opens again. At D 3.5 it does not fall far enough and is already on its way out. One pulse lasts about as long as one turn of the light.
+![One ray started the same way at D 3.45, 3.475 and 3.5, distance from the center against time over two half echoes. All three dip toward the center while the trap is closed. At 3.45 the ray comes back to where it started, at 3.475 it ends farther out, at 3.5 it leaves](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-ray-path-1.svg)
 
-Green shows the metric held still at each moment, which is a guide and not a law. The blue rays use the full moving solution. One program, not reviewed yet.
+The same ray at three dimensions. While the trap is closed it moves inward, at all three. So a closed trap does not by itself lose the light. At D 3.45 the ray comes back to the same place every time. At D 3.475 and 3.5 it comes back a little farther out, and then it is gone.
 
 **What makes the pulse**
 
