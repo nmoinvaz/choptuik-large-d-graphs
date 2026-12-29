@@ -77,6 +77,12 @@ The echo time of solution 3 shows no trace of the meeting: every point from D 16
 
 ## What can be derived: how the front dot starts to move
 
+**How much follows from the equations.**
+
+![A list of six results with bars: the front dot is derived, the other dots and the period law's main curve partly, and the law's last numbers, the meetings and the one formula are only measured. Below, the meeting dimension of solutions 2 to 5 is 0.78 of a straight-line guess from infinite D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/what-is-derived-1.svg)
+
+The lead in the lower panel was found after the points were solved. It needs a test on another solution.
+
 ![Growth rate of the front dot against D: straight lines calculated from infinite D for solutions 1 to 7, and solved dots for solutions 1 to 5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/front-dot-1.svg)
 
 At infinite D a solution can slide outward (in the squared radius) without changing. That sliding is the front dot, and it always grows at rate 2.
