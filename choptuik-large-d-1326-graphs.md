@@ -10,9 +10,13 @@ Our forecasts step from one solution to the next by its number. The misses all l
 
 This was found after looking at the data. The first real test is solution 20: the center rule says 2.006 for its average, the number rule 2.012.
 
-![Left: a chain of dots above the zero line and its mirror image below, with the lowest dot and its twin pulling each other in. Right: the measured pull against the distance from the line for solutions 5, 6 and 8, largest near 0.5 and close to zero beyond 1.1; the second dots, used as a control, show almost none](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/twin-pull-1.svg)
+![Left: a chain of dots above the zero line and its mirror image below, with the lowest dot and its twin pulling each other in. Right: the measured pull against the distance from the line for solutions 5 to 8, largest near 0.5 and close to zero beyond 1.1; it is a little stronger for each higher solution, and three ringed dots of solutions 7 and 8 lie on the dashed forecasts](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/twin-pull-2.svg)
 
-Near the zero line a second part appears. The lowest dot sits closer to the line than the dots above it say. The likely cause is a pull between the dot and its mirror twin below the line. The size of the pull is measured, and it grows a little with the solution number. Its cause is not proved: the simplest model, one strength for all the lowest dots, failed.
+Near the zero line a second part appears. The lowest dot sits closer to the line than the dots above it say. This pull is strongest about halfway in and grows with the solution number.
+
+A rule built from solutions 5 and 6 alone gives the pull for higher ones. It was found after looking at some dots of solutions 7 and 8. It then predicted three new ones to 0.002, with a limit of 0.008 set beforehand. Solutions 9 and 10 are next.
+
+The likely cause is a pull between the dot and its mirror twin below the line. That is not proved: the simplest model, one strength for all the lowest dots, failed.
 
 ## What is connected to what
 
