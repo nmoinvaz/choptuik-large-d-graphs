@@ -18,6 +18,10 @@ It beats many times. Exactly on the edge the beats never stop, yet all of them f
 
 The beat has no special mass. What counts is how tightly the mass is packed, and that nothing holds it up. The Earth is held up by rock and is far from the edge, so it has no such beat.
 
+![How far things are from the edge: lead nuclei smashed together at CERN are too weak by a 1 with 33 zeros, fuel crushed by lasers 29 zeros, a 1 kg ball of lead 25 zeros, the whole Earth 8 zeros](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/can-we-1.svg)
+
+We cannot make this in a lab. Our machines pack matter very densely, but only tiny amounts of it, and gravity needs a lot of mass in one place. The beat is seen in computer calculations.
+
 **What the echo does to light**
 
 ![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-2.svg)
