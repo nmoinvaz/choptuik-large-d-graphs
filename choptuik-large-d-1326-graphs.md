@@ -90,6 +90,15 @@ Yes. Each dot is the dimension where a wave of that shape stops growing. The pur
 
 Two programs that share no code agree on the growth rates to about 0.001. The third kind, where the field and the geometry move together, is not computed at these dimensions.
 
+
+### Why do the ripples stop near D 3.5?
+
+![rings and ripples](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/rings-and-ripples-1.svg)
+
+Solution 1 has two rings light can follow. They meet and vanish at D 3.463. Ripples lose their growth a little above that, and the finer the ripples, the closer to 3.463.
+
+The line is worked out from the two rings alone. From 16 to 128 ripples it misses the solved dots by 5 to 7 % of their distance from 3.463. A version with extra terms missed the 5 % mark I set for it, so this is not finished. An independent derivation is running.
+
 ## The two lowest dots meet, as a movie
 
 ![Animation: the growth dots of solution 4 as the dimension falls from infinity to 30.5; the two lowest run down to the middle line, meet near D 32.3 and part along it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-2.svg)
