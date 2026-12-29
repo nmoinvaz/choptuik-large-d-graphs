@@ -14,6 +14,10 @@ Only on the edge between flying apart and becoming a black hole. There gravity g
 
 It beats many times. Exactly on the edge the beats never stop, yet all of them fit into a short time. Close to the edge there are only a few before the ball flies apart or becomes a black hole. Each extra beat needs a start about 100 times closer to the edge.
 
+![How strong gravity is at the surface, as a share of a black hole's: the Earth 1 part in 700 million, the Sun 1 part in 240,000, a neutron star about a third, the beating ball on the edge a quarter to a half, a black hole all of it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/how-tight-1.svg)
+
+The beat has no special mass. What counts is how tightly the mass is packed, and that nothing holds it up. The Earth is held up by rock and is far from the edge, so it has no such beat.
+
 **What the echo does to light**
 
 ![Animation at D 3.4, 3.5 and 3.8. The collapsing field wells up from the center, green one way and purple the other, one of each per echo. Two orange circles mark the trap for light, which closes twice per echo. Twelve blue rays of light circle for ever at D 3.4 and leave at 3.5 and 3.8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-echo-2.svg)
