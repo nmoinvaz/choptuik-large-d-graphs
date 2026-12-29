@@ -4,9 +4,9 @@ Tap a graph to enlarge it.
 
 ## What happens at D 3.5
 
-![Animation: twelve rays of light started the same way at D 3.4, 3.5 and 3.8; at 3.4 they circle for ever, at 3.5 they leave after 1.2 turns, at 3.8 after 0.6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-at-35-1.svg)
+![Animation: twelve rays of light started the same way at D 3.4, 3.5 and 3.8; at 3.4 they circle for ever, at 3.5 they leave after 1.4 turns, at 3.8 after 0.65](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-at-35-2.svg)
 
-The same twelve rays of light, started the same way. At D 3.4 they circle for ever. At D 3.5 they leave after about one turn, at D 3.8 sooner.
+The same twelve rays of light, started the same way. At D 3.4 they circle for ever. At D 3.5 they leave after 1.4 turns, at D 3.8 after 0.65.
 
 ![Top: the two places where light can circle in solution 1 run into each other between D 3.45 and 3.475 and are gone. Bottom: waves with two lobes grow up to D 3.55](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-35-3.svg)
 
