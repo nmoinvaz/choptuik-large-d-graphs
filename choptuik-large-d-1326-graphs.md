@@ -2,6 +2,26 @@
 
 Tap a graph to enlarge it.
 
+## What is connected to what
+
+![A map: the dial, solution number over D − 2, sets the light cone's energy. From there two green lines, derived, go to the echo period and the strength of the inner horizon; three blue lines, measured, go to the steady dot, the distance of the two dots and their average; two red dashed lines, gaps, go to the echo left at the inner horizon and to light rings](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/connections-1.svg)
+
+Green is derived, at least in its main part. Blue is measured but not derived. Red has no rule, or nobody has looked yet.
+
+### The same growth rates against two axes
+
+![Left: three growth rates of solutions 2 to 6 against the dimension, as separate curves. Right: the same rates against the energy on the light cone, where the first two rows fall nearly on one curve](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/same-rates-two-axes-1.svg)
+
+Against the dimension every solution has its own curve. Against the energy on the light cone, the first two rows nearly fall together. The third row stays apart, but its gaps shrink as 1/number. That rule predicts solution 5 from 3 and 4 to 0.004. It predicted the first four dots of solution 6 to 0.003 before they were read, where a copy of solution 5 is off by 0.02. The rule was chosen after looking at solutions 2 to 5, and solution 6 is tested only down to D 275.
+
+### Where things happen
+
+![The dimension of each landmark against the solution number: the meeting of two dots, the shortest period times the root of D − 2, the longest period, the first light rings and the lowest solved dimension](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/landmarks-1.svg)
+
+### What is measured, and what is missing
+
+![Five panels with one mark per solved dimension: period, light cone's energy, inner horizon, growth rates and light rings, for solutions 1 to 15](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/what-is-measured-1.svg)
+
 ## Light can circle in solution 1, below D of about 3.45
 
 ![Paths of light in solution 1 at D 10, 4 and 3.4, the most turns a ray makes, and the two light rings against D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-ring-2.svg)
