@@ -46,6 +46,12 @@ D 3.5 lies just past the end of the ring. Light can no longer circle, but it sti
 
 There is no single answer. The energy of a wave in a changing geometry can be counted in several fair ways, and they disagree about most moments near the start and the end of the half echo. They agree only on the average over a half echo. So the light trap opens and closes, but no moment can be named where the wave is drained.
 
+**Solution 2 loses its light too**
+
+![Animation: twelve rays of light started the same way on solution 2 at D 3.73, 3.93 and 4.53. At 3.73 they circle through all six half echoes shown; at 3.93 they are gone after 1.4 half echoes, at 4.53 after 1.0](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-2-light-1.svg)
+
+The same twelve rays of light, now on solution 2. Its ring ends between D 3.73 and 3.83, a little higher than solution 1's. The ring holds only a narrow bundle. Of 12 rays spread by 0.3 degrees all stay for 40 half echoes, of 12 spread by 1 degree only 5 do.
+
 **Do gravity's own ripples grow there too?**
 
 ![Where the growth of a wave on solution 1 ends, against how many ups and downs it has around the sphere. The weak test wave: D 3.55 for 2, falling to 3.50 for 16. Gravity's own wave: D 3.48 for 2, 3.52 for 4, 3.50 for 16. The last light ring is at D 3.46](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-waves-1.svg)
