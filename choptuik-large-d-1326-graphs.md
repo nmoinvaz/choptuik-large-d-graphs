@@ -214,7 +214,7 @@ The third panel is the scalar field at the center for solutions 1, 4 and 16.
 
 ## The solutions by dimension
 
-Each curve is one solution. A mark with a hole is not final. Solution 3 reaches D 3.0017. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. The lowest D solved so far: solution 4 at 5.08, solution 5 at 6.25, 6 at 8, 7 at 10.9, 8 at 14.9, 9 at 19, 10 at 20.5 and 11 at 24. Solutions 8, 9 and 10 have one more point each, at 14.3, 18.6 and 20, that is not final. A curve stops where solving stopped, not where the solution ends.
+Each curve is one solution. A mark with a hole is not final. Solution 3 reaches D 3.0017. Its period is highest near D 3.07, at 14.98, and falls below that, as the first two do. The lowest D solved so far: solution 4 at 5.08, solution 5 at 6.25, 6 at 7.8, 7 at 9.7, 8 at 12.1, 9 at 17.7, 10 at 18 and 11 at 21.5. Solution 4 has one more point, at 5, that is not final. A curve stops where solving stopped, not where the solution ends.
 
 ![Echo period of every solution found, against the dimension D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-by-dimension-17.svg)
 
