@@ -35,6 +35,11 @@ and time the lower it goes. The dashed parts come from the one formula. No point
 
 The slider is the dimension D, not time. Each dot moves along its own nearly straight path. The front dot slides left along the middle line and the others move toward it.
 
+![Animation: the growth dots of solutions 2 to 5 as D is turned down, and the height of the first pair of all four falling along one curve](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-all-1.svg)
+
+Solutions 2 to 5 all do it. What counts is the solution number divided by (D − 2): on that scale the first pair of all four comes down along nearly the same curve, so a higher solution
+gets there at a higher D. The front dot of solution 5 at its lowest D is known only to about 0.1. Solutions 6 and up have been checked at infinite D only.
+
 ![Growth dots of solution 4 at infinite D, D 90 and D 55, as solved and rescaled, and the swing rate of the first pair of solutions 2 to 5 falling toward zero](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-at-low-d-1.svg)
 
 Each dot is one way a solution can grow. Lowering D changes the blunt front of the curve into a sharp point. The outer part keeps its shape and only shrinks.
