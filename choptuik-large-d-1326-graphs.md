@@ -161,12 +161,16 @@ longer sets the rate.
 
 ![ring sets of solution 1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-sets-2.svg)
 
-**Every ring found so far.** In each set the two rings meet, and above that dimension the ring goes on hidden. The height is how
-many turns light makes around the center in half an echo. The meeting points sit at 0.98, 1.51 and 2.03 turns for solutions
-1, 2 and 3: about half a turn more per solution. That is three points, so it is a lead, not a rule. The new tables are
-not reviewed yet.
+**Every ring, mapped.** Each solution has as many pairs of light rings as its number: one, two and three. As the dimension
+rises, the two rings of a pair come together, meet (open circle) and vanish from ordinary space. The dashed line is the
+hidden ring that carries on. All six pairs do the same thing. Solutions 2 and 3 have one extra short pair just above
+three dimensions.
 
-![turns of light per half echo on the rings of solutions 1 to 3 against the dimension](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-map-3.svg)
+The middle panel shows where solution 1's two rings sit before and after they meet at D 3.4627. The bottom panel tests
+the hidden ring: it says where waves with many lobes stop growing. With 16 lobes or more it is right to 0.0025 in D, with
+two lobes it is 0.05 too high.
+
+![Light rings of solutions 1 to 3 against the dimension, where solution 1's rings sit, and where waves stop growing](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-map-4.svg)
 
 **Through the meeting point.** The gap between solution 1's two rings, squared, falls in a straight line. It is zero at D 3.4627 and goes on below zero, where the gap is imaginary. The line uses only the three real pairs nearest the crossing, and the two hidden rings lie on it to 0.4 %. The rings do not end there: they carry on as the hidden ring.
 
