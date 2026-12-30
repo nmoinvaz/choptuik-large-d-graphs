@@ -112,6 +112,12 @@ The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it die
 
 ![Growth rate of the two-lobed shape against dimension: +0.44 at 3.5, +0.015 at 3.95, -0.017 at 4, -0.37 at 5, -0.44 at 10, -0.062 at 60, -0.0003 at 10,000](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/four-at-the-edge-1.svg)
 
+### Is it one curve?
+
+The same rates times (dimensions - 2). On this scale the left side falls steadily and the right side levels off. Points between 10 and 55 are being solved. At 60 and above there are two slow shapes, blue and purple, and both only fade; up to 10 the slowest shape also swings back and forth, except at 6.
+
+![Rate times D minus 2: +0.66 at 3.5, 0 near 3.97, -1.1 at 5, -3.5 at 10; blue level near -3.5 from 55 to 10,000; purple from -6.4 at 55 up to -3.05 at 10,000](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-curve-1.svg)
+
 ### Everything below four dimensions in one picture
 
 Each dot is the dimension below which a ripple with that many lobes grows on solution 1. The weak extra field and gravity's twisting ripples close in on D 3.4627, where the light rings vanish. Going out of round starts much earlier: with two lobes at about D 3.97, just below our four dimensions. That last kind is not reviewed yet. Its two-lobe point rests on runs at D 3.85, 3.9, 3.95 and 4.
