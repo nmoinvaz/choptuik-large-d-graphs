@@ -108,21 +108,23 @@ between them.
 
 ### Four dimensions sits right beside the edge
 
-The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it dies away quickly. At four it hardly dies at all, and below about 3.97 it grows. From 60 dimensions up it dies more and more slowly, but it never grows. Between 23 and 55 the slowest shape is still being solved. The orange points are not reviewed.
+The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it dies away quickly. At four it hardly dies at all, and below about 3.97 it grows. From 60 dimensions up it dies more and more slowly, but it never grows. From about 13 to 353 dimensions a second shape is the slowest (blue in the next picture). The orange points are not reviewed.
 
 ![Growth rate of the two-lobed shape against dimension: +0.44 at 3.5, +0.015 at 3.95, -0.017 at 4, -0.37 at 5, -0.44 at 10, -0.062 at 60, -0.0003 at 10,000](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/four-at-the-edge-1.svg)
 
 ### Following each growth line
 
-Two slow two-lobed shapes of solution 1, followed from 3.4 dimensions up. The top panel is how fast each grows or fades. The bottom panel is how the shape comes back after half an echo.
+Two slow two-lobed shapes of solution 1, followed from 3.4 to 10,000 dimensions.
 
-- **Blue** is one line. It grows below 3.496, joins with a partner near 11.7, and from there comes back flipped every time. It is solved to 31, and its points from 55 up lie on the same curve.
-- **Orange** grows below 3.97. It swings, and the swing shrinks from 10 up. It should reach zero near 32, where the shape would start to come back the same.
-- **Purple** comes back the same and is solved from 55 up. It crosses blue near 353 dimensions but does not join it, because the equations keep "same" and "flipped" shapes apart.
+- **Orange** grows below 3.97. It locks to the echo between 5.90 and 6.07, and for good from about 32. From there on it comes back the same every half echo. The line called purple in the earlier picture is this one.
+- **Blue** grows below 3.50. It locks between 4.83 and 4.90, and for good from 11.7. From there on it comes back flipped every half echo.
+- Where a shape locks, it splits into a slower and a faster one. Those are the four enlarged spots.
 
-Still open: whether orange turns into purple, between 23 and 55.
+At very high dimensions, orange's rate times D minus 2 goes to -3.032. A derivation gives that number, under stated assumptions. The rest of both lines is solved, not derived.
 
-![Top: rate times D minus 2 for the blue, orange and purple lines. Bottom: how each shape comes back after half an echo](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/growth-lines-2.svg)
+Numerical evidence, not yet reviewed.
+
+![Top: rate times D minus 2 for the orange and blue lines. Middle: how each shape comes back after half an echo. Bottom: the four spots where a shape locks to the echo and splits](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/growth-lines-3.svg)
 
 ### Everything below four dimensions in one picture
 
