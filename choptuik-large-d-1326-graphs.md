@@ -117,6 +117,10 @@ From this hidden ring alone, the growth rates at 64 and 128 ripples come out wit
 
 ![map of the ring sets](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-map-1.svg)
 
+**Through the meeting point.** The gap between solution 1's two rings, squared, falls in a straight line. It is zero at D 3.4627 and goes on below zero, where the gap is imaginary. The line uses only the three real pairs nearest the crossing, and the two hidden rings lie on it to 0.4 %. The rings do not end there: they carry on as the hidden ring.
+
+![gap between the rings, squared](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-gap-1.svg)
+
 **What the loop is worth.** That it closes proves nothing: we searched for a ray that closes. Its value is the growth rate it gives. The ray's turn over half an echo also has an imaginary part, and that is what each ripple costs: 0.0027 at D 3.475 and 0.0136 at D 3.5. Below D 3.463 the ring is real and the cost is zero. This holds for fine ripples only, and not at D 3.55.
 
 ![growth rate from the loop](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/loop-gives-the-rate-1.svg)
