@@ -103,7 +103,14 @@ The line is worked out from the two rings alone. At 32, 64 and 128 ripples it mi
 
 ![the hidden light ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/hidden-ring-1.svg)
 
-From this hidden ring alone, the growth rates at 64 and 128 ripples come out within 0.017 at D 3.475 and within 0.004 at D 3.5. At D 3.55 it fails by about 0.3. There the equations change very steeply near the ring's path. Whether that is a real singular point of the spacetime or only the limit of our stored solution is not settled. A small leftover at D 3.5 (about 0.008) is not explained yet.
+From this hidden ring alone, the growth rates at 64 and 128 ripples come out within 0.017 at D 3.475 and within 0.007 at D 3.5. **Correction:** this page said that the ring fails at D 3.55. It does not. The series used there had reached its limit; with a better one the rates at D 3.55 come out within 0.035 for 8 lobes and 0.024 for 12.
+
+**The hidden ring up to four dimensions.** It can be followed all the way there. The lines come from the ring alone, with nothing fitted;
+the dots are waves solved from the equations. The gap shrinks as the ripple gets more lobes: at D 3.5 it is about 0.45
+divided by the number of lobes. Above D 3.7, ripples with many lobes are taken over by another wave, so there the ring no
+longer sets the rate.
+
+![Solved growth rates against the hidden ring's, D 3.2 to 4](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/hidden-ring-2.svg)
 
 **Do the two parts form a ring of their own?** Yes. Over half an echo they trace a closed loop, and a second loop is its exact mirror image. Below D 3.4627 the imaginary part is exactly zero: there are two flat rings instead. They close in, meet, and open up into the two loops. The shape of a loop depends on the coordinates used. The meeting point and the number of turns do not.
 
@@ -303,14 +310,19 @@ The echo time of solution 3 shows no trace of the meeting: every point from D 16
 
 ## Every smooth echoing field at the center gives a solution nearby
 
-![Growth of the series' terms, and how far out the series holds](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/series-adds-up-1.svg)
+![Growth of the series' terms, and how far out the series holds](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/series-adds-up-2.svg)
 
 Start from the field at the center, as a function of time. The equations then give the solution around it as a sum of
 powers of the distance squared. We had shown that every term exists. Now it is proved, by hand, that the sum adds up to a
 smooth solution in every dimension above 3.
 
-This does not pick the echo's length. That comes from the next condition, that the solution also stays smooth where the
-light cone is.
+**The blue dots are the light cone, seen through only 60 terms.** They show how far out the sum seems to work. Without
+gravity the terms have an exact formula. It gives the blue line, within 0.6 to 3.5 % of the dots, and it settles on the
+light cone, s/t² = 1/(2(D − 2)), once all terms are used. The small rest is gravity shifting the cone. This part is
+measured, not proved: the proof only reaches the orange line.
+
+This does not pick the echo's length. That comes from the next condition, that the solution also stays smooth at the
+light cone.
 
 ## What can be derived: how the front dot starts to move
 
