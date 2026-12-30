@@ -125,7 +125,7 @@ many turns light makes around the center in half an echo. The meeting points sit
 1, 2 and 3: about half a turn more per solution. That is three points, so it is a lead, not a rule. The new tables are
 not reviewed yet.
 
-![turns of light per half echo on the rings of solutions 1 to 3 against the dimension](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-map-2.svg)
+![turns of light per half echo on the rings of solutions 1 to 3 against the dimension](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-map-3.svg)
 
 **Through the meeting point.** The gap between solution 1's two rings, squared, falls in a straight line. It is zero at D 3.4627 and goes on below zero, where the gap is imaginary. The line uses only the three real pairs nearest the crossing, and the two hidden rings lie on it to 0.4 %. The rings do not end there: they carry on as the hidden ring.
 
