@@ -108,15 +108,21 @@ between them.
 
 ### Four dimensions sits right beside the edge
 
-The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it dies away quickly. At four it hardly dies at all, and below about 3.97 it grows. From 60 dimensions up it dies more and more slowly, but it never grows. Between 10 and 60 there is no reliable rate yet. The orange points are not reviewed.
+The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it dies away quickly. At four it hardly dies at all, and below about 3.97 it grows. From 60 dimensions up it dies more and more slowly, but it never grows. Between 19 and 55 there is no reliable rate yet. The orange points are not reviewed.
 
 ![Growth rate of the two-lobed shape against dimension: +0.44 at 3.5, +0.015 at 3.95, -0.017 at 4, -0.37 at 5, -0.44 at 10, -0.062 at 60, -0.0003 at 10,000](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/four-at-the-edge-1.svg)
 
-### Is it one curve?
+### Following each growth line
 
-The same rates times (dimensions - 2). On this scale the left side falls steadily and the right side levels off. Points between 10 and 55 are being solved. At 60 and above there are two slow shapes, blue and purple, and both only fade; up to 10 the slowest shape also swings back and forth, except at 6.
+Two slow two-lobed shapes of solution 1, followed from 3.5 dimensions up. Neither line starts or stops where it is solved. What changes is the bottom panel: how the shape comes back after half an echo.
 
-![Rate times D minus 2: +0.66 at 3.5, 0 near 3.97, -1.1 at 5, -3.5 at 10; blue level near -3.5 from 55 to 10,000; purple from -6.4 at 55 up to -3.05 at 10,000](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-curve-1.svg)
+- **Orange** swings freely except in a narrow window around 6, where it is in step with the echo. It grows below 3.97.
+- **Blue** locks to the echo near 11.7 and stays locked. Coming down it reaches zero near 3.5, by extrapolation at 3.496.
+- **Purple** is solved from 55 up. Orange is heading for it, but that link is not solved yet.
+
+Between 4 and 5 and between 20 and 55 the runs are not finished.
+
+![Top: rate times D minus 2 for the orange, blue and purple lines. Bottom: how each shape comes back after half an echo](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/growth-lines-1.svg)
 
 ### Everything below four dimensions in one picture
 

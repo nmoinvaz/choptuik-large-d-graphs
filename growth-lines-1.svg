@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="760" viewBox="0 0 860 760" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="760" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Two slow shapes followed through the dimensions: no line stops where it is solved</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Top: growth rate times (dimensions - 2). Bottom: what half an echo does to the shape, from same (it comes back) to flipped (it comes back reversed).</text>
+<line x1="90.4" y1="96.0" x2="90.4" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.4" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="139.6" y1="96.0" x2="139.6" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="139.6" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="188.9" y1="96.0" x2="188.9" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="188.9" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="254.0" y1="96.0" x2="254.0" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="254.0" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="303.3" y1="96.0" x2="303.3" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="303.3" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="352.5" y1="96.0" x2="352.5" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="352.5" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="417.6" y1="96.0" x2="417.6" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="417.6" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="466.9" y1="96.0" x2="466.9" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="466.9" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="516.1" y1="96.0" x2="516.1" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="516.1" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="581.2" y1="96.0" x2="581.2" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="581.2" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="630.5" y1="96.0" x2="630.5" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="630.5" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="679.7" y1="96.0" x2="679.7" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="679.7" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="744.8" y1="96.0" x2="744.8" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="744.8" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="794.1" y1="96.0" x2="794.1" y2="426.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="794.1" y="441.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="78.0" y1="291.6" x2="818.0" y2="291.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="295.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-5</text>
+<line x1="78.0" y1="138.8" x2="818.0" y2="138.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="142.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="78.0" y1="426.0" x2="818.0" y2="426.0" stroke="#52514e" stroke-width="1"/>
+<line x1="78.0" y1="96.0" x2="78.0" y2="426.0" stroke="#52514e" stroke-width="1"/>
+<text x="448.0" y="460.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">​</text>
+<text x="47.2" y="261.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 47.2 261.0)">rate x (D - 2)</text>
+<line x1="90.4" y1="460.0" x2="90.4" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.4" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="139.6" y1="460.0" x2="139.6" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="139.6" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="188.9" y1="460.0" x2="188.9" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="188.9" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="254.0" y1="460.0" x2="254.0" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="254.0" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="303.3" y1="460.0" x2="303.3" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="303.3" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="352.5" y1="460.0" x2="352.5" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="352.5" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="417.6" y1="460.0" x2="417.6" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="417.6" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="466.9" y1="460.0" x2="466.9" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="466.9" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="516.1" y1="460.0" x2="516.1" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="516.1" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="581.2" y1="460.0" x2="581.2" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="581.2" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="630.5" y1="460.0" x2="630.5" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="630.5" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="679.7" y1="460.0" x2="679.7" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="679.7" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="744.8" y1="460.0" x2="744.8" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="744.8" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="794.1" y1="460.0" x2="794.1" y2="660.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="794.1" y="675.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="78.0" y1="649.3" x2="818.0" y2="649.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="653.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">same</text>
+<line x1="78.0" y1="560.0" x2="818.0" y2="560.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="564.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">between</text>
+<line x1="78.0" y1="470.7" x2="818.0" y2="470.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="474.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">flipped</text>
+<line x1="78.0" y1="660.0" x2="818.0" y2="660.0" stroke="#52514e" stroke-width="1"/>
+<line x1="78.0" y1="460.0" x2="78.0" y2="660.0" stroke="#52514e" stroke-width="1"/>
+<text x="448.0" y="694.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimensions D (spread out near four)</text>
+<text x="15.3" y="560.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 15.3 560.0)">after half an echo</text>
+<text x="90.4" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">3.5</text>
+<text x="139.6" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">4</text>
+<text x="188.9" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">5</text>
+<text x="217.7" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">6</text>
+<text x="254.0" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">8</text>
+<text x="295.8" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">12</text>
+<text x="341.0" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">20</text>
+<text x="420.4" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">55</text>
+<text x="515.0" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">200</text>
+<text x="630.3" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">1,000</text>
+<text x="794.1" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">10,000</text>
+<line x1="78.0" y1="138.8" x2="818.0" y2="138.8" stroke="#0b0b0b" stroke-width="1.6"/>
+<polyline fill="none" stroke="#7a7668" stroke-width="1.6" points="295.8,362.1 303.3,408.8"/>
+<circle cx="295.8" cy="362.1" r="4.4" fill="#7a7668"><title>D 12: rate -0.7307, turn 1.000</title></circle>
+<circle cx="303.3" cy="408.8" r="4.4" fill="#7a7668"><title>D 13: rate -0.8033, turn 1.000</title></circle>
+<circle cx="295.8" cy="470.7" r="4.4" fill="#7a7668"><title>D 12: rate -0.7307, turn 1.000</title></circle>
+<circle cx="303.3" cy="470.7" r="4.4" fill="#7a7668"><title>D 13: rate -0.8033, turn 1.000</title></circle>
+<circle cx="310.0" cy="470.9" r="4.4" fill="#7a7668"><title>D 14: rate -0.8384, turn 0.999</title></circle>
+<circle cx="310.0" cy="470.7" r="4.4" fill="#7a7668"><title>D 14: rate -0.8351, turn 1.000</title></circle>
+<circle cx="316.2" cy="470.8" r="4.4" fill="#7a7668"><title>D 15: rate -0.8457, turn 0.999</title></circle>
+<circle cx="327.3" cy="470.7" r="4.4" fill="#7a7668"><title>D 17.018: rate -0.8927, turn 1.000</title></circle>
+<circle cx="336.7" cy="470.7" r="4.4" fill="#7a7668"><title>D 19.0192: rate -0.9258, turn 1.000</title></circle>
+<polyline fill="none" stroke="#2a78d6" stroke-width="1.6" points="90.4,139.2 97.2,144.4 103.3,149.4 109.0,154.3 114.3,159.1 123.8,168.1 128.1,172.4 132.2,176.5 136.0,180.5 139.6,184.4 188.9,238.2 204.7,251.1 211.5,255.4 217.7,259.1 223.4,262.3 228.7,265.4 233.6,268.3 238.1,271.1 242.5,274.0 246.5,276.9 250.4,279.7 254.0,282.6 257.5,285.5 267.0,294.3 277.9,306.5 287.4,319.4 295.8,303.9 303.3,284.7 310.0,275.0 316.2,268.6 327.3,264.2 336.7,260.3"/>
+<circle cx="90.4" cy="139.2" r="4.4" fill="#2a78d6"><title>D 3.5: rate -0.0086, turn 0.195</title></circle>
+<circle cx="97.2" cy="144.4" r="4.4" fill="#2a78d6"><title>D 3.55: rate -0.1180, turn 0.009</title></circle>
+<circle cx="103.3" cy="149.4" r="4.4" fill="#2a78d6"><title>D 3.6: rate -0.2178, turn 0.156</title></circle>
+<circle cx="109.0" cy="154.3" r="4.4" fill="#2a78d6"><title>D 3.65: rate -0.3085, turn 0.306</title></circle>
+<circle cx="114.3" cy="159.1" r="4.4" fill="#2a78d6"><title>D 3.7: rate -0.3908, turn 0.442</title></circle>
+<circle cx="123.8" cy="168.1" r="4.4" fill="#2a78d6"><title>D 3.8: rate -0.5331, turn 0.681</title></circle>
+<circle cx="128.1" cy="172.4" r="4.4" fill="#2a78d6"><title>D 3.85: rate -0.5945, turn 0.787</title></circle>
+<circle cx="132.2" cy="176.5" r="4.4" fill="#2a78d6"><title>D 3.9: rate -0.6503, turn 0.886</title></circle>
+<circle cx="136.0" cy="180.5" r="4.4" fill="#2a78d6"><title>D 3.95: rate -0.7009, turn 0.978</title></circle>
+<circle cx="139.6" cy="184.4" r="4.4" fill="#2a78d6"><title>D 4: rate -0.7468, turn 0.937</title></circle>
+<circle cx="188.9" cy="238.2" r="4.4" fill="#2a78d6"><title>D 5: rate -1.0850, turn 0.087</title></circle>
+<circle cx="204.7" cy="251.1" r="4.4" fill="#2a78d6"><title>D 5.5: rate -1.0499, turn 0.339</title></circle>
+<circle cx="211.5" cy="255.4" r="4.4" fill="#2a78d6"><title>D 5.75: rate -1.0179, turn 0.428</title></circle>
+<circle cx="217.7" cy="259.1" r="4.4" fill="#2a78d6"><title>D 6: rate -0.9843, turn 0.499</title></circle>
+<circle cx="223.4" cy="262.3" r="4.4" fill="#2a78d6"><title>D 6.25: rate -0.9515, turn 0.557</title></circle>
+<circle cx="228.7" cy="265.4" r="4.4" fill="#2a78d6"><title>D 6.5: rate -0.9207, turn 0.606</title></circle>
+<circle cx="233.6" cy="268.3" r="4.4" fill="#2a78d6"><title>D 6.75: rate -0.8923, turn 0.646</title></circle>
+<circle cx="238.1" cy="271.1" r="4.4" fill="#2a78d6"><title>D 7: rate -0.8664, turn 0.681</title></circle>
+<circle cx="242.5" cy="274.0" r="4.4" fill="#2a78d6"><title>D 7.25: rate -0.8430, turn 0.711</title></circle>
+<circle cx="246.5" cy="276.9" r="4.4" fill="#2a78d6"><title>D 7.5: rate -0.8217, turn 0.737</title></circle>
+<circle cx="250.4" cy="279.7" r="4.4" fill="#2a78d6"><title>D 7.75: rate -0.8023, turn 0.760</title></circle>
+<circle cx="254.0" cy="282.6" r="4.4" fill="#2a78d6"><title>D 8: rate -0.7844, turn 0.781</title></circle>
+<circle cx="257.5" cy="285.5" r="4.4" fill="#2a78d6"><title>D 8.25: rate -0.7681, turn 0.799</title></circle>
+<circle cx="267.0" cy="294.3" r="4.4" fill="#2a78d6"><title>D 9: rate -0.7269, turn 0.845</title></circle>
+<circle cx="277.9" cy="306.5" r="4.4" fill="#2a78d6"><title>D 10: rate -0.6861, turn 0.894</title></circle>
+<circle cx="287.4" cy="319.4" r="4.4" fill="#2a78d6"><title>D 11: rate -0.6568, turn 0.939</title></circle>
+<circle cx="295.8" cy="303.9" r="4.4" fill="#2a78d6"><title>D 12: rate -0.5405, turn 1.000</title></circle>
+<circle cx="303.3" cy="284.7" r="4.4" fill="#2a78d6"><title>D 13: rate -0.4340, turn 1.000</title></circle>
+<circle cx="310.0" cy="275.0" r="4.4" fill="#2a78d6"><title>D 14: rate -0.3716, turn 1.000</title></circle>
+<circle cx="316.2" cy="268.6" r="4.4" fill="#2a78d6"><title>D 15: rate -0.3268, turn 1.000</title></circle>
+<circle cx="327.3" cy="264.2" r="4.4" fill="#2a78d6"><title>D 17.018: rate -0.2734, turn 1.000</title></circle>
+<circle cx="336.7" cy="260.3" r="4.4" fill="#2a78d6"><title>D 19.0192: rate -0.2337, turn 1.000</title></circle>
+<circle cx="90.4" cy="614.5" r="4.4" fill="#2a78d6"><title>D 3.5: rate -0.0086, turn 0.195</title></circle>
+<circle cx="97.2" cy="647.6" r="4.4" fill="#2a78d6"><title>D 3.55: rate -0.1180, turn 0.009</title></circle>
+<circle cx="103.3" cy="621.4" r="4.4" fill="#2a78d6"><title>D 3.6: rate -0.2178, turn 0.156</title></circle>
+<circle cx="109.0" cy="594.6" r="4.4" fill="#2a78d6"><title>D 3.65: rate -0.3085, turn 0.306</title></circle>
+<circle cx="114.3" cy="570.3" r="4.4" fill="#2a78d6"><title>D 3.7: rate -0.3908, turn 0.442</title></circle>
+<circle cx="123.8" cy="527.6" r="4.4" fill="#2a78d6"><title>D 3.8: rate -0.5331, turn 0.681</title></circle>
+<circle cx="128.1" cy="508.7" r="4.4" fill="#2a78d6"><title>D 3.85: rate -0.5945, turn 0.787</title></circle>
+<circle cx="132.2" cy="491.1" r="4.4" fill="#2a78d6"><title>D 3.9: rate -0.6503, turn 0.886</title></circle>
+<circle cx="136.0" cy="474.7" r="4.4" fill="#2a78d6"><title>D 3.95: rate -0.7009, turn 0.978</title></circle>
+<circle cx="139.6" cy="482.0" r="4.4" fill="#2a78d6"><title>D 4: rate -0.7468, turn 0.937</title></circle>
+<circle cx="188.9" cy="633.7" r="4.4" fill="#2a78d6"><title>D 5: rate -1.0850, turn 0.087</title></circle>
+<circle cx="204.7" cy="588.7" r="4.4" fill="#2a78d6"><title>D 5.5: rate -1.0499, turn 0.339</title></circle>
+<circle cx="211.5" cy="572.9" r="4.4" fill="#2a78d6"><title>D 5.75: rate -1.0179, turn 0.428</title></circle>
+<circle cx="217.7" cy="560.2" r="4.4" fill="#2a78d6"><title>D 6: rate -0.9843, turn 0.499</title></circle>
+<circle cx="223.4" cy="549.8" r="4.4" fill="#2a78d6"><title>D 6.25: rate -0.9515, turn 0.557</title></circle>
+<circle cx="228.7" cy="541.2" r="4.4" fill="#2a78d6"><title>D 6.5: rate -0.9207, turn 0.606</title></circle>
+<circle cx="233.6" cy="533.9" r="4.4" fill="#2a78d6"><title>D 6.75: rate -0.8923, turn 0.646</title></circle>
+<circle cx="238.1" cy="527.7" r="4.4" fill="#2a78d6"><title>D 7: rate -0.8664, turn 0.681</title></circle>
+<circle cx="242.5" cy="522.3" r="4.4" fill="#2a78d6"><title>D 7.25: rate -0.8430, turn 0.711</title></circle>
+<circle cx="246.5" cy="517.7" r="4.4" fill="#2a78d6"><title>D 7.5: rate -0.8217, turn 0.737</title></circle>
+<circle cx="250.4" cy="513.6" r="4.4" fill="#2a78d6"><title>D 7.75: rate -0.8023, turn 0.760</title></circle>
+<circle cx="254.0" cy="509.9" r="4.4" fill="#2a78d6"><title>D 8: rate -0.7844, turn 0.781</title></circle>
+<circle cx="257.5" cy="506.6" r="4.4" fill="#2a78d6"><title>D 8.25: rate -0.7681, turn 0.799</title></circle>
+<circle cx="267.0" cy="498.4" r="4.4" fill="#2a78d6"><title>D 9: rate -0.7269, turn 0.845</title></circle>
+<circle cx="277.9" cy="489.6" r="4.4" fill="#2a78d6"><title>D 10: rate -0.6861, turn 0.894</title></circle>
+<circle cx="287.4" cy="481.5" r="4.4" fill="#2a78d6"><title>D 11: rate -0.6568, turn 0.939</title></circle>
+<circle cx="295.8" cy="470.7" r="4.4" fill="#2a78d6"><title>D 12: rate -0.5405, turn 1.000</title></circle>
+<circle cx="303.3" cy="470.7" r="4.4" fill="#2a78d6"><title>D 13: rate -0.4340, turn 1.000</title></circle>
+<circle cx="310.0" cy="470.7" r="4.4" fill="#2a78d6"><title>D 14: rate -0.3716, turn 1.000</title></circle>
+<circle cx="316.2" cy="470.7" r="4.4" fill="#2a78d6"><title>D 15: rate -0.3268, turn 1.000</title></circle>
+<circle cx="327.3" cy="470.7" r="4.4" fill="#2a78d6"><title>D 17.018: rate -0.2734, turn 1.000</title></circle>
+<circle cx="336.7" cy="470.7" r="4.4" fill="#2a78d6"><title>D 19.0192: rate -0.2337, turn 1.000</title></circle>
+<polyline fill="none" stroke="#eb6834" stroke-width="1.6" points="90.4,118.5 97.2,120.6 103.3,122.9 109.0,125.1 114.3,127.3 123.8,131.7 128.1,133.8 132.2,135.9 136.0,137.9 139.6,139.8 188.9,172.7 197.3,179.6 204.7,185.6 211.5,190.8 217.7,201.4 217.7,189.3 223.4,199.4 228.7,203.2 233.6,206.8 238.1,210.2 242.5,213.4 246.5,216.5 250.4,219.6 254.0,222.6 257.5,225.6 267.0,234.7 277.9,246.7 287.4,258.6 295.8,270.7 303.3,283.9 310.0,298.7 316.2,318.4 327.3,336.3"/>
+<circle cx="90.4" cy="118.5" r="4.4" fill="#eb6834"><title>D 3.5: rate +0.4427, turn 0.642</title></circle>
+<circle cx="97.2" cy="120.6" r="4.4" fill="#eb6834"><title>D 3.55: rate +0.3832, turn 0.798</title></circle>
+<circle cx="103.3" cy="122.9" r="4.4" fill="#eb6834"><title>D 3.6: rate +0.3257, turn 0.939</title></circle>
+<circle cx="109.0" cy="125.1" r="4.4" fill="#eb6834"><title>D 3.65: rate +0.2712, turn 0.934</title></circle>
+<circle cx="114.3" cy="127.3" r="4.4" fill="#eb6834"><title>D 3.7: rate +0.2203, turn 0.819</title></circle>
+<circle cx="123.8" cy="131.7" r="4.4" fill="#eb6834"><title>D 3.8: rate +0.1289, turn 0.617</title></circle>
+<circle cx="128.1" cy="133.8" r="4.4" fill="#eb6834"><title>D 3.85: rate +0.0881, turn 0.528</title></circle>
+<circle cx="132.2" cy="135.9" r="4.4" fill="#eb6834"><title>D 3.9: rate +0.0503, turn 0.445</title></circle>
+<circle cx="136.0" cy="137.9" r="4.4" fill="#eb6834"><title>D 3.95: rate +0.0152, turn 0.367</title></circle>
+<circle cx="139.6" cy="139.8" r="4.4" fill="#eb6834"><title>D 4: rate -0.0174, turn 0.295</title></circle>
+<circle cx="188.9" cy="172.7" r="4.4" fill="#eb6834"><title>D 5: rate -0.3697, turn 0.585</title></circle>
+<circle cx="197.3" cy="179.6" r="4.4" fill="#eb6834"><title>D 5.25: rate -0.4112, turn 0.714</title></circle>
+<circle cx="204.7" cy="185.6" r="4.4" fill="#eb6834"><title>D 5.5: rate -0.4379, turn 0.827</title></circle>
+<circle cx="211.5" cy="190.8" r="4.4" fill="#eb6834"><title>D 5.75: rate -0.4542, turn 0.926</title></circle>
+<circle cx="217.7" cy="201.4" r="4.4" fill="#eb6834"><title>D 6: rate -0.5122, turn 1.000</title></circle>
+<circle cx="217.7" cy="189.3" r="4.4" fill="#eb6834"><title>D 6: rate -0.4134, turn 1.000</title></circle>
+<circle cx="223.4" cy="199.4" r="4.4" fill="#eb6834"><title>D 6.25: rate -0.4671, turn 0.927</title></circle>
+<circle cx="228.7" cy="203.2" r="4.4" fill="#eb6834"><title>D 6.5: rate -0.4688, turn 0.863</title></circle>
+<circle cx="233.6" cy="206.8" r="4.4" fill="#eb6834"><title>D 6.75: rate -0.4686, turn 0.808</title></circle>
+<circle cx="238.1" cy="210.2" r="4.4" fill="#eb6834"><title>D 7: rate -0.4672, turn 0.760</title></circle>
+<circle cx="242.5" cy="213.4" r="4.4" fill="#eb6834"><title>D 7.25: rate -0.4650, turn 0.717</title></circle>
+<circle cx="246.5" cy="216.5" r="4.4" fill="#eb6834"><title>D 7.5: rate -0.4623, turn 0.679</title></circle>
+<circle cx="250.4" cy="219.6" r="4.4" fill="#eb6834"><title>D 7.75: rate -0.4597, turn 0.644</title></circle>
+<circle cx="254.0" cy="222.6" r="4.4" fill="#eb6834"><title>D 8: rate -0.4573, turn 0.613</title></circle>
+<circle cx="257.5" cy="225.6" r="4.4" fill="#eb6834"><title>D 8.25: rate -0.4549, turn 0.585</title></circle>
+<circle cx="267.0" cy="234.7" r="4.4" fill="#eb6834"><title>D 9: rate -0.4484, turn 0.514</title></circle>
+<circle cx="277.9" cy="246.7" r="4.4" fill="#eb6834"><title>D 10: rate -0.4414, turn 0.443</title></circle>
+<circle cx="287.4" cy="258.6" r="4.4" fill="#eb6834"><title>D 11: rate -0.4358, turn 0.388</title></circle>
+<circle cx="295.8" cy="270.7" r="4.4" fill="#eb6834"><title>D 12: rate -0.4316, turn 0.346</title></circle>
+<circle cx="303.3" cy="283.9" r="4.4" fill="#eb6834"><title>D 13: rate -0.4317, turn 0.312</title></circle>
+<circle cx="310.0" cy="298.7" r="4.4" fill="#eb6834"><title>D 14: rate -0.4362, turn 0.286</title></circle>
+<circle cx="316.2" cy="318.4" r="4.4" fill="#eb6834"><title>D 15: rate -0.4521, turn 0.266</title></circle>
+<circle cx="327.3" cy="336.3" r="4.4" fill="#eb6834"><title>D 17.018: rate -0.4305, turn 0.214</title></circle>
+<circle cx="90.4" cy="534.7" r="4.4" fill="#eb6834"><title>D 3.5: rate +0.4427, turn 0.642</title></circle>
+<circle cx="97.2" cy="506.7" r="4.4" fill="#eb6834"><title>D 3.55: rate +0.3832, turn 0.798</title></circle>
+<circle cx="103.3" cy="481.6" r="4.4" fill="#eb6834"><title>D 3.6: rate +0.3257, turn 0.939</title></circle>
+<circle cx="109.0" cy="482.4" r="4.4" fill="#eb6834"><title>D 3.65: rate +0.2712, turn 0.934</title></circle>
+<circle cx="114.3" cy="503.0" r="4.4" fill="#eb6834"><title>D 3.7: rate +0.2203, turn 0.819</title></circle>
+<circle cx="123.8" cy="539.1" r="4.4" fill="#eb6834"><title>D 3.8: rate +0.1289, turn 0.617</title></circle>
+<circle cx="128.1" cy="555.1" r="4.4" fill="#eb6834"><title>D 3.85: rate +0.0881, turn 0.528</title></circle>
+<circle cx="132.2" cy="569.9" r="4.4" fill="#eb6834"><title>D 3.9: rate +0.0503, turn 0.445</title></circle>
+<circle cx="136.0" cy="583.7" r="4.4" fill="#eb6834"><title>D 3.95: rate +0.0152, turn 0.367</title></circle>
+<circle cx="139.6" cy="596.7" r="4.4" fill="#eb6834"><title>D 4: rate -0.0174, turn 0.295</title></circle>
+<circle cx="188.9" cy="544.9" r="4.4" fill="#eb6834"><title>D 5: rate -0.3697, turn 0.585</title></circle>
+<circle cx="197.3" cy="521.8" r="4.4" fill="#eb6834"><title>D 5.25: rate -0.4112, turn 0.714</title></circle>
+<circle cx="204.7" cy="501.5" r="4.4" fill="#eb6834"><title>D 5.5: rate -0.4379, turn 0.827</title></circle>
+<circle cx="211.5" cy="483.9" r="4.4" fill="#eb6834"><title>D 5.75: rate -0.4542, turn 0.926</title></circle>
+<circle cx="217.7" cy="470.7" r="4.4" fill="#eb6834"><title>D 6: rate -0.5122, turn 1.000</title></circle>
+<circle cx="217.7" cy="470.7" r="4.4" fill="#eb6834"><title>D 6: rate -0.4134, turn 1.000</title></circle>
+<circle cx="223.4" cy="483.7" r="4.4" fill="#eb6834"><title>D 6.25: rate -0.4671, turn 0.927</title></circle>
+<circle cx="228.7" cy="495.1" r="4.4" fill="#eb6834"><title>D 6.5: rate -0.4688, turn 0.863</title></circle>
+<circle cx="233.6" cy="505.0" r="4.4" fill="#eb6834"><title>D 6.75: rate -0.4686, turn 0.808</title></circle>
+<circle cx="238.1" cy="513.6" r="4.4" fill="#eb6834"><title>D 7: rate -0.4672, turn 0.760</title></circle>
+<circle cx="242.5" cy="521.3" r="4.4" fill="#eb6834"><title>D 7.25: rate -0.4650, turn 0.717</title></circle>
+<circle cx="246.5" cy="528.1" r="4.4" fill="#eb6834"><title>D 7.5: rate -0.4623, turn 0.679</title></circle>
+<circle cx="250.4" cy="534.2" r="4.4" fill="#eb6834"><title>D 7.75: rate -0.4597, turn 0.644</title></circle>
+<circle cx="254.0" cy="539.7" r="4.4" fill="#eb6834"><title>D 8: rate -0.4573, turn 0.613</title></circle>
+<circle cx="257.5" cy="544.8" r="4.4" fill="#eb6834"><title>D 8.25: rate -0.4549, turn 0.585</title></circle>
+<circle cx="267.0" cy="557.4" r="4.4" fill="#eb6834"><title>D 9: rate -0.4484, turn 0.514</title></circle>
+<circle cx="277.9" cy="570.2" r="4.4" fill="#eb6834"><title>D 10: rate -0.4414, turn 0.443</title></circle>
+<circle cx="287.4" cy="580.0" r="4.4" fill="#eb6834"><title>D 11: rate -0.4358, turn 0.388</title></circle>
+<circle cx="295.8" cy="587.5" r="4.4" fill="#eb6834"><title>D 12: rate -0.4316, turn 0.346</title></circle>
+<circle cx="303.3" cy="593.5" r="4.4" fill="#eb6834"><title>D 13: rate -0.4317, turn 0.312</title></circle>
+<circle cx="310.0" cy="598.2" r="4.4" fill="#eb6834"><title>D 14: rate -0.4362, turn 0.286</title></circle>
+<circle cx="316.2" cy="601.8" r="4.4" fill="#eb6834"><title>D 15: rate -0.4521, turn 0.266</title></circle>
+<circle cx="327.3" cy="611.1" r="4.4" fill="#eb6834"><title>D 17.018: rate -0.4305, turn 0.214</title></circle>
+<polyline fill="none" stroke="#2a78d6" stroke-width="1.6" points="420.4,249.1 426.9,248.4 436.0,248.1 438.4,248.0 464.7,247.4 494.2,247.0 515.0,246.8 580.8,246.5 638.0,246.5 679.7,246.4 794.1,246.4"/>
+<circle cx="420.4" cy="249.1" r="4.4" fill="#2a78d6"><title>D 55: rate -0.0681, turn 1.000</title></circle>
+<circle cx="426.9" cy="248.4" r="4.4" fill="#2a78d6"><title>D 60.0056: rate -0.0618, turn 1.000</title></circle>
+<circle cx="436.0" cy="248.1" r="4.4" fill="#2a78d6"><title>D 67.7422: rate -0.0544, turn 1.000</title></circle>
+<circle cx="438.4" cy="248.0" r="4.4" fill="#2a78d6"><title>D 70: rate -0.0526, turn 1.000</title></circle>
+<circle cx="464.7" cy="247.4" r="4.4" fill="#2a78d6"><title>D 100: rate -0.0363, turn 1.000</title></circle>
+<circle cx="494.2" cy="247.0" r="4.4" fill="#2a78d6"><title>D 150: rate -0.0239, turn 1.000</title></circle>
+<circle cx="515.0" cy="246.8" r="4.4" fill="#2a78d6"><title>D 200: rate -0.0179, turn 1.000</title></circle>
+<circle cx="580.8" cy="246.5" r="4.4" fill="#2a78d6"><title>D 500: rate -0.0071, turn 1.000</title></circle>
+<circle cx="638.0" cy="246.5" r="4.4" fill="#2a78d6"><title>D 1114: rate -0.0032, turn 1.000</title></circle>
+<circle cx="679.7" cy="246.4" r="4.4" fill="#2a78d6"><title>D 2002: rate -0.0018, turn 1.000</title></circle>
+<circle cx="794.1" cy="246.4" r="4.4" fill="#2a78d6"><title>D 10000: rate -0.0004, turn 1.000</title></circle>
+<circle cx="420.4" cy="470.7" r="4.4" fill="#2a78d6"><title>D 55: rate -0.0681, turn 1.000</title></circle>
+<circle cx="426.9" cy="470.7" r="4.4" fill="#2a78d6"><title>D 60.0056: rate -0.0618, turn 1.000</title></circle>
+<circle cx="436.0" cy="470.7" r="4.4" fill="#2a78d6"><title>D 67.7422: rate -0.0544, turn 1.000</title></circle>
+<circle cx="438.4" cy="470.7" r="4.4" fill="#2a78d6"><title>D 70: rate -0.0526, turn 1.000</title></circle>
+<circle cx="464.7" cy="470.7" r="4.4" fill="#2a78d6"><title>D 100: rate -0.0363, turn 1.000</title></circle>
+<circle cx="494.2" cy="470.7" r="4.4" fill="#2a78d6"><title>D 150: rate -0.0239, turn 1.000</title></circle>
+<circle cx="515.0" cy="470.7" r="4.4" fill="#2a78d6"><title>D 200: rate -0.0179, turn 1.000</title></circle>
+<circle cx="580.8" cy="470.7" r="4.4" fill="#2a78d6"><title>D 500: rate -0.0071, turn 1.000</title></circle>
+<circle cx="638.0" cy="470.7" r="4.4" fill="#2a78d6"><title>D 1114: rate -0.0032, turn 1.000</title></circle>
+<circle cx="679.7" cy="470.7" r="4.4" fill="#2a78d6"><title>D 2002: rate -0.0018, turn 1.000</title></circle>
+<circle cx="794.1" cy="470.7" r="4.4" fill="#2a78d6"><title>D 10000: rate -0.0004, turn 1.000</title></circle>
+<polyline fill="none" stroke="#4a3aa7" stroke-width="1.6" points="420.4,335.6 426.9,325.9 436.0,313.5 438.4,310.6 464.7,285.5 494.2,267.2 515.0,258.2 580.8,242.2 638.0,236.3 679.7,234.1 794.1,232.0"/>
+<circle cx="420.4" cy="335.6" r="4.4" fill="#4a3aa7"><title>D 55: rate -0.1215, turn 0.000</title></circle>
+<circle cx="426.9" cy="325.9" r="4.4" fill="#4a3aa7"><title>D 60.0056: rate -0.1056, turn 0.000</title></circle>
+<circle cx="436.0" cy="313.5" r="4.4" fill="#4a3aa7"><title>D 67.7422: rate -0.0870, turn 0.000</title></circle>
+<circle cx="438.4" cy="310.6" r="4.4" fill="#4a3aa7"><title>D 70: rate -0.0827, turn 0.000</title></circle>
+<circle cx="464.7" cy="285.5" r="4.4" fill="#4a3aa7"><title>D 100: rate -0.0490, turn 0.000</title></circle>
+<circle cx="494.2" cy="267.2" r="4.4" fill="#4a3aa7"><title>D 150: rate -0.0284, turn 0.000</title></circle>
+<circle cx="515.0" cy="258.2" r="4.4" fill="#4a3aa7"><title>D 200: rate -0.0197, turn 0.000</title></circle>
+<circle cx="580.8" cy="242.2" r="4.4" fill="#4a3aa7"><title>D 500: rate -0.0068, turn 0.000</title></circle>
+<circle cx="638.0" cy="236.3" r="4.4" fill="#4a3aa7"><title>D 1114: rate -0.0029, turn 0.000</title></circle>
+<circle cx="679.7" cy="234.1" r="4.4" fill="#4a3aa7"><title>D 2002: rate -0.0016, turn 0.000</title></circle>
+<circle cx="794.1" cy="232.0" r="4.4" fill="#4a3aa7"><title>D 10000: rate -0.0003, turn 0.000</title></circle>
+<circle cx="420.4" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 55: rate -0.1215, turn 0.000</title></circle>
+<circle cx="426.9" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 60.0056: rate -0.1056, turn 0.000</title></circle>
+<circle cx="436.0" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 67.7422: rate -0.0870, turn 0.000</title></circle>
+<circle cx="438.4" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 70: rate -0.0827, turn 0.000</title></circle>
+<circle cx="464.7" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 100: rate -0.0490, turn 0.000</title></circle>
+<circle cx="494.2" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 150: rate -0.0284, turn 0.000</title></circle>
+<circle cx="515.0" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 200: rate -0.0197, turn 0.000</title></circle>
+<circle cx="580.8" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 500: rate -0.0068, turn 0.000</title></circle>
+<circle cx="638.0" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 1114: rate -0.0029, turn 0.000</title></circle>
+<circle cx="679.7" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 2002: rate -0.0016, turn 0.000</title></circle>
+<circle cx="794.1" cy="649.3" r="4.4" fill="#4a3aa7"><title>D 10000: rate -0.0003, turn 0.000</title></circle>
+<text x="147.6" y="120.4" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">grows above this line</text>
+<text x="248.1" y="192.2" font-size="13" fill="#eb6834" text-anchor="start" font-weight="normal">orange</text>
+<text x="473.6" y="219.8" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">blue</text>
+<text x="473.6" y="319.1" font-size="13" fill="#4a3aa7" text-anchor="start" font-weight="normal">purple</text>
+<text x="316.2" y="404.6" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">blue's partner</text>
+<text x="373.8" y="196.8" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">20 to 55: being solved</text>
+<text x="373.8" y="564.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">being solved</text>
+<text x="313.2" y="495.7" font-size="12" fill="#2a78d6" text-anchor="start" font-weight="normal">blue locks at 11.7</text>
+<text x="16.0" y="748.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scalar_waves (below 5), mode_scalar_grid (5 to 19), mode_scalar (55 up); runs of 30 Dec 2026</text>
+<text x="16.0" y="732.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="732.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence, not reviewed below 5 and between 5 and 19</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="748" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
