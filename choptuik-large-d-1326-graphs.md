@@ -109,6 +109,14 @@ From this hidden ring alone, the growth rates at 64 and 128 ripples come out wit
 
 ![the loops of the hidden ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/hidden-loops-1.svg)
 
+**The ring sets of solution 1,** as circles at their true relative size. They swell and shrink over half an echo.
+
+![ring sets of solution 1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-sets-1.svg)
+
+**Every set found so far.** Solution 1 has one set. Solutions 2 and 3 have two each. Rings are missing where the search has not found the partner yet, so there may be more sets.
+
+![map of the ring sets](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-map-1.svg)
+
 **What the loop is worth.** That it closes proves nothing: we searched for a ray that closes. Its value is the growth rate it gives. The ray's turn over half an echo also has an imaginary part, and that is what each ripple costs: 0.0027 at D 3.475 and 0.0136 at D 3.5. Below D 3.463 the ring is real and the cost is zero. This holds for fine ripples only, and not at D 3.55.
 
 ![growth rate from the loop](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/loop-gives-the-rate-1.svg)
