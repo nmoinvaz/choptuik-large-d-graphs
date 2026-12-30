@@ -122,14 +122,12 @@ slowest shape, with 2 lobes, dies out at exactly 4 dimensions (rate −0.017) an
 start growing lower down, from 3.67 (3 lobes) to 3.56 (6 lobes). Runs at 3.85, 3.90 and 3.95 agree: there it grows. No whole number of dimensions lies between 3 and 4, so this is about the equations continued
 between them.
 
-![Growth rate of out-of-round shapes on solution 1 against the number of dimensions, 3.5 to 4: 2 lobes falls from 0.44 to -0.017 at 4, crossing 0 at 3.97; 3 lobes crosses at 3.67, 4 lobes at 3.60, 6 lobes at 3.56](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-waves-1.svg)
+![Growth rate of out-of-round shapes on solution 1 against the number of dimensions, 3.4 to 4: it crosses zero at 3.973 with 2 lobes, 3.673 with 3, 3.604 with 4, 3.555 with 6 and 3.535 with 8](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-waves-2.svg)
 
 
 ### Four dimensions sits right beside the edge
 
-The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it dies away quickly. At four it hardly dies at all, and below about 3.97 it grows. From 60 dimensions up it dies more and more slowly, but it never grows. From about 13 to 353 dimensions a second shape is the slowest (blue in the next picture). The orange points are not reviewed.
-
-![Growth rate of the two-lobed shape against dimension: +0.44 at 3.5, +0.015 at 3.95, -0.017 at 4, -0.37 at 5, -0.44 at 10, -0.062 at 60, -0.0003 at 10,000](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/four-at-the-edge-1.svg)
+The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it dies away quickly. At four it hardly dies at all, and below about 3.97 it grows. From 60 dimensions up it dies more and more slowly, but it never grows. From about 13 to 353 dimensions a second shape is the slowest (blue in the next picture).
 
 ### The old puzzle: do collapses stay round?
 
@@ -221,7 +219,7 @@ On the scale "solution number divided by (D - 2)" all of them meet at nearly the
 
 ## Solution 20 landed where it was forecast
 
-![Nineteen growth dots of solution 20 at infinite dimension on a nearly straight line; every solved dot sits inside its forecast ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-20-dots-1.svg)
+![Nineteen growth dots of solution 20 at infinite dimension on a nearly straight line; every solved dot sits inside its forecast ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solution-20-dots-2.svg)
 
 The rings were worked out from solutions 9, 10 and 11 alone and stored a day before. The solved dots came after. The largest miss is 0.03, and the lowest pair is off by 0.001.
 
@@ -316,7 +314,7 @@ The likely cause is a pull between the dot and its mirror twin below the line. T
 
 ## What is connected to what
 
-![A map: the dial, solution number over D − 2, sets the light cone's energy. From there two green lines, derived, go to the echo period and the strength of the inner horizon; three blue lines, measured, go to the steady dot, the distance of the two dots and their average; two red dashed lines, gaps, go to the echo left at the inner horizon and to light rings](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/connections-1.svg)
+![A map: the dial, solution number over D − 2, sets the light cone's energy. From there two green lines, derived, go to the echo period and the strength of the inner horizon; four blue lines, measured, go to the steady dot, the distance of the two dots, their average and the light rings; one red dashed line, a gap, goes to the echo left at the inner horizon](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/connections-2.svg)
 
 Green is derived, at least in its main part. Blue is measured but not derived. Red has no rule, or we have not looked yet.
 
@@ -328,11 +326,11 @@ Against the dimension every solution has its own curve. Against the energy on th
 
 ### Where things happen
 
-![The dimension of each landmark against the solution number: the meeting of two dots, the shortest period times the root of D − 2, the longest period, the first light rings and the lowest solved dimension](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/landmarks-1.svg)
+![The dimension of each landmark against the solution number: the meeting of two dots, the shortest period times the root of D − 2, the longest period, the first light rings and the lowest solved dimension](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/landmarks-2.svg)
 
 ### What is measured, and what is missing
 
-![Five panels with one mark per solved dimension: period, light cone's energy, inner horizon, growth rates and light rings, for solutions 1 to 15](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/what-is-measured-1.svg)
+![Five panels with one mark per solved dimension: period, light cone's energy, inner horizon, growth rates and light rings, for solutions 1 to 15](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/what-is-measured-2.svg)
 
 ## Light can circle in solution 1, below D of about 3.45
 
@@ -348,7 +346,7 @@ A weak extra wave is placed on solution 1. At D 3.4, 3.3 and 3.2 it grows for ev
 
 ## One formula for every echoing solution
 
-![Echo period of solutions 1 to 50 against D from 4 up, from one formula, with every solved point, and how far off it is at each](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula-6.svg)
+![Echo period of solutions 1 to 50 against D from 4 up, from one formula, with every solved point, and how far off it is at each](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/one-formula-7.svg)
 
 One formula with 51 adjusted numbers now gives the echo period of solutions 1 to 50, at every solved point from D 4 up, within 0.01%.
 It also uses each solution's period at infinite dimension.
@@ -368,7 +366,7 @@ come down again. This is a calculated limit, not a proof.
 
 ## Low D: how far down each solution is solved
 
-![Echo period of solutions 1 to 11 from D 3 to 26, solved points and the one formula below them, with the whole range on top](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/low-d-2.svg)
+![Echo period of solutions 1 to 11 from D 3 to 26, solved points and the one formula below them, with the whole range on top](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/low-d-3.svg)
 
 Solutions 1, 2 and 3 are solved almost down to D = 3, and each passes a highest point on the way. The others stop higher, because each needs more memory
 and time the lower it goes. The dashed parts come from the one formula. No point is solved there yet.
@@ -377,7 +375,7 @@ and time the lower it goes. The dashed parts come from the one formula. No point
 
 The movies of this are [near the top](#the-two-lowest-dots-meet-as-a-movie).
 
-![Growth dots of solution 4 at infinite D, D 90 and D 55, as solved and rescaled, and the swing rate of the first pair of solutions 2 to 5 falling toward zero](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-at-low-d-1.svg)
+![Growth dots of solution 4 at infinite D, D 90 and D 55, as solved and rescaled, and the swing rate of the first pair of solutions 2 to 5 falling toward zero](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-at-low-d-2.svg)
 
 Each dot is one way a solution can grow. Lowering D changes the blunt front of the curve into a sharp point. The outer part keeps its shape and only shrinks.
 If this goes on, the first two dots meet on the middle line. The first forecast, made from the points above D 45, was D 23, 30, 39 and 46 for solutions 2, 3, 4 and 5.
@@ -438,11 +436,9 @@ not prove that a solution exists.
 
 **How much follows from the equations.**
 
-![A list of six results with bars: the front dot is derived, the other dots and the period law's main curve partly, and the law's last numbers, the meetings and the one formula are only measured. Below, the meeting dimension of solutions 2 to 5 is 0.78 of a straight-line guess from infinite D](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/what-is-derived-1.svg)
+![A list of seven results with bars: the front dot and the periods of solutions 1 to 4 are derived, the other dots and the period law's main curve partly, and the law's last numbers, the meetings and the one formula are only measured](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/what-is-derived-2.svg)
 
-The lead in the lower panel was found after the points were solved. It needs a test on another solution.
-
-![Growth rate of the front dot against D: straight lines calculated from infinite D for solutions 1 to 7, and solved dots for solutions 1 to 5](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/front-dot-1.svg)
+![Growth rate of the front dot against D: straight lines calculated from infinite D for solutions 1 to 7, and solved dots for each](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/front-dot-2.svg)
 
 At infinite D a solution can slide outward (in the squared radius) without changing. That sliding is the front dot, and it always grows at rate 2.
 At finite D space has a center, and two terms in the equations resist the sliding. Adding up those two terms on the infinite-D solution gives the first change of the rate:
@@ -485,7 +481,7 @@ Count the dots from the top of the ring. The top dot is pulled the same way in s
 
 ![Solution 20's ladder of growth dots: blind forecast as crosses, nine well solved dots, and the size of the steps along the ladder](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ladder-20-1.svg)
 
-All nine dots that are solved well lie within 0.005 to 0.015 of the forecast, where a step is about 1.15 long. The slow bend comes out too: the steps in frequency grow from 1.013 to 1.057. Nothing was fitted. Still open: the same steps from the elliptic integral alone, without the solved background, and the lower rungs.
+That was the first try. Since then all 19 dots are solved (see "Solution 20" above). All nine dots solved here lie within 0.005 to 0.015 of the forecast, where a step is about 1.15 long. The slow bend comes out too: the steps in frequency grow from 1.013 to 1.057. Nothing was fitted. Still open: the same steps from the elliptic integral alone, without the solved background, and the lower rungs.
 
 ## Even steps at low D
 
@@ -608,11 +604,11 @@ The echo period and the critical exponent of Choptuik's solution at every D solv
 
 Dots are solved: 1 to 50, then every fifth to 100. The line is a forecast from solutions 15 to 50, fixed before 51 was solved. At 100 it gave a period of 0.4075, and the solve gives 0.4076. The formula behind it is still only an estimate: it misses the frequency and amplitude marks we set for it.
 
-The second panel shows where the period goes: by our law the limit is zero, reached very slowly. The dashed line is an estimate, about 0.30 at solution 200, 0.19 at 500 and 0.1 at 2,000. Nothing above 100 is solved yet, and the law is derived by hand, not proved. Solutions up to 500 are being solved now.
+The second panel shows where the period goes: by our law the limit is zero, reached very slowly. The dashed line is an estimate, about 0.30 at solution 200, 0.19 at 500 and 0.1 at 2,000. Solutions 110 and 125 are solved too. Both landed within 0.015 % of forecasts stored before the solves. The law is derived by hand, not proved.
 
 The third panel is the scalar field at the center for solutions 1, 4 and 16.
 
-![Echo period of solutions 1 to 100 at infinite D, with a forecast, and the field at the center](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-at-infinite-D-8.svg)
+![Echo period of solutions 1 to 125 at infinite D, with a forecast, and the field at the center](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/solutions-at-infinite-D-9.svg)
 
 ## The solutions by dimension
 
