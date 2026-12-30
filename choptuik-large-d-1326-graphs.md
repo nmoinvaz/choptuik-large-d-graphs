@@ -70,6 +70,10 @@ D 3.5 lies just past the end of the ring. Light can no longer circle, but it sti
 
 ![Top: the two rings of solution 1 run together and meet at D 3.4627, those of solution 2 at 3.741. Bottom: light started where solution 1's ring was stays more than 4 echoes at D 3.4628, 1 echo at 3.475 and 0.4 at 3.6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/rings-meet-1.svg)
 
+**How long light lingers.** The first forecast was 30 % too short. Most of that was our own slip: it gave light its first push half a step early. With a balanced start and the same two constants it gives 1.04 echoes at D 3.475, where light takes 1.03, and 0.59 at D 3.5, where light takes 0.61. This was found after seeing the answer, so a blind test comes next.
+
+![Echoes until light has left, D 3.4628 to 3.5: dots for light followed through the solution, a dashed line for the old forecast below them, a solid line for the corrected one running through them](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/stay-forecast-1.svg)
+
 *Corrected on 29 December 2026: an earlier picture here showed a ring at D 3.5 "with the echo averaged out". That depends on how the average is taken, so it is not a property of the solution.*
 
 *Removed on 29 December 2026: a graph that split the wave's growth into what it gains from the solution and what leaks out. A second program gets the same growth rates, but the split depends on how the wave's energy is defined, so it cannot name a cause.*
