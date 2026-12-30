@@ -66,6 +66,10 @@ The same twelve rays of light, started the same way. At D 3.4 they circle for ev
 
 D 3.5 lies just past the end of the ring. Light can no longer circle, but it still takes its time to leave. A wave there gains more than it loses, so it grows, up to D 3.55.
 
+**The end is a meeting.** Solution 1 has two rings: light stays on one and slips off the other. They run into each other at D 3.4627 and both are gone. Solution 2's two rings do the same at D 3.741. Just above the meeting light still lingers: more than 4 echoes at D 3.4628, 1 echo at 3.475, 0.4 at 3.6.
+
+![Top: the two rings of solution 1 run together and meet at D 3.4627, those of solution 2 at 3.741. Bottom: light started where solution 1's ring was stays more than 4 echoes at D 3.4628, 1 echo at 3.475 and 0.4 at 3.6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/rings-meet-1.svg)
+
 *Corrected on 29 December 2026: an earlier picture here showed a ring at D 3.5 "with the echo averaged out". That depends on how the average is taken, so it is not a property of the solution.*
 
 *Removed on 29 December 2026: a graph that split the wave's growth into what it gains from the solution and what leaks out. A second program gets the same growth rates, but the split depends on how the wave's energy is defined, so it cannot name a cause.*
