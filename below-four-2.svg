@@ -54,12 +54,12 @@
 <circle cx="193.2" cy="325.3" r="5" fill="#1baf7a"><title>12 lobes: D 3.5090</title></circle>
 <circle cx="187.1" cy="300.6" r="5" fill="#1baf7a"><title>16 lobes: D 3.5032</title></circle>
 <circle cx="175.4" cy="265.8" r="5" fill="#1baf7a"><title>24 lobes: D 3.4921</title></circle>
-<polyline fill="none" stroke="#eb6834" stroke-width="2" points="682.7,478.9 366.6,444.1 293.7,419.4 241.9,384.7"/>
-<circle cx="682.7" cy="478.9" r="5" fill="#eb6834"><title>2 lobes: D 3.9720</title></circle>
+<polyline fill="none" stroke="#eb6834" stroke-width="2" points="683.7,478.9 366.6,444.1 293.7,419.4 241.9,384.7"/>
+<circle cx="683.7" cy="478.9" r="5" fill="#eb6834"><title>2 lobes: D 3.9730</title></circle>
 <circle cx="366.6" cy="444.1" r="5" fill="#eb6834"><title>3 lobes: D 3.6730</title></circle>
 <circle cx="293.7" cy="419.4" r="5" fill="#eb6834"><title>4 lobes: D 3.6040</title></circle>
 <circle cx="241.9" cy="384.7" r="5" fill="#eb6834"><title>6 lobes: D 3.5550</title></circle>
-<text x="668.7" y="464.9" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">2 lobes: 3.97</text>
+<text x="669.7" y="464.9" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">2 lobes: 3.97</text>
 <text x="378.6" y="440.1" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">3 lobes: 3.67</text>
 <text x="305.7" y="415.4" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">4 lobes: 3.60</text>
 <text x="253.9" y="380.7" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">6 lobes: 3.56</text>
@@ -68,6 +68,6 @@
 <text x="215.4" y="298.0" font-size="13" fill="#1baf7a" text-anchor="start" font-weight="normal">gravity's twisting ripples</text>
 <text x="16.0" y="590.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">vector_waves_ends.csv, wave_lobes_zeros.csv, scalar_waves_cross.csv (solver/newmath)</text>
 <text x="16.0" y="574.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="574.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the point at 2 lobes rests on runs at D 3.8 and 4</text>
+<text x="30.0" y="574.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the point at 2 lobes rests on runs at D 3.85, 3.9, 3.95 and 4</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="590" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

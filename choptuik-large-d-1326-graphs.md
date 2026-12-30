@@ -100,18 +100,23 @@ Two programs that share no code agree on the growth rates to about 0.001. The th
 
 **The third kind: going out of round.** First results, not reviewed. Here the field and the geometry change shape together. The
 slowest shape, with 2 lobes, dies out at exactly 4 dimensions (rate −0.017) and grows below about 3.97. Shapes with more lobes
-start growing lower down, from 3.67 (3 lobes) to 3.56 (6 lobes). There is no solved point between 3.8 and 4 yet; states at 3.85,
-3.90 and 3.95 are being solved. No whole number of dimensions lies between 3 and 4, so this is about the equations continued
+start growing lower down, from 3.67 (3 lobes) to 3.56 (6 lobes). Runs at 3.85, 3.90 and 3.95 agree: there it grows. No whole number of dimensions lies between 3 and 4, so this is about the equations continued
 between them.
 
 ![Growth rate of out-of-round shapes on solution 1 against the number of dimensions, 3.5 to 4: 2 lobes falls from 0.44 to -0.017 at 4, crossing 0 at 3.97; 3 lobes crosses at 3.67, 4 lobes at 3.60, 6 lobes at 3.56](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-waves-1.svg)
 
 
+### Four dimensions sits right beside the edge
+
+The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it dies away quickly. At four it hardly dies at all, and below about 3.97 it grows. From 60 dimensions up it dies more and more slowly, but it never grows. Between 10 and 60 there is no reliable rate yet. The orange points are not reviewed.
+
+![Growth rate of the two-lobed shape against dimension: +0.44 at 3.5, +0.015 at 3.95, -0.017 at 4, -0.37 at 5, -0.44 at 10, -0.062 at 60, -0.0003 at 10,000](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/four-at-the-edge-1.svg)
+
 ### Everything below four dimensions in one picture
 
-Each dot is the dimension below which a ripple with that many lobes grows on solution 1. The weak extra field and gravity's twisting ripples close in on D 3.4627, where the light rings vanish. Going out of round starts much earlier: with two lobes at about D 3.97, just below our four dimensions. That last kind is not reviewed yet, and its two-lobe point rests on runs at D 3.8 and 4.
+Each dot is the dimension below which a ripple with that many lobes grows on solution 1. The weak extra field and gravity's twisting ripples close in on D 3.4627, where the light rings vanish. Going out of round starts much earlier: with two lobes at about D 3.97, just below our four dimensions. That last kind is not reviewed yet. Its two-lobe point rests on runs at D 3.85, 3.9, 3.95 and 4.
 
-![Lobes of a ripple against the dimension below which it grows. Weak extra field: 3.551 for 2 lobes down to 3.476 for 128. Gravity's twisting ripples: 3.479 to 3.524. Going out of round: 3.56 for 6 lobes, 3.60 for 4, 3.67 for 3, 3.97 for 2. The light rings end at 3.4627](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/below-four-1.svg)
+![Lobes of a ripple against the dimension below which it grows. Weak extra field: 3.551 for 2 lobes down to 3.476 for 128. Gravity's twisting ripples: 3.479 to 3.524. Going out of round: 3.56 for 6 lobes, 3.60 for 4, 3.67 for 3, 3.97 for 2. The light rings end at 3.4627](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/below-four-2.svg)
 
 ### Why do the ripples stop near D 3.5?
 
