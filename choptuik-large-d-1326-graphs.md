@@ -10,10 +10,10 @@ Every number in these functions comes from the equations at infinite dimension, 
 
 | solution | terms | off at D 100 | off at D 10 | off at D 6 | off at D 4 |
 |---|---|---|---|---|---|
-| 1 | 56 | below 1e-26 | 8e-21 | 5e-14 | 6e-9 |
+| 1 | 56 | below 1e-26 | 2e-20 | 5e-14 | 6e-9 |
 | 2 | 42 | below 1e-11 | 3e-13 | 6e-8 | 0.4 % (D 4.13) |
 | 3 | 42 | below 1e-8 | 2e-9 | 0.05 % (D 6.2) | not reached |
-| 4 | 42 | below 1e-11 | 2e-8 | 0.04 % | not reached |
+| 4 | 42 | below 1e-11 (D 105) | 2e-8 | 0.04 % | not reached |
 
 "Below" means that the solved point itself is no better than that.
 
