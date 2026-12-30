@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="602" viewBox="0 0 860 602" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="602" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">What starts to grow on solution 1 just below four dimensions</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Each dot: the dimension below which a ripple with that many lobes grows. To its right the ripple dies away.</text>
+<line x1="78.0" y1="98.0" x2="78.0" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.4</text>
+<line x1="289.4" y1="98.0" x2="289.4" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="289.4" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.6</text>
+<line x1="500.9" y1="98.0" x2="500.9" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="500.9" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.8</text>
+<line x1="712.3" y1="98.0" x2="712.3" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="712.3" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4.0</text>
+<line x1="78.0" y1="478.9" x2="818.0" y2="478.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="482.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="78.0" y1="400.3" x2="818.0" y2="400.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="404.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="78.0" y1="340.9" x2="818.0" y2="340.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="344.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="78.0" y1="281.5" x2="818.0" y2="281.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="285.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="78.0" y1="202.9" x2="818.0" y2="202.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="206.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="78.0" y1="143.5" x2="818.0" y2="143.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="147.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="78.0" y1="498.0" x2="818.0" y2="498.0" stroke="#52514e" stroke-width="1"/>
+<line x1="78.0" y1="98.0" x2="78.0" y2="498.0" stroke="#52514e" stroke-width="1"/>
+<text x="448.0" y="532.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimensions D</text>
+<text x="40.9" y="298.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 40.9 298.0)">lobes of the ripple (log scale)</text>
+<line x1="144.3" y1="98.0" x2="144.3" y2="498.0" stroke="#0b0b0b" stroke-width="1.6"/>
+<line x1="712.3" y1="98.0" x2="712.3" y2="498.0" stroke="#52514e" stroke-width="1.2"/>
+<text x="138.3" y="132.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">light</text>
+<text x="138.3" y="148.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">rings</text>
+<text x="138.3" y="164.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">exist</text>
+<text x="150.3" y="114.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">3.4627: the two light rings meet and vanish</text>
+<text x="706.3" y="158.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">our four</text>
+<text x="706.3" y="174.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">dimensions</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="237.7,478.9 232.7,444.1 225.8,419.4 214.2,384.7 206.1,360.0 188.3,300.6 174.7,241.2 164.9,181.8 158.1,122.3"/>
+<circle cx="237.7" cy="478.9" r="5" fill="#2a78d6"><title>2 lobes: D 3.5511</title></circle>
+<circle cx="232.7" cy="444.1" r="5" fill="#2a78d6"><title>3 lobes: D 3.5463</title></circle>
+<circle cx="225.8" cy="419.4" r="5" fill="#2a78d6"><title>4 lobes: D 3.5398</title></circle>
+<circle cx="214.2" cy="384.7" r="5" fill="#2a78d6"><title>6 lobes: D 3.5288</title></circle>
+<circle cx="206.1" cy="360.0" r="5" fill="#2a78d6"><title>8 lobes: D 3.5211</title></circle>
+<circle cx="188.3" cy="300.6" r="5" fill="#2a78d6"><title>16 lobes: D 3.5044</title></circle>
+<circle cx="174.7" cy="241.2" r="5" fill="#2a78d6"><title>32 lobes: D 3.4915</title></circle>
+<circle cx="164.9" cy="181.8" r="5" fill="#2a78d6"><title>64 lobes: D 3.4822</title></circle>
+<circle cx="158.1" cy="122.3" r="5" fill="#2a78d6"><title>128 lobes: D 3.4758</title></circle>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2" points="161.6,478.9 201.6,444.1 209.1,419.4 207.2,384.7 201.9,360.0 193.2,325.3 187.1,300.6 175.4,265.8"/>
+<circle cx="161.6" cy="478.9" r="5" fill="#1baf7a"><title>2 lobes: D 3.4791</title></circle>
+<circle cx="201.6" cy="444.1" r="5" fill="#1baf7a"><title>3 lobes: D 3.5169</title></circle>
+<circle cx="209.1" cy="419.4" r="5" fill="#1baf7a"><title>4 lobes: D 3.5240</title></circle>
+<circle cx="207.2" cy="384.7" r="5" fill="#1baf7a"><title>6 lobes: D 3.5222</title></circle>
+<circle cx="201.9" cy="360.0" r="5" fill="#1baf7a"><title>8 lobes: D 3.5172</title></circle>
+<circle cx="193.2" cy="325.3" r="5" fill="#1baf7a"><title>12 lobes: D 3.5090</title></circle>
+<circle cx="187.1" cy="300.6" r="5" fill="#1baf7a"><title>16 lobes: D 3.5032</title></circle>
+<circle cx="175.4" cy="265.8" r="5" fill="#1baf7a"><title>24 lobes: D 3.4921</title></circle>
+<polyline fill="none" stroke="#eb6834" stroke-width="2" points="682.7,478.9 366.6,444.1 293.7,419.4 241.9,384.7"/>
+<circle cx="682.7" cy="478.9" r="5" fill="#eb6834"><title>2 lobes: D 3.9720</title></circle>
+<circle cx="366.6" cy="444.1" r="5" fill="#eb6834"><title>3 lobes: D 3.6730</title></circle>
+<circle cx="293.7" cy="419.4" r="5" fill="#eb6834"><title>4 lobes: D 3.6040</title></circle>
+<circle cx="241.9" cy="384.7" r="5" fill="#eb6834"><title>6 lobes: D 3.5550</title></circle>
+<text x="668.7" y="464.9" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">2 lobes: 3.97</text>
+<text x="378.6" y="440.1" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">3 lobes: 3.67</text>
+<text x="305.7" y="415.4" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">4 lobes: 3.60</text>
+<text x="253.9" y="380.7" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">6 lobes: 3.56</text>
+<text x="395.1" y="390.6" font-size="13" fill="#eb6834" text-anchor="start" font-weight="normal">going out of round (not reviewed yet)</text>
+<text x="215.4" y="265.8" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">weak extra field</text>
+<text x="215.4" y="298.0" font-size="13" fill="#1baf7a" text-anchor="start" font-weight="normal">gravity's twisting ripples</text>
+<text x="16.0" y="590.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">vector_waves_ends.csv, wave_lobes_zeros.csv, scalar_waves_cross.csv (solver/newmath)</text>
+<text x="16.0" y="574.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="574.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the point at 2 lobes rests on runs at D 3.8 and 4</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="590" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
