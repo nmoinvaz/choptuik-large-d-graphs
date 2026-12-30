@@ -108,21 +108,21 @@ between them.
 
 ### Four dimensions sits right beside the edge
 
-The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it dies away quickly. At four it hardly dies at all, and below about 3.97 it grows. From 60 dimensions up it dies more and more slowly, but it never grows. Between 19 and 55 there is no reliable rate yet. The orange points are not reviewed.
+The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it dies away quickly. At four it hardly dies at all, and below about 3.97 it grows. From 60 dimensions up it dies more and more slowly, but it never grows. Between 23 and 55 the slowest shape is still being solved. The orange points are not reviewed.
 
 ![Growth rate of the two-lobed shape against dimension: +0.44 at 3.5, +0.015 at 3.95, -0.017 at 4, -0.37 at 5, -0.44 at 10, -0.062 at 60, -0.0003 at 10,000](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/four-at-the-edge-1.svg)
 
 ### Following each growth line
 
-Two slow two-lobed shapes of solution 1, followed from 3.5 dimensions up. Neither line starts or stops where it is solved. What changes is the bottom panel: how the shape comes back after half an echo.
+Two slow two-lobed shapes of solution 1, followed from 3.4 dimensions up. The top panel is how fast each grows or fades. The bottom panel is how the shape comes back after half an echo.
 
-- **Orange** swings freely except in a narrow window around 6, where it is in step with the echo. It grows below 3.97.
-- **Blue** locks to the echo near 11.7 and stays locked. Coming down it reaches zero near 3.5, by extrapolation at 3.496.
-- **Purple** is solved from 55 up. Orange is heading for it, but that link is not solved yet.
+- **Blue** is one line. It grows below 3.496, joins with a partner near 11.7, and from there comes back flipped every time. It is solved to 31, and its points from 55 up lie on the same curve.
+- **Orange** grows below 3.97. It swings, and the swing shrinks from 10 up. It should reach zero near 32, where the shape would start to come back the same.
+- **Purple** comes back the same and is solved from 55 up. It crosses blue near 353 dimensions but does not join it, because the equations keep "same" and "flipped" shapes apart.
 
-Between 4 and 5 and between 20 and 55 the runs are not finished.
+Still open: whether orange turns into purple, between 23 and 55.
 
-![Top: rate times D minus 2 for the orange, blue and purple lines. Bottom: how each shape comes back after half an echo](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/growth-lines-1.svg)
+![Top: rate times D minus 2 for the blue, orange and purple lines. Bottom: how each shape comes back after half an echo](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/growth-lines-2.svg)
 
 ### Everything below four dimensions in one picture
 
