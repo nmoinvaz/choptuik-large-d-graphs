@@ -23,6 +23,24 @@ The function has the form Δ(D) = 2π / f(z). Here z depends only on D, and f is
 
 The first picture had 19 terms and solution 1 only: [exact-function-1.svg](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/exact-function-1.svg).
 
+## Does a black hole start to form when the first light ring appears?
+
+Close, but not exactly. In the first three collapses below, light rings of the spacetime held still at one moment appear 7.3 %, 0.5 % and 0 %
+below the strength that forms a black hole. At 3.4 dimensions it is 20 %.
+
+| starting pulse | dimensions | first ring appears below the threshold by |
+|---|---|---|
+| a single bump | 4 | 7.3 % |
+| a shell | 4 | 0.5 % |
+| a single bump | 5 | 0 % |
+| a single bump | 3.4 | 20 % |
+
+The test that does not depend on how you slice time is how far light turns. At 4 and 5 dimensions a black hole forms without light ever
+circling. At 3.4 dimensions light circles half a turn more for every factor of 10 closer to the threshold, as a real ring would make it.
+That fits the end of the light rings, 3.4627 dimensions.
+
+![The most turns a ray of light makes around the center against how close the collapse is to forming a black hole: rising by half a turn per factor of 10 at 3.4 dimensions, flat below one turn at 4 and 5 dimensions](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/light-turns-1.svg)
+
 ## What happens at D 3.5
 
 **When gravity echoes**

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="642" viewBox="0 0 860 642" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="642" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Just before a black hole forms, light starts to circle at 3.4 dimensions, but not at 4 or 5</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Each dot: the most turns any ray of light made around the center in a collapse that just missed forming a black hole</text>
+<line x1="177.4" y1="116.0" x2="177.4" y2="536.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="177.4" y="551.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10²</text>
+<line x1="336.5" y1="116.0" x2="336.5" y2="536.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="336.5" y="551.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10⁴</text>
+<line x1="495.5" y1="116.0" x2="495.5" y2="536.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="495.5" y="551.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10⁶</text>
+<line x1="654.6" y1="116.0" x2="654.6" y2="536.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="654.6" y="551.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10⁸</text>
+<line x1="66.0" y1="536.0" x2="766.0" y2="536.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="60.0" y="540.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="66.0" y1="419.3" x2="766.0" y2="419.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="60.0" y="423.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="66.0" y1="302.7" x2="766.0" y2="302.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="60.0" y="306.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="66.0" y1="186.0" x2="766.0" y2="186.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="60.0" y="190.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">3</text>
+<line x1="66.0" y1="536.0" x2="766.0" y2="536.0" stroke="#52514e" stroke-width="1"/>
+<line x1="66.0" y1="116.0" x2="66.0" y2="536.0" stroke="#52514e" stroke-width="1"/>
+<text x="416.0" y="570.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">how close the strength is to the threshold (one part in …)</text>
+<text x="41.6" y="326.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 41.6 326.0)">turns around the center</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2" points="97.8,455.6 177.4,396.7 256.9,338.2 336.5,284.6 416.0,230.1"/>
+<circle cx="97.8" cy="455.6" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^1: 0.690 turns</title></circle>
+<circle cx="177.4" cy="396.7" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^2: 1.194 turns</title></circle>
+<circle cx="256.9" cy="338.2" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^3: 1.696 turns</title></circle>
+<circle cx="336.5" cy="284.6" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^4: 2.155 turns</title></circle>
+<circle cx="416.0" cy="230.1" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^5: 2.622 turns</title></circle>
+<circle cx="495.5" cy="182.3" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2"><title>one part in 10^6: 3.032 turns, limited by the grid</title></circle>
+<circle cx="575.1" cy="159.1" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2"><title>one part in 10^7: 3.230 turns, limited by the grid</title></circle>
+<circle cx="654.6" cy="155.1" r="6" fill="#ffffff" stroke="#eb6834" stroke-width="2"><title>one part in 10^8: 3.265 turns, limited by the grid</title></circle>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="97.8,470.6 177.4,442.4 256.9,428.9 336.5,426.6 416.0,426.4 495.5,426.4 575.1,426.4 654.6,426.4 734.2,426.4"/>
+<circle cx="97.8" cy="470.6" r="6.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^1: 0.561 turns</title></circle>
+<circle cx="177.4" cy="442.4" r="6.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^2: 0.803 turns</title></circle>
+<circle cx="256.9" cy="428.9" r="6.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^3: 0.918 turns</title></circle>
+<circle cx="336.5" cy="426.6" r="6.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^4: 0.937 turns</title></circle>
+<circle cx="416.0" cy="426.4" r="6.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^5: 0.940 turns</title></circle>
+<circle cx="495.5" cy="426.4" r="6.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^6: 0.940 turns</title></circle>
+<circle cx="575.1" cy="426.4" r="6.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^7: 0.940 turns</title></circle>
+<circle cx="654.6" cy="426.4" r="6.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^8: 0.940 turns</title></circle>
+<circle cx="734.2" cy="426.4" r="6.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^9: 0.940 turns</title></circle>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2" points="97.8,476.2 177.4,458.9 256.9,450.8 336.5,449.5 416.0,449.4 495.5,449.4 575.1,449.4 654.6,449.4 734.2,449.4"/>
+<circle cx="97.8" cy="476.2" r="6.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^1: 0.513 turns</title></circle>
+<circle cx="177.4" cy="458.9" r="6.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^2: 0.661 turns</title></circle>
+<circle cx="256.9" cy="450.8" r="6.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^3: 0.730 turns</title></circle>
+<circle cx="336.5" cy="449.5" r="6.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^4: 0.741 turns</title></circle>
+<circle cx="416.0" cy="449.4" r="6.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^5: 0.742 turns</title></circle>
+<circle cx="495.5" cy="449.4" r="6.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^6: 0.743 turns</title></circle>
+<circle cx="575.1" cy="449.4" r="6.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^7: 0.743 turns</title></circle>
+<circle cx="654.6" cy="449.4" r="6.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^8: 0.743 turns</title></circle>
+<circle cx="734.2" cy="449.4" r="6.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>one part in 10^9: 0.743 turns</title></circle>
+<text x="396.1" y="218.7" font-size="15" fill="#eb6834" text-anchor="end" font-weight="600">3.4 dimensions</text>
+<text x="396.1" y="238.7" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">half a turn more for every factor of 10</text>
+<text x="742.1" y="415.8" font-size="15" fill="#2a78d6" text-anchor="end" font-weight="600">4 dimensions</text>
+<text x="742.1" y="471.8" font-size="15" fill="#1baf7a" text-anchor="end" font-weight="600">5 dimensions</text>
+<text x="742.1" y="218.7" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">open dots: the program's grid sets the limit here</text>
+<text x="16.0" y="630.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">one shape of starting pulse, numerical evidence</text>
+<text x="16.0" y="614.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="614.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">at 3.4 dimensions the program follows two to three echoes only</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="630" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
