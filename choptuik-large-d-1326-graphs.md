@@ -301,6 +301,17 @@ All four new points were forecast before they were solved: 0.408 (solved 0.409) 
 
 The echo time of solution 3 shows no trace of the meeting: every point from D 16 to 49 fits a smooth curve within the points' own errors, about 1e-7 near D 25.7.
 
+## Every smooth echoing field at the center gives a solution nearby
+
+![Growth of the series' terms, and how far out the series holds](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/series-adds-up-1.svg)
+
+Start from the field at the center, as a function of time. The equations then give the solution around it as a sum of
+powers of the distance squared. We had shown that every term exists. Now it is proved, by hand, that the sum adds up to a
+smooth solution in every dimension above 3.
+
+This does not pick the echo's length. That comes from the next condition, that the solution also stays smooth where the
+light cone is.
+
 ## What can be derived: how the front dot starts to move
 
 **How much follows from the equations.**
