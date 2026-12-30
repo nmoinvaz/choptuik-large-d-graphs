@@ -2,6 +2,12 @@
 
 Tap a graph to enlarge it.
 
+## Solution 2 has two light rings, and they merge
+
+Moving picture. Blue: a ray of light on the inner ring. Orange: a ray on the outer ring. At D 3.53 the rings are apart, at 3.73 almost one, at 3.83 there is none and both rays leave. Below it: where the two rings sit at every dimension solved. They merge at D 3.741.
+
+![Two light rings of solution 2 at three dimensions, and their distances from the center against the dimension](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-light-rings-1.svg)
+
 ## Growth rates derived the same way
 
 How fast a disturbance of a solution grows follows from the equations at infinite dimension too, with nothing fitted.
