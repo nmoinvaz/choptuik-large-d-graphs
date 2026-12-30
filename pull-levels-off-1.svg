@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="758" viewBox="0 0 860 758" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#385cc1"]{fill:#4a6fd3}[stroke="#385cc1"]{stroke:#4a6fd3}[fill="#287ecc"]{fill:#287ecc}[stroke="#287ecc"]{stroke:#287ecc}[fill="#209d99"]{fill:#209d99}[stroke="#209d99"]{stroke:#209d99}[fill="#4aac5f"]{fill:#40a65f}[stroke="#4aac5f"]{stroke:#40a65f}[fill="#bea41b"]{fill:#9b911b}[stroke="#bea41b"]{stroke:#9b911b}[fill="#ec8e11"]{fill:#ca790d}[stroke="#ec8e11"]{stroke:#ca790d}[fill="#eb6e2e"]{fill:#da6122}[stroke="#eb6e2e"]{stroke:#da6122}[fill="#e75a3d"]{fill:#e05435}[stroke="#e75a3d"]{stroke:#e05435}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="758" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The two lowest dots meet at one strength from solution 7 on</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Strength = solution number / (dimensions − 2)</text>
+<text x="66.0" y="104.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">The strength at which a solution's two lowest dots meet</text>
+<line x1="104.0" y1="118.0" x2="104.0" y2="348.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="104.0" y="363.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="256.0" y1="118.0" x2="256.0" y2="348.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="256.0" y="363.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="408.0" y1="118.0" x2="408.0" y2="348.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="408.0" y="363.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="560.0" y1="118.0" x2="560.0" y2="348.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="560.0" y="363.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="712.0" y1="118.0" x2="712.0" y2="348.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="712.0" y="363.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="66.0" y1="348.0" x2="826.0" y2="348.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="60.0" y="352.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.11</text>
+<line x1="66.0" y1="282.3" x2="826.0" y2="282.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="60.0" y="286.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.12</text>
+<line x1="66.0" y1="216.6" x2="826.0" y2="216.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="60.0" y="220.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.13</text>
+<line x1="66.0" y1="150.9" x2="826.0" y2="150.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="60.0" y="154.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.14</text>
+<line x1="66.0" y1="348.0" x2="826.0" y2="348.0" stroke="#52514e" stroke-width="1"/>
+<line x1="66.0" y1="118.0" x2="66.0" y2="348.0" stroke="#52514e" stroke-width="1"/>
+<text x="446.0" y="382.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution number</text>
+<text x="22.5" y="233.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 22.5 233.0)">strength where the dots meet</text>
+<line x1="453.6" y1="165.3" x2="742.4" y2="165.3" stroke="#52514e" stroke-width="1.3"/>
+<text x="598.0" y="191.3" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">level at 0.138</text>
+<circle cx="104.0" cy="309.0" r="6.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 2: strength 0.1159, 19.25 dimensions</title></circle>
+<circle cx="180.0" cy="240.1" r="6.5" fill="#385cc1" stroke="#ffffff" stroke-width="1.2"><title>solution 3: strength 0.1264, 25.73 dimensions</title></circle>
+<circle cx="256.0" cy="203.1" r="6.5" fill="#287ecc" stroke="#ffffff" stroke-width="1.2"><title>solution 4: strength 0.1321, 32.29 dimensions</title></circle>
+<circle cx="332.0" cy="182.5" r="6.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 5: strength 0.1352, 38.99 dimensions</title></circle>
+<circle cx="408.0" cy="172.2" r="6.5" fill="#4aac5f" stroke="#ffffff" stroke-width="1.2"><title>solution 6: strength 0.1367, 45.88 dimensions</title></circle>
+<circle cx="484.0" cy="167.6" r="6.5" fill="#bea41b" stroke="#ffffff" stroke-width="1.2"><title>solution 7: strength 0.1375, 52.93 dimensions</title></circle>
+<circle cx="560.0" cy="166.5" r="6.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 8: strength 0.1376, 60.13 dimensions</title></circle>
+<circle cx="636.0" cy="165.8" r="6.5" fill="#eb6e2e" stroke="#ffffff" stroke-width="1.2"><title>solution 9: strength 0.1377, 67.35 dimensions</title></circle>
+<circle cx="712.0" cy="164.9" r="6.5" fill="#e75a3d" stroke="#ffffff" stroke-width="1.2"><title>solution 10: strength 0.1379, 74.53 dimensions</title></circle>
+<circle cx="788.0" cy="155.0" r="5.5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 11: strength 0.1394, 80.93 dimensions</title></circle>
+<text x="788.0" y="141.0" font-size="12" fill="#52514e" text-anchor="end" font-weight="normal">finer run under way</text>
+<text x="66.0" y="406.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">Why the rule still missed: it keeps climbing where the solutions level off (left, middle)</text>
+<text x="78.0" y="428.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">strength 0.139</text>
+<line x1="131.0" y1="440.0" x2="131.0" y2="650.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="131.0" y="665.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="201.7" y1="440.0" x2="201.7" y2="650.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="201.7" y="665.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="272.3" y1="440.0" x2="272.3" y2="650.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="272.3" y="665.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="78.0" y1="601.0" x2="290.0" y2="601.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="605.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.005</text>
+<line x1="78.0" y1="531.0" x2="290.0" y2="531.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="535.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="78.0" y1="461.0" x2="290.0" y2="461.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="465.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.005</text>
+<line x1="78.0" y1="650.0" x2="290.0" y2="650.0" stroke="#52514e" stroke-width="1"/>
+<line x1="78.0" y1="440.0" x2="78.0" y2="650.0" stroke="#52514e" stroke-width="1"/>
+<text x="184.0" y="684.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution number</text>
+<text x="21.7" y="545.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 21.7 545.0)">swing of the lowest dot, squared</text>
+<polyline fill="none" stroke="#52514e" stroke-width="2" points="95.7,619.1 131.0,579.8 166.3,549.9 201.7,526.4 237.0,507.4 272.3,491.7"/>
+<circle cx="95.7" cy="619.1" r="6.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 5: -0.0063</title></circle>
+<circle cx="131.0" cy="579.8" r="6.5" fill="#4aac5f" stroke="#ffffff" stroke-width="1.2"><title>solution 6: -0.0035</title></circle>
+<circle cx="166.3" cy="562.6" r="5.5" fill="#ffffff" stroke="#bea41b" stroke-width="2.4"><title>solution 7: -0.0023</title></circle>
+<circle cx="201.7" cy="557.9" r="5.5" fill="#ffffff" stroke="#ec8e11" stroke-width="2.4"><title>solution 8: -0.0019</title></circle>
+<circle cx="237.0" cy="551.3" r="5.5" fill="#ffffff" stroke="#eb6e2e" stroke-width="2.4"><title>solution 9: -0.0015</title></circle>
+<circle cx="272.3" cy="550.3" r="6.5" fill="#e75a3d" stroke="#ffffff" stroke-width="1.2"><title>solution 10: -0.0014</title></circle>
+<text x="222.9" y="500.4" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">the rule</text>
+<text x="346.0" y="428.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">strength 0.131</text>
+<line x1="399.0" y1="440.0" x2="399.0" y2="650.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="399.0" y="665.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="469.7" y1="440.0" x2="469.7" y2="650.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="469.7" y="665.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="540.3" y1="440.0" x2="540.3" y2="650.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="540.3" y="665.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="346.0" y1="643.0" x2="558.0" y2="643.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="340.0" y="647.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.005</text>
+<line x1="346.0" y1="573.0" x2="558.0" y2="573.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="340.0" y="577.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.010</text>
+<line x1="346.0" y1="503.0" x2="558.0" y2="503.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="340.0" y="507.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.015</text>
+<line x1="346.0" y1="650.0" x2="558.0" y2="650.0" stroke="#52514e" stroke-width="1"/>
+<line x1="346.0" y1="440.0" x2="346.0" y2="650.0" stroke="#52514e" stroke-width="1"/>
+<text x="452.0" y="684.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution number</text>
+<text x="296.1" y="545.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 296.1 545.0)">​</text>
+<polyline fill="none" stroke="#52514e" stroke-width="2" points="363.7,608.5 399.0,574.4 434.3,548.5 469.7,528.1 505.0,511.6 540.3,498.0"/>
+<circle cx="363.7" cy="608.5" r="6.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 5: +0.0075</title></circle>
+<circle cx="399.0" cy="574.4" r="6.5" fill="#4aac5f" stroke="#ffffff" stroke-width="1.2"><title>solution 6: +0.0099</title></circle>
+<circle cx="434.3" cy="561.1" r="5.5" fill="#ffffff" stroke="#bea41b" stroke-width="2.4"><title>solution 7: +0.0108</title></circle>
+<circle cx="469.7" cy="559.2" r="5.5" fill="#ffffff" stroke="#ec8e11" stroke-width="2.4"><title>solution 8: +0.0110</title></circle>
+<circle cx="505.0" cy="577.4" r="5.5" fill="#ffffff" stroke="#eb6e2e" stroke-width="2.4"><title>solution 9: +0.0097</title></circle>
+<circle cx="540.3" cy="573.1" r="6.5" fill="#e75a3d" stroke="#ffffff" stroke-width="1.2"><title>solution 10: +0.0100</title></circle>
+<text x="614.0" y="428.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">strength 0.106</text>
+<line x1="667.0" y1="440.0" x2="667.0" y2="650.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="667.0" y="665.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="737.7" y1="440.0" x2="737.7" y2="650.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="737.7" y="665.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="808.3" y1="440.0" x2="808.3" y2="650.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="808.3" y="665.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="614.0" y1="615.0" x2="826.0" y2="615.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="608.0" y="619.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.070</text>
+<line x1="614.0" y1="545.0" x2="826.0" y2="545.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="608.0" y="549.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.075</text>
+<line x1="614.0" y1="475.0" x2="826.0" y2="475.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="608.0" y="479.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.080</text>
+<line x1="614.0" y1="650.0" x2="826.0" y2="650.0" stroke="#52514e" stroke-width="1"/>
+<line x1="614.0" y1="440.0" x2="614.0" y2="650.0" stroke="#52514e" stroke-width="1"/>
+<text x="720.0" y="684.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution number</text>
+<text x="564.1" y="545.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 564.1 545.0)">​</text>
+<polyline fill="none" stroke="#52514e" stroke-width="2" points="631.7,611.6 667.0,573.1 702.3,543.9 737.7,520.8 773.0,502.2 808.3,486.8"/>
+<circle cx="631.7" cy="611.6" r="6.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 5: +0.0702</title></circle>
+<circle cx="667.0" cy="573.1" r="6.5" fill="#4aac5f" stroke="#ffffff" stroke-width="1.2"><title>solution 6: +0.0730</title></circle>
+<circle cx="702.3" cy="550.1" r="5.5" fill="#ffffff" stroke="#bea41b" stroke-width="2.4"><title>solution 7: +0.0746</title></circle>
+<circle cx="737.7" cy="502.1" r="5.5" fill="#ffffff" stroke="#ec8e11" stroke-width="2.4"><title>solution 8: +0.0781</title></circle>
+<circle cx="773.0" cy="486.4" r="5.5" fill="#ffffff" stroke="#eb6e2e" stroke-width="2.4"><title>solution 9: +0.0792</title></circle>
+<circle cx="808.3" cy="478.5" r="6.5" fill="#e75a3d" stroke="#ffffff" stroke-width="1.2"><title>solution 10: +0.0797</title></circle>
+<text x="16.0" y="746.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">spectra of 27 to 30 December 2026; the rule is made from solutions 5 and 6 only</text>
+<text x="16.0" y="730.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="730.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">filled dots: solved at exactly this strength (top: all but 11); open dots: read between solved points</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="746" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

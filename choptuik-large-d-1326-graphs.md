@@ -201,6 +201,13 @@ Bottom: the pull rule of the next section, tested on solution 10. Made from solu
 
 ![Left: the squared swing of the lowest dot against solution number over D minus 2, for solutions 5 to 11: one narrow bundle falling from about 1.2 to zero near 0.14. Right: solution 10's miss at D 74, 78 and 97: old rule 0.0148, 0.0097, 0.0086; read smoothly 0.0101, 0.0059, 0.0072; compared at equal strength as well 0.0040, 0.0040, 0.0013](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-rule-off-1.svg)
 
+**Where the two lowest dots meet.** From solution 7 on they meet at nearly one strength, 0.138 (strength = solution number /
+(dimensions − 2)). At solution 10's own strength the rule still misses: by 0.0042 at 74 dimensions, 0.0054 at 78.3 and 0.0006 at
+96.5, with a pass mark of 0.004 set before the runs. It keeps climbing where the solutions level off. Solution 11 is waiting for
+a finer run; if it follows the level, its dots meet near 81.8 dimensions.
+
+![Top: the strength at which the two lowest dots meet, solutions 2 to 11: 0.116, 0.126, 0.132, 0.135, 0.137, then 0.137 to 0.138 for solutions 7 to 10; 11 open at 0.139. Bottom: the squared swing of solutions 5 to 10 at three strengths against the rule made from solutions 5 and 6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/pull-levels-off-1.svg)
+
 **Is the echo's average enough to get the pull?** No. With only the average kept, 28 to 31 % of the pull is left. With swings
 up to 12 per echo it is right to 1 %. So the pull has to be derived from the fast detail too. These numbers are not reviewed
 yet.
