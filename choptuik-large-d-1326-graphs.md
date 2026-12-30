@@ -2,9 +2,9 @@
 
 Tap a graph to enlarge it.
 
-## A derived function for solutions 1 to 4
+## A derived function for solutions 1 to 6
 
-![Top: the echo length of solutions 1 to 4 from D 3 to 1000, four derived lines running through the solved dots. Bottom: the difference between the lines and the dots](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/exact-function-2.svg)
+![Top: the echo length of solutions 1 to 6 from D 3 to 1000, six derived lines running through the solved dots. Bottom: the difference between the lines and the dots](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/exact-function-3.svg)
 
 Every number in these functions comes from the equations at infinite dimension, one after another. No solved point at any other dimension went in.
 
@@ -14,6 +14,8 @@ Every number in these functions comes from the equations at infinite dimension, 
 | 2 | 42 | below 1e-11 | 3e-13 | 6e-8 | 0.4 % (D 4.13) |
 | 3 | 42 | below 1e-8 | 2e-9 | 0.05 % (D 6.2) | not reached |
 | 4 | 42 | below 1e-11 (D 105) | 2e-8 | 0.04 % | not reached |
+| 5 | 41 | below 1e-13 (D 105) | 1e-7 | 0.06 % (D 6.25) | not reached |
+| 6 | 31 | below 1e-14 | 0.004 % | 0.2 % (D 7.4) | not reached |
 
 "Below" means that the solved point itself is no better than that.
 
