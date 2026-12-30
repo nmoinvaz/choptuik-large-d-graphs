@@ -103,15 +103,15 @@ The line is worked out from the two rings alone. At 32, 64 and 128 ripples it mi
 
 ![the hidden light ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/hidden-ring-1.svg)
 
-From this hidden ring alone, the growth rates at 64 and 128 ripples come out within 0.017 at D 3.475 and within 0.004 at D 3.5. At D 3.55 it fails by about 0.3. There the ring's path runs into a singular point of the spacetime, also at a complex distance. A small leftover at D 3.5 (about 0.008) is not explained yet.
+From this hidden ring alone, the growth rates at 64 and 128 ripples come out within 0.017 at D 3.475 and within 0.004 at D 3.5. At D 3.55 it fails by about 0.3. There the equations change very steeply near the ring's path. Whether that is a real singular point of the spacetime or only the limit of our stored solution is not settled. A small leftover at D 3.5 (about 0.008) is not explained yet.
 
-**Do the two parts form a ring of their own?** Yes. Over half an echo they trace a closed loop, and a second loop is its exact mirror image. Below D 3.463 the imaginary part is exactly zero: the loops lie flat and become the two real rings.
+**Do the two parts form a ring of their own?** Yes. Over half an echo they trace a closed loop, and a second loop is its exact mirror image. Below D 3.4627 the imaginary part is exactly zero: there are two flat rings instead. They close in, meet, and open up into the two loops. The shape of a loop depends on the coordinates used. The meeting point and the number of turns do not.
 
-![the loops of the hidden ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/hidden-loops-1.svg)
+![the loops of the hidden ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/hidden-loops-2.svg)
 
-**The ring sets of solution 1,** as circles at their true relative size. They swell and shrink over half an echo.
+**The ring sets of solution 1,** as circles, all to one scale and in one coordinate system. They swell and shrink over half an echo.
 
-![ring sets of solution 1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-sets-1.svg)
+![ring sets of solution 1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-sets-2.svg)
 
 **Every set found so far.** Solution 1 has one set. Solutions 2 and 3 have two each. Rings are missing where the search has not found the partner yet, so there may be more sets.
 
