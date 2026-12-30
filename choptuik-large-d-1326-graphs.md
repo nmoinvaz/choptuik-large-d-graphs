@@ -208,6 +208,14 @@ a finer run; if it follows the level, its dots meet near 81.8 dimensions.
 
 ![Top: the strength at which the two lowest dots meet, solutions 2 to 11: 0.116, 0.126, 0.132, 0.135, 0.137, then 0.137 to 0.138 for solutions 7 to 10; 11 open at 0.139. Bottom: the squared swing of solutions 5 to 10 at three strengths against the rule made from solutions 5 and 6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/pull-levels-off-1.svg)
 
+**Why the rule misses, and what is elliptical.** For solutions 5 to 10 the swing of the lowest dot falls along one straight line
+against the logarithm of the echo's length, with one slope, 1.84. It leaves the line only when the two dots get close, and that
+last stretch is where the rule misses. The line was found after trying five ways of measuring the echo; solution 11 at 96.5 and 100
+dimensions is now being solved as a blind test. The steps between the growth dots are elliptical: an elliptic integral gives them
+within 4 %, but puts the dots about half a step off.
+
+![Top: swing of the lowest dot of solutions 5 to 10 against the length of the echo on a log scale, on one straight line until the last stretch, with an ellipse for comparison. Bottom: solution 10's solved growth dots and those from the elliptic curve alone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/swing-straight-line-1.svg)
+
 **Is the echo's average enough to get the pull?** No. With only the average kept, 28 to 31 % of the pull is left. With swings
 up to 12 per echo it is right to 1 %. So the pull has to be derived from the fast detail too. These numbers are not reviewed
 yet.
