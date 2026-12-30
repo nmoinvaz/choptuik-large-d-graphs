@@ -105,6 +105,10 @@ The line is worked out from the two rings alone. At 32, 64 and 128 ripples it mi
 
 From this hidden ring alone, the growth rates at 64 and 128 ripples come out within 0.017 at D 3.475 and within 0.004 at D 3.5. At D 3.55 it fails by about 0.3. There the ring's path runs into a singular point of the spacetime, also at a complex distance. A small leftover at D 3.5 (about 0.008) is not explained yet.
 
+**Do the two parts form a ring of their own?** Yes. Over half an echo they trace a closed loop, and a second loop is its exact mirror image. Below D 3.463 the imaginary part is exactly zero: the loops lie flat and become the two real rings.
+
+![the loops of the hidden ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/hidden-loops-1.svg)
+
 ## The two lowest dots meet, as a movie
 
 ![Animation: the growth dots of solution 4 as the dimension falls from infinity to 30.5; the two lowest run down to the middle line, meet near D 32.3 and part along it](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/dots-move-2.svg)
