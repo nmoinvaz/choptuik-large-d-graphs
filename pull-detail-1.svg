@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="552" viewBox="0 0 860 552" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#209d99"]{fill:#209d99}[stroke="#209d99"]{stroke:#209d99}[fill="#ec8e11"]{fill:#ca790d}[stroke="#ec8e11"]{stroke:#ca790d}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="552" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The pull between the two lowest dots needs the echo's fast detail</text>
+<text x="24.0" y="48.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Infinite dimensions. The solved spacetime is smoothed, then the pull is calculated again.</text>
+<line x1="119.3" y1="104.0" x2="119.3" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="119.3" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="343.9" y1="104.0" x2="343.9" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="343.9" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="568.4" y1="104.0" x2="568.4" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="568.4" y="479.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="80.0" y1="464.0" x2="720.0" y2="464.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="468.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="80.0" y1="335.4" x2="720.0" y2="335.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="339.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="80.0" y1="206.9" x2="720.0" y2="206.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="210.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="80.0" y1="464.0" x2="720.0" y2="464.0" stroke="#52514e" stroke-width="1"/>
+<line x1="80.0" y1="104.0" x2="80.0" y2="464.0" stroke="#52514e" stroke-width="1"/>
+<text x="400.0" y="498.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">fastest swings kept, per echo</text>
+<text x="42.9" y="284.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 42.9 284.0)">pull, % of the solved one</text>
+<text x="119.3" y="481.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">average only</text>
+<text x="231.6" y="481.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">2</text>
+<text x="343.9" y="481.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">4</text>
+<text x="456.1" y="481.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">8</text>
+<text x="568.4" y="481.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">12</text>
+<text x="680.7" y="481.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">all</text>
+<line x1="80.0" y1="206.9" x2="720.0" y2="206.9" stroke="#52514e" stroke-width="1.4"/>
+<text x="728.0" y="210.9" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">solved</text>
+<path d="M119.3,384.4 L231.6,325.6 L343.9,198.3 L456.1,201.3 L568.4,206.6 L680.7,206.9" fill="none" stroke="#4a3aa7" stroke-width="2.4"/>
+<g><circle cx="119.3" cy="384.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 3, up to 0: 31.0 %</title></g>
+<g><circle cx="231.6" cy="325.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 3, up to 2: 53.8 %</title></g>
+<g><circle cx="343.9" cy="198.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 3, up to 4: 103.3 %</title></g>
+<g><circle cx="456.1" cy="201.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 3, up to 8: 102.1 %</title></g>
+<g><circle cx="568.4" cy="206.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 3, up to 12: 100.1 %</title></g>
+<g><circle cx="680.7" cy="206.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 3, up to all: 100.0 %</title></g>
+<text x="728.0" y="344.0" font-size="12" fill="#4a3aa7" text-anchor="start" font-weight="bold">solution 3</text>
+<path d="M119.3,387.4 L231.6,431.4 L343.9,155.2 L456.1,210.6 L568.4,208.5 L680.7,206.9" fill="none" stroke="#209d99" stroke-width="2.4"/>
+<g><circle cx="119.3" cy="387.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 4, up to 0: 29.8 %</title></g>
+<g><circle cx="231.6" cy="431.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 4, up to 2: 12.7 %</title></g>
+<g><circle cx="343.9" cy="155.2" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 4, up to 4: 120.1 %</title></g>
+<g><circle cx="456.1" cy="210.6" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 4, up to 8: 98.6 %</title></g>
+<g><circle cx="568.4" cy="208.5" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 4, up to 12: 99.4 %</title></g>
+<g><circle cx="680.7" cy="206.9" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 4, up to all: 100.0 %</title></g>
+<text x="728.0" y="362.0" font-size="12" fill="#209d99" text-anchor="start" font-weight="bold">solution 4</text>
+<path d="M119.3,389.7 L231.6,439.6 L343.9,126.7 L456.1,218.8 L568.4,205.8 L680.7,206.9" fill="none" stroke="#ec8e11" stroke-width="2.4"/>
+<g><circle cx="119.3" cy="389.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 5, up to 0: 28.9 %</title></g>
+<g><circle cx="231.6" cy="439.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 5, up to 2: 9.5 %</title></g>
+<g><circle cx="343.9" cy="126.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 5, up to 4: 131.2 %</title></g>
+<g><circle cx="456.1" cy="218.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 5, up to 8: 95.4 %</title></g>
+<g><circle cx="568.4" cy="205.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 5, up to 12: 100.4 %</title></g>
+<g><circle cx="680.7" cy="206.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 5, up to all: 100.0 %</title></g>
+<text x="728.0" y="380.0" font-size="12" fill="#ec8e11" text-anchor="start" font-weight="bold">solution 5</text>
+<path d="M119.3,391.5 L231.6,381.1 L343.9,127.8 L456.1,220.0 L568.4,204.3 L680.7,206.9" fill="none" stroke="#e34948" stroke-width="2.4"/>
+<g><circle cx="119.3" cy="391.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 6, up to 0: 28.2 %</title></g>
+<g><circle cx="231.6" cy="381.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 6, up to 2: 32.2 %</title></g>
+<g><circle cx="343.9" cy="127.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 6, up to 4: 130.7 %</title></g>
+<g><circle cx="456.1" cy="220.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 6, up to 8: 94.9 %</title></g>
+<g><circle cx="568.4" cy="204.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 6, up to 12: 101.0 %</title></g>
+<g><circle cx="680.7" cy="206.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 6, up to all: 100.0 %</title></g>
+<text x="728.0" y="398.0" font-size="12" fill="#e34948" text-anchor="start" font-weight="bold">solution 6</text>
+<text x="16.0" y="540.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">issue 1326, solver/newmath/pull_average.py, not reviewed yet</text>
+<a href="github.com/nmoinvaz/choptuik-large-d"><text x="844" y="540" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

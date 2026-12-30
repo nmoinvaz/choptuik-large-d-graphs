@@ -120,9 +120,12 @@ longer sets the rate.
 
 ![ring sets of solution 1](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-sets-2.svg)
 
-**Every set found so far.** Solution 1 has one set. Solutions 2 and 3 have two each. Rings are missing where the search has not found the partner yet, so there may be more sets.
+**Every ring found so far.** In each set the two rings meet, and above that dimension the ring goes on hidden. The height is how
+many turns light makes around the center in half an echo. The meeting points sit at 0.98, 1.51 and 2.03 turns for solutions
+1, 2 and 3: about half a turn more per solution. That is three points, so it is a lead, not a rule. The new tables are
+not reviewed yet.
 
-![map of the ring sets](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-map-1.svg)
+![turns of light per half echo on the rings of solutions 1 to 3 against the dimension](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/ring-map-2.svg)
 
 **Through the meeting point.** The gap between solution 1's two rings, squared, falls in a straight line. It is zero at D 3.4627 and goes on below zero, where the gap is imaginary. The line uses only the three real pairs nearest the crossing, and the two hidden rings lie on it to 0.4 %. The rings do not end there: they carry on as the hidden ring.
 
@@ -197,6 +200,12 @@ Bottom: the pull rule of the next section, tested on solution 10. Made from solu
 **Why the rule was off at solution 10** (29 December)
 
 ![Left: the squared swing of the lowest dot against solution number over D minus 2, for solutions 5 to 11: one narrow bundle falling from about 1.2 to zero near 0.14. Right: solution 10's miss at D 74, 78 and 97: old rule 0.0148, 0.0097, 0.0086; read smoothly 0.0101, 0.0059, 0.0072; compared at equal strength as well 0.0040, 0.0040, 0.0013](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/why-rule-off-1.svg)
+
+**Is the echo's average enough to get the pull?** No. With only the average kept, 28 to 31 % of the pull is left. With swings
+up to 12 per echo it is right to 1 %. So the pull has to be derived from the fast detail too. These numbers are not reviewed
+yet.
+
+![the pull left when the solved spacetime is smoothed, solutions 3 to 6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/pull-detail-1.svg)
 
 Two things were wrong with the rule, and no part of the physics is missing. It compared solutions when their dots stood equally high, instead of when they are pulled equally hard. And it read roughly between the solved points of 5 and 6. Reaching from 6 out to 10 multiplied both errors. With both fixed, the same two solutions bring solution 10 under the pass mark at all three dimensions. This was found after seeing the misses, so new runs are now testing it.
 
