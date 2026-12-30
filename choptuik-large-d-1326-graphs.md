@@ -393,6 +393,18 @@ measured, not proved: the proof only reaches the orange line.
 This does not pick the echo's length. That comes from the next condition, that the solution also stays smooth at the
 light cone.
 
+### What pins down an echoing solution
+
+![Three free curves on top: the field and the clock at the center, the outgoing wave at the light cone. Below, three curves halfway that agree whether built from the center or from the light cone](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/count-1.svg)
+
+Three curves are free: the field at the center, how fast time runs there, and the outgoing wave at the light cone. Build
+the solution outward from the center and inward from the light cone. Where the two meet, three curves have to agree, and
+the fourth then agrees by itself. In solution 1 at four dimensions they agree to 14 digits.
+
+So there are as many conditions as free curves. That is why these solutions are expected one by one, not in a continuous
+family. The count is proved. That the matching has no hidden slack was tested on solution 1 only, and the count alone does
+not prove that a solution exists.
+
 ## What can be derived: how the front dot starts to move
 
 **How much follows from the equations.**
