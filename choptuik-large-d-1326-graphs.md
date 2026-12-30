@@ -88,7 +88,15 @@ The same twelve rays of light, now on solution 2. Its ring ends between D 3.73 a
 
 Yes. Each dot is the dimension where a wave of that shape stops growing. The purple one is a twist of the geometry itself, and every wave of either kind stops between D 3.48 and 3.55, just above the last light ring. Waves with many ups and downs behave alike, because short waves travel like light.
 
-Two programs that share no code agree on the growth rates to about 0.001. The third kind, where the field and the geometry move together, is not computed at these dimensions.
+Two programs that share no code agree on the growth rates to about 0.001. The third kind, where the field and the geometry move together, is below.
+
+**The third kind: going out of round.** First results, not reviewed. Here the field and the geometry change shape together. The
+slowest shape, with 2 lobes, dies out at exactly 4 dimensions (rate −0.017) and grows below about 3.97. Shapes with more lobes
+start growing lower down, from 3.67 (3 lobes) to 3.56 (6 lobes). There is no solved point between 3.8 and 4 yet; states at 3.85,
+3.90 and 3.95 are being solved. No whole number of dimensions lies between 3 and 4, so this is about the equations continued
+between them.
+
+![Growth rate of out-of-round shapes on solution 1 against the number of dimensions, 3.5 to 4: 2 lobes falls from 0.44 to -0.017 at 4, crossing 0 at 3.97; 3 lobes crosses at 3.67, 4 lobes at 3.60, 6 lobes at 3.56](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/shape-waves-1.svg)
 
 
 ### Why do the ripples stop near D 3.5?
