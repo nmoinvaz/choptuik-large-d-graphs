@@ -97,7 +97,13 @@ Two programs that share no code agree on the growth rates to about 0.001. The th
 
 Solution 1 has two rings light can follow. They meet and vanish at D 3.463. Ripples lose their growth a little above that, and the finer the ripples, the closer to 3.463.
 
-The line is worked out from the two rings alone. At 32, 64 and 128 ripples it misses the solved dots by 1.2, 0.7 and 2.2 % of their distance from 3.463, at 16 ripples by 3.9 %. This is the fifth form tried. Growth rates away from the dots still miss, by up to 0.14, so it is not finished. A test at 256 ripples and an independent derivation are running.
+The line is worked out from the two rings alone. At 32, 64 and 128 ripples it misses the solved dots by 1.2, 0.7 and 2.2 % of their distance from 3.463, at 16 ripples by 3.9 %. Its growth rates away from the dots were off by up to 0.14. The next graph shows why.
+
+**Why it was off.** That line stretched ring numbers from below D 3.463 to above it. The ring itself can be solved there. It has a complex distance: an ordinary part and an imaginary part.
+
+![the hidden light ring](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/hidden-ring-1.svg)
+
+From this hidden ring alone, the growth rates at 64 and 128 ripples come out within 0.017 at D 3.475 and within 0.004 at D 3.5. At D 3.55 it fails by about 0.3. There the ring's path runs into a singular point of the spacetime, also at a complex distance. A small leftover at D 3.5 (about 0.008) is not explained yet.
 
 ## The two lowest dots meet, as a movie
 
