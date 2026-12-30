@@ -2,6 +2,18 @@
 
 Tap a graph to enlarge it.
 
+## Growth rates derived the same way
+
+How fast a disturbance of a solution grows follows from the equations at infinite dimension too, with nothing fitted.
+
+The growth rate of solution 1 gives the critical exponent. Top: derived line and solved points. Bottom: how far they are apart.
+
+![Critical exponent of solution 1 against the dimension, derived line and solved points](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/derived-exponent-1.svg)
+
+Solutions 2 and up have two lowest rates that swing together at high dimensions and meet at a lower one. The meeting dimensions are derived.
+
+![The square of the swing against the dimension for solutions 2 to 7, with the derived meetings](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/rates-meet-derived-1.svg)
+
 ## A derived function for solutions 1 to 7
 
 ![Top: the echo length of solutions 1 to 7 from D 3 to 1000, seven derived lines running through the solved dots. Bottom: the difference between the lines and the dots](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/exact-function-4.svg)
