@@ -131,6 +131,16 @@ The most stubborn out-of-round shape has two lobes. At 5 to 10 dimensions it die
 
 ![Growth rate of the two-lobed shape against dimension: +0.44 at 3.5, +0.015 at 3.95, -0.017 at 4, -0.37 at 5, -0.44 at 10, -0.062 at 60, -0.0003 at 10,000](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/four-at-the-edge-1.svg)
 
+### The old puzzle: do collapses stay round?
+
+In 1999, Martín-García and Gundlach calculated that small out-of-round distortions fade at four dimensions. In 2003, Choptuik, Hirschmann, Liebling and Pretorius simulated collapses that went out of round instead.
+
+![Top: change of a two-lobed distortion per swing against dimension, +113 % at 3.5, +3 % at 3.95, -3 % at 4, -45 % at 5. Bottom: the same change at four dimensions against the size of the distortion, about -3 % for small ones and +36 % for the largest simulated one](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/old-puzzle-1.svg)
+
+Small distortions do fade at four dimensions, by 3 % per swing. Two programs agree on that. It is slow because four sits just above 3.97, where fading turns into growth. Why the turn is at 3.97 is not known.
+
+Large distortions may behave differently. The simulated curves fit an added term that makes a distortion grow once it is larger than about 0.045. One curve alone fixes that term, so this part is a lead and not a result.
+
 ### Following each growth line
 
 Two slow two-lobed shapes of solution 1, followed from 3.4 to 10,000 dimensions.
