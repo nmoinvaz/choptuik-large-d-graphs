@@ -2,6 +2,14 @@
 
 Tap a graph to enlarge it.
 
+## A derived function for solution 1
+
+![Top: the echo length of solution 1 from D 3.05 to 1000, a line from a derived 19-term formula running through the solved dots. Bottom: how far 5, 9, 13 and 19 terms are from the solved points](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/exact-function-1.svg)
+
+Every number in the formula comes from the equations at infinite dimension, one after another. No solved point at any other dimension went in. With 19 terms it misses four dimensions by 4 parts in a million, and ten dimensions by 3 parts in 100 billion.
+
+The formula is a series, Δ(D) = 2π / (c₀ + c₁z + c₂z² + …), where z depends only on D. It is not a closed form in known constants. That it converges at every D above 3 is what the numbers show, not a proof.
+
 ## What happens at D 3.5
 
 **When gravity echoes**
@@ -70,9 +78,9 @@ D 3.5 lies just past the end of the ring. Light can no longer circle, but it sti
 
 ![Top: the two rings of solution 1 run together and meet at D 3.4627, those of solution 2 at 3.741. Bottom: light started where solution 1's ring was stays more than 4 echoes at D 3.4628, 1 echo at 3.475 and 0.4 at 3.6](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/rings-meet-1.svg)
 
-**How long light lingers.** The first forecast was 30 % too short. Most of that was our own slip: it gave light its first push half a step early. With a balanced start and the same two constants it gives 1.04 echoes at D 3.475, where light takes 1.03, and 0.59 at D 3.5, where light takes 0.61. This was found after seeing the answer, so a blind test comes next.
+**How long light lingers.** The first forecast was about 30 % too short, because it gave light its whole first push at once. The new forecast follows how each half echo moves the light, continued from the dimensions where rings still exist. Its five values were stored before the light was followed, and all five came out within 0.01 %.
 
-![Echoes until light has left, D 3.4628 to 3.5: dots for light followed through the solution, a dashed line for the old forecast below them, a solid line for the corrected one running through them](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/stay-forecast-1.svg)
+![Echoes until light has left, for solution 1 from D 3.463 to 3.49 and solution 2 at D 3.745 and 3.75: the new forecast runs through all five dots of light followed afterwards, the old one lies below them](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/stay-forecast-2.svg)
 
 *Corrected on 29 December 2026: an earlier picture here showed a ring at D 3.5 "with the echo averaged out". That depends on how the average is taken, so it is not a property of the solution.*
 
