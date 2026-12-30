@@ -1,0 +1,365 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1038" viewBox="0 0 960 1038" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#209d99"]{fill:#209d99}[stroke="#209d99"]{stroke:#209d99}[fill="#ec8e11"]{fill:#ca790d}[stroke="#ec8e11"]{stroke:#ca790d}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="960" height="1038" fill="#ffffff"/>
+<text x="60.0" y="34.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Echo length by dimension: derived from the equations, checked against solved points</text>
+<text x="60.0" y="50.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">The lines are derived at infinite dimension only. Each line stops where its terms no longer agree to 1 %.</text>
+<line x1="160.3" y1="96.0" x2="160.3" y2="446.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="160.3" y="461.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="255.8" y1="96.0" x2="255.8" y2="446.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="255.8" y="461.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="351.3" y1="96.0" x2="351.3" y2="446.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="351.3" y="461.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="477.4" y1="96.0" x2="477.4" y2="446.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="477.4" y="461.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="572.9" y1="96.0" x2="572.9" y2="446.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="572.9" y="461.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="668.4" y1="96.0" x2="668.4" y2="446.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="668.4" y="461.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">200</text>
+<line x1="794.5" y1="96.0" x2="794.5" y2="446.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="794.5" y="461.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">500</text>
+<line x1="890.0" y1="96.0" x2="890.0" y2="446.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="890.0" y="461.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1000</text>
+<line x1="90.0" y1="318.7" x2="890.0" y2="318.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="322.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="90.0" y1="159.6" x2="890.0" y2="159.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="163.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="90.0" y1="446.0" x2="890.0" y2="446.0" stroke="#52514e" stroke-width="1"/>
+<line x1="90.0" y1="96.0" x2="90.0" y2="446.0" stroke="#52514e" stroke-width="1"/>
+<text x="490.0" y="480.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="59.2" y="271.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 59.2 271.0)">echo length (period) Δ</text>
+<g><circle cx="91.9" cy="400.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 3.0425: solved 2.42627104, derived 2.42561768</title></g>
+<g><circle cx="101.0" cy="376.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 3.25: solved 3.19315381, derived 3.19313657</title></g>
+<g><circle cx="110.2" cy="369.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 3.475: solved 3.41161964, derived 3.41161801</title></g>
+<g><circle cx="120.4" cy="367.5" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 3.74: solved 3.46665279, derived 3.46665263</title></g>
+<g><circle cx="129.6" cy="368.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 4: solved 3.44545240, derived 3.44545238</title></g>
+<g><circle cx="145.8" cy="371.5" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 4.5: solved 3.34113738, derived 3.34113738</title></g>
+<g><circle cx="160.3" cy="375.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 5: solved 3.22170194, derived 3.22170194</title></g>
+<g><circle cx="173.5" cy="378.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 5.5: solved 3.10968258, derived 3.10968258</title></g>
+<g><circle cx="185.5" cy="382.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 6: solved 3.00948322, derived 3.00948322</title></g>
+<g><circle cx="204.2" cy="386.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 6.875: solved 2.86140917, derived 2.86140917</title></g>
+<g><circle cx="220.7" cy="390.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 7.75: solved 2.74175919, derived 2.74175919</title></g>
+<g><circle cx="237.4" cy="394.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 8.75: solved 2.63108304, derived 2.63108304</title></g>
+<g><circle cx="259.2" cy="398.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 10.25: solved 2.50202199, derived 2.50202199</title></g>
+<g><circle cx="278.0" cy="401.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 11.75: solved 2.40340971, derived 2.40340971</title></g>
+<g><circle cx="297.1" cy="404.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 13.5: solved 2.31413922, derived 2.31413922</title></g>
+<g><circle cx="317.3" cy="406.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 15.625: solved 2.23089110, derived 2.23089110</title></g>
+<g><circle cx="338.1" cy="409.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 18.1752: solved 2.15513368, derived 2.15513368</title></g>
+<g><circle cx="359.5" cy="411.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 21.2402: solved 2.08679110, derived 2.08679110</title></g>
+<g><circle cx="381.0" cy="413.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 24.8297: solved 2.02706919, derived 2.02706919</title></g>
+<g><circle cx="403.0" cy="415.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 29.1258: solved 1.97399158, derived 1.97399158</title></g>
+<g><circle cx="425.2" cy="416.5" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 34.219: solved 1.92754857, derived 1.92754857</title></g>
+<g><circle cx="447.6" cy="417.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 40.2715: solved 1.88700067, derived 1.88700067</title></g>
+<g><circle cx="470.0" cy="418.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 47.3744: solved 1.85213355, derived 1.85213355</title></g>
+<g><circle cx="492.9" cy="419.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 55.9336: solved 1.82148625, derived 1.82148625</title></g>
+<g><circle cx="515.7" cy="420.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 66.0208: solved 1.79526202, derived 1.79526202</title></g>
+<g><circle cx="538.7" cy="421.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 78: solved 1.77269482, derived 1.77269482</title></g>
+<g><circle cx="561.4" cy="422.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 92: solved 1.75359354, derived 1.75359354</title></g>
+<g><circle cx="584.8" cy="422.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 109: solved 1.73686044, derived 1.73686044</title></g>
+<g><circle cx="608.0" cy="423.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 129: solved 1.72272002, derived 1.72272002</title></g>
+<g><circle cx="631.5" cy="423.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 153: solved 1.71055600, derived 1.71055600</title></g>
+<g><circle cx="654.6" cy="423.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 181: solved 1.70038730, derived 1.70038730</title></g>
+<g><circle cx="678.3" cy="424.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 214.9: solved 1.69158147, derived 1.69158147</title></g>
+<g><circle cx="701.7" cy="424.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 254.802: solved 1.68418920, derived 1.68418920</title></g>
+<g><circle cx="724.2" cy="424.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 300: solved 1.67817102, derived 1.67817102</title></g>
+<g><circle cx="749.3" cy="424.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 360: solved 1.67249979, derived 1.67249979</title></g>
+<g><circle cx="774.4" cy="424.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 432: solved 1.66776129, derived 1.66776129</title></g>
+<g><circle cx="799.7" cy="424.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 519: solved 1.66378087, derived 1.66378087</title></g>
+<g><circle cx="824.6" cy="425.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 622: solved 1.66050181, derived 1.66050181</title></g>
+<g><circle cx="849.8" cy="425.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 747: solved 1.65773267, derived 1.65773267</title></g>
+<g><circle cx="874.9" cy="425.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 896: solved 1.65543824, derived 1.65543824</title></g>
+<g><circle cx="890.0" cy="425.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 1000: solved 1.65424085, derived 1.65424085</title></g>
+<path d="M890.00,425.18 L886.85,425.18 L883.71,425.17 L880.56,425.16 L877.42,425.15 L874.27,425.14 L871.13,425.14 L867.98,425.13 L864.84,425.12 L861.69,425.11 L858.55,425.10 L855.41,425.09 L852.26,425.08 L849.12,425.07 L845.98,425.06 L842.83,425.05 L839.69,425.04 L836.55,425.03 L833.40,425.02 L830.26,425.01 L827.12,424.99 L823.98,424.98 L820.83,424.97 L817.69,424.96 L814.55,424.94 L811.41,424.93 L808.27,424.92 L805.13,424.90 L801.99,424.89 L798.85,424.88 L795.71,424.86 L792.57,424.85 L789.43,424.83 L786.29,424.82 L783.15,424.80 L780.02,424.78 L776.88,424.77 L773.74,424.75 L770.60,424.73 L767.47,424.71 L764.33,424.70 L761.19,424.68 L758.06,424.66 L754.92,424.64 L751.79,424.62 L748.65,424.60 L745.52,424.58 L742.38,424.56 L739.25,424.53 L736.12,424.51 L732.99,424.49 L729.85,424.47 L726.72,424.44 L723.59,424.42 L720.46,424.39 L717.33,424.37 L714.20,424.34 L711.07,424.31 L707.94,424.29 L704.81,424.26 L701.69,424.23 L698.56,424.20 L695.43,424.17 L692.31,424.14 L689.18,424.11 L686.06,424.08 L682.93,424.05 L679.81,424.01 L676.69,423.98 L673.56,423.94 L670.44,423.91 L667.32,423.87 L664.20,423.83 L661.08,423.80 L657.97,423.76 L654.85,423.72 L651.73,423.68 L648.61,423.64 L645.50,423.59 L642.38,423.55 L639.27,423.51 L636.16,423.46 L633.05,423.42 L629.94,423.37 L626.83,423.32 L623.72,423.27 L620.61,423.22 L617.50,423.17 L614.40,423.12 L611.29,423.06 L608.19,423.01 L605.08,422.95 L601.98,422.90 L598.88,422.84 L595.78,422.78 L592.69,422.72 L589.59,422.65 L586.49,422.59 L583.40,422.53 L580.31,422.46 L577.21,422.39 L574.12,422.32 L571.03,422.25 L567.95,422.18 L564.86,422.11 L561.78,422.03 L558.69,421.95 L555.61,421.88 L552.53,421.80 L549.45,421.71 L546.38,421.63 L543.30,421.55 L540.23,421.46 L537.16,421.37 L534.09,421.28 L531.02,421.19 L527.96,421.09 L524.89,421.00 L521.83,420.90 L518.77,420.80 L515.71,420.70 L512.66,420.59 L509.61,420.49 L506.55,420.38 L503.51,420.27 L500.46,420.15 L497.41,420.04 L494.37,419.92 L491.33,419.80 L488.30,419.68 L485.26,419.55 L482.23,419.43 L479.20,419.30 L476.18,419.16 L473.15,419.03 L470.13,418.89 L467.11,418.75 L464.10,418.61 L461.09,418.46 L458.08,418.32 L455.07,418.16 L452.07,418.01 L449.07,417.85 L446.08,417.69 L443.09,417.53 L440.10,417.36 L437.11,417.19 L434.13,417.02 L431.15,416.85 L428.18,416.67 L425.21,416.49 L422.24,416.30 L419.28,416.11 L416.32,415.92 L413.37,415.72 L410.42,415.53 L407.48,415.32 L404.54,415.12 L401.60,414.91 L398.67,414.69 L395.74,414.48 L392.82,414.26 L389.91,414.03 L386.99,413.80 L384.09,413.57 L381.19,413.33 L378.29,413.09 L375.40,412.85 L372.52,412.60 L369.64,412.34 L366.76,412.09 L363.90,411.83 L361.04,411.56 L358.18,411.29 L355.33,411.02 L352.49,410.74 L349.65,410.45 L346.82,410.17 L344.00,409.87 L341.18,409.58 L338.37,409.28 L335.57,408.97 L332.78,408.66 L329.99,408.35 L327.21,408.03 L324.43,407.70 L321.67,407.37 L318.91,407.04 L316.16,406.70 L313.42,406.35 L310.69,406.01 L307.96,405.65 L305.25,405.29 L302.54,404.93 L299.84,404.56 L297.15,404.19 L294.47,403.81 L291.80,403.43 L289.14,403.04 L286.49,402.65 L283.84,402.25 L281.21,401.84 L278.59,401.44 L275.97,401.02 L273.37,400.60 L270.78,400.18 L268.20,399.75 L265.63,399.32 L263.07,398.88 L260.52,398.44 L257.98,397.99 L255.46,397.54 L252.94,397.08 L250.44,396.62 L247.95,396.15 L245.47,395.68 L243.00,395.21 L240.55,394.73 L238.11,394.24 L235.68,393.75 L233.26,393.26 L230.86,392.76 L228.47,392.26 L226.09,391.75 L223.73,391.24 L221.38,390.73 L219.05,390.21 L216.72,389.69 L214.42,389.17 L212.12,388.64 L209.84,388.11 L207.58,387.58 L205.33,387.04 L203.09,386.51 L200.87,385.97 L198.67,385.42 L196.48,384.88 L194.30,384.33 L192.15,383.79 L190.00,383.24 L187.87,382.69 L185.76,382.14 L183.67,381.59 L181.59,381.04 L179.52,380.50 L177.48,379.95 L175.45,379.41 L173.43,378.86 L171.44,378.32 L169.46,377.79 L167.49,377.25 L165.55,376.72 L163.62,376.20 L161.70,375.68 L159.81,375.16 L157.93,374.66 L156.07,374.16 L154.23,373.67 L152.40,373.19 L150.60,372.71 L148.81,372.25 L147.03,371.81 L145.28,371.37 L143.54,370.95 L141.82,370.55 L140.12,370.16 L138.44,369.79 L136.78,369.44 L135.13,369.12 L133.50,368.81 L131.89,368.54 L130.30,368.29 L128.72,368.07 L127.17,367.88 L125.63,367.73 L124.11,367.61 L122.60,367.54 L121.12,367.51 L119.65,367.53 L118.20,367.60 L116.77,367.73 L115.36,367.92 L113.96,368.17 L112.59,368.50 L111.23,368.91 L109.88,369.41 L108.56,370.00 L107.25,370.70 L105.96,371.52 L104.69,372.47 L103.44,373.56 L102.20,374.82 L100.98,376.27 L99.78,377.94 L98.59,379.86 L97.42,382.08 L96.27,384.66 L95.13,387.68" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<g><circle cx="91.8" cy="201.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 3.04: solved 8.67393023, derived 9.99291261</title></g>
+<g><circle cx="100.5" cy="188.0" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 3.2375: solved 9.10701474, derived 10.46623105</title></g>
+<g><circle cx="112.5" cy="202.0" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 3.53125: solved 8.66916345, derived 9.25742227</title></g>
+<g><circle cx="120.0" cy="214.9" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 3.73125: solved 8.26299913, derived 8.51396535</title></g>
+<g><circle cx="134.1" cy="241.6" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 4.13125: solved 7.42431744, derived 7.45183846</title></g>
+<g><circle cx="143.7" cy="260.2" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 4.43125: solved 6.83817128, derived 6.84232840</title></g>
+<g><circle cx="158.4" cy="286.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 4.93125: solved 6.01545830, derived 6.01563924</title></g>
+<g><circle cx="171.7" cy="306.5" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 5.43125: solved 5.38516995, derived 5.38518020</title></g>
+<g><circle cx="188.4" cy="326.9" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 6.13125: solved 4.74370338, derived 4.74370368</title></g>
+<g><circle cx="204.4" cy="342.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 6.88672: solved 4.25631501, derived 4.25631504</title></g>
+<g><circle cx="220.7" cy="355.1" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 7.75: solved 3.85781689, derived 3.85781689</title></g>
+<g><circle cx="241.3" cy="367.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 9: solved 3.45665126, derived 3.45665126</title></g>
+<g><circle cx="255.8" cy="375.2" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 10: solved 3.22621216, derived 3.22621216</title></g>
+<g><circle cx="280.9" cy="385.5" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 12: solved 2.90255923, derived 2.90255923</title></g>
+<g><circle cx="293.8" cy="389.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 13.1786: solved 2.76516075, derived 2.76516075</title></g>
+<g><circle cx="320.5" cy="397.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 16: solved 2.52788126, derived 2.52788126</title></g>
+<g><circle cx="337.2" cy="401.3" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 18.058: solved 2.40573246, derived 2.40573246</title></g>
+<g><circle cx="354.5" cy="404.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 20.4744: solved 2.29573434, derived 2.29573434</title></g>
+<g><circle cx="375.2" cy="408.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 23.8003: solved 2.18260982, derived 2.18260982</title></g>
+<g><circle cx="400.1" cy="412.0" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 28.5071: solved 2.06903685, derived 2.06903685</title></g>
+<g><circle cx="430.0" cy="415.5" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 35.4278: solved 1.95778214, derived 1.95778214</title></g>
+<g><circle cx="443.2" cy="416.9" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 39: solved 1.91594178, derived 1.91594178</title></g>
+<g><circle cx="468.9" cy="419.1" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 47: solved 1.84535434, derived 1.84535434</title></g>
+<g><circle cx="490.6" cy="420.7" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 55: solved 1.79525800, derived 1.79525800</title></g>
+<g><circle cx="513.6" cy="422.1" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 65: solved 1.74988615, derived 1.74988615</title></g>
+<g><circle cx="542.2" cy="423.6" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 80: solved 1.70294621, derived 1.70294621</title></g>
+<g><circle cx="568.5" cy="424.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 96.8499: solved 1.66741814, derived 1.66741814</title></g>
+<g><circle cx="572.9" cy="424.9" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 100: solved 1.66209212, derived 1.66209212</title></g>
+<g><circle cx="598.0" cy="425.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 120: solved 1.63474270, derived 1.63474270</title></g>
+<g><circle cx="619.2" cy="426.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 140: solved 1.61514205, derived 1.61514205</title></g>
+<g><circle cx="646.0" cy="427.1" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 170: solved 1.59432169, derived 1.59432169</title></g>
+<g><circle cx="681.5" cy="427.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 220: solved 1.57215636, derived 1.57215636</title></g>
+<g><circle cx="699.1" cy="428.1" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 250: solved 1.56308621, derived 1.56308621</title></g>
+<g><circle cx="724.2" cy="428.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 300: solved 1.55197807, derived 1.55197807</title></g>
+<g><circle cx="749.3" cy="428.7" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 360: solved 1.54270160, derived 1.54270160</title></g>
+<g><circle cx="753.5" cy="428.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 371.121: solved 1.54131012, derived 1.54131012</title></g>
+<g><circle cx="799.7" cy="429.2" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 519: solved 1.52845545, derived 1.52845545</title></g>
+<g><circle cx="849.8" cy="429.5" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 747: solved 1.51858329, derived 1.51858329</title></g>
+<g><circle cx="874.9" cy="429.6" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 896: solved 1.51484028, derived 1.51484028</title></g>
+<path d="M890.00,429.68 L886.85,429.67 L883.71,429.66 L880.56,429.64 L877.42,429.63 L874.27,429.62 L871.13,429.60 L867.98,429.59 L864.84,429.57 L861.69,429.56 L858.55,429.54 L855.41,429.53 L852.26,429.51 L849.12,429.50 L845.98,429.48 L842.83,429.46 L839.69,429.44 L836.55,429.43 L833.40,429.41 L830.26,429.39 L827.12,429.37 L823.98,429.35 L820.83,429.33 L817.69,429.31 L814.55,429.29 L811.41,429.27 L808.27,429.25 L805.13,429.23 L801.99,429.20 L798.85,429.18 L795.71,429.16 L792.57,429.13 L789.43,429.11 L786.29,429.08 L783.15,429.05 L780.02,429.03 L776.88,429.00 L773.74,428.97 L770.60,428.94 L767.47,428.91 L764.33,428.88 L761.19,428.85 L758.06,428.82 L754.92,428.79 L751.79,428.76 L748.65,428.73 L745.52,428.69 L742.38,428.66 L739.25,428.62 L736.12,428.58 L732.99,428.55 L729.85,428.51 L726.72,428.47 L723.59,428.43 L720.46,428.39 L717.33,428.35 L714.20,428.30 L711.07,428.26 L707.94,428.22 L704.81,428.17 L701.69,428.12 L698.56,428.08 L695.43,428.03 L692.31,427.98 L689.18,427.93 L686.06,427.87 L682.93,427.82 L679.81,427.77 L676.69,427.71 L673.56,427.65 L670.44,427.59 L667.32,427.53 L664.20,427.47 L661.08,427.41 L657.97,427.35 L654.85,427.28 L651.73,427.22 L648.61,427.15 L645.50,427.08 L642.38,427.01 L639.27,426.94 L636.16,426.86 L633.05,426.79 L629.94,426.71 L626.83,426.63 L623.72,426.55 L620.61,426.46 L617.50,426.38 L614.40,426.29 L611.29,426.20 L608.19,426.11 L605.08,426.02 L601.98,425.93 L598.88,425.83 L595.78,425.73 L592.69,425.63 L589.59,425.53 L586.49,425.42 L583.40,425.32 L580.31,425.21 L577.21,425.09 L574.12,424.98 L571.03,424.86 L567.95,424.74 L564.86,424.62 L561.78,424.50 L558.69,424.37 L555.61,424.24 L552.53,424.10 L549.45,423.97 L546.38,423.83 L543.30,423.69 L540.23,423.54 L537.16,423.39 L534.09,423.24 L531.02,423.09 L527.96,422.93 L524.89,422.77 L521.83,422.60 L518.77,422.43 L515.71,422.26 L512.66,422.09 L509.61,421.91 L506.55,421.72 L503.51,421.54 L500.46,421.35 L497.41,421.15 L494.37,420.95 L491.33,420.75 L488.30,420.54 L485.26,420.33 L482.23,420.11 L479.20,419.89 L476.18,419.66 L473.15,419.43 L470.13,419.20 L467.11,418.96 L464.10,418.71 L461.09,418.46 L458.08,418.21 L455.07,417.94 L452.07,417.68 L449.07,417.40 L446.08,417.13 L443.09,416.84 L440.10,416.55 L437.11,416.26 L434.13,415.95 L431.15,415.65 L428.18,415.33 L425.21,415.01 L422.24,414.68 L419.28,414.35 L416.32,414.01 L413.37,413.66 L410.42,413.30 L407.48,412.94 L404.54,412.57 L401.60,412.19 L398.67,411.80 L395.74,411.40 L392.82,411.00 L389.91,410.59 L386.99,410.17 L384.09,409.74 L381.19,409.30 L378.29,408.86 L375.40,408.40 L372.52,407.94 L369.64,407.46 L366.76,406.97 L363.90,406.48 L361.04,405.97 L358.18,405.46 L355.33,404.93 L352.49,404.39 L349.65,403.84 L346.82,403.28 L344.00,402.71 L341.18,402.12 L338.37,401.53 L335.57,400.92 L332.78,400.29 L329.99,399.66 L327.21,399.01 L324.43,398.35 L321.67,397.67 L318.91,396.98 L316.16,396.27 L313.42,395.55 L310.69,394.81 L307.96,394.06 L305.25,393.29 L302.54,392.51 L299.84,391.70 L297.15,390.88 L294.47,390.04 L291.80,389.19 L289.14,388.31 L286.49,387.42 L283.84,386.51 L281.21,385.57 L278.59,384.62 L275.97,383.64 L273.37,382.64 L270.78,381.62 L268.20,380.58 L265.63,379.51 L263.07,378.42 L260.52,377.31 L257.98,376.17 L255.46,375.00 L252.94,373.81 L250.44,372.59 L247.95,371.34 L245.47,370.07 L243.00,368.76 L240.55,367.42 L238.11,366.06 L235.68,364.66 L233.26,363.23 L230.86,361.76 L228.47,360.26 L226.09,358.72 L223.73,357.15 L221.38,355.54 L219.05,353.90 L216.72,352.21 L214.42,350.48 L212.12,348.72 L209.84,346.91 L207.58,345.05 L205.33,343.16 L203.09,341.22 L200.87,339.23 L198.67,337.19 L196.48,335.11 L194.30,332.98 L192.15,330.79 L190.00,328.56 L187.87,326.27 L185.76,323.93 L183.67,321.54 L181.59,319.10 L179.52,316.60 L177.48,314.04 L175.45,311.43 L173.43,308.77 L171.44,306.05 L169.46,303.28 L167.49,300.45 L165.55,297.58 L163.62,294.65 L161.70,291.67 L159.81,288.64 L157.93,285.57 L156.07,282.46 L154.23,279.31 L152.40,276.12 L150.60,272.90 L148.81,269.65 L147.03,266.38 L145.28,263.09 L143.54,259.77 L141.82,256.44 L140.12,253.10 L138.44,249.73 L136.78,246.35 L135.13,242.95 L133.50,239.52 L131.89,236.05" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<g><circle cx="131.3" cy="122.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 4.05: solved 11.15424866, derived 13.75980824</title></g>
+<g><circle cx="144.3" cy="161.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 4.45: solved 9.92971890, derived 11.63188146</title></g>
+<g><circle cx="156.2" cy="194.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 4.85: solved 8.89272660, derived 12.20281246</title></g>
+<g><circle cx="170.9" cy="232.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 5.4: solved 7.70074140, derived 7.62007590</title></g>
+<g><circle cx="190.0" cy="273.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 6.2: solved 6.41971555, derived 6.41638552</title></g>
+<g><circle cx="206.7" cy="301.3" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 7: solved 5.54674059, derived 5.54680624</title></g>
+<g><circle cx="223.3" cy="323.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 7.9: solved 4.86553543, derived 4.86554197</title></g>
+<g><circle cx="238.2" cy="338.5" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 8.8: solved 4.37834182, derived 4.37834209</title></g>
+<g><circle cx="255.8" cy="353.4" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 10: solved 3.91137025, derived 3.91137026</title></g>
+<g><circle cx="273.8" cy="365.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 11.4: solved 3.52641353, derived 3.52641353</title></g>
+<g><circle cx="300.4" cy="379.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 13.8282: solved 3.08452605, derived 3.08452605</title></g>
+<g><circle cx="320.5" cy="388.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 16: solved 2.82335189, derived 2.82335189</title></g>
+<g><circle cx="339.7" cy="394.5" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 18.3907: solved 2.61751527, derived 2.61751527</title></g>
+<g><circle cx="358.9" cy="400.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 21.1407: solved 2.44501293, derived 2.44501293</title></g>
+<g><circle cx="382.8" cy="405.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 25.1407: solved 2.26742594, derived 2.26742597</title></g>
+<g><circle cx="407.1" cy="410.4" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 30: solved 2.11957049, derived 2.11957049</title></g>
+<g><circle cx="418.2" cy="412.2" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 32.5204: solved 2.06121032, derived 2.06121032</title></g>
+<g><circle cx="443.6" cy="415.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 39.11: solved 1.94551536, derived 1.94551536</title></g>
+<g><circle cx="468.9" cy="418.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 47: solved 1.85078778, derived 1.85078778</title></g>
+<g><circle cx="488.0" cy="420.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 54: solved 1.79032770, derived 1.79032771</title></g>
+<g><circle cx="519.8" cy="423.5" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 68: solved 1.70710945, derived 1.70710942</title></g>
+<g><circle cx="542.2" cy="425.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 80: solved 1.65907097, derived 1.65907098</title></g>
+<g><circle cx="556.7" cy="425.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 88.9: solved 1.63182992, derived 1.63182990</title></g>
+<g><circle cx="572.9" cy="426.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 100: solved 1.60464571, derived 1.60464569</title></g>
+<g><circle cx="614.0" cy="428.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 134.79: solved 1.54839075, derived 1.54839075</title></g>
+<g><circle cx="619.2" cy="428.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 140: solved 1.54236516, derived 1.54236516</title></g>
+<g><circle cx="646.0" cy="429.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 170: solved 1.51482656, derived 1.51482656</title></g>
+<g><circle cx="681.5" cy="430.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 220: solved 1.48555609, derived 1.48555609</title></g>
+<g><circle cx="699.1" cy="430.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 250: solved 1.47359116, derived 1.47359116</title></g>
+<g><circle cx="724.2" cy="431.4" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 300: solved 1.45894685, derived 1.45894685</title></g>
+<g><circle cx="749.3" cy="431.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 360: solved 1.44672438, derived 1.44672438</title></g>
+<g><circle cx="772.2" cy="432.1" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 425.1: solved 1.43735300, derived 1.43735300</title></g>
+<g><circle cx="799.6" cy="432.4" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 518.77: solved 1.42798404, derived 1.42798404</title></g>
+<g><circle cx="799.7" cy="432.4" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 519: solved 1.42796519, derived 1.42796519</title></g>
+<g><circle cx="849.8" cy="432.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 747: solved 1.41497267, derived 1.41497267</title></g>
+<g><circle cx="874.9" cy="433.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 896: solved 1.41004791, derived 1.41004791</title></g>
+<path d="M890.00,433.03 L886.85,433.02 L883.71,433.00 L880.56,432.98 L877.42,432.97 L874.27,432.95 L871.13,432.93 L867.98,432.91 L864.84,432.89 L861.69,432.87 L858.55,432.85 L855.41,432.83 L852.26,432.81 L849.12,432.79 L845.98,432.77 L842.83,432.75 L839.69,432.72 L836.55,432.70 L833.40,432.68 L830.26,432.65 L827.12,432.63 L823.98,432.60 L820.83,432.58 L817.69,432.55 L814.55,432.52 L811.41,432.49 L808.27,432.46 L805.13,432.44 L801.99,432.41 L798.85,432.37 L795.71,432.34 L792.57,432.31 L789.43,432.28 L786.29,432.24 L783.15,432.21 L780.02,432.18 L776.88,432.14 L773.74,432.10 L770.60,432.07 L767.47,432.03 L764.33,431.99 L761.19,431.95 L758.06,431.91 L754.92,431.86 L751.79,431.82 L748.65,431.78 L745.52,431.73 L742.38,431.69 L739.25,431.64 L736.12,431.59 L732.99,431.54 L729.85,431.49 L726.72,431.44 L723.59,431.39 L720.46,431.33 L717.33,431.28 L714.20,431.22 L711.07,431.16 L707.94,431.11 L704.81,431.04 L701.69,430.98 L698.56,430.92 L695.43,430.86 L692.31,430.79 L689.18,430.72 L686.06,430.65 L682.93,430.58 L679.81,430.51 L676.69,430.44 L673.56,430.36 L670.44,430.29 L667.32,430.21 L664.20,430.13 L661.08,430.04 L657.97,429.96 L654.85,429.87 L651.73,429.79 L648.61,429.70 L645.50,429.60 L642.38,429.51 L639.27,429.41 L636.16,429.32 L633.05,429.22 L629.94,429.11 L626.83,429.01 L623.72,428.90 L620.61,428.79 L617.50,428.68 L614.40,428.57 L611.29,428.45 L608.19,428.33 L605.08,428.21 L601.98,428.08 L598.88,427.95 L595.78,427.82 L592.69,427.69 L589.59,427.55 L586.49,427.41 L583.40,427.27 L580.31,427.12 L577.21,426.97 L574.12,426.82 L571.03,426.67 L567.95,426.51 L564.86,426.34 L561.78,426.18 L558.69,426.01 L555.61,425.83 L552.53,425.66 L549.45,425.48 L546.38,425.29 L543.30,425.10 L540.23,424.91 L537.16,424.71 L534.09,424.51 L531.02,424.30 L527.96,424.09 L524.89,423.87 L521.83,423.65 L518.77,423.43 L515.71,423.19 L512.66,422.96 L509.61,422.72 L506.55,422.47 L503.51,422.22 L500.46,421.96 L497.41,421.70 L494.37,421.43 L491.33,421.16 L488.30,420.88 L485.26,420.59 L482.23,420.30 L479.20,420.00 L476.18,419.69 L473.15,419.38 L470.13,419.06 L467.11,418.73 L464.10,418.40 L461.09,418.06 L458.08,417.71 L455.07,417.35 L452.07,416.99 L449.07,416.62 L446.08,416.23 L443.09,415.85 L440.10,415.45 L437.11,415.04 L434.13,414.63 L431.15,414.20 L428.18,413.77 L425.21,413.32 L422.24,412.87 L419.28,412.41 L416.32,411.93 L413.37,411.45 L410.42,410.95 L407.48,410.44 L404.54,409.93 L401.60,409.40 L398.67,408.85 L395.74,408.30 L392.82,407.73 L389.91,407.15 L386.99,406.56 L384.09,405.95 L381.19,405.33 L378.29,404.70 L375.40,404.05 L372.52,403.39 L369.64,402.71 L366.76,402.01 L363.90,401.30 L361.04,400.58 L358.18,399.83 L355.33,399.07 L352.49,398.29 L349.65,397.50 L346.82,396.68 L344.00,395.85 L341.18,394.99 L338.37,394.12 L335.57,393.22 L332.78,392.30 L329.99,391.36 L327.21,390.40 L324.43,389.42 L321.67,388.41 L318.91,387.37 L316.16,386.32 L313.42,385.23 L310.69,384.12 L307.96,382.98 L305.25,381.82 L302.54,380.62 L299.84,379.40 L297.15,378.14 L294.47,376.86 L291.80,375.54 L289.14,374.19 L286.49,372.80 L283.84,371.38 L281.21,369.92 L278.59,368.43 L275.97,366.90 L273.37,365.32 L270.78,363.71 L268.20,362.05 L265.63,360.36 L263.07,358.61 L260.52,356.82 L257.98,354.99 L255.46,353.10 L252.94,351.17 L250.44,349.18 L247.95,347.14 L245.47,345.05 L243.00,342.90 L240.55,340.69 L238.11,338.42 L235.68,336.09 L233.26,333.70 L230.86,331.24 L228.47,328.71 L226.09,326.12 L223.73,323.45 L221.38,320.71 L219.05,317.90 L216.72,315.01 L214.42,312.04 L212.12,308.98 L209.84,305.84" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<g><circle cx="160.3" cy="122.4" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 5: solved 11.16955146, derived 11.16442330</title></g>
+<g><circle cx="173.5" cy="167.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 5.5: solved 9.74078094, derived 9.75816577</title></g>
+<g><circle cx="185.5" cy="205.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 6: solved 8.57011916, derived 8.57339273</title></g>
+<g><circle cx="206.7" cy="258.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 7: solved 6.90831012, derived 6.90829499</title></g>
+<g><circle cx="225.1" cy="291.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 8: solved 5.84329630, derived 5.84330892</title></g>
+<g><circle cx="241.3" cy="315.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 9: solved 5.11526104, derived 5.11526189</title></g>
+<g><circle cx="255.8" cy="331.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 10: solved 4.58893152, derived 4.58893159</title></g>
+<g><circle cx="280.9" cy="354.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 12: solved 3.88111681, derived 3.88111681</title></g>
+<g><circle cx="302.1" cy="368.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 14: solved 3.42772048, derived 3.42772042</title></g>
+<g><circle cx="320.5" cy="378.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 16: solved 3.11242580, derived 3.11242581</title></g>
+<g><circle cx="336.8" cy="386.2" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 18: solved 2.88028873, derived 2.88028873</title></g>
+<g><circle cx="364.4" cy="396.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 22: solved 2.56083612, derived 2.56083612</title></g>
+<g><circle cx="378.4" cy="400.6" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 24.3571: solved 2.42777336, derived 2.42777336</title></g>
+<g><circle cx="407.1" cy="407.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 30: solved 2.20195963, derived 2.20195963</title></g>
+<g><circle cx="425.3" cy="411.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 34.25: solved 2.08464706, derived 2.08464706</title></g>
+<g><circle cx="446.7" cy="415.2" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 40: solved 1.96786060, derived 1.96786061</title></g>
+<g><circle cx="468.9" cy="418.4" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 47: solved 1.86591143, derived 1.86591145</title></g>
+<g><circle cx="490.6" cy="421.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 55.0142: solved 1.78205762, derived 1.78205762</title></g>
+<g><circle cx="519.8" cy="424.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 68: solved 1.68903461, derived 1.68903461</title></g>
+<g><circle cx="545.6" cy="426.2" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 82: solved 1.62220164, derived 1.62220164</title></g>
+<g><circle cx="561.4" cy="427.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 92: solved 1.58702828, derived 1.58702828</title></g>
+<g><circle cx="579.6" cy="428.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 105: solved 1.55137414, derived 1.55137414</title></g>
+<g><circle cx="604.7" cy="429.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 125.947: solved 1.50945289, derived 1.50945289</title></g>
+<g><circle cx="619.2" cy="430.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 140: solved 1.48836698, derived 1.48836698</title></g>
+<g><circle cx="662.5" cy="432.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 191.7: solved 1.43738391, derived 1.43738391</title></g>
+<g><circle cx="668.4" cy="432.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 200: solved 1.43165051, derived 1.43165051</title></g>
+<g><circle cx="699.1" cy="433.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 250: solved 1.40514855, derived 1.40514855</title></g>
+<g><circle cx="724.2" cy="433.7" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 300: solved 1.38745996, derived 1.38745996</title></g>
+<g><circle cx="749.3" cy="434.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 360: solved 1.37270358, derived 1.37270357</title></g>
+<g><circle cx="772.2" cy="434.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 425.1: solved 1.36139322, derived 1.36139321</title></g>
+<g><circle cx="799.7" cy="434.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 519: solved 1.35006603, derived 1.35006601</title></g>
+<g><circle cx="848.6" cy="435.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 740.242: solved 1.33471980, derived 1.33471980</title></g>
+<g><circle cx="849.8" cy="435.4" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 747: solved 1.33439386, derived 1.33439385</title></g>
+<g><circle cx="890.0" cy="435.6" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 1000: solved 1.32535624, derived 1.32535625</title></g>
+<path d="M890.00,435.65 L886.85,435.63 L883.71,435.61 L880.56,435.59 L877.42,435.57 L874.27,435.55 L871.13,435.52 L867.98,435.50 L864.84,435.48 L861.69,435.45 L858.55,435.43 L855.41,435.41 L852.26,435.38 L849.12,435.35 L845.98,435.33 L842.83,435.30 L839.69,435.27 L836.55,435.25 L833.40,435.22 L830.26,435.19 L827.12,435.16 L823.98,435.13 L820.83,435.09 L817.69,435.06 L814.55,435.03 L811.41,434.99 L808.27,434.96 L805.13,434.92 L801.99,434.89 L798.85,434.85 L795.71,434.81 L792.57,434.78 L789.43,434.74 L786.29,434.69 L783.15,434.65 L780.02,434.61 L776.88,434.57 L773.74,434.52 L770.60,434.48 L767.47,434.43 L764.33,434.38 L761.19,434.34 L758.06,434.29 L754.92,434.24 L751.79,434.18 L748.65,434.13 L745.52,434.08 L742.38,434.02 L739.25,433.96 L736.12,433.91 L732.99,433.85 L729.85,433.79 L726.72,433.72 L723.59,433.66 L720.46,433.59 L717.33,433.53 L714.20,433.46 L711.07,433.39 L707.94,433.32 L704.81,433.25 L701.69,433.17 L698.56,433.10 L695.43,433.02 L692.31,432.94 L689.18,432.86 L686.06,432.77 L682.93,432.69 L679.81,432.60 L676.69,432.51 L673.56,432.42 L670.44,432.33 L667.32,432.23 L664.20,432.14 L661.08,432.04 L657.97,431.94 L654.85,431.83 L651.73,431.73 L648.61,431.62 L645.50,431.51 L642.38,431.39 L639.27,431.28 L636.16,431.16 L633.05,431.03 L629.94,430.91 L626.83,430.78 L623.72,430.65 L620.61,430.52 L617.50,430.38 L614.40,430.25 L611.29,430.10 L608.19,429.96 L605.08,429.81 L601.98,429.66 L598.88,429.50 L595.78,429.34 L592.69,429.18 L589.59,429.02 L586.49,428.85 L583.40,428.67 L580.31,428.50 L577.21,428.31 L574.12,428.13 L571.03,427.94 L567.95,427.75 L564.86,427.55 L561.78,427.35 L558.69,427.14 L555.61,426.93 L552.53,426.71 L549.45,426.49 L546.38,426.26 L543.30,426.03 L540.23,425.79 L537.16,425.55 L534.09,425.31 L531.02,425.05 L527.96,424.79 L524.89,424.53 L521.83,424.26 L518.77,423.98 L515.71,423.70 L512.66,423.41 L509.61,423.12 L506.55,422.81 L503.51,422.51 L500.46,422.19 L497.41,421.87 L494.37,421.54 L491.33,421.20 L488.30,420.85 L485.26,420.50 L482.23,420.14 L479.20,419.77 L476.18,419.39 L473.15,419.00 L470.13,418.61 L467.11,418.20 L464.10,417.79 L461.09,417.37 L458.08,416.94 L455.07,416.49 L452.07,416.04 L449.07,415.58 L446.08,415.10 L443.09,414.62 L440.10,414.12 L437.11,413.61 L434.13,413.09 L431.15,412.56 L428.18,412.02 L425.21,411.46 L422.24,410.89 L419.28,410.31 L416.32,409.71 L413.37,409.10 L410.42,408.48 L407.48,407.84 L404.54,407.18 L401.60,406.51 L398.67,405.83 L395.74,405.13 L392.82,404.41 L389.91,403.67 L386.99,402.91 L384.09,402.14 L381.19,401.35 L378.29,400.54 L375.40,399.71 L372.52,398.86 L369.64,397.99 L366.76,397.09 L363.90,396.18 L361.04,395.24 L358.18,394.28 L355.33,393.30 L352.49,392.29 L349.65,391.25 L346.82,390.19 L344.00,389.11 L341.18,387.99 L338.37,386.85 L335.57,385.68 L332.78,384.47 L329.99,383.24 L327.21,381.97 L324.43,380.68 L321.67,379.35 L318.91,377.98 L316.16,376.58 L313.42,375.14 L310.69,373.66 L307.96,372.15 L305.25,370.59 L302.54,368.99 L299.84,367.35 L297.15,365.67 L294.47,363.94 L291.80,362.16 L289.14,360.34 L286.49,358.46 L283.84,356.54 L281.21,354.56 L278.59,352.52 L275.97,350.43 L273.37,348.28 L270.78,346.07 L268.20,343.80 L265.63,341.47 L263.07,339.06 L260.52,336.59 L257.98,334.06 L255.46,331.44 L252.94,328.76 L250.44,325.99 L247.95,323.15 L245.47,320.22 L243.00,317.21 L240.55,314.11 L238.11,310.92 L235.68,307.64 L233.26,304.26 L230.86,300.78 L228.47,297.20 L226.09,293.52 L223.73,289.72 L221.38,285.82 L219.05,281.80 L216.72,277.67 L214.42,273.41 L212.12,269.03 L209.84,264.52 L207.58,259.89 L205.33,255.12 L203.09,250.21 L200.87,245.17 L198.67,239.99 L196.48,234.67 L194.30,229.20 L192.15,223.59 L190.00,217.84 L187.87,211.95 L185.76,205.92 L183.67,199.76 L181.59,193.46 L179.52,187.05 L177.48,180.52 L175.45,173.90 L173.43,167.20 L171.44,160.44 L169.46,153.65" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="502.6" y="178.7" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">dots: solved one dimension at a time</text>
+<text x="502.6" y="210.5" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">lines: the derived functions</text>
+<text x="502.6" y="242.4" font-size="14" fill="#4a3aa7" text-anchor="start" font-weight="600">solution 1</text>
+<text x="594.6" y="242.4" font-size="14" fill="#209d99" text-anchor="start" font-weight="600">solution 2</text>
+<text x="686.6" y="242.4" font-size="14" fill="#ec8e11" text-anchor="start" font-weight="600">solution 3</text>
+<text x="778.6" y="242.4" font-size="14" fill="#e34948" text-anchor="start" font-weight="600">solution 4</text>
+<text x="60.0" y="524.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Difference between the derived and the solved echo length</text>
+<text x="60.0" y="540.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">1e-4 is 0.01 %. Open dots: the difference is below the solved point's own error. Dots on the lower edge are at 1e-20 or less.</text>
+<line x1="160.3" y1="586.0" x2="160.3" y2="946.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="160.3" y="961.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="255.8" y1="586.0" x2="255.8" y2="946.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="255.8" y="961.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="351.3" y1="586.0" x2="351.3" y2="946.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="351.3" y="961.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="477.4" y1="586.0" x2="477.4" y2="946.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="477.4" y="961.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="572.9" y1="586.0" x2="572.9" y2="946.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="572.9" y="961.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="668.4" y1="586.0" x2="668.4" y2="946.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="668.4" y="961.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">200</text>
+<line x1="794.5" y1="586.0" x2="794.5" y2="946.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="794.5" y="961.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">500</text>
+<line x1="890.0" y1="586.0" x2="890.0" y2="946.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="890.0" y="961.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1000</text>
+<line x1="90.0" y1="946.0" x2="890.0" y2="946.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="950.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1e-20</text>
+<line x1="90.0" y1="856.0" x2="890.0" y2="856.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="860.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1e-15</text>
+<line x1="90.0" y1="766.0" x2="890.0" y2="766.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="770.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1e-10</text>
+<line x1="90.0" y1="676.0" x2="890.0" y2="676.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="680.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1e-5</text>
+<line x1="90.0" y1="586.0" x2="890.0" y2="586.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="590.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="90.0" y1="946.0" x2="890.0" y2="946.0" stroke="#52514e" stroke-width="1"/>
+<line x1="90.0" y1="586.0" x2="90.0" y2="946.0" stroke="#52514e" stroke-width="1"/>
+<text x="490.0" y="980.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="40.1" y="766.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 40.1 766.0)">relative difference</text>
+<g><circle cx="101.0" cy="680.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 3.25: 5.4e-06, solved to 5e-19</title></g>
+<g><circle cx="110.2" cy="699.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 3.475: 4.8e-07, solved to 4e-24</title></g>
+<g><circle cx="120.4" cy="718.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 3.74: 4.6e-08, solved to 4e-20</title></g>
+<g><circle cx="129.6" cy="733.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 4: 6.2e-09, solved to 3e-23</title></g>
+<g><circle cx="145.8" cy="759.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 4.5: 2.2e-10, solved to 2e-23</title></g>
+<g><circle cx="160.3" cy="782.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 5: 1.2e-11, solved to 7e-21</title></g>
+<g><circle cx="173.5" cy="803.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 5.5: 8.4e-13, solved to 8e-25</title></g>
+<g><circle cx="185.5" cy="825.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 6: 5.1e-14, solved to 1e-18</title></g>
+<g><circle cx="204.2" cy="854.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 6.875: 1.2e-15, solved to 1e-22</title></g>
+<g><circle cx="220.7" cy="881.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 7.75: 3.8e-17, solved to 1e-26</title></g>
+<circle cx="237.4" cy="909.8" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 8.75: 1.0e-18, solved to 4e-17</title></circle>
+<circle cx="259.2" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 10.25: 7.5e-21, solved to 4e-17</title></circle>
+<circle cx="278.0" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 11.75: 8.6e-23, solved to 4e-17</title></circle>
+<circle cx="297.1" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 13.5: 7.3e-25, solved to 4e-17</title></circle>
+<circle cx="317.3" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 15.625: 9.0e-28, solved to 4e-17</title></circle>
+<circle cx="338.1" cy="891.7" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 18.1752: 1.0e-17, solved to 5e-17</title></circle>
+<circle cx="359.5" cy="889.4" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 21.2402: 1.4e-17, solved to 5e-17</title></circle>
+<circle cx="381.0" cy="890.3" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 24.8297: 1.2e-17, solved to 5e-17</title></circle>
+<circle cx="403.0" cy="904.6" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 29.1258: 2.0e-18, solved to 5e-17</title></circle>
+<circle cx="425.2" cy="874.2" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 34.219: 9.7e-17, solved to 1e-16</title></circle>
+<circle cx="447.6" cy="858.3" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 40.2715: 7.4e-16, solved to 1e-15</title></circle>
+<circle cx="470.0" cy="862.5" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 47.3744: 4.3e-16, solved to 1e-15</title></circle>
+<circle cx="492.9" cy="859.2" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 55.9336: 6.6e-16, solved to 1e-15</title></circle>
+<circle cx="515.7" cy="859.9" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 66.0208: 6.1e-16, solved to 1e-15</title></circle>
+<circle cx="538.7" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 78: 1.7e-27, solved to 8e-24</title></circle>
+<circle cx="561.4" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 92: 2.0e-26, solved to 1e-23</title></circle>
+<circle cx="584.8" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 109: 1.9e-26, solved to 5e-23</title></circle>
+<circle cx="608.0" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 129: 3.3e-27, solved to 5e-22</title></circle>
+<circle cx="631.5" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 153: 5.8e-27, solved to 1e-20</title></circle>
+<circle cx="654.6" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 181: 6.1e-28, solved to 2e-20</title></circle>
+<circle cx="678.3" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 214.9: 1.2e-26, solved to 4e-20</title></circle>
+<g><circle cx="701.7" cy="829.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>solution 1, D 254.802: 3.1e-14, solved to 7e-20</title></g>
+<circle cx="724.2" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 300: 7.5e-26, solved to 1e-25</title></circle>
+<circle cx="749.3" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 360: 3.6e-26, solved to 1e-25</title></circle>
+<circle cx="774.4" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 432: 4.7e-27, solved to 8e-26</title></circle>
+<circle cx="799.7" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 519: 3.7e-26, solved to 5e-26</title></circle>
+<circle cx="824.6" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 622: 2.7e-27, solved to 1e-25</title></circle>
+<circle cx="849.8" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 747: 2.5e-26, solved to 4e-26</title></circle>
+<circle cx="874.9" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 896: 2.4e-26, solved to 4e-26</title></circle>
+<circle cx="890.0" cy="946.0" r="4.2" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.8"><title>solution 1, D 1000: 1.6e-26, solved to 3e-26</title></circle>
+<g><circle cx="134.1" cy="629.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 4.13125: 3.7e-03, solved to 2e-20</title></g>
+<g><circle cx="143.7" cy="643.9" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 4.43125: 6.1e-04, solved to 1e-08</title></g>
+<g><circle cx="158.4" cy="667.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 4.93125: 3.0e-05, solved to 2e-08</title></g>
+<g><circle cx="171.7" cy="689.0" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 5.43125: 1.9e-06, solved to 4e-19</title></g>
+<g><circle cx="188.4" cy="715.6" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 6.13125: 6.3e-08, solved to 2e-08</title></g>
+<circle cx="204.4" cy="734.9" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 6.88672: 5.4e-09, solved to 2e-08</title></circle>
+<g><circle cx="220.7" cy="759.3" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 7.75: 2.4e-10, solved to 6e-16</title></g>
+<circle cx="241.3" cy="789.9" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 9: 4.7e-12, solved to 3e-08</title></circle>
+<circle cx="255.8" cy="811.6" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 10: 2.9e-13, solved to 3e-08</title></circle>
+<circle cx="280.9" cy="849.5" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 12: 2.3e-15, solved to 3e-08</title></circle>
+<circle cx="293.8" cy="823.2" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 13.1786: 6.6e-14, solved to 3e-11</title></circle>
+<circle cx="320.5" cy="844.0" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 16: 4.7e-15, solved to 2e-12</title></circle>
+<circle cx="337.2" cy="815.8" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 18.058: 1.7e-13, solved to 5e-12</title></circle>
+<circle cx="354.5" cy="830.7" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 20.4744: 2.5e-14, solved to 3e-12</title></circle>
+<circle cx="375.2" cy="814.3" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 23.8003: 2.1e-13, solved to 5e-13</title></circle>
+<circle cx="400.1" cy="819.5" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 28.5071: 1.1e-13, solved to 6e-13</title></circle>
+<circle cx="430.0" cy="815.4" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 35.4278: 1.8e-13, solved to 5e-13</title></circle>
+<circle cx="443.2" cy="776.7" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 39: 2.5e-11, solved to 5e-11</title></circle>
+<circle cx="468.9" cy="833.6" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 47: 1.8e-14, solved to 1e-11</title></circle>
+<circle cx="490.6" cy="802.6" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 55: 9.3e-13, solved to 6e-11</title></circle>
+<circle cx="513.6" cy="902.5" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 65: 2.6e-18, solved to 1e-13</title></circle>
+<circle cx="542.2" cy="886.8" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 80: 1.9e-17, solved to 4e-12</title></circle>
+<g><circle cx="568.5" cy="812.5" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 96.8499: 2.6e-13, solved to 6e-14</title></g>
+<circle cx="572.9" cy="793.9" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 100: 2.8e-12, solved to 6e-11</title></circle>
+<circle cx="598.0" cy="797.1" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 120: 1.9e-12, solved to 6e-11</title></circle>
+<circle cx="619.2" cy="800.2" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 140: 1.3e-12, solved to 6e-11</title></circle>
+<circle cx="646.0" cy="804.3" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 170: 7.4e-13, solved to 6e-11</title></circle>
+<circle cx="681.5" cy="810.1" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 220: 3.5e-13, solved to 6e-11</title></circle>
+<circle cx="699.1" cy="813.0" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 250: 2.4e-13, solved to 6e-11</title></circle>
+<g><circle cx="724.2" cy="814.8" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 300: 1.9e-13, solved to 5e-16</title></g>
+<circle cx="749.3" cy="859.8" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 360: 6.1e-16, solved to 6e-08</title></circle>
+<g><circle cx="753.5" cy="811.3" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="2"/><title>solution 2, D 371.121: 3.1e-13, solved to 3e-15</title></g>
+<circle cx="799.7" cy="880.7" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 519: 4.3e-17, solved to 7e-08</title></circle>
+<circle cx="849.8" cy="807.3" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 747: 5.1e-13, solved to 7e-08</title></circle>
+<circle cx="874.9" cy="812.4" r="4.2" fill="#ffffff" stroke="#209d99" stroke-width="1.8"><title>solution 2, D 896: 2.7e-13, solved to 7e-08</title></circle>
+<g><circle cx="190.0" cy="645.1" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 6.2: 5.2e-04, solved to 3e-08</title></g>
+<g><circle cx="206.7" cy="674.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 7: 1.2e-05, solved to 3e-08</title></g>
+<g><circle cx="223.3" cy="691.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 7.9: 1.3e-06, solved to 5e-10</title></g>
+<g><circle cx="238.2" cy="715.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 8.8: 6.1e-08, solved to 2e-09</title></g>
+<circle cx="255.8" cy="743.2" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 10: 1.8e-09, solved to 2e-09</title></circle>
+<circle cx="273.8" cy="773.3" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 11.4: 4.0e-11, solved to 4e-09</title></circle>
+<circle cx="300.4" cy="780.9" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 13.8282: 1.5e-11, solved to 1e-09</title></circle>
+<circle cx="320.5" cy="818.3" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 16: 1.2e-13, solved to 1e-09</title></circle>
+<circle cx="339.7" cy="831.8" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 18.3907: 2.2e-14, solved to 4e-12</title></circle>
+<circle cx="358.9" cy="806.9" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 21.1407: 5.4e-13, solved to 2e-09</title></circle>
+<g><circle cx="382.8" cy="729.2" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 25.1407: 1.1e-08, solved to 1e-08</title></g>
+<circle cx="407.1" cy="831.3" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 30: 2.4e-14, solved to 4e-09</title></circle>
+<circle cx="418.2" cy="823.9" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 32.5204: 6.1e-14, solved to 2e-09</title></circle>
+<circle cx="443.6" cy="839.8" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 39.11: 7.9e-15, solved to 2e-14</title></circle>
+<g><circle cx="468.9" cy="790.1" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 47: 4.6e-12, solved to 5e-13</title></g>
+<circle cx="488.0" cy="740.2" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 54: 2.7e-09, solved to 3e-09</title></circle>
+<circle cx="519.8" cy="726.1" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 68: 1.6e-08, solved to 2e-08</title></circle>
+<circle cx="542.2" cy="771.1" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 80: 5.2e-11, solved to 6e-08</title></circle>
+<g><circle cx="556.7" cy="728.4" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 88.9: 1.2e-08, solved to 1e-08</title></g>
+<g><circle cx="572.9" cy="731.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 100: 8.9e-09, solved to 9e-09</title></g>
+<circle cx="614.0" cy="812.8" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 134.79: 2.5e-13, solved to 6e-11</title></circle>
+<g><circle cx="619.2" cy="742.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 140: 2.2e-09, solved to 2e-09</title></g>
+<g><circle cx="646.0" cy="753.2" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="2"/><title>solution 3, D 170: 5.2e-10, solved to 5e-10</title></g>
+<circle cx="681.5" cy="757.1" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 220: 3.1e-10, solved to 4e-10</title></circle>
+<circle cx="699.1" cy="772.6" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 250: 4.3e-11, solved to 7e-08</title></circle>
+<circle cx="724.2" cy="813.1" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 300: 2.4e-13, solved to 3e-11</title></circle>
+<circle cx="749.3" cy="790.4" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 360: 4.4e-12, solved to 7e-08</title></circle>
+<circle cx="772.2" cy="794.5" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 425.1: 2.6e-12, solved to 7e-08</title></circle>
+<circle cx="799.6" cy="819.2" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 518.77: 1.1e-13, solved to 2e-11</title></circle>
+<circle cx="799.7" cy="786.8" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 519: 7.0e-12, solved to 7e-08</title></circle>
+<circle cx="849.8" cy="763.0" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 747: 1.5e-10, solved to 1e-10</title></circle>
+<circle cx="874.9" cy="784.4" r="4.2" fill="#ffffff" stroke="#ec8e11" stroke-width="1.8"><title>solution 3, D 896: 9.5e-12, solved to 7e-08</title></circle>
+<g><circle cx="173.5" cy="635.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 5.5: 1.8e-03, solved to 2e-09</title></g>
+<g><circle cx="185.5" cy="647.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 6: 3.8e-04, solved to 2e-08</title></g>
+<g><circle cx="206.7" cy="687.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 7: 2.2e-06, solved to 2e-08</title></g>
+<g><circle cx="225.1" cy="688.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 8: 2.2e-06, solved to 1e-09</title></g>
+<g><circle cx="241.3" cy="708.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 9: 1.7e-07, solved to 1e-07</title></g>
+<g><circle cx="255.8" cy="726.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 10: 1.7e-08, solved to 4e-10</title></g>
+<g><circle cx="280.9" cy="760.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 12: 2.2e-10, solved to 9e-11</title></g>
+<circle cx="302.1" cy="725.5" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 14: 1.8e-08, solved to 3e-07</title></circle>
+<circle cx="320.5" cy="757.0" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 16: 3.2e-10, solved to 7e-08</title></circle>
+<circle cx="336.8" cy="772.6" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 18: 4.3e-11, solved to 1e-08</title></circle>
+<circle cx="364.4" cy="826.2" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 22: 4.6e-14, solved to 4e-10</title></circle>
+<circle cx="378.4" cy="819.5" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 24.3571: 1.1e-13, solved to 1e-09</title></circle>
+<circle cx="407.1" cy="821.2" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 30: 8.6e-14, solved to 2e-10</title></circle>
+<circle cx="425.3" cy="809.8" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 34.25: 3.7e-13, solved to 2e-07</title></circle>
+<circle cx="446.7" cy="750.2" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 40: 7.5e-10, solved to 7e-09</title></circle>
+<circle cx="468.9" cy="728.2" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 47: 1.3e-08, solved to 2e-08</title></circle>
+<circle cx="490.6" cy="815.8" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 55.0142: 1.7e-13, solved to 2e-11</title></circle>
+<circle cx="519.8" cy="785.3" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 68: 8.5e-12, solved to 2e-08</title></circle>
+<circle cx="545.6" cy="787.2" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 82: 6.7e-12, solved to 2e-08</title></circle>
+<circle cx="561.4" cy="797.8" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 92: 1.7e-12, solved to 4e-09</title></circle>
+<circle cx="579.6" cy="800.2" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 105: 1.3e-12, solved to 4e-09</title></circle>
+<circle cx="604.7" cy="813.3" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 125.947: 2.4e-13, solved to 5e-13</title></circle>
+<circle cx="619.2" cy="756.2" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 140: 3.5e-10, solved to 3e-10</title></circle>
+<circle cx="662.5" cy="828.1" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 191.7: 3.6e-14, solved to 3e-09</title></circle>
+<circle cx="668.4" cy="745.1" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 200: 1.5e-09, solved to 1e-09</title></circle>
+<circle cx="699.1" cy="746.2" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 250: 1.3e-09, solved to 1e-09</title></circle>
+<circle cx="724.2" cy="823.8" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 300: 6.1e-14, solved to 2e-09</title></circle>
+<circle cx="749.3" cy="744.5" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 360: 1.6e-09, solved to 3e-09</title></circle>
+<circle cx="772.2" cy="730.5" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 425.1: 9.4e-09, solved to 1e-08</title></circle>
+<circle cx="799.7" cy="728.9" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 519: 1.2e-08, solved to 1e-08</title></circle>
+<circle cx="848.6" cy="829.2" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 740.242: 3.1e-14, solved to 2e-09</title></circle>
+<circle cx="849.8" cy="736.0" r="4.2" fill="#ffffff" stroke="#e34948" stroke-width="1.8"><title>solution 4, D 747: 4.6e-09, solved to 5e-09</title></circle>
+<g><circle cx="890.0" cy="737.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>solution 4, D 1000: 4.1e-09, solved to 4e-09</title></g>
+<text x="16.0" y="1026.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">dh610 and desktop-pc, 41 and 49 harmonics</text>
+<text x="16.0" y="1012.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Lines: large_d_series.py, 56 terms for solution 1 and 42 for solutions 2 to 4. Dots: hp/data/solutions_all_D.csv.</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="944" y="1026" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

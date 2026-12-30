@@ -2,13 +2,24 @@
 
 Tap a graph to enlarge it.
 
-## A derived function for solution 1
+## A derived function for solutions 1 to 4
 
-![Top: the echo length of solution 1 from D 3.05 to 1000, a line from a derived 19-term formula running through the solved dots. Bottom: how far 5, 9, 13 and 19 terms are from the solved points](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/exact-function-1.svg)
+![Top: the echo length of solutions 1 to 4 from D 3 to 1000, four derived lines running through the solved dots. Bottom: the difference between the lines and the dots](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/exact-function-2.svg)
 
-Every number in the formula comes from the equations at infinite dimension, one after another. No solved point at any other dimension went in. With 19 terms it misses four dimensions by 4 parts in a million, and ten dimensions by 3 parts in 100 billion.
+Every number in these functions comes from the equations at infinite dimension, one after another. No solved point at any other dimension went in.
 
-The formula is a series, Δ(D) = 2π / (c₀ + c₁z + c₂z² + …), where z depends only on D. It is not a closed form in known constants. That it converges at every D above 3 is what the numbers show, not a proof.
+| solution | terms | off at D 100 | off at D 10 | off at D 6 | off at D 4 |
+|---|---|---|---|---|---|
+| 1 | 56 | below 1e-26 | 8e-21 | 5e-14 | 6e-9 |
+| 2 | 42 | below 1e-11 | 3e-13 | 6e-8 | 0.4 % (D 4.13) |
+| 3 | 42 | below 1e-8 | 2e-9 | 0.05 % (D 6.2) | not reached |
+| 4 | 42 | below 1e-11 | 2e-8 | 0.04 % | not reached |
+
+"Below" means that the solved point itself is no better than that.
+
+The function has the form Δ(D) = 2π / f(z). Here z depends only on D, and f is a fraction of two polynomials whose numbers are fixed by the derived terms. It is not a closed form in known constants. That it holds at every D in the lines' range is what the comparison shows, not a proof.
+
+The first picture had 19 terms and solution 1 only: [exact-function-1.svg](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/exact-function-1.svg).
 
 ## What happens at D 3.5
 
@@ -204,7 +215,7 @@ On the scale "solution number divided by (D - 2)" all of them meet at nearly the
 
 The rings were worked out from solutions 9, 10 and 11 alone and stored a day before. The solved dots came after. The largest miss is 0.03, and the lowest pair is off by 0.001.
 
-This is one block size. A count of the dots by a second method is still to run.
+This is one block size. A count by a second method, which never looks at the list, also gives 47 dots.
 
 ## The step between solutions turns around
 
