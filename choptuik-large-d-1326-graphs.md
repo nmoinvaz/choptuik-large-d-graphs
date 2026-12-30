@@ -2,6 +2,12 @@
 
 Tap a graph to enlarge it.
 
+## Choptuik's solution has two light rings, and they merge
+
+Moving picture. Blue: a ray of light on the inner ring. Orange: a ray on the outer ring. At D 3.30 the rings are apart, at 3.46 almost one, at 3.50 there is none and both rays leave. Below it: where the two rings sit at every dimension solved. They merge at D 3.463.
+
+![Two light rings of Choptuik's solution at three dimensions, and their distances from the center against the dimension](https://gist.githubusercontent.com/nmoinvaz/87ac1ec895a65c1e85120686a4e2af80/raw/two-light-rings-choptuik-1.svg)
+
 ## Solution 2 has two light rings, and they merge
 
 Moving picture. Blue: a ray of light on the inner ring. Orange: a ray on the outer ring. At D 3.53 the rings are apart, at 3.73 almost one, at 3.83 there is none and both rays leave. Below it: where the two rings sit at every dimension solved. They merge at D 3.741.
