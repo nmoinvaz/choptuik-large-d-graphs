@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="644" viewBox="0 0 1120 644" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1120" height="644" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The gap between the growth formula and the solved modes shrinks slowly; the pulse of gravity is the small part of it</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Infinite D. Growth is the rate at which a mode grows, swing the rate at which it swings. Each dot on the right is the mean over all pairs of that solution.</text>
+<line x1="123.1" y1="138.0" x2="123.1" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="123.1" y="553.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="253.4" y1="138.0" x2="253.4" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="253.4" y="553.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="383.7" y1="138.0" x2="383.7" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="383.7" y="553.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="514.0" y1="138.0" x2="514.0" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="514.0" y="553.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="84.0" y1="538.0" x2="514.0" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="542.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="84.0" y1="378.0" x2="514.0" y2="378.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="382.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="84.0" y1="218.0" x2="514.0" y2="218.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="222.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="84.0" y1="538.0" x2="514.0" y2="538.0" stroke="#52514e" stroke-width="1"/>
+<line x1="84.0" y1="138.0" x2="84.0" y2="538.0" stroke="#52514e" stroke-width="1"/>
+<text x="299.0" y="572.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">growth</text>
+<text x="53.2" y="338.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 53.2 338.0)">swing</text>
+<text x="84.0" y="104.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">Solution 12: its 11 pairs of growing modes</text>
+<circle cx="97.8" cy="519.0" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 1.612133, 0.594613</title></circle>
+<circle cx="125.9" cy="504.0" r="4" fill="#eb6834"><title>solved 2.043171, 1.063561</title></circle>
+<circle cx="136.1" cy="486.8" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 2.199260, 1.601391</title></circle>
+<circle cx="161.8" cy="470.8" r="4" fill="#eb6834"><title>solved 2.594798, 2.099991</title></circle>
+<circle cx="174.0" cy="454.6" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 2.781852, 2.606593</title></circle>
+<circle cx="196.0" cy="438.0" r="4" fill="#eb6834"><title>solved 3.119696, 3.125980</title></circle>
+<circle cx="211.7" cy="422.4" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 3.360446, 3.613454</title></circle>
+<circle cx="230.7" cy="405.1" r="4" fill="#eb6834"><title>solved 3.651212, 4.154108</title></circle>
+<circle cx="249.2" cy="390.0" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 3.935383, 4.624408</title></circle>
+<circle cx="265.4" cy="372.1" r="4" fill="#eb6834"><title>solved 4.184782, 5.183917</title></circle>
+<circle cx="286.4" cy="357.5" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 4.506926, 5.641308</title></circle>
+<circle cx="300.2" cy="339.0" r="4" fill="#eb6834"><title>solved 4.717924, 6.217421</title></circle>
+<circle cx="323.5" cy="324.7" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 5.075302, 6.665578</title></circle>
+<circle cx="334.8" cy="305.8" r="4" fill="#eb6834"><title>solved 5.249417, 7.256111</title></circle>
+<circle cx="360.3" cy="291.7" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 5.640714, 7.698324</title></circle>
+<circle cx="369.3" cy="272.4" r="4" fill="#eb6834"><title>solved 5.778654, 8.301380</title></circle>
+<circle cx="396.9" cy="258.3" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 6.203345, 8.740401</title></circle>
+<circle cx="403.6" cy="238.7" r="4" fill="#eb6834"><title>solved 6.305704, 9.354081</title></circle>
+<circle cx="433.4" cy="224.6" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 6.763355, 9.792480</title></circle>
+<circle cx="437.8" cy="204.7" r="4" fill="#eb6834"><title>solved 6.830574, 10.414903</title></circle>
+<circle cx="469.8" cy="190.6" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title>formula 7.320879, 10.855082</title></circle>
+<circle cx="471.9" cy="170.5" r="4" fill="#eb6834"><title>solved 7.353312, 11.484409</title></circle>
+<circle cx="96.0" cy="124.0" r="7" fill="none" stroke="#2a78d6" stroke-width="2.4"><title></title></circle>
+<text x="110.0" y="128.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">from the formula</text>
+<circle cx="234.0" cy="124.0" r="4" fill="#eb6834"><title></title></circle>
+<text x="246.0" y="128.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">solved</text>
+<line x1="758.7" y1="138.0" x2="758.7" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="758.7" y="553.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="902.0" y1="138.0" x2="902.0" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="902.0" y="553.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="1045.3" y1="138.0" x2="1045.3" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="1045.3" y="553.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15</text>
+<line x1="644.0" y1="538.0" x2="1074.0" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="542.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="644.0" y1="458.0" x2="1074.0" y2="458.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="462.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="644.0" y1="378.0" x2="1074.0" y2="378.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="382.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="644.0" y1="298.0" x2="1074.0" y2="298.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="302.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="644.0" y1="218.0" x2="1074.0" y2="218.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="222.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.8</text>
+<line x1="644.0" y1="138.0" x2="1074.0" y2="138.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="142.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="644.0" y1="538.0" x2="1074.0" y2="538.0" stroke="#52514e" stroke-width="1"/>
+<line x1="644.0" y1="138.0" x2="644.0" y2="538.0" stroke="#52514e" stroke-width="1"/>
+<text x="859.0" y="572.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution number</text>
+<text x="606.9" y="338.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 606.9 338.0)">size of the gap (same units as growth and swing)</text>
+<text x="644.0" y="104.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">The gap, and its parts</text>
+<circle cx="672.7" cy="172.3" r="5" fill="#2a78d6"><title>solution 2: 0.914</title></circle>
+<circle cx="701.3" cy="200.7" r="5" fill="#2a78d6"><title>solution 3: 0.843</title></circle>
+<circle cx="730.0" cy="216.4" r="5" fill="#2a78d6"><title>solution 4: 0.804</title></circle>
+<circle cx="758.7" cy="226.5" r="5" fill="#2a78d6"><title>solution 5: 0.779</title></circle>
+<circle cx="787.3" cy="233.6" r="5" fill="#2a78d6"><title>solution 6: 0.761</title></circle>
+<circle cx="816.0" cy="239.0" r="5" fill="#2a78d6"><title>solution 7: 0.748</title></circle>
+<circle cx="844.7" cy="243.2" r="5" fill="#2a78d6"><title>solution 8: 0.737</title></circle>
+<circle cx="873.3" cy="246.7" r="5" fill="#2a78d6"><title>solution 9: 0.728</title></circle>
+<circle cx="902.0" cy="250.5" r="5" fill="#2a78d6"><title>solution 10: 0.719</title></circle>
+<circle cx="930.7" cy="251.9" r="5" fill="#2a78d6"><title>solution 11: 0.715</title></circle>
+<circle cx="959.3" cy="254.0" r="5" fill="#2a78d6"><title>solution 12: 0.710</title></circle>
+<circle cx="1045.3" cy="258.9" r="5" fill="#2a78d6"><title>solution 15: 0.698</title></circle>
+<text x="730.0" y="204.4" font-size="12" fill="#2a78d6" text-anchor="start" font-weight="600">from the simplified shape of the solution's center</text>
+<circle cx="672.7" cy="204.8" r="5" fill="#eb6834"><title>solution 2: 0.833</title></circle>
+<circle cx="701.3" cy="233.8" r="5" fill="#eb6834"><title>solution 3: 0.761</title></circle>
+<circle cx="730.0" cy="250.0" r="5" fill="#eb6834"><title>solution 4: 0.720</title></circle>
+<circle cx="758.7" cy="260.5" r="5" fill="#eb6834"><title>solution 5: 0.694</title></circle>
+<circle cx="787.3" cy="267.9" r="5" fill="#eb6834"><title>solution 6: 0.675</title></circle>
+<circle cx="816.0" cy="273.5" r="5" fill="#eb6834"><title>solution 7: 0.661</title></circle>
+<circle cx="844.7" cy="277.9" r="5" fill="#eb6834"><title>solution 8: 0.650</title></circle>
+<circle cx="873.3" cy="281.5" r="5" fill="#eb6834"><title>solution 9: 0.641</title></circle>
+<circle cx="902.0" cy="283.8" r="5" fill="#eb6834"><title>solution 10: 0.635</title></circle>
+<circle cx="930.7" cy="286.9" r="5" fill="#eb6834"><title>solution 11: 0.628</title></circle>
+<circle cx="959.3" cy="289.1" r="5" fill="#eb6834"><title>solution 12: 0.622</title></circle>
+<circle cx="1045.3" cy="294.0" r="5" fill="#eb6834"><title>solution 15: 0.610</title></circle>
+<text x="758.7" y="310.5" font-size="12" fill="#eb6834" text-anchor="start" font-weight="600">the whole gap</text>
+<circle cx="672.7" cy="491.3" r="5" fill="#1baf7a"><title>solution 2: 0.117</title></circle>
+<circle cx="701.3" cy="493.2" r="5" fill="#1baf7a"><title>solution 3: 0.112</title></circle>
+<circle cx="730.0" cy="494.4" r="5" fill="#1baf7a"><title>solution 4: 0.109</title></circle>
+<circle cx="758.7" cy="495.0" r="5" fill="#1baf7a"><title>solution 5: 0.107</title></circle>
+<circle cx="787.3" cy="495.5" r="5" fill="#1baf7a"><title>solution 6: 0.106</title></circle>
+<circle cx="816.0" cy="495.9" r="5" fill="#1baf7a"><title>solution 7: 0.105</title></circle>
+<circle cx="844.7" cy="496.3" r="5" fill="#1baf7a"><title>solution 8: 0.104</title></circle>
+<circle cx="873.3" cy="496.6" r="5" fill="#1baf7a"><title>solution 9: 0.103</title></circle>
+<circle cx="902.0" cy="497.6" r="5" fill="#1baf7a"><title>solution 10: 0.101</title></circle>
+<circle cx="930.7" cy="497.1" r="5" fill="#1baf7a"><title>solution 11: 0.102</title></circle>
+<circle cx="959.3" cy="497.3" r="5" fill="#1baf7a"><title>solution 12: 0.102</title></circle>
+<circle cx="1045.3" cy="497.8" r="5" fill="#1baf7a"><title>solution 15: 0.100</title></circle>
+<text x="758.7" y="481.0" font-size="12" fill="#1baf7a" text-anchor="start" font-weight="600">from leaving out the pulse of gravity</text>
+<text x="16.0" y="632.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">mode_tones_table.csv and ladder_law_states.csv, #1326; the formula solved by a second program</text>
+<text x="16.0" y="616.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="616.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">The two parts point in partly opposite directions, so they do not add up to the whole gap.</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="632" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

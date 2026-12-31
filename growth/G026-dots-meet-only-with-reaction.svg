@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="602" viewBox="0 0 1000 602" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="602" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The two lowest dots only meet when the geometry reacts</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solid: the solutions. Dashed: a weak wave on the same solutions, which the geometry ignores. At the zero line two dots meet.</text>
+<line x1="150.3" y1="102.0" x2="150.3" y2="502.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="150.3" y="517.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="342.3" y1="102.0" x2="342.3" y2="502.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="342.3" y="517.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="487.5" y1="102.0" x2="487.5" y2="502.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="487.5" y="517.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="632.8" y1="102.0" x2="632.8" y2="502.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="632.8" y="517.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">200</text>
+<line x1="824.8" y1="102.0" x2="824.8" y2="502.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="824.8" y="517.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">500</text>
+<line x1="970.0" y1="102.0" x2="970.0" y2="502.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="970.0" y="517.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1000</text>
+<line x1="90.0" y1="479.8" x2="970.0" y2="479.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="483.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="90.0" y1="368.7" x2="970.0" y2="368.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="372.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="90.0" y1="257.6" x2="970.0" y2="257.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="261.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="90.0" y1="146.4" x2="970.0" y2="146.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="150.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.5</text>
+<line x1="90.0" y1="502.0" x2="970.0" y2="502.0" stroke="#52514e" stroke-width="1"/>
+<line x1="90.0" y1="102.0" x2="90.0" y2="502.0" stroke="#52514e" stroke-width="1"/>
+<text x="530.0" y="536.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="52.9" y="302.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 52.9 302.0)">squared distance of the lowest dot from the zero line</text>
+<line x1="90.0" y1="479.8" x2="970.0" y2="479.8" stroke="#0b0b0b" stroke-width="2"/>
+<text x="960.0" y="471.8" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">the zero line: the dots meet</text>
+<polyline fill="none" stroke="#4a3aa7" stroke-width="2.2" points="128.9,484.8 155.2,474.5 186.7,460.3 224.5,440.0 270.1,411.2 325.5,374.0 393.9,330.8 480.8,284.8 596.2,240.0 762.3,201.8"/>
+<circle cx="128.9" cy="484.8" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 18.058: -0.023</title></circle>
+<circle cx="155.2" cy="474.5" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 20.4744: 0.024</title></circle>
+<circle cx="186.7" cy="460.3" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 23.8003: 0.088</title></circle>
+<circle cx="224.5" cy="440.0" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 28.5071: 0.179</title></circle>
+<circle cx="270.1" cy="411.2" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 35.4278: 0.309</title></circle>
+<circle cx="325.5" cy="374.0" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 46.1451: 0.476</title></circle>
+<circle cx="393.9" cy="330.8" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 63.9735: 0.670</title></circle>
+<circle cx="480.8" cy="284.8" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 96.8499: 0.877</title></circle>
+<circle cx="596.2" cy="240.0" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 167.939: 1.079</title></circle>
+<circle cx="762.3" cy="201.8" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 371.121: 1.251</title></circle>
+<polyline fill="none" stroke="#4a3aa7" stroke-width="2.2" stroke-dasharray="7 5" points="128.9,296.3 155.2,288.3 186.7,278.9 224.5,267.8 270.1,255.1 325.5,240.6 393.9,224.8 480.8,208.4 596.2,192.5 762.3,179.0"/>
+<circle cx="128.9" cy="296.3" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 18.058: 0.826</title></circle>
+<circle cx="155.2" cy="288.3" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 20.4744: 0.862</title></circle>
+<circle cx="186.7" cy="278.9" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 23.8003: 0.904</title></circle>
+<circle cx="224.5" cy="267.8" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 28.5071: 0.954</title></circle>
+<circle cx="270.1" cy="255.1" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 35.4278: 1.011</title></circle>
+<circle cx="325.5" cy="240.6" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 46.1451: 1.076</title></circle>
+<circle cx="393.9" cy="224.8" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 63.9735: 1.147</title></circle>
+<circle cx="480.8" cy="208.4" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 96.8499: 1.221</title></circle>
+<circle cx="596.2" cy="192.5" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 167.939: 1.293</title></circle>
+<circle cx="762.3" cy="179.0" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2"><title>solution 2, D 371.121: 1.353</title></circle>
+<polyline fill="none" stroke="#84a83d" stroke-width="2.2" points="192.6,483.0 219.8,474.1 252.1,461.4 290.8,442.7 337.2,415.5 393.4,380.4 462.5,339.9 550.1,296.7 665.9,254.8 832.5,219.0"/>
+<circle cx="192.6" cy="483.0" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 24.4812: -0.014</title></circle>
+<circle cx="219.8" cy="474.1" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 27.8642: 0.026</title></circle>
+<circle cx="252.1" cy="461.4" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 32.5204: 0.083</title></circle>
+<circle cx="290.8" cy="442.7" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 39.11: 0.167</title></circle>
+<circle cx="337.2" cy="415.5" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 48.7989: 0.289</title></circle>
+<circle cx="393.4" cy="380.4" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 63.8031: 0.447</title></circle>
+<circle cx="462.5" cy="339.9" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 88.7629: 0.630</title></circle>
+<circle cx="550.1" cy="296.7" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 134.79: 0.824</title></circle>
+<circle cx="665.9" cy="254.8" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 234.315: 1.013</title></circle>
+<circle cx="832.5" cy="219.0" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2"><title>solution 3, D 518.77: 1.173</title></circle>
+<polyline fill="none" stroke="#84a83d" stroke-width="2.2" stroke-dasharray="7 5" points="192.6,323.9 219.8,315.2 252.1,304.8 290.8,292.7 337.2,278.8 393.4,263.3 462.5,246.4 550.1,229.0 665.9,212.5 832.5,198.5"/>
+<circle cx="192.6" cy="323.9" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 24.4812: 0.701</title></circle>
+<circle cx="219.8" cy="315.2" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 27.8642: 0.741</title></circle>
+<circle cx="252.1" cy="304.8" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 32.5204: 0.787</title></circle>
+<circle cx="290.8" cy="292.7" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 39.11: 0.842</title></circle>
+<circle cx="337.2" cy="278.8" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 48.7989: 0.904</title></circle>
+<circle cx="393.4" cy="263.3" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 63.8031: 0.974</title></circle>
+<circle cx="462.5" cy="246.4" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 88.7629: 1.050</title></circle>
+<circle cx="550.1" cy="229.0" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 134.79: 1.128</title></circle>
+<circle cx="665.9" cy="212.5" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 234.315: 1.203</title></circle>
+<circle cx="832.5" cy="198.5" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2"><title>solution 3, D 518.77: 1.266</title></circle>
+<polyline fill="none" stroke="#e34948" stroke-width="2.2" points="239.0,483.0 262.2,476.3 289.9,467.0 323.0,453.1 362.3,432.4 466.1,371.1 623.9,294.6 740.1,257.5 907.0,226.3"/>
+<circle cx="239.0" cy="483.0" r="5" fill="#e34948" stroke="#e34948" stroke-width="2"><title>solution 4, D 30.5369: -0.014</title></circle>
+<circle cx="262.2" cy="476.3" r="5" fill="#e34948" stroke="#e34948" stroke-width="2"><title>solution 4, D 34.116: 0.016</title></circle>
+<circle cx="289.9" cy="467.0" r="5" fill="#e34948" stroke="#e34948" stroke-width="2"><title>solution 4, D 38.9488: 0.058</title></circle>
+<circle cx="323.0" cy="453.1" r="5" fill="#e34948" stroke="#e34948" stroke-width="2"><title>solution 4, D 45.6005: 0.120</title></circle>
+<circle cx="362.3" cy="432.4" r="5" fill="#e34948" stroke="#e34948" stroke-width="2"><title>solution 4, D 55.0142: 0.213</title></circle>
+<circle cx="466.1" cy="371.1" r="5" fill="#e34948" stroke="#e34948" stroke-width="2"><title>solution 4, D 90.2901: 0.489</title></circle>
+<circle cx="623.9" cy="294.6" r="5" fill="#e34948" stroke="#e34948" stroke-width="2"><title>solution 4, D 191.7: 0.833</title></circle>
+<circle cx="740.1" cy="257.5" r="5" fill="#e34948" stroke="#e34948" stroke-width="2"><title>solution 4, D 333.878: 1.000</title></circle>
+<circle cx="907.0" cy="226.3" r="5" fill="#e34948" stroke="#e34948" stroke-width="2"><title>solution 4, D 740.242: 1.141</title></circle>
+<polyline fill="none" stroke="#e34948" stroke-width="2.2" stroke-dasharray="7 5" points="239.0,338.6 262.2,330.8 289.9,321.8 323.0,311.3 362.3,299.2 466.1,270.3 623.9,237.7 740.1,222.4 907.0,209.6"/>
+<circle cx="239.0" cy="338.6" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2"><title>solution 4, D 30.5369: 0.635</title></circle>
+<circle cx="262.2" cy="330.8" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2"><title>solution 4, D 34.116: 0.670</title></circle>
+<circle cx="289.9" cy="321.8" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2"><title>solution 4, D 38.9488: 0.711</title></circle>
+<circle cx="323.0" cy="311.3" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2"><title>solution 4, D 45.6005: 0.758</title></circle>
+<circle cx="362.3" cy="299.2" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2"><title>solution 4, D 55.0142: 0.812</title></circle>
+<circle cx="466.1" cy="270.3" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2"><title>solution 4, D 90.2901: 0.942</title></circle>
+<circle cx="623.9" cy="237.7" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2"><title>solution 4, D 191.7: 1.089</title></circle>
+<circle cx="740.1" cy="222.4" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2"><title>solution 4, D 333.878: 1.158</title></circle>
+<circle cx="907.0" cy="209.6" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2"><title>solution 4, D 740.242: 1.216</title></circle>
+<circle cx="116.22650013679701" cy="128" r="5.5" fill="#4a3aa7"/>
+<text x="130.2" y="132.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 2</text>
+<circle cx="116.22650013679701" cy="150" r="5.5" fill="#84a83d"/>
+<text x="130.2" y="154.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 3</text>
+<circle cx="116.22650013679701" cy="172" r="5.5" fill="#e34948"/>
+<text x="130.2" y="176.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 4</text>
+<line x1="108.22650013679701" y1="194" x2="138.22650013679703" y2="194" stroke="#0b0b0b" stroke-width="2.2"/>
+<text x="146.2" y="198.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solved</text>
+<line x1="108.22650013679701" y1="216" x2="138.22650013679703" y2="216" stroke="#0b0b0b" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="146.2" y="220.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">weak wave, no reaction</text>
+<text x="16.0" y="590.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/mode_tones_finite_table.csv; solved rates from chain_finite_rates.csv and chain_finite_pairs.csv</text>
+<text x="16.0" y="574.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="574.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; that the reaction is all that is missing is not proved</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="590" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

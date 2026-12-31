@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="790" viewBox="0 0 1000 790" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="790" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Solution 20: its ladder of dots, forecast blind</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Orange crosses: calculated from the averaged echo, before the solved dots were shown to the agent. Blue dots: solved.</text>
+<line x1="243.3" y1="102.0" x2="243.3" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="243.3" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="491.0" y1="102.0" x2="491.0" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="491.0" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="70.0" y1="662.0" x2="590.0" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="666.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="70.0" y1="528.7" x2="590.0" y2="528.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="532.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="70.0" y1="395.3" x2="590.0" y2="395.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="399.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="70.0" y1="262.0" x2="590.0" y2="262.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="266.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">15</text>
+<line x1="70.0" y1="128.7" x2="590.0" y2="128.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="132.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="70.0" y1="662.0" x2="590.0" y2="662.0" stroke="#52514e" stroke-width="1"/>
+<line x1="70.0" y1="102.0" x2="70.0" y2="662.0" stroke="#52514e" stroke-width="1"/>
+<text x="330.0" y="696.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">growth rate</text>
+<text x="39.2" y="382.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 39.2 382.0)">own frequency of the wave</text>
+<circle cx="326.3" cy="392.3" r="8.5" fill="#2a78d6"><title>dot 10 solved: 6.6748, 10.1124</title></circle>
+<circle cx="351.9" cy="365.3" r="8.5" fill="#2a78d6"><title>dot 11 solved: 7.1915, 11.1254</title></circle>
+<circle cx="402.8" cy="310.9" r="8.5" fill="#2a78d6"><title>dot 13 solved: 8.2207, 13.1649</title></circle>
+<circle cx="428.2" cy="283.5" r="8.5" fill="#2a78d6"><title>dot 14 solved: 8.7330, 14.1921</title></circle>
+<circle cx="453.5" cy="256.0" r="8.5" fill="#2a78d6"><title>dot 15 solved: 9.2439, 15.2248</title></circle>
+<circle cx="478.7" cy="228.3" r="8.5" fill="#2a78d6"><title>dot 16 solved: 9.7532, 16.2631</title></circle>
+<circle cx="503.9" cy="200.5" r="8.5" fill="#2a78d6"><title>dot 17 solved: 10.2611, 17.3073</title></circle>
+<circle cx="529.0" cy="172.5" r="8.5" fill="#2a78d6"><title>dot 18 solved: 10.7675, 18.3577</title></circle>
+<circle cx="554.0" cy="144.3" r="8.5" fill="#2a78d6"><title>dot 19 solved: 11.2724, 19.4144</title></circle>
+<path d="M93.1 626.7L105.1 638.7M93.1 638.7L105.1 626.7" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 1 forecast: 2.0872, 1.0985</title></path>
+<path d="M116.3 600.0L128.3 612.0M116.3 612.0L128.3 600.0" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 2 forecast: 2.5556, 2.1019</title></path>
+<path d="M140.5 573.1L152.5 585.1M140.5 585.1L152.5 573.1" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 3 forecast: 3.0441, 3.1080</title></path>
+<path d="M165.4 546.4L177.4 558.4M165.4 558.4L177.4 546.4" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 4 forecast: 3.5480, 4.1115</title></path>
+<path d="M190.8 519.7L202.8 531.7M190.8 531.7L202.8 519.7" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 5 forecast: 4.0605, 5.1100</title></path>
+<path d="M216.4 493.1L228.4 505.1M216.4 505.1L228.4 493.1" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 6 forecast: 4.5774, 6.1073</title></path>
+<path d="M242.2 466.5L254.2 478.5M242.2 478.5L254.2 466.5" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 7 forecast: 5.0981, 7.1059</title></path>
+<path d="M268.3 439.9L280.3 451.9M268.3 451.9L280.3 439.9" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 8 forecast: 5.6246, 8.1020</title></path>
+<path d="M294.1 413.2L306.1 425.2M294.1 425.2L306.1 413.2" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 9 forecast: 6.1470, 9.1044</title></path>
+<path d="M319.9 386.4L331.9 398.4M319.9 398.4L331.9 386.4" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 10 forecast: 6.6673, 10.1112</title></path>
+<path d="M345.6 359.4L357.6 371.4M345.6 371.4L357.6 359.4" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 11 forecast: 7.1864, 11.1226</title></path>
+<path d="M371.2 332.3L383.2 344.3M371.2 344.3L383.2 332.3" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 12 forecast: 7.7038, 12.1390</title></path>
+<path d="M396.8 305.1L408.8 317.1M396.8 317.1L408.8 305.1" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 13 forecast: 8.2193, 13.1605</title></path>
+<path d="M422.2 277.7L434.2 289.7M422.2 289.7L434.2 277.7" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 14 forecast: 8.7327, 14.1871</title></path>
+<path d="M447.5 250.2L459.5 262.2M447.5 262.2L459.5 250.2" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 15 forecast: 9.2442, 15.2190</title></path>
+<path d="M472.7 222.5L484.7 234.5M472.7 234.5L484.7 222.5" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 16 forecast: 9.7536, 16.2563</title></path>
+<path d="M497.9 194.7L509.9 206.7M497.9 206.7L509.9 194.7" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 17 forecast: 10.2609, 17.2989</title></path>
+<path d="M522.9 166.8L534.9 178.8M522.9 178.8L534.9 166.8" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 18 forecast: 10.7662, 18.3469</title></path>
+<path d="M547.8 138.7L559.8 150.7M547.8 150.7L559.8 138.7" stroke="#eb6834" stroke-width="2.5" fill="none"><title>dot 19 forecast: 11.2693, 19.4000</title></path>
+<text x="391.9" y="443.3" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">9 dots solved well:</text>
+<text x="391.9" y="461.3" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">all hit within 1.3 % of a step</text>
+<text x="228.5" y="592.7" font-size="13" fill="#eb6834" text-anchor="start" font-weight="600">lower rungs: forecast only,</text>
+<text x="228.5" y="609.7" font-size="13" fill="#eb6834" text-anchor="start" font-weight="600">not solved well enough yet</text>
+<line x1="704.2" y1="102.0" x2="704.2" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="704.2" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="761.2" y1="102.0" x2="761.2" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="761.2" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12</text>
+<line x1="818.2" y1="102.0" x2="818.2" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="818.2" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">14</text>
+<line x1="875.2" y1="102.0" x2="875.2" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="875.2" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16</text>
+<line x1="932.2" y1="102.0" x2="932.2" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="932.2" y="677.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">18</text>
+<line x1="690.0" y1="662.0" x2="975.0" y2="662.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="684.0" y="666.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.00</text>
+<line x1="690.0" y1="502.0" x2="975.0" y2="502.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="684.0" y="506.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.02</text>
+<line x1="690.0" y1="342.0" x2="975.0" y2="342.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="684.0" y="346.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.04</text>
+<line x1="690.0" y1="182.0" x2="975.0" y2="182.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="684.0" y="186.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.06</text>
+<line x1="690.0" y1="662.0" x2="975.0" y2="662.0" stroke="#52514e" stroke-width="1"/>
+<line x1="690.0" y1="102.0" x2="690.0" y2="662.0" stroke="#52514e" stroke-width="1"/>
+<text x="832.5" y="696.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">rung</text>
+<text x="646.5" y="382.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 646.5 382.0)">step in frequency</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2" stroke-dasharray="7 5" points="718.5,570.2 747.0,530.8 775.5,490.3 804.0,448.9 832.5,406.7 861.0,363.9 889.5,321.1 918.0,278.4 946.5,236.6"/>
+<circle cx="718.5" cy="557.3" r="8" fill="#2a78d6"><title>solved step 1.0131, forecast 1.0115</title></circle>
+<circle cx="804.0" cy="444.4" r="8" fill="#2a78d6"><title>solved step 1.0272, forecast 1.0266</title></circle>
+<circle cx="832.5" cy="401.1" r="8" fill="#2a78d6"><title>solved step 1.0326, forecast 1.0319</title></circle>
+<circle cx="861.0" cy="355.5" r="8" fill="#2a78d6"><title>solved step 1.0383, forecast 1.0373</title></circle>
+<circle cx="889.5" cy="308.0" r="8" fill="#2a78d6"><title>solved step 1.0442, forecast 1.0426</title></circle>
+<circle cx="918.0" cy="259.0" r="8" fill="#2a78d6"><title>solved step 1.0504, forecast 1.0480</title></circle>
+<circle cx="946.5" cy="208.5" r="8" fill="#2a78d6"><title>solved step 1.0567, forecast 1.0532</title></circle>
+<text x="700.0" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">The bend: the steps grow slowly</text>
+<text x="824.0" y="498.0" font-size="13" fill="#eb6834" text-anchor="start" font-weight="normal">dashed: forecast</text>
+<text x="824.0" y="515.0" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">dots: solved</text>
+<text x="16.0" y="778.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">mode_tones_forecast_20.csv, float64 spectrum</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="778" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
