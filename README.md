@@ -104,7 +104,7 @@ There is a second kind of solution whose field drifts at a steady rate and never
 
 ### M006 How the results on the self-similar solutions of a collapsing scalar field hang together
 
-A map of which results explain each other and which eight links were missing on 31 December 2026; gaps 1 and 3 have been worked on since (F1361, F1367).
+A map of which results explain each other and which eight links were missing on 31 December 2026; gaps 1 and 3 have been worked on since (F1361, F1367). **Status: replaced by M008.**
 
 ![M006: How the results on the self-similar solutions of a collapsing scalar field hang together](maps/M006-how-it-hangs-together.svg)
 
