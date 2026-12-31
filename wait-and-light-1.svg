@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#209d99"]{fill:#209d99}[stroke="#209d99"]{stroke:#209d99}[fill="#ec8e11"]{fill:#ca790d}[stroke="#ec8e11"]{stroke:#ca790d}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="690" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The longer an echoing solution waits, the more often light goes around in it</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Each dot is one solution at one dimension. Up: turns of light on its steady ring in half an echo. Right: how long the field rests in half an echo.</text>
+<circle cx="22" cy="90" r="6" fill="#4a3aa7"/>
+<text x="33.0" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">Choptuik's solution</text>
+<circle cx="188.8" cy="90" r="6" fill="#209d99"/>
+<text x="199.8" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 2</text>
+<circle cx="290.8" cy="90" r="6" fill="#ec8e11"/>
+<text x="301.8" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 3</text>
+<circle cx="392.8" cy="90" r="6" fill="#e34948"/>
+<text x="403.8" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 4</text>
+<line x1="494.8" y1="90.0" x2="520.8" y2="90.0" stroke="#52514e" stroke-width="2"/>
+<text x="528.8" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">straight line through the dots of one D</text>
+<line x1="104.9" y1="128.0" x2="104.9" y2="588.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="104.9" y="603.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="297.9" y1="128.0" x2="297.9" y2="588.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="297.9" y="603.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="490.8" y1="128.0" x2="490.8" y2="588.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="490.8" y="603.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="683.8" y1="128.0" x2="683.8" y2="588.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="683.8" y="603.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="876.7" y1="128.0" x2="876.7" y2="588.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="876.7" y="603.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="76.0" y1="588.0" x2="896.0" y2="588.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="592.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="76.0" y1="434.7" x2="896.0" y2="434.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="438.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="76.0" y1="281.3" x2="896.0" y2="281.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="285.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="76.0" y1="128.0" x2="896.0" y2="128.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="132.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="76.0" y1="588.0" x2="896.0" y2="588.0" stroke="#52514e" stroke-width="1"/>
+<line x1="76.0" y1="128.0" x2="76.0" y2="588.0" stroke="#52514e" stroke-width="1"/>
+<text x="486.0" y="622.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">wait in half an echo (in ln r)</text>
+<text x="51.6" y="358.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 51.6 358.0)">turns of light in half an echo</text>
+<line x1="104.9" y1="484.4" x2="600.2" y2="142.5" stroke="#52514e" stroke-width="2"/>
+<text x="608.2" y="147.5" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">D = 3.2</text>
+<circle cx="104.9" cy="487.0" r="7" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.4"><title>D 3.2, solution 1: wait 0.000, turns 1.317, line 1.351</title></circle>
+<circle cx="314.6" cy="335.0" r="7" fill="#209d99" stroke="#ffffff" stroke-width="1.4"><title>D 3.2, solution 2: wait 2.173, turns 3.299, line 3.239</title></circle>
+<circle cx="576.1" cy="161.3" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>D 3.2, solution 3: wait 4.884, turns 5.566, line 5.593</title></circle>
+<line x1="104.9" y1="498.5" x2="585.1" y2="248.2" stroke="#52514e" stroke-width="2"/>
+<text x="593.1" y="253.2" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">D = 3.3</text>
+<circle cx="104.9" cy="498.6" r="7" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.4"><title>D 3.3, solution 1: wait 0.000, turns 1.166, line 1.168</title></circle>
+<circle cx="313.4" cy="389.5" r="7" fill="#209d99" stroke="#ffffff" stroke-width="1.4"><title>D 3.3, solution 2: wait 2.161, turns 2.588, line 2.585</title></circle>
+<circle cx="561.0" cy="260.9" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>D 3.3, solution 3: wait 4.728, turns 4.267, line 4.269</title></circle>
+<line x1="104.9" y1="510.0" x2="796.7" y2="203.5" stroke="#52514e" stroke-width="2"/>
+<text x="804.7" y="208.5" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">D = 3.4</text>
+<circle cx="104.9" cy="507.5" r="7" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, solution 1: wait 0.000, turns 1.049, line 1.017</title></circle>
+<circle cx="310.7" cy="420.7" r="7" fill="#209d99" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, solution 2: wait 2.133, turns 2.182, line 2.206</title></circle>
+<circle cx="545.3" cy="318.4" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, solution 3: wait 4.564, turns 3.516, line 3.562</title></circle>
+<circle cx="772.6" cy="211.3" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, solution 4: wait 6.921, turns 4.914, line 4.876</title></circle>
+<line x1="304.6" y1="457.1" x2="746.4" y2="300.0" stroke="#52514e" stroke-width="2"/>
+<text x="754.4" y="305.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">D = 3.6</text>
+<circle cx="304.6" cy="456.3" r="7" fill="#209d99" stroke="#ffffff" stroke-width="1.4"><title>D 3.6, solution 2: wait 2.070, turns 1.718, line 1.707</title></circle>
+<circle cx="514.0" cy="384.4" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>D 3.6, solution 3: wait 4.240, turns 2.656, line 2.678</title></circle>
+<circle cx="722.3" cy="307.7" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>D 3.6, solution 4: wait 6.399, turns 3.656, line 3.645</title></circle>
+<text x="16.0" y="678.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/ring_static_turns.csv, #1335</text>
+<text x="16.0" y="662.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="662.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the slope of each line is read from the dots, not derived</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="678" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
