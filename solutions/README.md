@@ -63,3 +63,9 @@ An echoing solution has as many conditions as free curves, three each, so such s
 No last solution was found up to number 125: each has a higher frequency and a larger amplitude, by steps that shrink but do not reach zero.
 
 ![S010: The map goes on: no top found up to solution 125](S010-solutions-go-on-without-a-top.svg)
+
+## S011 The new way: start with one curve, run gravity forward, and ask for the same curve upside down
+
+An echoing solution is a field profile that gravity turns into itself upside down after half an echo; the flow program finds it by asking exactly that, piece by piece with gaps of 1e-8.
+
+![S011: The new way: start with one curve, run gravity forward, and ask for the same curve upside down](S011-new-way-to-find-solutions.svg)

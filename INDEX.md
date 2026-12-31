@@ -46,6 +46,7 @@ S: the solutions themselves: where they exist, their shapes, overviews. With pic
 | [S008](solutions/S008-echoes-repeat-31-times-faster.svg) | Gravity echoes again and again, faster and faster | The echoes never end, yet all of them fit into 1.03 times the length of the first, and every enlargement by 31 shows the same picture. | 1 | 4 | current |
 | [S009](solutions/S009-three-free-curves-three-matches.svg) | What pins down an echoing solution: 3 free curves, 3 curves that must match | An echoing solution has as many conditions as free curves, three each, so such solutions are expected one by one and not in a continuous family. | 1 | 4 | current |
 | [S010](solutions/S010-solutions-go-on-without-a-top.svg) | The map goes on: no top found up to solution 125 | No last solution was found up to number 125: each has a higher frequency and a larger amplitude, by steps that shrink but do not reach zero. | 1 to 125 | infinite | current |
+| [S011](solutions/S011-new-way-to-find-solutions.svg) | The new way: start with one curve, run gravity forward, and ask for the same curve upside down | An echoing solution is a field profile that gravity turns into itself upside down after half an echo; the flow program finds it by asking exactly that, piece by piece with gaps of 1e-8. | 4 | 4 | current |
 
 ## flips
 
