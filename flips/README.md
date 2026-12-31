@@ -69,3 +69,27 @@ The single hump in the swing of Choptuik's solution becomes two at D 3.20.
 Choptuik's solution makes one hump per half echo, highest between D 4 and 10 and never at rest, until it splits into two below D 3.2.
 
 ![F011: The swing of Choptuik's solution, from 60 dimensions down to almost 3](F011-choptuik-swing-at-every-d.svg)
+
+## F012 The better balanced the field is, the longer it takes to flip, as for a magnet
+
+The smaller the tilt left on the light cone, the longer the echo, as a magnet's law says; the magnet is 4 to 20 % quicker, with nothing fitted.
+
+![F012: The better balanced the field is, the longer it takes to flip, as for a magnet](F012-smaller-tilt-longer-rest.svg)
+
+## F013 The part the simple magnet is missing: the real push swings round, it does not jump
+
+The push that turns the field needs 0.5 to 1.0 of ln r to swing round whatever the solution, so only the long echoes come close to a push that jumps.
+
+![F013: The part the simple magnet is missing: the real push swings round, it does not jump](F013-push-swings-round.svg)
+
+## F014 Each push is a square wave with its fast parts filtered out, and Choptuik's solution keeps only the slowest
+
+The slowest part of the square wave passes in full in all four solutions, the fast parts do not; the filter is not the same for all, but nearly so for solutions 3 and 4.
+
+![F014: Each push is a square wave with its fast parts filtered out, and Choptuik's solution keeps only the slowest](F014-push-is-a-filtered-square-wave.svg)
+
+## F015 From a square wave to Choptuik's solution, at four values of D
+
+One simple wave put through the magnet's law gives Choptuik's solution on the light cone within 5 % from D 4 to 60; its height is read off, not derived.
+
+![F015: From a square wave to Choptuik's solution, at four values of D](F015-one-wave-rebuilds-choptuik.svg)
