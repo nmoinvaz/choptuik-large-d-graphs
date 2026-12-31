@@ -57,3 +57,9 @@ The pole's distance shrinks with a longer echo, roughly like the half echo to th
 The pole's distance times the root of the two peak rates beside the flip is one function of D for solutions 2 to 5, within 0.6 % up to D 8.5, and tends to the bare pole's value toward D 3; the simple power of the echo length is only right to 20 %.
 
 ![C009: The two peaks beside the flip tell how far away the pole is](C009-two-peaks-tell-pole-distance.svg)
+
+## C010 Beside every reversal of the field stands a pole at complex time, and its strength is 1 ÷ √(D − 1)
+
+The center's pole beside each reversal has the derived strength 1/sqrt(D - 1), met with a median difference of 5e-5 at 250 states of solutions 1 to 5.
+
+![C010: Beside every reversal of the field stands a pole at complex time, and its strength is 1 ÷ √(D − 1)](C010-pole-at-complex-time.svg)

@@ -91,6 +91,7 @@ C: the center and the core. With pictures: [center/](center/README.md)
 | [C007](center/C007-one-flip-in-every-solution.svg) | The center's flip is the same flip in every solution, only its size differs | Scaled with one number, the distance of the pole from real time, the center's flip is one curve for all higher solutions at one D (1 to 3 % at D 3.5, 5 and 6); solution 1 strays a little. | 1 to 4 | 4 | current |
 | [C008](center/C008-pole-distance-from-echo-length.svg) | The pole's distance follows from the length of the echo | The pole's distance shrinks with a longer echo, roughly like the half echo to the power -1/(2(D-2)); read directly the power swings about that by 20 %, see C009. | 1 to 5 | 3 to 7.5 | replaced by C009 |
 | [C009](center/C009-two-peaks-tell-pole-distance.svg) | The two peaks beside the flip tell how far away the pole is | The pole's distance times the root of the two peak rates beside the flip is one function of D for solutions 2 to 5, within 0.6 % up to D 8.5, and tends to the bare pole's value toward D 3; the simple power of the echo length is only right to 20 %. | 1 to 5 | 3 to 8 | current |
+| [C010](center/C010-pole-at-complex-time.svg) | Beside every reversal of the field stands a pole at complex time, and its strength is 1 ÷ √(D − 1) | The center's pole beside each reversal has the derived strength 1/sqrt(D - 1), met with a median difference of 5e-5 at 250 states of solutions 1 to 5. | 1 to 5 | 3 to 11 | current |
 
 ## growth
 
