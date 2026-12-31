@@ -6,7 +6,7 @@ How things hang together, what is derived, checklists, accuracy of methods. All 
 
 ## M001 How much of it follows from the equations
 
-The front dot and the echo periods of solutions 1 to 4 are derived, the other dots and the echo period law partly, and the rest was only measured when this was drawn; the meetings and the echo periods of solutions 5 to 7 were derived later (F1320, F1323, F1325).
+The front dot and the echo periods of solutions 1 to 4 are derived, the other dots and the law for the echo period partly, and the rest was only measured when this was drawn; the meetings and the echo periods of solutions 5 to 7 were derived later (F1320, F1323, F1325).
 
 ![M001: How much of it follows from the equations](M001-what-is-derived.svg)
 

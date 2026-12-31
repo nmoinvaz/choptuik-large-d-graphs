@@ -42,7 +42,7 @@ Scaled this way the echo periods of all high solutions approach one calculated c
 
 ## P007 The rule is a little wrong each time, but wrong in a pattern
 
-The echo period rule misses along a smooth curve, so three solutions tell how wrong it will be for the next one.
+The rule for the echo period misses along a smooth curve, so three solutions tell how wrong it will be for the next one.
 
 ![P007: The rule is a little wrong each time, but wrong in a pattern](P007-period-rule-misses-in-a-pattern.svg)
 
@@ -60,7 +60,7 @@ At one low D each solution's echo is longer than the last by the same step, and 
 
 ## P010 An atom and a collapse miss their simple rule in the same smooth way
 
-The misses of the echo period rule follow a smooth curve, as the energy levels of sodium do; whether the center causes it as the atom's core does is an untested idea.
+The misses of the rule for the echo period follow a smooth curve, as the energy levels of sodium do; whether the center causes it as the atom's core does is an untested idea.
 
 ![P010: An atom and a collapse miss their simple rule in the same smooth way](P010-period-misses-and-sodium-levels.svg)
 
