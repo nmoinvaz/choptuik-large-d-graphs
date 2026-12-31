@@ -99,3 +99,9 @@ The waves in the resting regions gain one full turn from each solution to the ne
 With nothing fitted, the series derived at infinite D gives the periods of solutions 1 to 7 within 0.02 % down to D 3.15, 4.3, 6, 5.5, 6, 7.4 and 9.3, and ever better above; below those D it stops working.
 
 ![P016: Our formula for the length of the echo, derived with nothing fitted: how far it misses](P016-derived-formula-miss.svg)
+
+## P017 Why our formula stops at low D: hidden points beside the real dimensions, where it breaks
+
+Solutions 2, 3 and 4 have singular points at complex D beside the real axis, Choptuik's solution has none in reach, and the derived formula works only above them.
+
+![P017: Why our formula stops at low D: hidden points beside the real dimensions, where it breaks](P017-hidden-points-stop-the-formula.svg)
