@@ -40,11 +40,12 @@
 <circle cx="288.0" cy="327.4" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>solution 3: ends at D 3.2538, 2 swings</title></circle>
 <circle cx="475.3" cy="441.7" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>solution 3: ends at D 3.5052, 1 swings</title></circle>
 <circle cx="747.5" cy="556.0" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>solution 3: ends at D 3.8705, 0 swings</title></circle>
-<polyline fill="none" stroke="#e34948" stroke-width="2" stroke-opacity=".55" points="582.9,441.7 789.6,556.0"/>
+<polyline fill="none" stroke="#e34948" stroke-width="2" stroke-opacity=".55" points="387.2,327.4 582.9,441.7 789.6,556.0"/>
+<circle cx="387.2" cy="327.4" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="387.2" cy="327.4" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>solution 4: ends at D 3.3869, 2 swings</title></circle>
 <circle cx="582.9" cy="441.7" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
 <circle cx="582.9" cy="441.7" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>solution 4: ends at D 3.6496, 1 swings</title></circle>
 <circle cx="789.6" cy="556.0" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>solution 4: ends at D 3.9270, 0 swings</title></circle>
-<circle cx="404.4" cy="327.4" r="7" fill="#ffffff" stroke="#e34948" stroke-width="2.4" stroke-dasharray="3 2"><title>solution 4: forecast, D about 3.41, 2 swings</title></circle>
 <circle cx="262.8" cy="213.1" r="7" fill="#ffffff" stroke="#e34948" stroke-width="2.4" stroke-dasharray="3 2"><title>solution 4: forecast, D about 3.22, 3 swings</title></circle>
 <circle cx="22" cy="88" r="6" fill="#4a3aa7"/>
 <text x="34.0" y="92.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">Choptuik's solution</text>
