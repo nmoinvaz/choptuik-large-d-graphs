@@ -188,6 +188,7 @@ L: light rays, light rings, turns of light. With pictures: [light/](light/README
 | [L022](light/L022-ring-pairs-end-at-whole-swings.svg) | Every pair of light rings ends where light swings a whole number of times in half an echo | Every pair of light rings ends at the D where light swings a whole number of times around its ring in half an echo. | 1 to 4 | 3.02 to 3.93 | current |
 | [L023](light/L023-longer-wait-more-turns.svg) | The longer an echoing solution waits, the more often light goes around in it | At one D the turns of light on the steady ring grow in a straight line with the time the field rests, less steeply at higher D. | 1 to 4 | 3.2 to 3.6 | current |
 | [L024](light/L024-ring-ends-against-pole-distance.svg) | The last pair of light rings ends at the same pole distance in solutions 2, 3 and 4. The other pairs do not. | Only the last pair of light rings ends at a common distance of the center's pole (0.161 to 0.166 for solutions 2 to 4); the further pairs do not, so the pole's distance does not set the ends of the rings. | 1 to 4 | 3 to 4.05 | current |
+| [L025](light/L025-hidden-ring-beside-singular-point.svg) | The hidden light ring keeps close to the singular point that comes out of the center's pole | Above the end of its real light rings the hidden ring of Choptuik's solution moves to larger complex distance, but its least gap to the field's nearest singular point stays 0.024 to 0.029 from D 3.475 to 4; at the flip that point lies beside the center at 1.1 to 1.2 times the pole's distance. | 1 | 3.475 to 4 | current |
 
 ## waves
 

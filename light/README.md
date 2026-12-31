@@ -147,3 +147,9 @@ At one D the turns of light on the steady ring grow in a straight line with the 
 Only the last pair of light rings ends at a common distance of the center's pole (0.161 to 0.166 for solutions 2 to 4); the further pairs do not, so the pole's distance does not set the ends of the rings.
 
 ![L024: The last pair of light rings ends at the same pole distance in solutions 2, 3 and 4. The other pairs do not.](L024-ring-ends-against-pole-distance.svg)
+
+## L025 The hidden light ring keeps close to the singular point that comes out of the center's pole
+
+Above the end of its real light rings the hidden ring of Choptuik's solution moves to larger complex distance, but its least gap to the field's nearest singular point stays 0.024 to 0.029 from D 3.475 to 4; at the flip that point lies beside the center at 1.1 to 1.2 times the pole's distance.
+
+![L025: The hidden light ring keeps close to the singular point that comes out of the center's pole](L025-hidden-ring-beside-singular-point.svg)
