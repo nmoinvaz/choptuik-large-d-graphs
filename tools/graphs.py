@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Index and checks for the graphs in this repository.
 
-graphs.py index        write INDEX.md and the README.md of every topic folder from graphs.csv
+graphs.py index        write INDEX.md, the README.md of every topic folder and the pictures in README.md from graphs.csv
 graphs.py check        exit 1 unless files, names, rows and generated pages agree
 graphs.py find WORDS   list the graphs whose title, sees or says holds all the words
 graphs.py new LETTER   print the next free ID of a topic
@@ -31,6 +31,7 @@ TOPICS = {
 FOLDERS = {folder: letter for letter, (folder, _) in TOPICS.items()}
 FILE = re.compile(r'([a-z]+)/([A-Z]\d{3})-[a-z0-9]+(?:-[a-z0-9]+){1,5}\.svg')
 STATUS = re.compile(r'current|replaced by ([A-Z]\d{3})|withdrawn: \S.*')
+SHOWN = re.compile(r'(<!-- graphs: ([A-Z0-9 ]+) -->\n).*?(<!-- /graphs -->)', re.S)
 NOTE = '<!-- written by tools/graphs.py index from graphs.csv; edit graphs.csv instead -->\n'
 
 
@@ -51,6 +52,21 @@ def cell(text):
     return ' '.join(text.split()).replace('|', '\\|')
 
 
+def picture(r, link):
+    status = '' if r['status'] == 'current' else f" **Status: {cell(r['status'])}.**"
+    return f"{cell(r['says'])}{status}\n\n![{r['id']}: {cell(r['title'])}]({link})\n"
+
+
+def front_page(rows):
+    """README.md with the graphs that its comment names."""
+    by_id = {r['id']: r for r in rows}
+    def fill(m):
+        shown = [by_id[i] for i in m[2].split() if i in by_id]
+        return m[1] + '\n' + '\n'.join(
+            f"### {r['id']} {cell(r['title'])}\n\n{picture(r, r['file'])}" for r in shown) + '\n' + m[3]
+    return SHOWN.sub(fill, (ROOT / 'README.md').read_text(encoding='utf-8'))
+
+
 def pages(rows):
     """Every generated page, by its path."""
     out = [NOTE, '# All graphs\n', 'Every graph by topic. The ID opens the picture.\n']
@@ -66,11 +82,11 @@ def pages(rows):
             out.append('| ' + ' | '.join([f"[{r['id']}]({r['file']})"] + [
                 cell(r[k]) for k in ('title', 'says', 'solutions', 'D', 'status')]) + ' |')
             page.append(f"## {r['id']} {cell(r['title'])}\n")
-            page.append(cell(r['says']) + ('' if r['status'] == 'current' else f" **Status: {cell(r['status'])}.**") + '\n')
-            page.append(f"![{r['id']}: {cell(r['title'])}]({Path(r['file']).name})\n")
+            page.append(picture(r, Path(r['file']).name))
         out.append('')
         result[ROOT / folder / 'README.md'] = '\n'.join(page)
     result[ROOT / 'INDEX.md'] = '\n'.join(out)
+    result[ROOT / 'README.md'] = front_page(rows)
     return result
 
 
@@ -117,10 +133,9 @@ def check():
     for path, text in pages(rows).items():
         if not path.exists() or path.read_text(encoding='utf-8') != text:
             bad.append(f'{path.relative_to(ROOT)}: not current, run tools/graphs.py index')
-    readme = ROOT / 'README.md'
-    if readme.exists():
-        links = re.findall(r'\]\(([^)#:]+)\)', readme.read_text(encoding='utf-8'))
-        bad += [f'README.md: no file {link}' for link in links if not (ROOT / link).exists()]
+    readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+    bad += [f'README.md: no file {link}' for link in re.findall(r'\]\(([^)#:]+)\)', readme) if not (ROOT / link).exists()]
+    bad += [f'README.md: no graph {i}' for m in SHOWN.finditer(readme) for i in m[2].split() if i not in ids]
     print('\n'.join(bad) if bad else f'ok: {len(rows)} graphs, {len(gist)} old names')
     return 1 if bad else 0
 

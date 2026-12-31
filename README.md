@@ -34,6 +34,8 @@ A graph that turned out wrong stays and is marked `withdrawn` or `replaced by` a
 
 ## Twelve to start with
 
+<!-- graphs: S002 P002 P013 F001 F007 L019 L022 W011 N002 G012 E001 M006 -->
+
 ### S002 Choptuik's solution, solved from D = 3.0000056 to 100,000
 
 The echo period and the critical exponent of Choptuik's solution are known from D 3.0000056 to 100,000, and both approach their limits like 1/(D - 2).
@@ -48,7 +50,7 @@ At low D a higher solution has a longer echo, and between about D 44 and 93 the 
 
 ### P013 Echo length by dimension: derived from the equations, checked against solved points
 
-The echo periods of solutions 1 to 7 follow from the equations at infinite D alone, to 1 % at worst and far better above D 10.
+The echo periods of solutions 1 to 7 follow from the equations at infinite D alone, within 1 % wherever the lines are drawn and far better above D 10.
 
 ![P013: Echo length by dimension: derived from the equations, checked against solved points](periods/P013-period-derived-from-infinite-d.svg)
 
@@ -106,6 +108,8 @@ A map of which results explain each other and which eight links were missing on 
 
 ![M006: How the results on the self-similar solutions of a collapsing scalar field hang together](maps/M006-how-it-hangs-together.svg)
 
+<!-- /graphs -->
+
 ## Tools
 
 `graphs.csv` is the source: one row per graph with what one sees in it, what it says, for which solutions and D, whether it
@@ -115,7 +119,7 @@ still holds, and the names it had before. The descriptions follow the dark mode;
 |---|---|
 | `python3 tools/graphs.py find light ring` | lists the graphs whose texts hold all the words |
 | `python3 tools/graphs.py new F` | prints the next free ID of a topic |
-| `python3 tools/graphs.py index` | writes INDEX.md and the folder pages from graphs.csv |
+| `python3 tools/graphs.py index` | writes INDEX.md, the folder pages and the twelve above from graphs.csv |
 | `python3 tools/graphs.py check` | fails unless files, names, rows and pages agree |
 
 To add a graph: take an ID with `new`, save the SVG under its name, add its row to `graphs.csv`, run `index`, then `check`.
