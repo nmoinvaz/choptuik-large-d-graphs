@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="642" viewBox="0 0 860 642" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#209d99"]{fill:#209d99}[stroke="#209d99"]{stroke:#209d99}[fill="#ec8e11"]{fill:#ca790d}[stroke="#ec8e11"]{stroke:#ca790d}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="642" fill="#ffffff"/>
+<text x="30.0" y="36.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Where things happen in each solution</text>
+<text x="30.0" y="52.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Two landmarks climb side by side in nearly even steps. Three are known for a few solutions only.</text>
+<line x1="304.1" y1="96.0" x2="304.1" y2="566.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="304.1" y="581.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="558.6" y1="96.0" x2="558.6" y2="566.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="558.6" y="581.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="75.0" y1="566.0" x2="635.0" y2="566.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="69.0" y="570.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="75.0" y1="414.4" x2="635.0" y2="414.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="69.0" y="418.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="75.0" y1="262.8" x2="635.0" y2="262.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="69.0" y="266.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">40</text>
+<line x1="75.0" y1="111.2" x2="635.0" y2="111.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="69.0" y="115.2" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">60</text>
+<line x1="75.0" y1="566.0" x2="635.0" y2="566.0" stroke="#52514e" stroke-width="1"/>
+<line x1="75.0" y1="96.0" x2="75.0" y2="566.0" stroke="#52514e" stroke-width="1"/>
+<text x="355.0" y="600.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution number</text>
+<text x="44.2" y="331.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 44.2 331.0)">dimension D</text>
+<path d="M100.5 543.3 L151.4 543.3 L202.3 543.2 L253.2 528.1 L304.1 518.6 L355.0 508.4 L405.9 492.5 L456.8 474.3 L507.7 431.8 L558.6 429.5 L609.5 406.8" fill="none" stroke="#7a7668" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100.5" cy="543.3" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 1: D 3.00</title></circle>
+<circle cx="151.4" cy="543.3" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 2: D 3.00</title></circle>
+<circle cx="202.3" cy="543.2" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 3: D 3.00</title></circle>
+<circle cx="253.2" cy="528.1" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 4: D 5.00</title></circle>
+<circle cx="304.1" cy="518.6" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 5: D 6.25</title></circle>
+<circle cx="355.0" cy="508.4" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 6: D 7.60</title></circle>
+<circle cx="405.9" cy="492.5" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 7: D 9.70</title></circle>
+<circle cx="456.8" cy="474.3" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 8: D 12.10</title></circle>
+<circle cx="507.7" cy="431.8" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 9: D 17.70</title></circle>
+<circle cx="558.6" cy="429.5" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 10: D 18.00</title></circle>
+<circle cx="609.5" cy="406.8" r="5" fill="#7a7668" stroke="#ffffff" stroke-width="1"><title>solution 11: D 21.00</title></circle>
+<path d="M151.4 490.1 L202.3 444.2 L253.2 402.1 L304.1 361.9 L355.0 322.7 L405.9 284.3 L456.8 246.4 L507.7 209.0 L558.6 171.9 L609.5 135.1" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="151.4" cy="490.1" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 2: D 10.01</title></circle>
+<circle cx="202.3" cy="444.2" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 3: D 16.07</title></circle>
+<circle cx="253.2" cy="402.1" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 4: D 21.62</title></circle>
+<circle cx="304.1" cy="361.9" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 5: D 26.93</title></circle>
+<circle cx="355.0" cy="322.7" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 6: D 32.10</title></circle>
+<circle cx="405.9" cy="284.3" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 7: D 37.16</title></circle>
+<circle cx="456.8" cy="246.4" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 8: D 42.16</title></circle>
+<circle cx="507.7" cy="209.0" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 9: D 47.10</title></circle>
+<circle cx="558.6" cy="171.9" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 10: D 51.99</title></circle>
+<circle cx="609.5" cy="135.1" r="5" fill="#2a78d6" stroke="#ffffff" stroke-width="1"><title>solution 11: D 56.84</title></circle>
+<path d="M151.4 420.2 L202.3 371.2 L253.2 321.4 L304.1 270.3" fill="none" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="151.4" cy="420.2" r="5" fill="#eb6834" stroke="#ffffff" stroke-width="1"><title>solution 2: D 19.23</title></circle>
+<circle cx="202.3" cy="371.2" r="5" fill="#eb6834" stroke="#ffffff" stroke-width="1"><title>solution 3: D 25.70</title></circle>
+<circle cx="253.2" cy="321.4" r="5" fill="#eb6834" stroke="#ffffff" stroke-width="1"><title>solution 4: D 32.26</title></circle>
+<circle cx="304.1" cy="270.3" r="5" fill="#eb6834" stroke="#ffffff" stroke-width="1"><title>solution 5: D 39.01</title></circle>
+<path d="M100.5 537.5 L151.4 541.8 L202.3 542.8" fill="none" stroke="#4a3aa7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100.5" cy="537.5" r="5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1"><title>solution 1: D 3.76</title></circle>
+<circle cx="151.4" cy="541.8" r="5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1"><title>solution 2: D 3.19</title></circle>
+<circle cx="202.3" cy="542.8" r="5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1"><title>solution 3: D 3.07</title></circle>
+<path d="M304.1 270.3 L355.0 220.3 L405.9 171.0" fill="none" stroke="#eb6834" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<circle cx="355.0" cy="220.3" r="5" fill="#ffffff" stroke="#eb6834" stroke-width="2.2"><title>forecast 45.6</title></circle>
+<circle cx="405.9" cy="171.0" r="5" fill="#ffffff" stroke="#eb6834" stroke-width="2.2"><title>forecast 52.1</title></circle>
+<circle cx="100.5" cy="539.8" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1"><title>light rings appear, D 3.4 to 3.5</title></circle>
+<text x="419.9" y="169.0" font-size="13.5" fill="#eb6834" text-anchor="start" font-weight="600">two dots meet</text>
+<text x="419.9" y="185.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">open: forecast</text>
+<text x="623.5" y="133.1" font-size="13.5" fill="#2a78d6" text-anchor="start" font-weight="600">period × √(D − 2)</text>
+<text x="623.5" y="149.1" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">is shortest</text>
+<text x="623.5" y="404.8" font-size="13.5" fill="#7a7668" text-anchor="start" font-weight="600">lowest dimension</text>
+<text x="623.5" y="420.8" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">solved so far</text>
+<text x="385.5" y="538.7" font-size="13.5" fill="#4a3aa7" text-anchor="start" font-weight="600">period is longest</text>
+<text x="385.5" y="554.7" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">known for solutions 1 to 3</text>
+<text x="80.1" y="338.6" font-size="13.5" fill="#1baf7a" text-anchor="start" font-weight="600">light rings appear</text>
+<text x="80.1" y="354.6" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">looked for in solution 1 only</text>
+<path d="M211.3 542.8 L379.5 542.8" fill="none" stroke="#4a3aa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100.5 530.8 L100.5 361.3" fill="none" stroke="#1baf7a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="16.0" y="630.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">hp/data/solutions_all_D.csv, solver/newmath/chain_finite_meetings.csv</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="630" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
