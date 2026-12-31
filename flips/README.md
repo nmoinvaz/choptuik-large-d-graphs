@@ -108,6 +108,12 @@ The two exact tails alone, with nothing fitted, give how far the field stays fro
 
 ## F018 The small wave between flips swings from one sign to the other in even steps of the echo
 
-The strength of the wave that the two exact tails leave out is a swing in the half echo: it turns round every 1.2 to 1.4 of ln r at every D from 3.3 to 6.
+Refuted as a law by solution 4 below D 3.8: the strength is a moving wave seen through a fixed shape, see F019. **Status: replaced by F019.**
 
 ![F018: The small wave between flips swings from one sign to the other in even steps of the echo](F018-small-wave-swings-in-even-steps.svg)
+
+## F019 A wave runs through the quiet stretch between two flips, and its crests move as D changes
+
+What the two exact flips leave out is an oscillating wave of size 0.0003 to 0.0012 that slides through the rest as D changes; below D 3.55 it pushes the rate of the field past its resting value.
+
+![F019: A wave runs through the quiet stretch between two flips, and its crests move as D changes](F019-wave-sweeps-through-the-rest.svg)
