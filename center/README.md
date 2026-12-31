@@ -45,3 +45,9 @@ As D falls to 3 the center's pole comes within 0.00023 of real time in Choptuik'
 Scaled with one number, the distance of the pole from real time, the center's flip is one curve for all higher solutions at one D (1 to 3 % at D 3.5, 5 and 6); solution 1 strays a little.
 
 ![C007: The center's flip is the same flip in every solution, only its size differs](C007-one-flip-in-every-solution.svg)
+
+## C008 The pole's distance follows from the length of the echo
+
+The pole's distance is a function of D times the half echo to the power -1/(2(D-2)), the same for solutions 2, 3 and 4 within 1 % from D 3.3 to 5.5; Choptuik's solution does not follow it.
+
+![C008: The pole's distance follows from the length of the echo](C008-pole-distance-from-echo-length.svg)
