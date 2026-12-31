@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="598" viewBox="0 0 1000 598" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1000" height="598" fill="#fcfcfb"/>
+<text x="28.0" y="38.0" font-size="21" fill="#0b0b0b" text-anchor="start" font-weight="bold">What happens where the light rings end: every ℓ starts to grow</text>
+<text x="28.0" y="62.0" font-size="13.5" fill="#52514e" text-anchor="start" font-weight="normal">Growth rate of a perturbation against ℓ, for five dimensions. Dots are computed. Above the thick line it grows, below it decays.</text>
+<line x1="113.5" y1="110.0" x2="113.5" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="113.5" y="518.0" font-size="12.5" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="205.0" y1="110.0" x2="205.0" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="205.0" y="518.0" font-size="12.5" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="296.5" y1="110.0" x2="296.5" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="296.5" y="518.0" font-size="12.5" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="388.0" y1="110.0" x2="388.0" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="388.0" y="518.0" font-size="12.5" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16</text>
+<line x1="479.5" y1="110.0" x2="479.5" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="479.5" y="518.0" font-size="12.5" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">32</text>
+<line x1="571.0" y1="110.0" x2="571.0" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="571.0" y="518.0" font-size="12.5" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">64</text>
+<line x1="662.5" y1="110.0" x2="662.5" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="662.5" y="518.0" font-size="12.5" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">128</text>
+<line x1="92.0" y1="488.2" x2="700.0" y2="488.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="492.2" font-size="12.5" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">−0.75</text>
+<line x1="92.0" y1="429.1" x2="700.0" y2="429.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="433.1" font-size="12.5" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">−0.5</text>
+<line x1="92.0" y1="370.0" x2="700.0" y2="370.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="374.0" font-size="12.5" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">−0.25</text>
+<line x1="92.0" y1="310.9" x2="700.0" y2="310.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="314.9" font-size="12.5" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="92.0" y1="251.8" x2="700.0" y2="251.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="255.8" font-size="12.5" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.25</text>
+<line x1="92.0" y1="192.7" x2="700.0" y2="192.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="196.7" font-size="12.5" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="92.0" y1="133.6" x2="700.0" y2="133.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="137.6" font-size="12.5" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.75</text>
+<line x1="92.0" y1="310.9" x2="700.0" y2="310.9" stroke="#0b0b0b" stroke-width="2"/>
+<text x="396.0" y="542.0" font-size="13.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">angular number ℓ (number of highs around the center)</text>
+<text x="34" y="305" font-size="13.5" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 34 305)">growth rate</text>
+<line x1="92.0" y1="145.5" x2="700.0" y2="145.5" stroke="#1baf7a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2.2" points="113.5,233.8 167.0,213.4 205.0,199.1 258.5,179.9 296.5,167.8 350.0,155.0 388.0,150.2 441.5,148.8 479.5,149.0 533.0,149.9 571.0,146.1"/>
+<circle cx="113.5" cy="233.8" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 2: 0.3263</title></circle>
+<circle cx="167.0" cy="213.4" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 3: 0.4127</title></circle>
+<circle cx="205.0" cy="199.1" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 4: 0.4731</title></circle>
+<circle cx="258.5" cy="179.9" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 6: 0.5543</title></circle>
+<circle cx="296.5" cy="167.8" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 8: 0.6054</title></circle>
+<circle cx="350.0" cy="155.0" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 12: 0.6596</title></circle>
+<circle cx="388.0" cy="150.2" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 16: 0.6797</title></circle>
+<circle cx="441.5" cy="148.8" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 24: 0.6857</title></circle>
+<circle cx="479.5" cy="149.0" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 32: 0.6851</title></circle>
+<circle cx="533.0" cy="149.9" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 48: 0.6811</title></circle>
+<circle cx="571.0" cy="146.1" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.2"><title>D 3.4, l = 64: 0.6972</title></circle>
+<circle cx="730" cy="140" r="6" fill="#1baf7a"/>
+<text x="744.0" y="145.5" font-size="13.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">D = 3.40, below the end</text>
+<text x="744.0" y="161.5" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">every ℓ grows, at the same rate</text>
+<text x="744.0" y="177.5" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">for large ℓ: D/2 − 1 (dashed)</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.2" points="113.5,260.4 205.0,236.8 296.5,214.8 388.0,193.5"/>
+<circle cx="113.5" cy="260.4" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.45, l = 2: 0.2136</title></circle>
+<circle cx="205.0" cy="236.8" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.45, l = 4: 0.3135</title></circle>
+<circle cx="296.5" cy="214.8" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.45, l = 8: 0.4066</title></circle>
+<circle cx="388.0" cy="193.5" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="1.2"><title>D 3.45, l = 16: 0.4966</title></circle>
+<circle cx="730" cy="228" r="6" fill="#2a78d6"/>
+<text x="744.0" y="232.9" font-size="13.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">D = 3.45, just below the end</text>
+<text x="744.0" y="248.9" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">still rising with ℓ</text>
+<polyline fill="none" stroke="#4a3aa7" stroke-width="2.2" points="296.5,246.5 388.0,242.0 479.5,246.0 571.0,262.9 662.5,302.3"/>
+<circle cx="296.5" cy="246.5" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>D 3.475, l = 8: 0.2727</title></circle>
+<circle cx="388.0" cy="242.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>D 3.475, l = 16: 0.2915</title></circle>
+<circle cx="479.5" cy="246.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>D 3.475, l = 32: 0.2748</title></circle>
+<circle cx="571.0" cy="262.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>D 3.475, l = 64: 0.2031</title></circle>
+<circle cx="662.5" cy="302.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>D 3.475, l = 128: 0.0365</title></circle>
+<circle cx="730" cy="287" r="6" fill="#4a3aa7"/>
+<text x="744.0" y="292.0" font-size="13.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">D = 3.475, just above</text>
+<text x="744.0" y="308.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">largest near ℓ = 16, then it</text>
+<text x="744.0" y="324.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">falls: large ℓ is about to decay</text>
+<polyline fill="none" stroke="#eda100" stroke-width="2.2" points="113.5,286.2 167.0,280.3 205.0,278.1 258.5,278.1 296.5,280.8 350.0,289.6 388.0,300.1 441.5,323.6 479.5,347.9 571.0,448.7"/>
+<circle cx="113.5" cy="286.2" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 2: 0.1047</title></circle>
+<circle cx="167.0" cy="280.3" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 3: 0.1293</title></circle>
+<circle cx="205.0" cy="278.1" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 4: 0.1390</title></circle>
+<circle cx="258.5" cy="278.1" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 6: 0.1390</title></circle>
+<circle cx="296.5" cy="280.8" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 8: 0.1274</title></circle>
+<circle cx="350.0" cy="289.6" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 12: 0.0903</title></circle>
+<circle cx="388.0" cy="300.1" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 16: 0.0455</title></circle>
+<circle cx="441.5" cy="323.6" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 24: -0.0535</title></circle>
+<circle cx="479.5" cy="347.9" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 32: -0.1566</title></circle>
+<circle cx="571.0" cy="448.7" r="5.5" fill="#eda100" stroke="#ffffff" stroke-width="1.2"><title>D 3.5, l = 64: -0.5829</title></circle>
+<circle cx="730" cy="363" r="6" fill="#eda100"/>
+<text x="744.0" y="367.6" font-size="13.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">D = 3.50</text>
+<text x="744.0" y="383.6" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">ℓ from about 20 up decays</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.2" points="113.5,310.4 205.0,319.4 296.5,352.9 388.0,430.4"/>
+<circle cx="113.5" cy="310.4" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.55, l = 2: 0.0022</title></circle>
+<circle cx="205.0" cy="319.4" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.55, l = 4: -0.0358</title></circle>
+<circle cx="296.5" cy="352.9" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.55, l = 8: -0.1776</title></circle>
+<circle cx="388.0" cy="430.4" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.2"><title>D 3.55, l = 16: -0.5054</title></circle>
+<circle cx="730" cy="429" r="6" fill="#eb6834"/>
+<text x="744.0" y="433.8" font-size="13.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">D = 3.55</text>
+<text x="744.0" y="449.8" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">only ℓ = 2 still grows</text>
+<text x="28.0" y="578.0" font-size="13.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">The light rings end at D = 3.463. Above it large ℓ decays, so only a limited number of them grow. Below it every ℓ computed grows.</text>
+</svg>

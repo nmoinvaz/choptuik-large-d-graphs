@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="516" viewBox="0 0 860 516" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="516" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">What the closed loop gives us: the growth rate of every fine ripple, with nothing fitted</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solution 1. The slope of each line is the imaginary part of the ring's turn over half an echo.</text>
+<line x1="84.0" y1="98.0" x2="84.0" y2="428.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="443.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="356.1" y1="98.0" x2="356.1" y2="428.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="356.1" y="443.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="628.1" y1="98.0" x2="628.1" y2="428.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="628.1" y="443.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="84.0" y1="412.3" x2="824.0" y2="412.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="416.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-1.5</text>
+<line x1="84.0" y1="333.7" x2="824.0" y2="333.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="337.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-1</text>
+<line x1="84.0" y1="255.1" x2="824.0" y2="255.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="259.1" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.5</text>
+<line x1="84.0" y1="176.6" x2="824.0" y2="176.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="180.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="84.0" y1="98.0" x2="824.0" y2="98.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="102.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="84.0" y1="428.0" x2="824.0" y2="428.0" stroke="#52514e" stroke-width="1"/>
+<line x1="84.0" y1="98.0" x2="84.0" y2="428.0" stroke="#52514e" stroke-width="1"/>
+<text x="454.0" y="462.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">ripples around the circle</text>
+<text x="40.5" y="263.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 40.5 263.0)">growth rate</text>
+<line x1="84.0" y1="176.6" x2="824.0" y2="176.6" stroke="#52514e" stroke-width="1.4"/>
+<line x1="84.0" y1="114.5" x2="813.1" y2="172.3" stroke="#4a3aa7" stroke-width="2.6"/>
+<circle cx="127.5" cy="133.7" r="6.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1"><title>D 3.475, 8 ripples: solved 0.2727, line 0.3732</title></circle>
+<circle cx="171.1" cy="130.8" r="6.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1"><title>D 3.475, 16 ripples: solved 0.2915, line 0.3513</title></circle>
+<circle cx="258.1" cy="133.4" r="6.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1"><title>D 3.475, 32 ripples: solved 0.2748, line 0.3074</title></circle>
+<circle cx="432.2" cy="144.7" r="6.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1"><title>D 3.475, 64 ripples: solved 0.2031, line 0.2195</title></circle>
+<circle cx="780.5" cy="170.8" r="6.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1"><title>D 3.475, 128 ripples: solved 0.0365, line 0.0439</title></circle>
+<line x1="84.0" y1="131.9" x2="813.1" y2="417.3" stroke="#eb6834" stroke-width="2.6"/>
+<circle cx="127.5" cy="156.5" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1"><title>D 3.5, 8 ripples: solved 0.1275, line 0.1759</title></circle>
+<circle cx="171.1" cy="169.4" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1"><title>D 3.5, 16 ripples: solved 0.0455, line 0.0675</title></circle>
+<circle cx="258.1" cy="201.2" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1"><title>D 3.5, 32 ripples: solved -0.1566, line -0.1494</title></circle>
+<circle cx="432.2" cy="268.2" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1"><title>D 3.5, 64 ripples: solved -0.5829, line -0.5831</title></circle>
+<circle cx="780.5" cy="404.0" r="6.5" fill="#eb6834" stroke="#ffffff" stroke-width="1"><title>D 3.5, 128 ripples: solved -1.4472, line -1.4505</title></circle>
+<text x="475.8" y="127.9" font-size="15" fill="#4a3aa7" text-anchor="start" font-weight="700">D 3.475: each ripple costs 0.0027</text>
+<text x="541.1" y="274.0" font-size="15" fill="#eb6834" text-anchor="start" font-weight="700">D 3.5: each ripple costs 0.0136</text>
+<text x="628.1" y="190.7" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">below 0 ripples fade</text>
+<circle cx="90" cy="487" r="6" fill="#52514e"/>
+<text x="102.0" y="492.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">solved</text>
+<line x1="184.0" y1="487.0" x2="214.0" y2="487.0" stroke="#52514e" stroke-width="2.6"/>
+<text x="222.0" y="492.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">from the loop alone</text>
+</svg>
