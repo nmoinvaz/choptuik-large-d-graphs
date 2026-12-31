@@ -99,3 +99,9 @@ One simple wave put through the magnet's law gives Choptuik's solution on the li
 At every D from 4 to 60 the faster parts of the push are cut exponentially, at nearly the same rate (0.33 to 0.47 per unit of speed), while the share of the slowest part falls slower than exponentially with D.
 
 ![F016: The filter is there at every D, and it cuts faster waves exponentially](F016-filter-cuts-fast-waves-exponentially.svg)
+
+## F017 The end of one flip runs into the start of the next, so the field never rests perfectly
+
+The two exact tails alone, with nothing fitted, give how far the field stays from rest across a whole rest; a small wave of one read-off strength accounts for most of what is left at the bottom.
+
+![F017: The end of one flip runs into the start of the next, so the field never rests perfectly](F017-one-flip-runs-into-the-next.svg)
