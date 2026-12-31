@@ -48,6 +48,12 @@ Scaled with one number, the distance of the pole from real time, the center's fl
 
 ## C008 The pole's distance follows from the length of the echo
 
-The pole's distance is a function of D times the half echo to the power -1/(2(D-2)), the same for solutions 2, 3 and 4 within 1 % from D 3.3 to 5.5; Choptuik's solution does not follow it.
+The pole's distance shrinks with a longer echo, roughly like the half echo to the power -1/(2(D-2)); read directly the power swings about that by 20 %, see C009. **Status: replaced by C009.**
 
 ![C008: The pole's distance follows from the length of the echo](C008-pole-distance-from-echo-length.svg)
+
+## C009 The two peaks beside the flip tell how far away the pole is
+
+The pole's distance times the root of the two peak rates beside the flip is one function of D for solutions 2 to 5, within 0.6 % up to D 8.5, and tends to the bare pole's value toward D 3; the simple power of the echo length is only right to 20 %.
+
+![C009: The two peaks beside the flip tell how far away the pole is](C009-two-peaks-tell-pole-distance.svg)

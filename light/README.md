@@ -141,3 +141,9 @@ Every pair of light rings ends at the D where light swings a whole number of tim
 At one D the turns of light on the steady ring grow in a straight line with the time the field rests, less steeply at higher D.
 
 ![L023: The longer an echoing solution waits, the more often light goes around in it](L023-longer-wait-more-turns.svg)
+
+## L024 The last pair of light rings ends at the same pole distance in solutions 2, 3 and 4. The other pairs do not.
+
+Only the last pair of light rings ends at a common distance of the center's pole (0.161 to 0.166 for solutions 2 to 4); the further pairs do not, so the pole's distance does not set the ends of the rings.
+
+![L024: The last pair of light rings ends at the same pole distance in solutions 2, 3 and 4. The other pairs do not.](L024-ring-ends-against-pole-distance.svg)
