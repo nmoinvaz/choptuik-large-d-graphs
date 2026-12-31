@@ -261,3 +261,9 @@ With the echo term added, each unit of strength brings one growing mode in both 
 Counted in half turns of the phase of the waves inside the solution, the growing modes of solutions 2, 3 and 4 near D 4 lie one half turn apart on one line, with nothing fitted.
 
 ![G043: The ways an echoing solution can grow come half a turn apart](G043-growing-modes-half-turns-apart.svg)
+
+## G044 The ways to grow land close to one line, first on one side, then on the other
+
+The same fact as G043 in the round: each further growing mode of a solution turns the phase by half a turn, so the modes alternate between two opposite directions that solutions 2, 3 and 4 share.
+
+![G044: The ways to grow land close to one line, first on one side, then on the other](G044-growing-modes-around-a-circle.svg)
