@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="586" viewBox="0 0 860 586" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="586" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Every set of light rings found so far</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Each set is a pair. As D rises the two come together and vanish as real rings. Gaps are rings the search has not found yet.</text>
+<line x1="114.4" y1="98.0" x2="114.4" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="114.4" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.2</text>
+<line x1="317.2" y1="98.0" x2="317.2" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="317.2" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.4</text>
+<line x1="519.9" y1="98.0" x2="519.9" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="519.9" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.6</text>
+<line x1="722.6" y1="98.0" x2="722.6" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="722.6" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.8</text>
+<line x1="84.0" y1="473.0" x2="824.0" y2="473.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="477.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="84.0" y1="348.0" x2="824.0" y2="348.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="352.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="84.0" y1="223.0" x2="824.0" y2="223.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="227.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">3</text>
+<line x1="84.0" y1="98.0" x2="824.0" y2="98.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="102.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="84.0" y1="498.0" x2="824.0" y2="498.0" stroke="#52514e" stroke-width="1"/>
+<line x1="84.0" y1="98.0" x2="84.0" y2="498.0" stroke="#52514e" stroke-width="1"/>
+<text x="454.0" y="532.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="59.6" y="298.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 59.6 298.0)">turns around the center in half an echo</text>
+<path d="M114.4,433.3 L215.8,452.3 L317.2,466.8 L342.5,470.1 L367.8,473.4" fill="none" stroke="#4a3aa7" stroke-width="2"/>
+<path d="M114.4,388.0 L215.8,437.5 L317.2,464.2 L342.5,469.0 L367.8,473.2" fill="none" stroke="#4a3aa7" stroke-width="2"/>
+<circle cx="114.4" cy="433.3" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.2: 1.3174 turns, steady</title></circle>
+<circle cx="215.8" cy="452.3" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.3: 1.1660 turns, steady</title></circle>
+<circle cx="317.2" cy="466.8" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.4: 1.0495 turns, steady</title></circle>
+<circle cx="342.5" cy="470.1" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.425: 1.0229 turns, steady</title></circle>
+<circle cx="367.8" cy="473.4" r="5" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.45: 0.9968 turns, steady</title></circle>
+<circle cx="114.4" cy="388.0" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.2: 1.6800 turns, unsteady</title></circle>
+<circle cx="215.8" cy="437.5" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.3: 1.2841 turns, unsteady</title></circle>
+<circle cx="317.2" cy="464.2" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.4: 1.0702 turns, unsteady</title></circle>
+<circle cx="342.5" cy="469.0" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.425: 1.0320 turns, unsteady</title></circle>
+<circle cx="367.8" cy="473.2" r="5" fill="#ffffff" stroke="#4a3aa7" stroke-width="2.4"><title>solution 1, D 3.45: 0.9985 turns, unsteady</title></circle>
+<path d="M250.6,294.7 L253.8,296.4 L260.1,299.7 L272.8,306.0 L298.1,317.5 L348.8,330.6 L450.2,366.9 L652.9,407.3" fill="none" stroke="#84a83d" stroke-width="2"/>
+<path d="M250.6,246.7 L253.8,249.2 L260.1,254.0 L272.8,263.3 L298.1,280.3 L348.8,305.2 L450.2,353.0 L652.9,407.2" fill="none" stroke="#84a83d" stroke-width="2"/>
+<path d="M250.6,331.8 L253.8,332.7" fill="none" stroke="#84a83d" stroke-width="2"/>
+<path d="M250.6,331.8 L253.8,332.7" fill="none" stroke="#84a83d" stroke-width="2"/>
+<circle cx="250.6" cy="294.7" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.33438: 2.4261 turns, unsteady</title></circle>
+<circle cx="253.8" cy="296.4" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.3375: 2.4126 turns, unsteady</title></circle>
+<circle cx="260.1" cy="299.7" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.34375: 2.3864 turns, unsteady</title></circle>
+<circle cx="272.8" cy="306.0" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.35625: 2.3362 turns, unsteady</title></circle>
+<circle cx="298.1" cy="317.5" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.38125: 2.2441 turns, unsteady</title></circle>
+<circle cx="348.8" cy="330.6" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.43125: 2.1395 turns, unsteady</title></circle>
+<circle cx="450.2" cy="366.9" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.53125: 1.8489 turns, unsteady</title></circle>
+<circle cx="652.9" cy="407.3" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.73125: 1.5255 turns, steady</title></circle>
+<circle cx="250.6" cy="246.7" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.33438: 2.8105 turns, unsteady</title></circle>
+<circle cx="253.8" cy="249.2" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.3375: 2.7906 turns, unsteady</title></circle>
+<circle cx="260.1" cy="254.0" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.34375: 2.7518 turns, unsteady</title></circle>
+<circle cx="272.8" cy="263.3" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.35625: 2.6776 turns, unsteady</title></circle>
+<circle cx="298.1" cy="280.3" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.38125: 2.5414 turns, unsteady</title></circle>
+<circle cx="348.8" cy="305.2" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.43125: 2.3426 turns, unsteady</title></circle>
+<circle cx="450.2" cy="353.0" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.53125: 1.9597 turns, unsteady</title></circle>
+<circle cx="652.9" cy="407.2" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.73125: 1.5264 turns, unsteady</title></circle>
+<circle cx="250.6" cy="331.8" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.33438: 2.1294 turns, steady</title></circle>
+<circle cx="253.8" cy="332.7" r="5" fill="#84a83d" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.3375: 2.1224 turns, steady</title></circle>
+<circle cx="250.6" cy="331.8" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.33438: 2.1299 turns, unsteady</title></circle>
+<circle cx="253.8" cy="332.7" r="5" fill="#ffffff" stroke="#84a83d" stroke-width="2.4"><title>solution 2, D 3.3375: 2.1224 turns, unsteady</title></circle>
+<path d="M266.5,217.4 L317.2,236.3 L367.8,252.9 L418.5,268.5" fill="none" stroke="#e34948" stroke-width="2"/>
+<path d="M266.5,196.7 L317.2,226.0 L367.8,249.5 L418.5,268.4" fill="none" stroke="#e34948" stroke-width="2"/>
+<path d="M266.5,116.9 L367.8,192.5 L519.9,266.1 L570.6,284.3 L621.3,300.5 L671.9,315.0 L722.6,328.0 L773.3,340.0" fill="none" stroke="#e34948" stroke-width="2"/>
+<path d="M418.5,198.8 L519.9,253.7 L570.6,275.7 L621.3,294.8 L671.9,311.7 L722.6,326.6 L773.3,339.8" fill="none" stroke="#e34948" stroke-width="2"/>
+<circle cx="266.5" cy="217.4" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.35: 3.0449 turns, unsteady</title></circle>
+<circle cx="317.2" cy="236.3" r="5" fill="#e34948" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.4: 2.8937 turns, steady</title></circle>
+<circle cx="367.8" cy="252.9" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.45: 2.7606 turns, unsteady</title></circle>
+<circle cx="418.5" cy="268.5" r="5" fill="#e34948" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.5: 2.6362 turns, steady</title></circle>
+<circle cx="266.5" cy="196.7" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.35: 3.2102 turns, unsteady</title></circle>
+<circle cx="317.2" cy="226.0" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.4: 2.9757 turns, unsteady</title></circle>
+<circle cx="367.8" cy="249.5" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.45: 2.7879 turns, unsteady</title></circle>
+<circle cx="418.5" cy="268.4" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.5: 2.6368 turns, unsteady</title></circle>
+<circle cx="266.5" cy="116.9" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.35: 3.8487 turns, unsteady</title></circle>
+<circle cx="367.8" cy="192.5" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.45: 3.2439 turns, unsteady</title></circle>
+<circle cx="519.9" cy="266.1" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.6: 2.6555 turns, unsteady</title></circle>
+<circle cx="570.6" cy="284.3" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.65: 2.5093 turns, unsteady</title></circle>
+<circle cx="621.3" cy="300.5" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.7: 2.3799 turns, unsteady</title></circle>
+<circle cx="671.9" cy="315.0" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.75: 2.2643 turns, unsteady</title></circle>
+<circle cx="722.6" cy="328.0" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.8: 2.1598 turns, unsteady</title></circle>
+<circle cx="773.3" cy="340.0" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.85: 2.0639 turns, unsteady</title></circle>
+<circle cx="418.5" cy="198.8" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.5: 3.1937 turns, unsteady</title></circle>
+<circle cx="519.9" cy="253.7" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.6: 2.7542 turns, unsteady</title></circle>
+<circle cx="570.6" cy="275.7" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.65: 2.5787 turns, unsteady</title></circle>
+<circle cx="621.3" cy="294.8" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.7: 2.4253 turns, unsteady</title></circle>
+<circle cx="671.9" cy="311.7" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.75: 2.2904 turns, unsteady</title></circle>
+<circle cx="722.6" cy="326.6" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.8: 2.1711 turns, unsteady</title></circle>
+<circle cx="773.3" cy="339.8" r="5" fill="#ffffff" stroke="#e34948" stroke-width="2.4"><title>solution 3, D 3.85: 2.0656 turns, unsteady</title></circle>
+<path d="M367.8,473.3 L393.2,476.7 L418.5,480.0" fill="none" stroke="#4a3aa7" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M388.2,471.7 l10,10 m0,-10 l-10,10" stroke="#4a3aa7" stroke-width="2.4" fill="none"><title>hidden ring, D 3.475: 0.9700 turns</title></path>
+<path d="M413.5,475.0 l10,10 m0,-10 l-10,10" stroke="#4a3aa7" stroke-width="2.4" fill="none"><title>hidden ring, D 3.5: 0.9444 turns</title></path>
+<text x="428.7" y="485.5" font-size="14" fill="#4a3aa7" text-anchor="start" font-weight="700">hidden ring</text>
+<text x="114.4" y="463.0" font-size="15" fill="#4a3aa7" text-anchor="start" font-weight="700">solution 1</text>
+<text x="448.9" y="404.2" font-size="15" fill="#84a83d" text-anchor="start" font-weight="700">solution 2</text>
+<text x="540.2" y="241.8" font-size="15" fill="#e34948" text-anchor="start" font-weight="700">solution 3</text>
+<circle cx="90" cy="557" r="5" fill="#52514e" stroke="#52514e" stroke-width="2.4"/>
+<text x="102.0" y="562.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">steady ring</text>
+<circle cx="220" cy="557" r="5" fill="#ffffff" stroke="#52514e" stroke-width="2.4"/>
+<text x="232.0" y="562.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">unsteady ring</text>
+<path d="M360,552 l10,10 m0,-10 l-10,10" stroke="#52514e" stroke-width="2.4" fill="none"/>
+<text x="378.0" y="562.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">hidden ring</text>
+</svg>
