@@ -21,3 +21,9 @@ In every D above 3 the series that starts from a smooth echoing field at the cen
 During a rest the center's rate changes, and at each moment the core is the self-similar collapse of that rate, with nothing fitted.
 
 ![C003: The center's rate is not level during a rest, so the core is not steady](C003-core-is-not-steady-while-resting.svg)
+
+## C004 At every flip the center has one pole beside it, and its strength is 1 ÷ √(D − 1)
+
+The center of every solution has one pole pair in complex time beside each flip, with alternating sign; its strength is the derived value 1/sqrt(D - 1) for all solutions and D tried.
+
+![C004: At every flip the center has one pole beside it, and its strength is 1 ÷ √(D − 1)](C004-one-pole-beside-each-flip.svg)

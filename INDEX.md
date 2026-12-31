@@ -82,6 +82,7 @@ C: the center and the core. With pictures: [center/](center/README.md)
 | [C001](center/C001-center-climbs-or-swings.svg) | Two kinds of collapse, seen from the center | At the center the field either climbs steadily (no echo) or swings ever faster (echo), and each next solution adds about half a turn on the light cone without an echo and 1.5 falling toward 1 with one. | 1 to 11, echo-free 1 to 11 | infinite | current |
 | [C002](center/C002-series-around-the-center-holds.svg) | The series that gives a solution near the center of the collapse adds up | In every D above 3 the series that starts from a smooth echoing field at the center adds up to a solution nearby, and it seems to reach out to the light cone. |  | 4 to 10,000 | current |
 | [C003](center/C003-core-is-not-steady-while-resting.svg) | The center's rate is not level during a rest, so the core is not steady | During a rest the center's rate changes, and at each moment the core is the self-similar collapse of that rate, with nothing fitted. | 1 to 4 | 3.5 to 6 | current |
+| [C004](center/C004-one-pole-beside-each-flip.svg) | At every flip the center has one pole beside it, and its strength is 1 ÷ √(D − 1) | The center of every solution has one pole pair in complex time beside each flip, with alternating sign; its strength is the derived value 1/sqrt(D - 1) for all solutions and D tried. | 1 to 5 | 3.2 to 7 | current |
 
 ## growth
 
