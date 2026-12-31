@@ -74,7 +74,7 @@
 <g><circle cx="299.2" cy="166.7" r="5.5" fill="#008300" stroke="#ffffff" stroke-width="2"/><title>D = 52, order 50: 35.59</title></g>
 <g><circle cx="345.0" cy="140.2" r="5.5" fill="#008300" stroke="#ffffff" stroke-width="2"/><title>D = 52, order 60: 39.56</title></g>
 <text x="355.0" y="141.8" font-size="11" fill="#008300" text-anchor="start" font-weight="bold">D 52</text>
-<text x="530.0" y="86.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="bold">How far out the series holds</text>
+<text x="510.0" y="86.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="bold">How far out the series holds</text>
 <line x1="528.6" y1="104.0" x2="528.6" y2="404.0" stroke="#e7e6e2" stroke-width="1"/>
 <text x="528.6" y="419.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
 <line x1="553.8" y1="104.0" x2="553.8" y2="404.0" stroke="#e7e6e2" stroke-width="1"/>
@@ -159,22 +159,25 @@
 <line x1="510.0" y1="104.0" x2="510.0" y2="404.0" stroke="#52514e" stroke-width="1"/>
 <text x="670.0" y="438.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimensions D</text>
 <text x="466.5" y="254.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 466.5 254.0)">distance out, s/t²</text>
-<path d="M520.5,121.4 L535.2,130.6 L553.8,139.3 L575.1,147.1 L598.2,153.7 L613.7,157.2" fill="none" stroke="#2a78d6" stroke-width="2"/>
-<g><circle cx="520.5" cy="121.4" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 4, read at order 60: 0.3</title></g>
-<g><circle cx="535.2" cy="130.6" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 6, read at order 60: 0.159</title></g>
-<g><circle cx="553.8" cy="139.3" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 10, read at order 60: 0.0872</title></g>
-<g><circle cx="575.1" cy="147.1" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 18, read at order 60: 0.0508</title></g>
-<g><circle cx="598.2" cy="153.7" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 34, read at order 60: 0.0322</title></g>
-<g><circle cx="613.7" cy="157.2" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 52, read at order 60: 0.0253</title></g>
+<path d="M514.2,118.5 L518.4,122.4 L522.6,125.7 L526.7,128.7 L530.9,131.5 L535.1,134.1 L539.3,136.5 L543.5,138.8 L547.7,141.0 L551.8,143.2 L556.0,145.3 L560.2,147.3 L564.4,149.3 L568.6,151.2 L572.8,153.1 L576.9,155.0 L581.1,156.8 L585.3,158.7 L589.5,160.5 L593.7,162.3 L597.9,164.1 L602.1,165.8 L606.2,167.6 L610.4,169.3 L614.6,171.1 L618.8,172.8 L623.0,174.5 L627.2,176.2 L631.3,177.9 L635.5,179.6 L639.7,181.3 L643.9,183.0 L648.1,184.7 L652.3,186.4 L656.4,188.1 L660.6,189.8 L664.8,191.5 L669.0,193.1 L673.2,194.8 L677.4,196.5 L681.6,198.2 L685.7,199.9 L689.9,201.5 L694.1,203.2 L698.3,204.9 L702.5,206.6 L706.7,208.2 L710.8,209.9 L715.0,211.6 L719.2,213.2 L723.4,214.9 L727.6,216.6 L731.8,218.3 L735.9,219.9 L740.1,221.6 L744.3,223.3 L748.5,224.9 L752.7,226.6 L756.9,228.3 L761.1,229.9 L765.2,231.6 L769.4,233.3 L773.6,234.9 L777.8,236.6 L782.0,238.3 L786.2,239.9 L790.3,241.6 L794.5,243.3 L798.7,244.9 L802.9,246.6 L807.1,248.3 L811.3,249.9 L815.4,251.6 L819.6,253.3 L823.8,254.9 L828.0,256.6" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<path d="M520.5,121.9 L522.8,123.6 L525.1,125.2 L527.4,126.6 L529.8,128.0 L532.1,129.4 L534.4,130.6 L536.8,131.9 L539.1,133.1 L541.4,134.2 L543.8,135.3 L546.1,136.3 L548.4,137.4 L550.8,138.4 L553.1,139.3 L555.4,140.3 L557.7,141.2 L560.1,142.1 L562.4,142.9 L564.7,143.8 L567.1,144.6 L569.4,145.4 L571.7,146.2 L574.1,147.0 L576.4,147.7 L578.7,148.4 L581.0,149.2 L583.4,149.8 L585.7,150.5 L588.0,151.2 L590.4,151.8 L592.7,152.4 L595.0,153.0 L597.4,153.6 L599.7,154.2 L602.0,154.8 L604.4,155.3 L606.7,155.8 L609.0,156.4 L611.3,156.8 L613.7,157.3" fill="none" stroke="#2a78d6" stroke-width="2"/>
 <path d="M520.5,299.1 L560.4,306.4 L613.7,315.6 L638.2,321.7 L721.2,349.8 L804.8,382.5" fill="none" stroke="#eb6834" stroke-width="2"/>
+<g><circle cx="520.5" cy="121.4" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 4, read from 60 terms: 0.3</title></g>
+<g><circle cx="535.2" cy="130.6" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 6, read from 60 terms: 0.159</title></g>
+<g><circle cx="553.8" cy="139.3" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 10, read from 60 terms: 0.0872</title></g>
+<g><circle cx="575.1" cy="147.1" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 18, read from 60 terms: 0.0508</title></g>
+<g><circle cx="598.2" cy="153.7" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 34, read from 60 terms: 0.0322</title></g>
+<g><circle cx="613.7" cy="157.2" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D = 52, read from 60 terms: 0.0253</title></g>
 <g><circle cx="520.5" cy="299.1" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D = 4, proved: 1.4e-06</title></g>
 <g><circle cx="560.4" cy="306.4" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D = 12, proved: 8.46e-07</title></g>
 <g><circle cx="613.7" cy="315.6" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D = 52, proved: 4.48e-07</title></g>
 <g><circle cx="638.2" cy="321.7" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D = 102, proved: 2.95e-07</title></g>
 <g><circle cx="721.2" cy="349.8" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D = 1002, proved: 4.22e-08</title></g>
 <g><circle cx="804.8" cy="382.5" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D = 10002, proved: 4.41e-09</title></g>
-<text x="629.3" y="168.0" font-size="12" fill="#2a78d6" text-anchor="start" font-weight="bold">read off the terms</text>
+<text x="622.3" y="142.5" font-size="11" fill="#2a78d6" text-anchor="start" font-weight="bold">dots: read from 60 terms</text>
+<text x="622.3" y="156.8" font-size="11" fill="#2a78d6" text-anchor="start" font-weight="bold">line: the same, without gravity</text>
+<text x="689.6" y="191.3" font-size="12" fill="#1baf7a" text-anchor="start" font-weight="bold">the light cone</text>
 <text x="652.2" y="297.2" font-size="12" fill="#eb6834" text-anchor="start" font-weight="bold">proved</text>
-<text x="16.0" y="480.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">proof/check_series_convergence.py and its CSV files, python-flint at 256 and 384 bits</text>
+<text x="16.0" y="480.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">proof/check_series_convergence.py and series_edge.py with their CSV files, python-flint at 256 and 384 bits</text>
 <a href="github.com/nmoinvaz/choptuik-large-d"><text x="844" y="480" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>
