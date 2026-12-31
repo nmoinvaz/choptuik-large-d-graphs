@@ -131,6 +131,7 @@ G: growing modes of round disturbances, growth lines, counts, dots that meet. Wi
 | [G040](growth/G040-formula-counts-growing-pairs.svg) | A formula now gives the pairs of growing modes: solution k has k - 1 of them | A formula with two numbers of each solution gives k - 1 pairs of growing modes for solution k, up to 20. | 2 to 20 | infinite | current |
 | [G041](growth/G041-growth-formula-gap-shrinks-slowly.svg) | The gap between the growth formula and the solved modes shrinks slowly; the pulse of gravity is the small part of it | The formula for the growing pairs is off by 0.6 to 0.8, mostly because it simplifies the shape of the solution's center. | 2 to 15 | infinite | current |
 | [G042](growth/G042-one-mode-per-unit-of-strength.svg) | With or without an echo, each unit of strength brings one growing mode; the echoing solutions have about one more | With the echo term added, each unit of strength brings one growing mode in both families, and the echoing solutions have about one more. | 1 to 10, echo-free 1 to 20 | infinite | current |
+| [G043](growth/G043-growing-modes-half-turns-apart.svg) | The ways an echoing solution can grow come half a turn apart | Counted in half turns of the phase of the waves inside the solution, the growing modes of solutions 2, 3 and 4 near D 4 lie one half turn apart on one line, with nothing fitted. | 2 to 4 | 4, 4.13 | current |
 
 ## nonround
 

@@ -255,3 +255,9 @@ The formula for the growing pairs is off by 0.6 to 0.8, mostly because it simpli
 With the echo term added, each unit of strength brings one growing mode in both families, and the echoing solutions have about one more.
 
 ![G042: With or without an echo, each unit of strength brings one growing mode; the echoing solutions have about one more](G042-one-mode-per-unit-of-strength.svg)
+
+## G043 The ways an echoing solution can grow come half a turn apart
+
+Counted in half turns of the phase of the waves inside the solution, the growing modes of solutions 2, 3 and 4 near D 4 lie one half turn apart on one line, with nothing fitted.
+
+![G043: The ways an echoing solution can grow come half a turn apart](G043-growing-modes-half-turns-apart.svg)

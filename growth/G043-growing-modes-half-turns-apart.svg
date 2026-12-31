@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="672" viewBox="0 0 1100 672" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#2686bf"]{fill:#2686bf}[stroke="#2686bf"]{stroke:#2686bf}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec7627"]{fill:#d6671c}[stroke="#ec7627"]{stroke:#d6671c}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1100" height="672" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The ways an echoing solution can grow come half a turn apart</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Left: how fast each way of growing grows. Right: the same ways, counted by how far each one turns the phase of the waves inside the solution. Nothing is fitted.</text>
+<circle cx="28" cy="90" r="7" fill="#2686bf"/>
+<text x="41.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 2, D = 4.13</text>
+<circle cx="208" cy="90" r="7" fill="#84a83d"/>
+<text x="221.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 3, D = 4</text>
+<circle cx="388" cy="90" r="7" fill="#ec7627"/>
+<text x="401.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 4, D = 4</text>
+<text x="70.0" y="126.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="700">As measured: three different curves</text>
+<text x="640.0" y="126.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="700">In half turns: one straight line</text>
+<line x1="70.0" y1="138.0" x2="70.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="175.0" y1="138.0" x2="175.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="175.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="280.0" y1="138.0" x2="280.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="280.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="385.0" y1="138.0" x2="385.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="385.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="490.0" y1="138.0" x2="490.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="490.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="70.0" y1="568.0" x2="490.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="572.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="70.0" y1="448.6" x2="490.0" y2="448.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="452.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="70.0" y1="329.1" x2="490.0" y2="329.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="333.1" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="70.0" y1="209.7" x2="490.0" y2="209.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="213.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">3</text>
+<line x1="70.0" y1="568.0" x2="490.0" y2="568.0" stroke="#52514e" stroke-width="1"/>
+<line x1="70.0" y1="138.0" x2="70.0" y2="568.0" stroke="#52514e" stroke-width="1"/>
+<text x="280.0" y="602.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the way to grow, slowest first</text>
+<text x="45.6" y="353.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 45.6 353.0)">growth rate (per unit of ln r)</text>
+<line x1="640.0" y1="138.0" x2="640.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="640.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="745.0" y1="138.0" x2="745.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="745.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="850.0" y1="138.0" x2="850.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="850.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="955.0" y1="138.0" x2="955.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="955.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="1060.0" y1="138.0" x2="1060.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="1060.0" y="583.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="640.0" y1="568.0" x2="1060.0" y2="568.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="634.0" y="572.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="640.0" y1="472.4" x2="1060.0" y2="472.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="634.0" y="476.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="640.0" y1="376.9" x2="1060.0" y2="376.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="634.0" y="380.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="640.0" y1="281.3" x2="1060.0" y2="281.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="634.0" y="285.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="640.0" y1="185.8" x2="1060.0" y2="185.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="634.0" y="189.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="640.0" y1="568.0" x2="1060.0" y2="568.0" stroke="#52514e" stroke-width="1"/>
+<line x1="640.0" y1="138.0" x2="640.0" y2="568.0" stroke="#52514e" stroke-width="1"/>
+<text x="850.0" y="602.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the way to grow, slowest first</text>
+<text x="615.6" y="353.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 615.6 353.0)">half turns of the phase</text>
+<line x1="658.4" y1="518.3" x2="1054.8" y2="157.6" stroke="#0b0b0b" stroke-width="1.8"/>
+<text x="868.4" y="216.8" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">one half turn per way to grow</text>
+<polyline fill="none" stroke="#ec7627" stroke-width="1.6" stroke-opacity=".6" points="122.5,504.9 175.0,469.1 227.5,424.2 280.0,381.9 332.5,327.5 385.0,276.3 437.5,184.3"/>
+<circle cx="122.5" cy="504.9" r="7" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 0.528</title></circle>
+<circle cx="692.5" cy="485.4" r="9" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 1.729 half turns</title></circle>
+<circle cx="175.0" cy="469.1" r="7" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 0.828</title></circle>
+<circle cx="745.0" cy="441.9" r="9" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 2.640 half turns</title></circle>
+<circle cx="227.5" cy="424.2" r="7" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 1.204</title></circle>
+<circle cx="797.5" cy="390.9" r="9" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 3.707 half turns</title></circle>
+<circle cx="280.0" cy="381.9" r="7" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 1.558</title></circle>
+<circle cx="850.0" cy="346.3" r="9" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 4.640 half turns</title></circle>
+<circle cx="332.5" cy="327.5" r="7" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 2.014</title></circle>
+<circle cx="902.5" cy="294.2" r="9" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 5.731 half turns</title></circle>
+<circle cx="385.0" cy="276.3" r="7" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 2.442</title></circle>
+<circle cx="955.0" cy="250.7" r="9" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 6.642 half turns</title></circle>
+<circle cx="437.5" cy="184.3" r="7" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 3.213</title></circle>
+<circle cx="1007.5" cy="186.9" r="9" fill="#ec7627" stroke="#ffffff" stroke-width="1.4"><title>solution 4: 7.977 half turns</title></circle>
+<polyline fill="none" stroke="#84a83d" stroke-width="1.6" stroke-opacity=".6" points="122.5,482.9 175.0,433.3 227.5,367.4 280.0,306.3 332.5,198.6"/>
+<circle cx="122.5" cy="482.9" r="7" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 0.713</title></circle>
+<circle cx="692.5" cy="485.7" r="7.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 1.723 half turns</title></circle>
+<circle cx="175.0" cy="433.3" r="7" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 1.127</title></circle>
+<circle cx="745.0" cy="442.1" r="7.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 2.635 half turns</title></circle>
+<circle cx="227.5" cy="367.4" r="7" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 1.679</title></circle>
+<circle cx="797.5" cy="390.1" r="7.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 3.723 half turns</title></circle>
+<circle cx="280.0" cy="306.3" r="7" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 2.191</title></circle>
+<circle cx="850.0" cy="347.2" r="7.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 4.622 half turns</title></circle>
+<circle cx="332.5" cy="198.6" r="7" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 3.092</title></circle>
+<circle cx="902.5" cy="285.1" r="7.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.4"><title>solution 3: 5.921 half turns</title></circle>
+<polyline fill="none" stroke="#2686bf" stroke-width="1.6" stroke-opacity=".6" points="122.5,435.5 175.0,358.6 227.5,227.4"/>
+<circle cx="122.5" cy="435.5" r="7" fill="#2686bf" stroke="#ffffff" stroke-width="1.4"><title>solution 2: 1.109</title></circle>
+<circle cx="692.5" cy="482.0" r="6" fill="#2686bf" stroke="#ffffff" stroke-width="1.4"><title>solution 2: 1.800 half turns</title></circle>
+<circle cx="175.0" cy="358.6" r="7" fill="#2686bf" stroke="#ffffff" stroke-width="1.4"><title>solution 2: 1.753</title></circle>
+<circle cx="745.0" cy="442.4" r="6" fill="#2686bf" stroke="#ffffff" stroke-width="1.4"><title>solution 2: 2.628 half turns</title></circle>
+<circle cx="227.5" cy="227.4" r="7" fill="#2686bf" stroke="#ffffff" stroke-width="1.4"><title>solution 2: 2.851</title></circle>
+<circle cx="797.5" cy="383.7" r="6" fill="#2686bf" stroke="#ffffff" stroke-width="1.4"><title>solution 2: 3.857 half turns</title></circle>
+<text x="983.9" y="357.8" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="normal">the fastest way of each</text>
+<text x="983.9" y="374.8" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution sits a little higher</text>
+<text x="16.0" y="660.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/rt/data/rt_modes.csv, solver/newmath/period_closure.csv, #1326</text>
+<text x="16.0" y="644.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="644.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence at one D per solution; tests at other D are running</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1084" y="660" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
