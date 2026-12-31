@@ -123,3 +123,9 @@ What the two exact flips leave out is an oscillating wave of size 0.0003 to 0.00
 At D 4 the exact flip is the straight line joining two rest points in Christodoulou's paper of 1994 at k^2 = 1/3; solutions 2, 3 and 4 follow it within 0.15, 0.014 and 0.002, Choptuik's does not.
 
 ![F020: Christodoulou had the flip in four dimensions in 1994](F020-christodoulou-had-the-flip-in-1994.svg)
+
+## F021 One formula gives the flip at D = 3.5, 4, 5 and 6
+
+The speed of the flip follows (1 - g^2)(sqrt(D - 1) + g) with nothing fitted; the largest miss falls from solution to solution: 0.147, 0.014, 0.002 for solutions 2, 3, 4 at D 4, and 0.017 and 0.002, 0.030 and 0.004, 0.027 and 0.012 for neighbors at D 3.5, 5, 6.
+
+![F021: One formula gives the flip at D = 3.5, 4, 5 and 6](F021-one-formula-at-four-dimensions.svg)
