@@ -25,8 +25,10 @@
 <line x1="84.0" y1="441.7" x2="844.0" y2="441.7" stroke="#52514e" stroke-width="1.4"/>
 <line x1="84.0" y1="327.4" x2="844.0" y2="327.4" stroke="#52514e" stroke-width="1.4"/>
 <line x1="84.0" y1="213.1" x2="844.0" y2="213.1" stroke="#52514e" stroke-width="1.4"/>
+<polyline fill="none" stroke="#4a3aa7" stroke-width="2" stroke-opacity=".55" points="121.0,441.7 443.6,556.0"/>
+<circle cx="121.0" cy="441.7" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="121.0" cy="441.7" r="7" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.4"><title>solution 1: ends at D 3.0296, 1 swings</title></circle>
 <circle cx="443.6" cy="556.0" r="7" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.4"><title>solution 1: ends at D 3.4627, 0 swings</title></circle>
-<circle cx="151.1" cy="441.7" r="7" fill="#ffffff" stroke="#4a3aa7" stroke-width="2.4" stroke-dasharray="3 2"><title>solution 1: forecast, D about 3.07, 1 swings</title></circle>
 <polyline fill="none" stroke="#209d99" stroke-width="2" stroke-opacity=".55" points="134.8,327.4 351.0,441.7 651.2,556.0"/>
 <circle cx="134.8" cy="327.4" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
 <circle cx="134.8" cy="327.4" r="7" fill="#209d99" stroke="#ffffff" stroke-width="1.4"><title>solution 2: ends at D 3.0482, 2 swings</title></circle>
@@ -56,7 +58,7 @@
 <text x="38.0" y="118.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">confirmed today, forecast first</text>
 <circle cx="272" cy="114" r="6" fill="#ffffff" stroke="#0b0b0b" stroke-width="2.2" stroke-dasharray="3 2"/>
 <text x="286.0" y="118.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast, not found yet</text>
-<text x="16.0" y="686.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">ring_resonance_count.csv and RING_MAP.md; solution 4 and the ringed dots: run of 31 December, #1335</text>
+<text x="16.0" y="686.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">ring_resonance_count.csv and RING_MAP.md; solution 4 and the ringed dots: runs of 31 December, #1335</text>
 <text x="16.0" y="670.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
 <text x="30.0" y="670.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the ringed dots are not reviewed yet</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="686" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
