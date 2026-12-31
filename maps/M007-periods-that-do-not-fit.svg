@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="664" viewBox="0 0 1000 664" font-family="system-ui, sans-serif">
 <style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#385cc1"]{fill:#4a6fd3}[stroke="#385cc1"]{stroke:#4a6fd3}[fill="#287ecc"]{fill:#287ecc}[stroke="#287ecc"]{stroke:#287ecc}[fill="#209d99"]{fill:#209d99}[stroke="#209d99"]{stroke:#209d99}[fill="#4aac5f"]{fill:#40a65f}[stroke="#4aac5f"]{stroke:#40a65f}[fill="#bea41b"]{fill:#9b911b}[stroke="#bea41b"]{stroke:#9b911b}[fill="#ec8e11"]{fill:#ca790d}[stroke="#ec8e11"]{stroke:#ca790d}[fill="#eb6e2e"]{fill:#da6122}[stroke="#eb6e2e"]{stroke:#da6122}[fill="#e75a3d"]{fill:#e05435}[stroke="#e75a3d"]{stroke:#e05435}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
 <rect width="1000" height="664" fill="#ffffff"/>
-<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Two of our solved echo periods do not fit their neighbors</text>
-<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Each dot is one solved period of solutions 2 to 11. Up: how far it lies from the smooth curve through its eight neighbors, divided by what the stated errors allow. Above the line at 1 is too much.</text>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Two solved echo periods stood out from their neighbors: solved again, one is right and one was marked wrongly</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Each dot is one solved period of solutions 2 to 11. Up: how far it lies from the smooth curve through its eight neighbors, divided by what the stated errors allow. Above the line at 1 calls for a second look.</text>
 <circle cx="28" cy="90" r="5.5" fill="#4a3aa7"/>
 <text x="38.0" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">2</text>
 <circle cx="74" cy="90" r="5.5" fill="#385cc1"/>
@@ -797,9 +797,9 @@
 <circle cx="869.8" cy="559.2" r="4" fill="#e34948" stroke="#ffffff" stroke-width="0.8"><title>solution 11, D 127.92: miss -5.5e-07, allowed 1.7e-01</title></circle>
 <circle cx="893.2" cy="559.2" r="4" fill="#e34948" stroke="#ffffff" stroke-width="0.8"><title>solution 11, D 186.746: miss -3.9e-06, allowed 3.4e+00</title></circle>
 <circle cx="660.8" cy="250.5" r="10" fill="none" stroke="#0b0b0b" stroke-width="2"/>
-<text x="644.8" y="244.5" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="700">solution 5 at D = 7</text>
+<text x="644.8" y="244.5" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="700">solution 5 at D = 7: right, its neighbors are too far apart</text>
 <circle cx="748.7" cy="257.8" r="10" fill="none" stroke="#0b0b0b" stroke-width="2"/>
-<text x="764.7" y="262.8" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="700">solution 4 at D = 20</text>
+<text x="764.7" y="262.8" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="700">solution 4 at D = 20: wrong</text>
 <text x="16.0" y="652.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">hp/data/solutions_all_D.csv, #1326</text>
 <text x="16.0" y="636.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
 <text x="30.0" y="636.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the ends of each curve cannot be tested, solution 5 at D 6 among them</text>

@@ -40,8 +40,8 @@ A map of which results explain each other and which eight links were missing on 
 
 ![M006: How the results on the self-similar solutions of a collapsing scalar field hang together](M006-how-it-hangs-together.svg)
 
-## M007 Two of our solved echo periods do not fit their neighbors
+## M007 Two solved echo periods stood out from their neighbors: solved again, one is right and one was marked wrongly
 
-670 of 689 solved periods fit their neighbors within their stated errors; solution 5 near D 7 and solution 4 at D 20 do not.
+670 of 689 solved periods fit their neighbors. Of the two that stood out, solution 5 at D 7 is right (solved again to 1e-9; its neighbors are too far apart for the test) and solution 4 at D 20 had the less accurate of two values marked as best.
 
-![M007: Two of our solved echo periods do not fit their neighbors](M007-periods-that-do-not-fit.svg)
+![M007: Two solved echo periods stood out from their neighbors: solved again, one is right and one was marked wrongly](M007-periods-that-do-not-fit.svg)
