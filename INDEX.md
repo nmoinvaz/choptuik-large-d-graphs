@@ -85,6 +85,7 @@ C: the center and the core. With pictures: [center/](center/README.md)
 | [C004](center/C004-one-pole-beside-each-flip.svg) | At every flip the center has one pole beside it, and its strength is 1 ÷ √(D − 1) | The center of every solution has one pole pair in complex time beside each flip, with alternating sign; its strength is the derived value 1/sqrt(D - 1) for all solutions and D tried. | 1 to 5 | 3.2 to 7 | current |
 | [C005](center/C005-pole-opens-between-two-edges.svg) | The pole opens up away from the center: a blow-up between two edges, as in a black hole, but in imaginary time | The center's pole continues outward as a true blow-up of the field with a horizon on each side of it, where the sphere's size stands still; all three leave the center at one point and move away from real time. | 4 | 4 | current |
 | [C006](center/C006-pole-nearly-reaches-real-time.svg) | The center almost blows up as D goes to 3, then the pole turns away again | As D falls to 3 the center's pole comes within 0.00023 of real time in Choptuik's solution, like 0.135 times the square root of D - 3, and then turns away, so the center does not blow up at any D solved. | 1 to 5 | 3.0000057 to 13 | current |
+| [C007](center/C007-one-flip-in-every-solution.svg) | The center's flip is the same flip in every solution, only its size differs | Scaled with one number, the distance of the pole from real time, the center's flip is one curve for all higher solutions at one D (1 to 3 % at D 3.5, 5 and 6); solution 1 strays a little. | 1 to 4 | 4 | current |
 
 ## growth
 

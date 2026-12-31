@@ -39,3 +39,9 @@ The center's pole continues outward as a true blow-up of the field with a horizo
 As D falls to 3 the center's pole comes within 0.00023 of real time in Choptuik's solution, like 0.135 times the square root of D - 3, and then turns away, so the center does not blow up at any D solved.
 
 ![C006: The center almost blows up as D goes to 3, then the pole turns away again](C006-pole-nearly-reaches-real-time.svg)
+
+## C007 The center's flip is the same flip in every solution, only its size differs
+
+Scaled with one number, the distance of the pole from real time, the center's flip is one curve for all higher solutions at one D (1 to 3 % at D 3.5, 5 and 6); solution 1 strays a little.
+
+![C007: The center's flip is the same flip in every solution, only its size differs](C007-one-flip-in-every-solution.svg)
