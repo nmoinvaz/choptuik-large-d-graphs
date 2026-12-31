@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="650" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">A slightly squashed collapse gets more squashed as fast as the simple theory says</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Up: how far the collapse is from round. Across: echoes gone through. Dots: solved collapse. Lines: a run that starts ten times rounder, times ten, which is what the simple theory predicts.</text>
+<circle cx="24" cy="90" r="6" fill="#eb6834"/>
+<line x1="38.0" y1="90.0" x2="68.0" y2="90.0" stroke="#eb6834" stroke-width="2.4"/>
+<text x="76.0" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">D = 3.5</text>
+<circle cx="164" cy="90" r="6" fill="#1baf7a"/>
+<line x1="178.0" y1="90.0" x2="208.0" y2="90.0" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="216.0" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">D = 3.4</text>
+<line x1="84.0" y1="118.0" x2="84.0" y2="548.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="563.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="325.7" y1="118.0" x2="325.7" y2="548.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="325.7" y="563.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="567.3" y1="118.0" x2="567.3" y2="548.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="567.3" y="563.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="809.0" y1="118.0" x2="809.0" y2="548.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="809.0" y="563.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3</text>
+<line x1="84.0" y1="548.0" x2="954.0" y2="548.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="552.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.2 %</text>
+<line x1="84.0" y1="469.4" x2="954.0" y2="469.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="473.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5 %</text>
+<line x1="84.0" y1="409.9" x2="954.0" y2="409.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="413.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1 %</text>
+<line x1="84.0" y1="350.4" x2="954.0" y2="350.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="354.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2 %</text>
+<line x1="84.0" y1="271.8" x2="954.0" y2="271.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="275.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">5 %</text>
+<line x1="84.0" y1="212.3" x2="954.0" y2="212.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="216.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10 %</text>
+<line x1="84.0" y1="152.8" x2="954.0" y2="152.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="156.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20 %</text>
+<line x1="84.0" y1="548.0" x2="954.0" y2="548.0" stroke="#52514e" stroke-width="1"/>
+<line x1="84.0" y1="118.0" x2="84.0" y2="548.0" stroke="#52514e" stroke-width="1"/>
+<text x="519.0" y="582.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">echoes gone through</text>
+<text x="34.1" y="333.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 34.1 333.0)">size of the squash, log scale</text>
+<circle cx="330" cy="90" r="11" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<text x="348.0" y="94.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">ringed: confirmed on both finer grids</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.4" points="154.6,533.3 225.2,490.9 295.8,433.6 366.4,414.2 437.0,376.3 507.6,336.4 578.2,277.6 648.8,251.0 719.4,219.8 790.0,206.5 860.7,170.9"/>
+<circle cx="154.6" cy="532.8" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="154.6" cy="532.8" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 0.29: 0.24 %, theory 0.24 %</title></circle>
+<circle cx="225.2" cy="490.8" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="225.2" cy="490.8" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 0.58: 0.39 %, theory 0.39 %</title></circle>
+<circle cx="295.8" cy="432.7" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="295.8" cy="432.7" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 0.88: 0.77 %, theory 0.76 %</title></circle>
+<circle cx="366.4" cy="414.0" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="366.4" cy="414.0" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 1.17: 0.95 %, theory 0.95 %</title></circle>
+<circle cx="437.0" cy="376.0" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="437.0" cy="376.0" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 1.46: 1.48 %, theory 1.48 %</title></circle>
+<circle cx="507.6" cy="335.4" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 1.75: 2.38 %, theory 2.35 %</title></circle>
+<circle cx="578.2" cy="277.9" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 2.05: 4.66 %, theory 4.67 %</title></circle>
+<circle cx="648.8" cy="248.8" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 2.34: 6.53 %, theory 6.37 %</title></circle>
+<circle cx="719.4" cy="218.1" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 2.63: 9.34 %, theory 9.17 %</title></circle>
+<circle cx="790.0" cy="209.2" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 2.92: 10.37 %, theory 10.70 %</title></circle>
+<circle cx="860.7" cy="170.2" r="7" fill="#eb6834" stroke="#ffffff" stroke-width="1.4"><title>D 3.5, echo 3.21: 16.34 %, theory 16.20 %</title></circle>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2.4" points="155.8,503.4 227.6,443.0 299.4,423.7 371.2,339.4 442.9,315.2 514.7,255.4 586.5,180.5"/>
+<circle cx="155.8" cy="502.8" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="155.8" cy="502.8" r="7" fill="#1baf7a" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, echo 0.30: 0.34 %, theory 0.34 %</title></circle>
+<circle cx="227.6" cy="442.6" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="227.6" cy="442.6" r="7" fill="#1baf7a" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, echo 0.59: 0.68 %, theory 0.68 %</title></circle>
+<circle cx="299.4" cy="423.2" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="299.4" cy="423.2" r="7" fill="#1baf7a" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, echo 0.89: 0.86 %, theory 0.85 %</title></circle>
+<circle cx="371.2" cy="339.3" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="371.2" cy="339.3" r="7" fill="#1baf7a" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, echo 1.19: 2.28 %, theory 2.27 %</title></circle>
+<circle cx="442.9" cy="313.9" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="442.9" cy="313.9" r="7" fill="#1baf7a" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, echo 1.49: 3.06 %, theory 3.02 %</title></circle>
+<circle cx="514.7" cy="255.1" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="514.7" cy="255.1" r="7" fill="#1baf7a" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, echo 1.78: 6.07 %, theory 6.05 %</title></circle>
+<circle cx="586.5" cy="178.3" r="7" fill="#1baf7a" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, echo 2.08: 14.85 %, theory 14.48 %</title></circle>
+<text x="16.0" y="638.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/matter/data/axi_lowD_D3.5_compare.csv, axi_lowD_D3.4_compare.csv, #1335</text>
+<text x="16.0" y="622.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="622.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; largest l = 2 part of the angular metric function</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="638" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

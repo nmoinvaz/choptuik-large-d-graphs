@@ -45,3 +45,9 @@ The critical exponent of Choptuik's solution follows from the equations at infin
 A squash grows so slowly that 16 digits end the run after three echoes, so what a strongly squashed collapse turns into is not known.
 
 ![K007: A squashed collapse: what decides how far we can follow it](K007-squashed-collapse-how-far.svg)
+
+## K008 A slightly squashed collapse gets more squashed as fast as the simple theory says
+
+Up to a squash of 16 % the collapse gets more squashed at the size of linear theory within 3 %, neither slowed nor sped up; both finer grids confirm it up to 1.3 % at D 3.5 and 6 % at D 3.4.
+
+![K008: A slightly squashed collapse gets more squashed as fast as the simple theory says](K008-squash-grows-as-theory-says.svg)
