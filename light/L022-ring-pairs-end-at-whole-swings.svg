@@ -40,13 +40,14 @@
 <circle cx="288.0" cy="327.4" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>solution 3: ends at D 3.2538, 2 swings</title></circle>
 <circle cx="475.3" cy="441.7" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>solution 3: ends at D 3.5052, 1 swings</title></circle>
 <circle cx="747.5" cy="556.0" r="7" fill="#ec8e11" stroke="#ffffff" stroke-width="1.4"><title>solution 3: ends at D 3.8705, 0 swings</title></circle>
-<polyline fill="none" stroke="#e34948" stroke-width="2" stroke-opacity=".55" points="387.2,327.4 582.9,441.7 789.6,556.0"/>
+<polyline fill="none" stroke="#e34948" stroke-width="2" stroke-opacity=".55" points="250.0,213.1 387.2,327.4 582.9,441.7 789.6,556.0"/>
+<circle cx="250.0" cy="213.1" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="250.0" cy="213.1" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>solution 4: ends at D 3.2028, 3 swings</title></circle>
 <circle cx="387.2" cy="327.4" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
 <circle cx="387.2" cy="327.4" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>solution 4: ends at D 3.3869, 2 swings</title></circle>
 <circle cx="582.9" cy="441.7" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
 <circle cx="582.9" cy="441.7" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>solution 4: ends at D 3.6496, 1 swings</title></circle>
 <circle cx="789.6" cy="556.0" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>solution 4: ends at D 3.9270, 0 swings</title></circle>
-<circle cx="262.8" cy="213.1" r="7" fill="#ffffff" stroke="#e34948" stroke-width="2.4" stroke-dasharray="3 2"><title>solution 4: forecast, D about 3.22, 3 swings</title></circle>
 <circle cx="22" cy="88" r="6" fill="#4a3aa7"/>
 <text x="34.0" y="92.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">Choptuik's solution</text>
 <circle cx="182" cy="88" r="6" fill="#209d99"/>
@@ -56,11 +57,9 @@
 <circle cx="406" cy="88" r="6" fill="#e34948"/>
 <text x="418.0" y="92.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 4</text>
 <circle cx="22" cy="114" r="8" fill="none" stroke="#0b0b0b" stroke-width="2"/>
-<text x="38.0" y="118.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">confirmed today, forecast first</text>
-<circle cx="272" cy="114" r="6" fill="#ffffff" stroke="#0b0b0b" stroke-width="2.2" stroke-dasharray="3 2"/>
-<text x="286.0" y="118.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast, not found yet</text>
-<text x="16.0" y="686.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">ring_resonance_count.csv and RING_MAP.md; solution 4 and the ringed dots: runs of 31 December, #1335</text>
+<text x="38.0" y="118.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast before it was found</text>
+<text x="16.0" y="686.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">ring_resonance_count.csv and RING_MAP.md; solution 4 and the ringed dots: ring_resonance_further*.csv, #1335</text>
 <text x="16.0" y="670.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="670.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the ringed dots are not reviewed yet</text>
+<text x="30.0" y="670.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="686" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>
