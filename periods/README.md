@@ -93,3 +93,9 @@ From D 6 up each further echoing solution adds about two half turns of the field
 The waves in the resting regions gain one full turn from each solution to the next, which ties the size of the field at the center to the length of the echo; a second rule is still missing.
 
 ![P015: One rule ties the echo to the field at the center: every solved solution lies on its curve, but nothing yet says where on it](P015-one-more-turn-per-solution.svg)
+
+## P016 Our formula for the length of the echo, derived with nothing fitted: how far it misses
+
+With nothing fitted, the series derived at infinite D gives the periods of solutions 1 to 7 within 0.02 % down to D 3.15, 4.3, 6, 5.5, 6, 7.4 and 9.3, and ever better above; below those D it stops working.
+
+![P016: Our formula for the length of the echo, derived with nothing fitted: how far it misses](P016-derived-formula-miss.svg)
