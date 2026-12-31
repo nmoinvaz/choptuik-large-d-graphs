@@ -72,6 +72,7 @@ F: the field on the light cone: flips, rests, swings, the magnet. With pictures:
 | [F017](flips/F017-one-flip-runs-into-the-next.svg) | The end of one flip runs into the start of the next, so the field never rests perfectly | The two exact tails alone, with nothing fitted, give how far the field stays from rest across a whole rest; a small wave of one read-off strength accounts for most of what is left at the bottom. | 4 | 4.8 | current |
 | [F018](flips/F018-small-wave-swings-in-even-steps.svg) | The small wave between flips swings from one sign to the other in even steps of the echo | Refuted as a law by solution 4 below D 3.8: the strength is a moving wave seen through a fixed shape, see F019. | 3 to 5 | 3.2 to 6.8 | replaced by F019 |
 | [F019](flips/F019-wave-sweeps-through-the-rest.svg) | A wave runs through the quiet stretch between two flips, and its crests move as D changes | What the two exact flips leave out is an oscillating wave of size 0.0003 to 0.0012 that slides through the rest as D changes; below D 3.55 it pushes the rate of the field past its resting value. | 4 | 3.15 to 5.4 | current |
+| [F020](flips/F020-christodoulou-had-the-flip-in-1994.svg) | Christodoulou had the flip in four dimensions in 1994 | At D 4 the exact flip is the straight line joining two rest points in Christodoulou's paper of 1994 at k^2 = 1/3; solutions 2, 3 and 4 follow it within 0.15, 0.014 and 0.002, Choptuik's does not. | 1 to 4 | 4 | current |
 
 ## center
 
