@@ -39,3 +39,9 @@ Our papers carry two to four times as many numbers in their text as published on
 A map of which results explain each other and which eight links were missing on 31 December 2026; gaps 1 and 3 have been worked on since (F1361, F1367).
 
 ![M006: How the results on the self-similar solutions of a collapsing scalar field hang together](M006-how-it-hangs-together.svg)
+
+## M007 Two of our solved echo periods do not fit their neighbors
+
+670 of 689 solved periods fit their neighbors within their stated errors; solution 5 near D 7 and solution 4 at D 20 do not.
+
+![M007: Two of our solved echo periods do not fit their neighbors](M007-periods-that-do-not-fit.svg)
