@@ -105,3 +105,9 @@ At every D from 4 to 60 the faster parts of the push are cut exponentially, at n
 The two exact tails alone, with nothing fitted, give how far the field stays from rest across a whole rest; a small wave of one read-off strength accounts for most of what is left at the bottom.
 
 ![F017: The end of one flip runs into the start of the next, so the field never rests perfectly](F017-one-flip-runs-into-the-next.svg)
+
+## F018 The small wave between flips swings from one sign to the other in even steps of the echo
+
+The strength of the wave that the two exact tails leave out is a swing in the half echo: it turns round every 1.2 to 1.4 of ln r at every D from 3.3 to 6.
+
+![F018: The small wave between flips swings from one sign to the other in even steps of the echo](F018-small-wave-swings-in-even-steps.svg)

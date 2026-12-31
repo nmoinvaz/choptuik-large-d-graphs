@@ -68,6 +68,7 @@ F: the field on the light cone: flips, rests, swings, the magnet. With pictures:
 | [F015](flips/F015-one-wave-rebuilds-choptuik.svg) | From a square wave to Choptuik's solution, at four values of D | One simple wave put through the magnet's law gives Choptuik's solution on the light cone within 5 % from D 4 to 60; its height is read off, not derived. | 1 | 4 to 60 | current |
 | [F016](flips/F016-filter-cuts-fast-waves-exponentially.svg) | The filter is there at every D, and it cuts faster waves exponentially | At every D from 4 to 60 the faster parts of the push are cut exponentially, at nearly the same rate (0.33 to 0.47 per unit of speed), while the share of the slowest part falls slower than exponentially with D. | 1 | 4 to 60 | current |
 | [F017](flips/F017-one-flip-runs-into-the-next.svg) | The end of one flip runs into the start of the next, so the field never rests perfectly | The two exact tails alone, with nothing fitted, give how far the field stays from rest across a whole rest; a small wave of one read-off strength accounts for most of what is left at the bottom. | 4 | 4.8 | current |
+| [F018](flips/F018-small-wave-swings-in-even-steps.svg) | The small wave between flips swings from one sign to the other in even steps of the echo | The strength of the wave that the two exact tails leave out is a swing in the half echo: it turns round every 1.2 to 1.4 of ln r at every D from 3.3 to 6. | 3 to 5 | 3.2 to 6.8 | current |
 
 ## center
 
