@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1208" viewBox="0 0 1560 1208" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#008300"]{fill:#2fa84f}[stroke="#008300"]{stroke:#2fa84f}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#4a3aa7"]{fill:#7a68e0}[stroke="#4a3aa7"]{stroke:#7a68e0}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#33322f}[stroke="#e7e6e2"]{stroke:#33322f}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}rect[fill="#ffffff"]{fill:#2a2926}svg>rect:first-of-type{fill:#201f1d}}</style>
 
 <rect width="1560" height="1208" fill="#ffffff"/>
 <text x="30.0" y="40.0" font-size="22" fill="#0b0b0b" text-anchor="start" font-weight="700">How the results on the self-similar solutions of a collapsing scalar field hang together</text>
