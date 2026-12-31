@@ -148,8 +148,8 @@ Only the last pair of light rings ends at a common distance of the center's pole
 
 ![L024: The last pair of light rings ends at the same pole distance in solutions 2, 3 and 4. The other pairs do not.](L024-ring-ends-against-pole-distance.svg)
 
-## L025 The hidden light ring keeps close to the singular point that comes out of the center's pole
+## L025 The hidden light ring stays outside a hidden horizon
 
-Above the end of its real light rings the hidden ring of Choptuik's solution moves to larger complex distance, but its least gap to the field's nearest singular point stays 0.024 to 0.029 from D 3.475 to 4; at the flip that point lies beside the center at 1.1 to 1.2 times the pole's distance.
+Above the end of its real light rings the hidden ring of Choptuik's solution has a hidden horizon beyond it, always deeper in the complex distance from D 3.5 to 10; that horizon runs in to the center at each flip. The nearly constant gap of 0.025 first drawn here belonged to one choice of coordinates.
 
-![L025: The hidden light ring keeps close to the singular point that comes out of the center's pole](L025-hidden-ring-beside-singular-point.svg)
+![L025: The hidden light ring stays outside a hidden horizon](L025-hidden-ring-beside-singular-point.svg)
