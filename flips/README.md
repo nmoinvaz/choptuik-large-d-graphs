@@ -84,7 +84,7 @@ The push that turns the field needs 0.5 to 1.0 of ln r to swing round whatever t
 
 ## F014 Each push is a square wave with its fast parts filtered out, and Choptuik's solution keeps only the slowest
 
-The slowest part of the square wave passes in full in all four solutions, the fast parts do not; the filter is not the same for all, but nearly so for solutions 3 and 4.
+The slowest part of the square wave passes in full, the fast parts do not; a formula from two flips meeting, with nothing fitted, gives the fall for solution 2 and its rough size for 3 and 4, but not Choptuik's solution.
 
 ![F014: Each push is a square wave with its fast parts filtered out, and Choptuik's solution keeps only the slowest](F014-push-is-a-filtered-square-wave.svg)
 
