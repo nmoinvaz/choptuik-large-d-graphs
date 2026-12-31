@@ -65,6 +65,7 @@ F: the field on the light cone: flips, rests, swings, the magnet. With pictures:
 | [F013](flips/F013-push-swings-round.svg) | The part the simple magnet is missing: the real push swings round, it does not jump | The push that turns the field needs 0.5 to 1.0 of ln r to swing round whatever the solution, so only the long echoes come close to a push that jumps. | 1 to 4 | 4 | current |
 | [F014](flips/F014-push-is-a-filtered-square-wave.svg) | Each push is a square wave with its fast parts filtered out, and Choptuik's solution keeps only the slowest | The slowest part of the square wave passes in full in all four solutions, the fast parts do not; the filter is not the same for all, but nearly so for solutions 3 and 4. | 1 to 4 | 4 | current |
 | [F015](flips/F015-one-wave-rebuilds-choptuik.svg) | From a square wave to Choptuik's solution, at four values of D | One simple wave put through the magnet's law gives Choptuik's solution on the light cone within 5 % from D 4 to 60; its height is read off, not derived. | 1 | 4 to 60 | current |
+| [F016](flips/F016-filter-cuts-fast-waves-exponentially.svg) | The filter is there at every D, and it cuts faster waves exponentially | At every D from 4 to 60 the faster parts of the push are cut exponentially, at nearly the same rate (0.33 to 0.47 per unit of speed), while the share of the slowest part falls slower than exponentially with D. | 1 | 4 to 60 | current |
 
 ## center
 

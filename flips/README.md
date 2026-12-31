@@ -93,3 +93,9 @@ The slowest part of the square wave passes in full in all four solutions, the fa
 One simple wave put through the magnet's law gives Choptuik's solution on the light cone within 5 % from D 4 to 60; its height is read off, not derived.
 
 ![F015: From a square wave to Choptuik's solution, at four values of D](F015-one-wave-rebuilds-choptuik.svg)
+
+## F016 The filter is there at every D, and it cuts faster waves exponentially
+
+At every D from 4 to 60 the faster parts of the push are cut exponentially, at nearly the same rate (0.33 to 0.47 per unit of speed), while the share of the slowest part falls slower than exponentially with D.
+
+![F016: The filter is there at every D, and it cuts faster waves exponentially](F016-filter-cuts-fast-waves-exponentially.svg)
