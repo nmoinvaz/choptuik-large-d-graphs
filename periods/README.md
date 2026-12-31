@@ -87,3 +87,9 @@ The echo periods of solutions 1 to 7 follow from the equations at infinite D alo
 From D 6 up each further echoing solution adds about two half turns of the field on the light cone, below that fewer, and the echo period follows from this count.
 
 ![P014: From D = 6 up, each further echoing solution adds about two half turns. Below that it adds fewer](P014-half-turns-each-solution-adds.svg)
+
+## P015 One rule ties the echo to the field at the center: every solved solution lies on its curve, but nothing yet says where on it
+
+The waves in the resting regions gain one full turn from each solution to the next, which ties the size of the field at the center to the length of the echo; a second rule is still missing.
+
+![P015: One rule ties the echo to the field at the center: every solved solution lies on its curve, but nothing yet says where on it](P015-one-more-turn-per-solution.svg)

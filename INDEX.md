@@ -26,6 +26,7 @@ P: the echo period: against D, against the solution number, formulas for it. Wit
 | [P012](periods/P012-step-turns-near-d-20.svg) | The step from one solution to the next turns around | At D 19 the step between neighboring solutions shrinks with the solution number, at D 21 and 22 it grows, and at D 20 it turns around. | 6 to 11 | 19 to 22 | current |
 | [P013](periods/P013-period-derived-from-infinite-d.svg) | Echo length by dimension: derived from the equations, checked against solved points | The echo periods of solutions 1 to 7 follow from the equations at infinite D alone, within 1 % wherever the lines are drawn and far better above D 10. | 1 to 7 | 3.3 to 1000 | current |
 | [P014](periods/P014-half-turns-each-solution-adds.svg) | From D = 6 up, each further echoing solution adds about two half turns. Below that it adds fewer | From D 6 up each further echoing solution adds about two half turns of the field on the light cone, below that fewer, and the echo period follows from this count. | 1 to 9 | 3.2 to 100 and infinite | current |
+| [P015](periods/P015-one-more-turn-per-solution.svg) | One rule ties the echo to the field at the center: every solved solution lies on its curve, but nothing yet says where on it | The waves in the resting regions gain one full turn from each solution to the next, which ties the size of the field at the center to the length of the echo; a second rule is still missing. | 2 to 5 | 4 to 6 | current |
 
 ## solutions
 
