@@ -159,3 +159,9 @@ Above the end of its real light rings the hidden ring of Choptuik's solution has
 In solutions 1 to 3 a hidden horizon lies at a complex distance both below and above the end of the light rings and changes smoothly through it, so the horizon does not end the rings; the hidden ring always lies nearer to real distances than the horizon.
 
 ![L026: The hidden horizon is always there. Only the light ring leaves the real distances.](L026-hidden-horizon-of-three-solutions.svg)
+
+## L027 A center that never flipped would have light rings without end
+
+A self-similar collapse with a steady rate kappa has infinitely many light rings exactly when kappa^2 > 8/(10 - D) (derived); the echoing solutions' centers run faster than that up to D 6.4, and their flips leave only a few of the rings.
+
+![L027: A center that never flipped would have light rings without end](L027-rings-without-end.svg)
