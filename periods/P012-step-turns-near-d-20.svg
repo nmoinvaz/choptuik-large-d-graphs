@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="588" viewBox="0 0 860 588" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="860" height="588" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The step from one solution to the next turns around</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Each dot is the change of the echo period between two neighboring solutions, scaled by the dimension</text>
+<line x1="132.0" y1="98.0" x2="132.0" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="132.0" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="262.0" y1="98.0" x2="262.0" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="262.0" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">7</text>
+<line x1="392.0" y1="98.0" x2="392.0" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="392.0" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="522.0" y1="98.0" x2="522.0" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="522.0" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">9</text>
+<line x1="652.0" y1="98.0" x2="652.0" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="652.0" y="513.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="80.0" y1="498.0" x2="730.0" y2="498.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="502.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">14.2</text>
+<line x1="80.0" y1="398.0" x2="730.0" y2="398.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="402.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">14.3</text>
+<line x1="80.0" y1="298.0" x2="730.0" y2="298.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="302.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">14.4</text>
+<line x1="80.0" y1="198.0" x2="730.0" y2="198.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="202.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">14.5</text>
+<line x1="80.0" y1="98.0" x2="730.0" y2="98.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="102.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">14.6</text>
+<line x1="80.0" y1="498.0" x2="730.0" y2="498.0" stroke="#52514e" stroke-width="1"/>
+<line x1="80.0" y1="98.0" x2="80.0" y2="498.0" stroke="#52514e" stroke-width="1"/>
+<text x="405.0" y="532.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">solution (the step leads to the next one)</text>
+<text x="36.5" y="298.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 36.5 298.0)">step in the echo period × (D − 2)^1.5</text>
+<line x1="132.0" y1="140.1" x2="262.0" y2="164.6" stroke="#7a7668" stroke-width="2.5"/>
+<line x1="262.0" y1="164.6" x2="392.0" y2="177.6" stroke="#7a7668" stroke-width="2.5"/>
+<line x1="392.0" y1="177.6" x2="522.0" y2="182.6" stroke="#7a7668" stroke-width="2.5"/>
+<g><circle cx="132.0" cy="140.1" r="5.5" fill="#7a7668" stroke="#ffffff" stroke-width="2"/><title>D 19, solution 6 to 7: 14.5579</title></g>
+<g><circle cx="262.0" cy="164.6" r="5.5" fill="#7a7668" stroke="#ffffff" stroke-width="2"/><title>D 19, solution 7 to 8: 14.5334</title></g>
+<g><circle cx="392.0" cy="177.6" r="5.5" fill="#7a7668" stroke="#ffffff" stroke-width="2"/><title>D 19, solution 8 to 9: 14.5204</title></g>
+<g><circle cx="522.0" cy="182.6" r="5.5" fill="#7a7668" stroke="#ffffff" stroke-width="2"/><title>D 19, solution 9 to 10: 14.5154</title></g>
+<text x="536.0" y="187.6" font-size="14" fill="#7a7668" text-anchor="start" font-weight="700">D 19: falls</text>
+<line x1="132.0" y1="234.2" x2="262.0" y2="249.8" stroke="#2a78d6" stroke-width="2.5"/>
+<line x1="262.0" y1="249.8" x2="392.0" y2="256.5" stroke="#2a78d6" stroke-width="2.5"/>
+<line x1="392.0" y1="256.5" x2="522.0" y2="256.8" stroke="#2a78d6" stroke-width="2.5"/>
+<line x1="522.0" y1="256.8" x2="652.0" y2="252.5" stroke="#2a78d6" stroke-width="2.5"/>
+<g><circle cx="132.0" cy="234.2" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 20, solution 6 to 7: 14.4638</title></g>
+<g><circle cx="262.0" cy="249.8" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 20, solution 7 to 8: 14.4482</title></g>
+<g><circle cx="392.0" cy="256.5" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 20, solution 8 to 9: 14.4415</title></g>
+<g><circle cx="522.0" cy="256.8" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 20, solution 9 to 10: 14.4412</title></g>
+<g><circle cx="652.0" cy="252.5" r="5.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/><title>D 20, solution 10 to 11: 14.4455</title></g>
+<text x="666.0" y="257.5" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="700">D 20: turns</text>
+<line x1="392.0" y1="339.3" x2="522.0" y2="333.9" stroke="#eb6834" stroke-width="2.5"/>
+<line x1="522.0" y1="333.9" x2="652.0" y2="325.3" stroke="#eb6834" stroke-width="2.5"/>
+<g><circle cx="392.0" cy="339.3" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 21, solution 8 to 9: 14.3587</title></g>
+<g><circle cx="522.0" cy="333.9" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 21, solution 9 to 10: 14.3641</title></g>
+<g><circle cx="652.0" cy="325.3" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>D 21, solution 10 to 11: 14.3727</title></g>
+<text x="666.0" y="330.3" font-size="14" fill="#eb6834" text-anchor="start" font-weight="700">D 21: rises</text>
+<line x1="132.0" y1="444.4" x2="262.0" y2="437.0" stroke="#e34948" stroke-width="2.5"/>
+<line x1="262.0" y1="437.0" x2="392.0" y2="426.5" stroke="#e34948" stroke-width="2.5"/>
+<line x1="392.0" y1="426.5" x2="522.0" y2="414.1" stroke="#e34948" stroke-width="2.5"/>
+<line x1="522.0" y1="414.1" x2="652.0" y2="400.3" stroke="#e34948" stroke-width="2.5"/>
+<g><circle cx="132.0" cy="444.4" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>D 22, solution 6 to 7: 14.2536</title></g>
+<g><circle cx="262.0" cy="437.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>D 22, solution 7 to 8: 14.2610</title></g>
+<g><circle cx="392.0" cy="426.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>D 22, solution 8 to 9: 14.2714</title></g>
+<g><circle cx="522.0" cy="414.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>D 22, solution 9 to 10: 14.2839</title></g>
+<g><circle cx="652.0" cy="400.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="2"/><title>D 22, solution 10 to 11: 14.2977</title></g>
+<text x="666.0" y="405.3" font-size="14" fill="#e34948" text-anchor="start" font-weight="700">D 22: rises</text>
+<text x="522.0" y="284.8" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">lowest step</text>
+<text x="16.0" y="576.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">step_fixed_D.py turn, only solutions solved at the same D</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="576" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
