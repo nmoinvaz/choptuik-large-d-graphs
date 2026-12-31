@@ -191,6 +191,7 @@ W: waves held by light rings, and other waves on the solutions. With pictures: [
 | [W010](waves/W010-growth-ends-near-the-ring-end.svg) | Which waves around the center start to grow, as D goes down | The finer the wave, the lower the D at which it starts to grow, and these D close in on 3.463, where the light rings end. | 1 | 3.45 to 3.56 | current |
 | [W011](waves/W011-light-rings-hold-a-wave.svg) | Light rings hold a wave, and the held wave grows | A light ring holds a wave that grows there, and without a ring the wave leaks out through the light cone and hardly grows. | 1 | 3.3 to 3.5 | current |
 | [W012](waves/W012-waves-follow-cubic-oscillator.svg) | Waves of every lobe number l still grow where the light rings end, and follow the quantum cubic oscillator | Where the light rings end waves of every l from 4 to 256 still grow, and near there their rates follow one curve, that of the cubic oscillator, from the rings alone. | 1 | 3.45 to 3.5 | current |
+| [W013](waves/W013-finer-waves-end-near-own-rings.svg) | On each solution, finer waves stop growing closer to where its own light rings end | On solutions 1 and 2 the end of growth comes down to the end of the solution's own light rings as the waves get finer; solution 3 is on the way but has only two points. | 1 to 3 | 3.4 to 4.7 | current |
 
 ## collapse
 

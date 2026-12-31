@@ -75,3 +75,9 @@ A light ring holds a wave that grows there, and without a ring the wave leaks ou
 Where the light rings end waves of every l from 4 to 256 still grow, and near there their rates follow one curve, that of the cubic oscillator, from the rings alone.
 
 ![W012: Waves of every lobe number l still grow where the light rings end, and follow the quantum cubic oscillator](W012-waves-follow-cubic-oscillator.svg)
+
+## W013 On each solution, finer waves stop growing closer to where its own light rings end
+
+On solutions 1 and 2 the end of growth comes down to the end of the solution's own light rings as the waves get finer; solution 3 is on the way but has only two points.
+
+![W013: On each solution, finer waves stop growing closer to where its own light rings end](W013-finer-waves-end-near-own-rings.svg)
