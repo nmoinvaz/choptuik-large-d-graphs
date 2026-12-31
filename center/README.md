@@ -33,3 +33,9 @@ The center of every solution has one pole pair in complex time beside each flip,
 The center's pole continues outward as a true blow-up of the field with a horizon on each side of it, where the sphere's size stands still; all three leave the center at one point and move away from real time.
 
 ![C005: The pole opens up away from the center: a blow-up between two edges, as in a black hole, but in imaginary time](C005-pole-opens-between-two-edges.svg)
+
+## C006 The center almost blows up as D goes to 3, then the pole turns away again
+
+As D falls to 3 the center's pole comes within 0.00023 of real time in Choptuik's solution, like 0.135 times the square root of D - 3, and then turns away, so the center does not blow up at any D solved.
+
+![C006: The center almost blows up as D goes to 3, then the pole turns away again](C006-pole-nearly-reaches-real-time.svg)

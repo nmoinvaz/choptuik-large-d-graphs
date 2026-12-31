@@ -84,6 +84,7 @@ C: the center and the core. With pictures: [center/](center/README.md)
 | [C003](center/C003-core-is-not-steady-while-resting.svg) | The center's rate is not level during a rest, so the core is not steady | During a rest the center's rate changes, and at each moment the core is the self-similar collapse of that rate, with nothing fitted. | 1 to 4 | 3.5 to 6 | current |
 | [C004](center/C004-one-pole-beside-each-flip.svg) | At every flip the center has one pole beside it, and its strength is 1 ÷ √(D − 1) | The center of every solution has one pole pair in complex time beside each flip, with alternating sign; its strength is the derived value 1/sqrt(D - 1) for all solutions and D tried. | 1 to 5 | 3.2 to 7 | current |
 | [C005](center/C005-pole-opens-between-two-edges.svg) | The pole opens up away from the center: a blow-up between two edges, as in a black hole, but in imaginary time | The center's pole continues outward as a true blow-up of the field with a horizon on each side of it, where the sphere's size stands still; all three leave the center at one point and move away from real time. | 4 | 4 | current |
+| [C006](center/C006-pole-nearly-reaches-real-time.svg) | The center almost blows up as D goes to 3, then the pole turns away again | As D falls to 3 the center's pole comes within 0.00023 of real time in Choptuik's solution, like 0.135 times the square root of D - 3, and then turns away, so the center does not blow up at any D solved. | 1 to 5 | 3.0000057 to 13 | current |
 
 ## growth
 

@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="692" viewBox="0 0 1000 692" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#2686bf"]{fill:#2686bf}[stroke="#2686bf"]{stroke:#2686bf}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec7627"]{fill:#d6671c}[stroke="#ec7627"]{stroke:#d6671c}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="692" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The center almost blows up as D goes to 3, then the pole turns away again</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Each dot is one solved solution at one D. Up: how far the pole beside a flip is from real time. At zero the blow-up at the center would really happen.</text>
+<circle cx="28" cy="90" r="7" fill="#4a3aa7"/>
+<text x="41.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">Choptuik's solution</text>
+<circle cx="203" cy="90" r="7" fill="#2686bf"/>
+<text x="216.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 2</text>
+<circle cx="315" cy="90" r="7" fill="#84a83d"/>
+<text x="328.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 3</text>
+<circle cx="427" cy="90" r="7" fill="#ec7627"/>
+<text x="440.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 4</text>
+<circle cx="539" cy="90" r="7" fill="#e34948"/>
+<text x="552.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 5</text>
+<line x1="109.0" y1="120.0" x2="109.0" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="109.0" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="149.5" y1="120.0" x2="149.5" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="149.5" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.00001</text>
+<line x1="190.0" y1="120.0" x2="190.0" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="190.0" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="243.4" y1="120.0" x2="243.4" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="243.4" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="283.9" y1="120.0" x2="283.9" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="283.9" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.0001</text>
+<line x1="324.4" y1="120.0" x2="324.4" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="324.4" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="377.9" y1="120.0" x2="377.9" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="377.9" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="418.3" y1="120.0" x2="418.3" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="418.3" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.001</text>
+<line x1="458.8" y1="120.0" x2="458.8" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="458.8" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="512.3" y1="120.0" x2="512.3" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="512.3" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="552.7" y1="120.0" x2="552.7" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="552.7" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.01</text>
+<line x1="593.2" y1="120.0" x2="593.2" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="593.2" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="646.7" y1="120.0" x2="646.7" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="646.7" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="687.2" y1="120.0" x2="687.2" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="687.2" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.1</text>
+<line x1="727.6" y1="120.0" x2="727.6" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="727.6" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="781.1" y1="120.0" x2="781.1" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="781.1" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="821.6" y1="120.0" x2="821.6" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="821.6" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="862.0" y1="120.0" x2="862.0" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="862.0" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="915.5" y1="120.0" x2="915.5" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="915.5" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="956.0" y1="120.0" x2="956.0" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="956.0" y="605.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="96.0" y1="573.7" x2="956.0" y2="573.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="577.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="96.0" y1="521.8" x2="956.0" y2="521.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="525.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="96.0" y1="482.5" x2="956.0" y2="482.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="486.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.001</text>
+<line x1="96.0" y1="443.2" x2="956.0" y2="443.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="447.2" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="96.0" y1="391.3" x2="956.0" y2="391.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="395.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="96.0" y1="352.0" x2="956.0" y2="352.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="356.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.01</text>
+<line x1="96.0" y1="312.7" x2="956.0" y2="312.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="316.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="96.0" y1="260.8" x2="956.0" y2="260.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="264.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="96.0" y1="221.5" x2="956.0" y2="221.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="225.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.1</text>
+<line x1="96.0" y1="182.3" x2="956.0" y2="182.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="186.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="96.0" y1="130.3" x2="956.0" y2="130.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="134.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="96.0" y1="590.0" x2="956.0" y2="590.0" stroke="#52514e" stroke-width="1"/>
+<line x1="96.0" y1="120.0" x2="96.0" y2="590.0" stroke="#52514e" stroke-width="1"/>
+<text x="526.0" y="624.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">distance from three dimensions, D − 3, log scale</text>
+<text x="46.1" y="355.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 46.1 355.0)">distance of the pole from real time (in ln T), log scale</text>
+<line x1="335.0" y1="440.6" x2="563.4" y2="329.8" stroke="#0b0b0b" stroke-width="2.2"/>
+<text x="423.9" y="345.5" font-size="14" fill="#0b0b0b" text-anchor="end" font-weight="normal">here it shrinks like</text>
+<text x="423.9" y="363.5" font-size="14" fill="#0b0b0b" text-anchor="end" font-weight="normal">the square root of D − 3</text>
+<circle cx="885.7" cy="164.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 5, D - 3 = 3: 0.276</title></circle>
+<circle cx="890.4" cy="163.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 5, D - 3 = 3.25: 0.279</title></circle>
+<circle cx="894.7" cy="162.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 5, D - 3 = 3.5: 0.284</title></circle>
+<circle cx="899.4" cy="161.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 5, D - 3 = 3.79: 0.287</title></circle>
+<circle cx="909.4" cy="160.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 5, D - 3 = 4.5: 0.292</title></circle>
+<circle cx="710.8" cy="273.1" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.15: 0.0403</title></circle>
+<circle cx="727.6" cy="261.8" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.2: 0.0491</title></circle>
+<circle cx="740.7" cy="252.4" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.25: 0.058</title></circle>
+<circle cx="751.3" cy="244.3" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.3: 0.0669</title></circle>
+<circle cx="760.3" cy="237.3" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.35: 0.0757</title></circle>
+<circle cx="768.1" cy="231.2" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.4: 0.0844</title></circle>
+<circle cx="775.0" cy="225.8" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.45: 0.0928</title></circle>
+<circle cx="781.1" cy="221.0" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.5: 0.101</title></circle>
+<circle cx="791.8" cy="212.8" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.6: 0.117</title></circle>
+<circle cx="800.8" cy="206.1" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.7: 0.131</title></circle>
+<circle cx="808.6" cy="200.5" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.8: 0.145</title></circle>
+<circle cx="815.4" cy="195.8" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 0.9: 0.158</title></circle>
+<circle cx="821.6" cy="191.7" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 1: 0.169</title></circle>
+<circle cx="827.1" cy="188.2" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 1.1: 0.18</title></circle>
+<circle cx="832.2" cy="185.1" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 1.2: 0.19</title></circle>
+<circle cx="836.9" cy="182.4" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 1.3: 0.2</title></circle>
+<circle cx="841.2" cy="180.0" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 1.4: 0.208</title></circle>
+<circle cx="845.3" cy="177.9" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 1.5: 0.216</title></circle>
+<circle cx="848.9" cy="176.1" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 1.6: 0.223</title></circle>
+<circle cx="852.6" cy="174.4" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 1.7: 0.23</title></circle>
+<circle cx="859.1" cy="171.6" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 1.9: 0.241</title></circle>
+<circle cx="864.3" cy="169.5" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 2.08: 0.25</title></circle>
+<circle cx="869.7" cy="167.6" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 2.28: 0.259</title></circle>
+<circle cx="875.1" cy="165.8" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 2.5: 0.267</title></circle>
+<circle cx="885.7" cy="163.0" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 3: 0.281</title></circle>
+<circle cx="909.4" cy="159.6" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 4.5: 0.299</title></circle>
+<circle cx="915.5" cy="159.8" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 5: 0.297</title></circle>
+<circle cx="921.1" cy="158.8" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 5.5: 0.303</title></circle>
+<circle cx="943.0" cy="159.6" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 8: 0.299</title></circle>
+<circle cx="949.8" cy="160.0" r="5.5" fill="#ec7627" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D - 3 = 9: 0.296</title></circle>
+<circle cx="449.3" cy="364.6" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.0017: 0.00801</title></circle>
+<circle cx="455.8" cy="359.7" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.0019: 0.00874</title></circle>
+<circle cx="461.6" cy="355.7" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.0021: 0.00937</title></circle>
+<circle cx="474.1" cy="348.0" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.0026: 0.0107</title></circle>
+<circle cx="486.2" cy="342.1" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.0032: 0.0119</title></circle>
+<circle cx="499.3" cy="337.3" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.004: 0.013</title></circle>
+<circle cx="512.3" cy="332.8" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.005: 0.014</title></circle>
+<circle cx="527.6" cy="329.0" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.0065: 0.015</title></circle>
+<circle cx="539.7" cy="326.4" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.008: 0.0157</title></circle>
+<circle cx="552.7" cy="323.7" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.01: 0.0165</title></circle>
+<circle cx="564.1" cy="321.3" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.0121: 0.0172</title></circle>
+<circle cx="574.4" cy="318.9" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.0145: 0.0179</title></circle>
+<circle cx="593.2" cy="314.1" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.02: 0.0195</title></circle>
+<circle cx="612.9" cy="308.1" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.028: 0.0217</title></circle>
+<circle cx="629.1" cy="302.6" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.037: 0.0239</title></circle>
+<circle cx="638.2" cy="299.1" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.0433: 0.0254</title></circle>
+<circle cx="646.7" cy="295.8" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.05: 0.0269</title></circle>
+<circle cx="663.8" cy="288.6" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.067: 0.0306</title></circle>
+<circle cx="674.1" cy="283.8" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.08: 0.0333</title></circle>
+<circle cx="687.2" cy="277.4" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.1: 0.0373</title></circle>
+<circle cx="697.8" cy="271.7" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.12: 0.0413</title></circle>
+<circle cx="706.8" cy="266.6" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.14: 0.0452</title></circle>
+<circle cx="718.1" cy="259.7" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.17: 0.051</title></circle>
+<circle cx="727.6" cy="253.7" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.2: 0.0567</title></circle>
+<circle cx="733.2" cy="250.0" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.22: 0.0605</title></circle>
+<circle cx="742.9" cy="243.3" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.26: 0.0681</title></circle>
+<circle cx="751.3" cy="237.4" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.3: 0.0755</title></circle>
+<circle cx="755.9" cy="234.2" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.325: 0.08</title></circle>
+<circle cx="760.3" cy="230.9" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.35: 0.0848</title></circle>
+<circle cx="768.1" cy="225.2" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.4: 0.0937</title></circle>
+<circle cx="775.0" cy="220.1" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.45: 0.103</title></circle>
+<circle cx="781.1" cy="215.6" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.5: 0.111</title></circle>
+<circle cx="786.7" cy="211.6" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.55: 0.119</title></circle>
+<circle cx="791.8" cy="207.9" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.6: 0.127</title></circle>
+<circle cx="796.4" cy="204.5" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.65: 0.135</title></circle>
+<circle cx="800.8" cy="201.5" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.7: 0.142</title></circle>
+<circle cx="804.8" cy="198.8" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.75: 0.149</title></circle>
+<circle cx="808.6" cy="196.3" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.8: 0.156</title></circle>
+<circle cx="812.1" cy="194.0" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.85: 0.163</title></circle>
+<circle cx="818.6" cy="189.9" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 0.95: 0.175</title></circle>
+<circle cx="824.4" cy="186.3" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 1.05: 0.186</title></circle>
+<circle cx="830.2" cy="183.0" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 1.16: 0.197</title></circle>
+<circle cx="836.0" cy="179.9" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 1.28: 0.208</title></circle>
+<circle cx="841.2" cy="177.3" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 1.4: 0.218</title></circle>
+<circle cx="845.3" cy="175.4" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 1.5: 0.226</title></circle>
+<circle cx="852.6" cy="172.1" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 1.7: 0.239</title></circle>
+<circle cx="857.5" cy="170.0" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 1.85: 0.249</title></circle>
+<circle cx="862.0" cy="168.1" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 2: 0.257</title></circle>
+<circle cx="867.6" cy="166.1" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 2.2: 0.266</title></circle>
+<circle cx="872.7" cy="164.4" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 2.4: 0.274</title></circle>
+<circle cx="877.4" cy="163.0" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 2.6: 0.281</title></circle>
+<circle cx="881.7" cy="161.9" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 2.8: 0.287</title></circle>
+<circle cx="885.7" cy="161.0" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 3: 0.291</title></circle>
+<circle cx="889.5" cy="160.2" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 3.2: 0.295</title></circle>
+<circle cx="893.0" cy="159.6" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 3.4: 0.298</title></circle>
+<circle cx="898.0" cy="158.9" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 3.7: 0.302</title></circle>
+<circle cx="902.5" cy="158.3" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 4: 0.305</title></circle>
+<circle cx="906.7" cy="157.9" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 4.3: 0.307</title></circle>
+<circle cx="910.7" cy="157.6" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 4.6: 0.309</title></circle>
+<circle cx="914.4" cy="157.4" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 4.9: 0.31</title></circle>
+<circle cx="917.8" cy="157.3" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 5.2: 0.311</title></circle>
+<circle cx="924.2" cy="157.1" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 5.8: 0.312</title></circle>
+<circle cx="929.9" cy="157.2" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 6.4: 0.311</title></circle>
+<circle cx="935.2" cy="157.2" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 7: 0.311</title></circle>
+<circle cx="940.7" cy="157.4" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 7.7: 0.31</title></circle>
+<circle cx="945.8" cy="157.5" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 8.4: 0.31</title></circle>
+<circle cx="949.8" cy="157.7" r="5.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D - 3 = 9: 0.308</title></circle>
+<circle cx="685.7" cy="266.6" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 0.0975: 0.0452</title></circle>
+<circle cx="726.9" cy="242.7" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 0.197: 0.0688</title></circle>
+<circle cx="750.8" cy="227.4" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 0.297: 0.0901</title></circle>
+<circle cx="757.6" cy="222.9" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 0.334: 0.0975</title></circle>
+<circle cx="761.3" cy="220.5" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 0.356: 0.102</title></circle>
+<circle cx="765.3" cy="217.9" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 0.381: 0.107</title></circle>
+<circle cx="784.7" cy="205.2" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 0.531: 0.133</title></circle>
+<circle cx="803.3" cy="193.4" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 0.731: 0.164</title></circle>
+<circle cx="817.4" cy="185.0" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 0.931: 0.191</title></circle>
+<circle cx="821.6" cy="182.6" r="5.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D - 3 = 1: 0.199</title></circle>
+<circle cx="116.4" cy="522.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 5.68e-06: 0.00049</title></circle>
+<circle cx="116.5" cy="563.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 5.68e-06: 0.000239</title></circle>
+<circle cx="116.5" cy="526.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 5.68e-06: 0.000464</title></circle>
+<circle cx="117.9" cy="549.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 5.82e-06: 0.000307</title></circle>
+<circle cx="118.9" cy="553.5" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 5.92e-06: 0.000286</title></circle>
+<circle cx="123.7" cy="562.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 6.43e-06: 0.000243</title></circle>
+<circle cx="124.8" cy="563.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 6.55e-06: 0.000239</title></circle>
+<circle cx="125.4" cy="564.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 6.62e-06: 0.000237</title></circle>
+<circle cx="126.5" cy="564.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 6.75e-06: 0.000235</title></circle>
+<circle cx="127.7" cy="564.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 6.89e-06: 0.000234</title></circle>
+<circle cx="128.5" cy="565.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 6.98e-06: 0.000233</title></circle>
+<circle cx="130.4" cy="565.5" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 7.21e-06: 0.000231</title></circle>
+<circle cx="148.0" cy="559.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 9.75e-06: 0.000258</title></circle>
+<circle cx="331.0" cy="444.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.000224: 0.00197</title></circle>
+<circle cx="339.3" cy="439.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.000258: 0.00214</title></circle>
+<circle cx="350.4" cy="433.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.000312: 0.00238</title></circle>
+<circle cx="358.7" cy="429.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00036: 0.00256</title></circle>
+<circle cx="371.5" cy="422.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.000448: 0.00286</title></circle>
+<circle cx="388.5" cy="414.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.0006: 0.00334</title></circle>
+<circle cx="400.6" cy="408.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.000738: 0.0037</title></circle>
+<circle cx="404.8" cy="406.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.000794: 0.00385</title></circle>
+<circle cx="408.8" cy="404.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00085: 0.00398</title></circle>
+<circle cx="451.0" cy="383.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00175: 0.00569</title></circle>
+<circle cx="471.8" cy="374.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.0025: 0.00678</title></circle>
+<circle cx="482.5" cy="369.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.003: 0.00741</title></circle>
+<circle cx="491.5" cy="364.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.0035: 0.008</title></circle>
+<circle cx="499.3" cy="360.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.004: 0.00854</title></circle>
+<circle cx="509.7" cy="355.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00478: 0.00934</title></circle>
+<circle cx="513.4" cy="354.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00509: 0.00963</title></circle>
+<circle cx="516.8" cy="352.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00541: 0.00992</title></circle>
+<circle cx="520.8" cy="350.5" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00578: 0.0103</title></circle>
+<circle cx="524.4" cy="348.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00616: 0.0106</title></circle>
+<circle cx="527.9" cy="347.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00653: 0.0109</title></circle>
+<circle cx="531.4" cy="345.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00694: 0.0112</title></circle>
+<circle cx="535.0" cy="343.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00738: 0.0116</title></circle>
+<circle cx="538.6" cy="341.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00784: 0.012</title></circle>
+<circle cx="542.2" cy="340.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.00834: 0.0124</title></circle>
+<circle cx="552.7" cy="334.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.01: 0.0136</title></circle>
+<circle cx="593.2" cy="313.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.02: 0.0196</title></circle>
+<circle cx="598.8" cy="310.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.022: 0.0207</title></circle>
+<circle cx="603.9" cy="308.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.024: 0.0217</title></circle>
+<circle cx="608.5" cy="305.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.026: 0.0227</title></circle>
+<circle cx="612.9" cy="303.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.028: 0.0237</title></circle>
+<circle cx="643.7" cy="285.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.0475: 0.0322</title></circle>
+<circle cx="654.9" cy="279.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.0575: 0.0361</title></circle>
+<circle cx="664.2" cy="273.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.0675: 0.0399</title></circle>
+<circle cx="674.1" cy="267.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.08: 0.0443</title></circle>
+<circle cx="687.2" cy="259.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.1: 0.0511</title></circle>
+<circle cx="697.8" cy="252.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.12: 0.0575</title></circle>
+<circle cx="721.5" cy="237.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.18: 0.0751</title></circle>
+<circle cx="727.6" cy="233.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.2: 0.0807</title></circle>
+<circle cx="751.3" cy="218.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.3: 0.106</title></circle>
+<circle cx="768.0" cy="207.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.4: 0.127</title></circle>
+<circle cx="771.6" cy="205.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.425: 0.132</title></circle>
+<circle cx="775.9" cy="203.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.458: 0.139</title></circle>
+<circle cx="779.9" cy="200.5" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 0.49: 0.145</title></circle>
+<circle cx="821.6" cy="177.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"><title>solution 1, D - 3 = 1: 0.218</title></circle>
+<circle cx="130.4" cy="565.5" r="12" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<text x="150.4" y="570.5" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">closest: 0.00023 at D = 3.000007, then it turns away</text>
+<text x="16.0" y="680.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">raw I1328-rt-low-grids, I1326-lowd-mm5, I1326-low4-mm5, I1326-low5-mm5, I1326-s4low-win2, #1326</text>
+<text x="16.0" y="664.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="664.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the strength of every pole drawn is 1 ÷ √(D − 1) within 4.5 %</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="680" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
