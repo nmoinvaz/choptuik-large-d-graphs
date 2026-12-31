@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="840" viewBox="0 0 1000 840" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#209d99"]{fill:#209d99}[stroke="#209d99"]{stroke:#209d99}[fill="#ec8e11"]{fill:#ca790d}[stroke="#ec8e11"]{stroke:#ca790d}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="840" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The formula for one flip becomes exact near D = 5.2 in solutions 2, 3 and 4</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">How far the solved flip is from the formula, in percent, against the dimension. Note the three scales: each solution misses by several times less than the one before.</text>
+<line x1="326.4" y1="94.0" x2="326.4" y2="264.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="326.4" y="279.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="633.5" y1="94.0" x2="633.5" y2="264.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="633.5" y="279.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="940.6" y1="94.0" x2="940.6" y2="264.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="940.6" y="279.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="96.0" y1="232.1" x2="956.0" y2="232.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="236.1" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-1</text>
+<line x1="96.0" y1="179.0" x2="956.0" y2="179.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="183.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="96.0" y1="125.9" x2="956.0" y2="125.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="129.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="96.0" y1="264.0" x2="956.0" y2="264.0" stroke="#52514e" stroke-width="1"/>
+<line x1="96.0" y1="94.0" x2="96.0" y2="264.0" stroke="#52514e" stroke-width="1"/>
+<text x="526.0" y="298.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="65.2" y="179.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 65.2 179.0)">off by (%)</text>
+<line x1="96.0" y1="179.0" x2="956.0" y2="179.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="108.3" y="112.0" font-size="14" fill="#209d99" text-anchor="start" font-weight="700">Solution 2</text>
+<circle cx="182.4" cy="262.6" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D 3.53125: -1.5741 %</title></circle>
+<circle cx="243.8" cy="235.6" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D 3.73125: -1.0654 %</title></circle>
+<circle cx="305.2" cy="229.0" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D 3.93125: -0.9418 %</title></circle>
+<circle cx="326.4" cy="229.4" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D 4: -0.9481 %</title></circle>
+<circle cx="366.7" cy="231.7" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D 4.13125: -0.9912 %</title></circle>
+<circle cx="489.5" cy="236.3" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D 4.53125: -1.0780 %</title></circle>
+<circle cx="633.5" cy="216.1" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D 5: -0.6981 %</title></circle>
+<circle cx="643.1" cy="213.6" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D 5.03125: -0.6519 %</title></circle>
+<circle cx="796.7" cy="158.9" r="5.5" fill="#209d99" stroke="#ffffff" stroke-width="1.2"><title>solution 2, D 5.53125: +0.3788 %</title></circle>
+<circle cx="742.8" cy="179.0" r="11" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<text x="758.8" y="201.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="700">exact at D = 5.36</text>
+<line x1="326.4" y1="330.0" x2="326.4" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="326.4" y="515.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="633.5" y1="330.0" x2="633.5" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="633.5" y="515.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="940.6" y1="330.0" x2="940.6" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="940.6" y="515.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="96.0" y1="471.7" x2="956.0" y2="471.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="475.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.2</text>
+<line x1="96.0" y1="415.0" x2="956.0" y2="415.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="419.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="96.0" y1="358.3" x2="956.0" y2="358.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="362.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="96.0" y1="500.0" x2="956.0" y2="500.0" stroke="#52514e" stroke-width="1"/>
+<line x1="96.0" y1="330.0" x2="96.0" y2="500.0" stroke="#52514e" stroke-width="1"/>
+<text x="526.0" y="534.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="52.5" y="415.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 52.5 415.0)">off by (%)</text>
+<line x1="96.0" y1="415.0" x2="956.0" y2="415.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="108.3" y="348.0" font-size="14" fill="#ec8e11" text-anchor="start" font-weight="700">Solution 3</text>
+<circle cx="111.4" cy="429.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.3: -0.0527 %</title></circle>
+<circle cx="118.9" cy="428.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.32452: -0.0459 %</title></circle>
+<circle cx="126.7" cy="426.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.35: -0.0414 %</title></circle>
+<circle cx="142.1" cy="425.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.4: -0.0381 %</title></circle>
+<circle cx="157.4" cy="426.3" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.45: -0.0401 %</title></circle>
+<circle cx="172.8" cy="427.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.5: -0.0453 %</title></circle>
+<circle cx="188.1" cy="429.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.55: -0.0523 %</title></circle>
+<circle cx="203.5" cy="432.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.6: -0.0601 %</title></circle>
+<circle cx="218.9" cy="434.3" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.65: -0.0681 %</title></circle>
+<circle cx="234.2" cy="436.5" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.7: -0.0758 %</title></circle>
+<circle cx="249.6" cy="438.5" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.75: -0.0830 %</title></circle>
+<circle cx="264.9" cy="440.4" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.8: -0.0896 %</title></circle>
+<circle cx="280.3" cy="442.1" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.85: -0.0956 %</title></circle>
+<circle cx="295.6" cy="443.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.9: -0.1011 %</title></circle>
+<circle cx="311.0" cy="445.1" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 3.95: -0.1061 %</title></circle>
+<circle cx="326.4" cy="446.4" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4: -0.1110 %</title></circle>
+<circle cx="341.7" cy="447.8" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.05: -0.1157 %</title></circle>
+<circle cx="357.1" cy="449.1" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.1: -0.1203 %</title></circle>
+<circle cx="375.5" cy="450.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.16: -0.1260 %</title></circle>
+<circle cx="393.9" cy="452.3" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.22: -0.1318 %</title></circle>
+<circle cx="412.4" cy="454.0" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.28: -0.1376 %</title></circle>
+<circle cx="430.8" cy="455.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.34: -0.1433 %</title></circle>
+<circle cx="449.2" cy="457.1" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.4: -0.1485 %</title></circle>
+<circle cx="464.6" cy="458.2" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.45: -0.1524 %</title></circle>
+<circle cx="479.9" cy="459.1" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.5: -0.1555 %</title></circle>
+<circle cx="495.3" cy="459.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.55: -0.1575 %</title></circle>
+<circle cx="541.4" cy="458.6" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.7: -0.1540 %</title></circle>
+<circle cx="587.4" cy="451.7" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 4.85: -0.1295 %</title></circle>
+<circle cx="633.5" cy="436.5" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 5: -0.0760 %</title></circle>
+<circle cx="694.9" cy="400.9" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 5.2: +0.0497 %</title></circle>
+<circle cx="756.4" cy="346.3" r="5.5" fill="#ec8e11" stroke="#ffffff" stroke-width="1.2"><title>solution 3, D 5.4: +0.2424 %</title></circle>
+<circle cx="671.0" cy="415.0" r="11" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<text x="687.0" y="437.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="700">exact at D = 5.12</text>
+<line x1="326.4" y1="566.0" x2="326.4" y2="736.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="326.4" y="751.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="633.5" y1="566.0" x2="633.5" y2="736.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="633.5" y="751.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="940.6" y1="566.0" x2="940.6" y2="736.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="940.6" y="751.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="96.0" y1="736.0" x2="956.0" y2="736.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="740.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.1</text>
+<line x1="96.0" y1="693.5" x2="956.0" y2="693.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="697.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.05</text>
+<line x1="96.0" y1="651.0" x2="956.0" y2="651.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="655.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="96.0" y1="608.5" x2="956.0" y2="608.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="612.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.05</text>
+<line x1="96.0" y1="566.0" x2="956.0" y2="566.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="570.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.1</text>
+<line x1="96.0" y1="736.0" x2="956.0" y2="736.0" stroke="#52514e" stroke-width="1"/>
+<line x1="96.0" y1="566.0" x2="96.0" y2="736.0" stroke="#52514e" stroke-width="1"/>
+<text x="526.0" y="770.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="46.1" y="651.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 46.1 651.0)">off by (%)</text>
+<line x1="96.0" y1="651.0" x2="956.0" y2="651.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="108.3" y="584.0" font-size="14" fill="#e34948" text-anchor="start" font-weight="700">Solution 4</text>
+<circle cx="111.4" cy="691.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 3.3: -0.0472 %</title></circle>
+<circle cx="126.7" cy="689.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 3.35: -0.0450 %</title></circle>
+<circle cx="142.1" cy="685.2" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 3.4: -0.0403 %</title></circle>
+<circle cx="157.4" cy="679.7" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 3.45: -0.0337 %</title></circle>
+<circle cx="172.8" cy="673.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 3.5: -0.0260 %</title></circle>
+<circle cx="203.5" cy="659.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 3.6: -0.0098 %</title></circle>
+<circle cx="234.2" cy="646.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 3.7: +0.0048 %</title></circle>
+<circle cx="264.9" cy="638.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 3.8: +0.0152 %</title></circle>
+<circle cx="295.6" cy="633.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 3.9: +0.0203 %</title></circle>
+<circle cx="326.4" cy="634.2" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4: +0.0198 %</title></circle>
+<circle cx="357.1" cy="639.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.1: +0.0142 %</title></circle>
+<circle cx="387.8" cy="647.2" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.2: +0.0044 %</title></circle>
+<circle cx="403.0" cy="652.3" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.24941: -0.0015 %</title></circle>
+<circle cx="418.5" cy="658.0" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.3: -0.0082 %</title></circle>
+<circle cx="449.2" cy="669.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.4: -0.0223 %</title></circle>
+<circle cx="479.9" cy="681.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.5: -0.0364 %</title></circle>
+<circle cx="510.0" cy="692.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.59783: -0.0489 %</title></circle>
+<circle cx="510.6" cy="692.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.6: -0.0491 %</title></circle>
+<circle cx="525.8" cy="698.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.64946: -0.0559 %</title></circle>
+<circle cx="526.0" cy="697.4" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.65: -0.0545 %</title></circle>
+<circle cx="533.6" cy="699.7" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.67459: -0.0574 %</title></circle>
+<circle cx="541.4" cy="701.1" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.7: -0.0590 %</title></circle>
+<circle cx="572.1" cy="705.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.8: -0.0645 %</title></circle>
+<circle cx="602.8" cy="705.6" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 4.9: -0.0642 %</title></circle>
+<circle cx="633.5" cy="698.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 5: -0.0564 %</title></circle>
+<circle cx="658.1" cy="688.2" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 5.08: -0.0437 %</title></circle>
+<circle cx="688.8" cy="666.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 5.18: -0.0187 %</title></circle>
+<circle cx="719.5" cy="635.9" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 5.28: +0.0177 %</title></circle>
+<circle cx="725.6" cy="628.5" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 5.3: +0.0265 %</title></circle>
+<circle cx="753.3" cy="589.8" r="5.5" fill="#e34948" stroke="#ffffff" stroke-width="1.2"><title>solution 4, D 5.39: +0.0720 %</title></circle>
+<circle cx="704.8" cy="651.0" r="11" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<text x="720.8" y="673.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="700">exact at D = 5.23</text>
+<text x="16.0" y="828.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/reversal.csv and raw I1326-s4low-win2, #1326</text>
+<text x="16.0" y="812.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="812.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the crossings are read between neighboring dots, and why they meet is not known</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="828" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
