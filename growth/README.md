@@ -1,0 +1,257 @@
+<!-- written by tools/graphs.py index from graphs.csv; edit graphs.csv instead -->
+
+# growth
+
+Growing modes of round disturbances, growth lines, counts, dots that meet. All topics: [INDEX.md](../INDEX.md)
+
+## G001 The shift by two, at infinite dimension
+
+At infinite D every growth rate of a solution is the rate of a weak field on it plus 2, and solution n has 2n - 1 growing disturbances.
+
+![G001: The shift by two, at infinite dimension](G001-growth-rates-shifted-by-two.svg)
+
+## G002 Solution 11: ten ways to grow, forecast before they were computed
+
+All ten growth rates of solution 11 landed on the forecast made from solutions 8 to 10, within 4.6 % of a step.
+
+![G002: Solution 11: ten ways to grow, forecast before they were computed](G002-solution-11-rates-as-forecast.svg)
+
+## G003 Each dot is a disturbance that grows: farther right means faster
+
+A growth dot farther right stands for a disturbance that grows faster, and a dot higher up for one that swings faster.
+
+![G003: Each dot is a disturbance that grows: farther right means faster](G003-what-one-growth-dot-means.svg)
+
+## G004 The dots do not lie on a straight line: they bend
+
+The growth dots of every solution bend the same way, a little more each time, and with that bend the forecast of solution 11 is right to 0.1 % of a step.
+
+![G004: The dots do not lie on a straight line: they bend](G004-growth-dots-bend.svg)
+
+## G005 Each solution has its own values, and one more dot than the one before
+
+Each solution has its own growth rates and one more than the solution before, but all of them lie on nearly one curve.
+
+![G005: Each solution has its own values, and one more dot than the one before](G005-growth-dots-share-a-curve.svg)
+
+## G006 Solution 12 landed on its forecast, all eleven dots
+
+All eleven growth rates of solution 12 landed on the forecast stored beforehand, within 0.085 % of a gap.
+
+![G006: Solution 12 landed on its forecast, all eleven dots](G006-solution-12-rates-as-forecast.svg)
+
+## G007 Solution 15: a pair of dots that met in the mirror
+
+The seventh pair of solution 15 meets its mirror twin and sits on the mirror line as two dots instead of one above and one below.
+
+![G007: Solution 15: a pair of dots that met in the mirror](G007-solution-15-pair-on-the-mirror.svg)
+
+## G008 A dot and its mirror twin are one disturbance, written two ways
+
+Two swing rates mirrored in the echo's own frequency describe the same disturbance, because it can only be compared once per half echo.
+
+![G008: A dot and its mirror twin are one disturbance, written two ways](G008-dot-and-mirror-twin-are-one.svg)
+
+## G009 The center alone does not make the bend
+
+The center alone gives a bend of the wrong shape, so either something else bends the growth dots or this calculation is too rough.
+
+![G009: The center alone does not make the bend](G009-center-alone-makes-no-bend.svg)
+
+## G010 The shape of the curve changes as D goes down
+
+As D falls the front of the growth curve sharpens until the lowest pair of dots meets on the middle line, at D 19, 26, 32 and 39 for solutions 2 to 5.
+
+![G010: The shape of the curve changes as D goes down](G010-lowest-pair-heads-to-zero.svg)
+
+## G011 Solution 4: its growth dots as the dimension D falls
+
+As D falls the two lowest growth dots of solution 4 run into each other near D 32.3 and then part as two steady rates.
+
+![G011: Solution 4: its growth dots as the dimension D falls](G011-two-lowest-dots-meet-movie.svg)
+
+## G012 Solutions 2 to 10 on one scale: k / (D - 2), k the number of the solution
+
+On the scale solution number over D - 2 the two lowest growth dots of every solution from 2 to 10 meet at nearly the same place, 0.116 to 0.138.
+
+![G012: Solutions 2 to 10 on one scale: k / (D - 2), k the number of the solution](G012-lowest-dots-meet-on-one-scale.svg)
+
+## G013 The front dot: calculated from infinite D, checked by solves
+
+How the growth rate of the front dot leaves 2 follows from the solution at infinite D alone.
+
+![G013: The front dot: calculated from infinite D, checked by solves](G013-front-dot-slopes-derived.svg)
+
+## G014 The other dots are the tones of an averaged background
+
+All growth dots but the front one are the tones of the solution with its echo averaged out, and adding the echo back as a small correction brings them within 0.025.
+
+![G014: The other dots are the tones of an averaged background](G014-dots-as-averaged-tones.svg)
+
+## G015 The curve closes only because the frequencies are folded
+
+At their real frequencies the growth dots lie on a straight line; the closed curve comes only from folding.
+
+![G015: The curve closes only because the frequencies are folded](G015-growth-dots-lie-on-a-line.svg)
+
+## G016 Solution 3: the two dots meet at about D = 25.7 and split
+
+The two lowest growth dots of solution 3 meet at about D 25.7 and turn into two steady rates.
+
+![G016: Solution 3: the two dots meet at about D = 25.7 and split](G016-solution-3-lowest-dots-meet.svg)
+
+## G017 Solution 20: its ladder of dots, forecast blind
+
+A forecast from the averaged echo alone, made before the solve, hits the nine well solved dots of solution 20 within 1.3 % of a step.
+
+![G017: Solution 20: its ladder of dots, forecast blind](G017-solution-20-ladder-forecast-blind.svg)
+
+## G018 Why the dots sit slightly off: the neighboring rings pull on them
+
+The copies of the ring above and below pull on every growth dot, and what is left of the two pulls explains most of its distance from the simple forecast.
+
+![G018: Why the dots sit slightly off: the neighboring rings pull on them](G018-neighbor-rings-pull-on-dots.svg)
+
+## G019 The pull on each dot is a vector, and it turns steadily down the ring
+
+The pull on the top growth dot is nearly the same in every solution, and lower down the ring it turns, later the higher the solution.
+
+![G019: The pull on each dot is a vector, and it turns steadily down the ring](G019-pull-turns-down-the-ring.svg)
+
+## G020 What the two dots mean: does a nudge swing while it grows?
+
+Before the two growth dots meet a disturbance swings while it grows, and after they have met it splits into a faster and a slower part.
+
+![G020: What the two dots mean: does a nudge swing while it grows?](G020-swinging-pair-becomes-steady.svg)
+
+## G021 An odd jump, until you see its hidden partner
+
+The growth rate of solution 3 seems to jump at D 24.5 only when its partner is left out; as a pair both rates come out within 0.01.
+
+![G021: An odd jump, until you see its hidden partner](G021-forecast-needs-the-partner.svg)
+
+## G022 The first two growth dots meet at evenly spaced dimensions
+
+The two lowest dots of solutions 2 to 6 meet at D 19.2, 25.7, 32.3, 39.0 and about 45.7, which looked like even steps before higher solutions were solved. **Status: replaced by G029.**
+
+![G022: The first two growth dots meet at evenly spaced dimensions](G022-lowest-dots-meet-in-even-steps.svg)
+
+## G023 The same growth rates against two axes
+
+Against the energy on the light cone the steady dot and the swing of the two lowest dots fall on nearly one curve for all solutions; the average growth keeps gaps that shrink as 1/number.
+
+![G023: The same growth rates against two axes](G023-growth-rates-follow-cone-energy.svg)
+
+## G024 One missing part of the forecasts: the size of the center
+
+A rule that goes by the size of the center removes 75 to 90 % of the forecast's miss at infinite D, but does worse close to where the two dots meet.
+
+![G024: One missing part of the forecasts: the size of the center](G024-center-size-betters-the-forecast.svg)
+
+## G025 Close to the axis, the two lowest dots pull each other together, and by how much can be predicted
+
+The two lowest dots are pulled together most strongly about halfway in, more for higher solutions, and solutions 5 and 6 predict it for 7 to 9.
+
+![G025: Close to the axis, the two lowest dots pull each other together, and by how much can be predicted](G025-lowest-dots-pull-each-other.svg)
+
+## G026 The two lowest dots only meet when the geometry reacts
+
+The two lowest dots meet only because the geometry reacts; a weak wave on the same solution never reaches the line.
+
+![G026: The two lowest dots only meet when the geometry reacts](G026-dots-meet-only-with-reaction.svg)
+
+## G027 Infinite dimension already knows where every dot goes first
+
+The solution at infinite D already tells which way and how fast every growth dot first moves as D becomes finite.
+
+![G027: Infinite dimension already knows where every dot goes first](G027-first-moves-derived.svg)
+
+## G028 Solution 20's 19 growth dots landed where they were forecast
+
+All 19 growth dots of solution 20 landed on forecasts made from solutions 9 to 11 alone, within 0.03 and the lowest within 0.001.
+
+![G028: Solution 20's 19 growth dots landed where they were forecast](G028-solution-20-rates-as-forecast.svg)
+
+## G029 Where the two lowest dots meet: the steps seem to settle near 7.2
+
+The two lowest growth dots of every solution meet, a step of 6.5 to 7.2 dimensions higher each time, and the step seems to settle near 7.2.
+
+![G029: Where the two lowest dots meet: the steps seem to settle near 7.2](G029-lowest-dots-meet-every-seven-dimensions.svg)
+
+## G030 What pulls the two lowest dots together, and where the gap was
+
+The part of the geometry's reaction that adds up outward from the center does most of the pulling, and the pull rule works when it is made from near solutions.
+
+![G030: What pulls the two lowest dots together, and where the gap was](G030-what-pulls-the-dots-together.svg)
+
+## G031 Solutions 2 to 10 in the dimension D itself
+
+As D falls the two lowest dots meet in the high solutions first, from D 75 for solution 10 to D 19 for solution 2.
+
+![G031: Solutions 2 to 10 in the dimension D itself](G031-lowest-dots-meet-one-by-one.svg)
+
+## G032 One part of the geometry's response pulls the two lowest dots of solution 2 together
+
+Without the part of the geometry's response that adds up outward from the center, the two lowest dots of solution 2 stay apart.
+
+![G032: One part of the geometry's response pulls the two lowest dots of solution 2 together](G032-outward-part-pulls-dots-together.svg)
+
+## G033 Why the pull rule was off at solution 10
+
+The pull rule missed because it compared solutions at the wrong moment; compared at equal strength it brings solution 10 under the pass mark.
+
+![G033: Why the pull rule was off at solution 10](G033-pull-rule-fixed-at-equal-strength.svg)
+
+## G034 The two lowest dots follow the echo
+
+The two lowest dots of every solution meet when its echo is 1.57 to 1.65 times as long as at infinite D.
+
+![G034: The two lowest dots follow the echo](G034-lowest-dots-follow-the-echo.svg)
+
+## G035 The pull between the two lowest dots needs the echo's fast detail
+
+The echo's average alone gives less than a third of the pull; swings up to 12 per echo are needed to get it right to 1 %.
+
+![G035: The pull between the two lowest dots needs the echo's fast detail](G035-pull-needs-fast-detail.svg)
+
+## G036 The two lowest dots meet at one strength from solution 7 on
+
+From solution 7 on the two lowest dots meet at one strength, 0.138, and the pull rule misses because it keeps climbing where the solutions level off.
+
+![G036: The two lowest dots meet at one strength from solution 7 on](G036-lowest-dots-meet-at-one-strength.svg)
+
+## G037 Why the rule misses, and what is elliptical
+
+The swing falls along one straight line until the two dots get close, not along an ellipse; only the even steps between growth dots follow from the elliptic curve.
+
+![G037: Why the rule misses, and what is elliptical](G037-swing-falls-on-a-straight-line.svg)
+
+## G038 Solution 11 lands where it was forecast
+
+The straight line from solutions 5 to 10, with its bend at the end, forecast the swing of solution 11 at D 100, 96.5 and 85 before it was solved.
+
+![G038: Solution 11 lands where it was forecast](G038-solution-11-swing-as-forecast.svg)
+
+## G039 Where the two lowest growth rates of a solution meet, derived from the equations
+
+The D at which the two lowest rates of solutions 2 to 7 meet follow from the equations at infinite D, 19.23 to 53.1.
+
+![G039: Where the two lowest growth rates of a solution meet, derived from the equations](G039-meeting-dimensions-derived.svg)
+
+## G040 A formula now gives the pairs of growing modes: solution k has k - 1 of them
+
+A formula with two numbers of each solution gives k - 1 pairs of growing modes for solution k, up to 20.
+
+![G040: A formula now gives the pairs of growing modes: solution k has k - 1 of them](G040-formula-counts-growing-pairs.svg)
+
+## G041 The gap between the growth formula and the solved modes shrinks slowly; the pulse of gravity is the small part of it
+
+The formula for the growing pairs is off by 0.6 to 0.8, mostly because it simplifies the shape of the solution's center.
+
+![G041: The gap between the growth formula and the solved modes shrinks slowly; the pulse of gravity is the small part of it](G041-growth-formula-gap-shrinks-slowly.svg)
+
+## G042 With or without an echo, each unit of strength brings one growing mode; the echoing solutions have about one more
+
+With the echo term added, each unit of strength brings one growing mode in both families, and the echoing solutions have about one more.
+
+![G042: With or without an echo, each unit of strength brings one growing mode; the echoing solutions have about one more](G042-one-mode-per-unit-of-strength.svg)

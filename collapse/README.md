@@ -1,0 +1,47 @@
+<!-- written by tools/graphs.py index from graphs.csv; edit graphs.csv instead -->
+
+# collapse
+
+Tuned collapses, squashed collapses, the critical exponent, why nature picks Choptuik's solution. All topics: [INDEX.md](../INDEX.md)
+
+## K001 When gravity echoes
+
+Only exactly on the edge between flying apart and a black hole does gravity echo, each time 31 times faster and smaller.
+
+![K001: When gravity echoes](K001-echo-only-at-the-edge.svg)
+
+## K002 It is not the mass, it is how tightly it is packed
+
+What counts is how tightly the mass is packed: at the edge of collapse gravity is a quarter to a half of a black hole's.
+
+![K002: It is not the mass, it is how tightly it is packed](K002-tight-packing-not-mass.svg)
+
+## K003 How far we are from the edge
+
+Nothing we can make comes near the edge of collapse where gravity echoes; the densest matter we make is too weak by a factor of 10^33.
+
+![K003: How far we are from the edge](K003-how-far-from-the-edge.svg)
+
+## K004 Tight is not enough: the echo needs all three
+
+An echo needs matter that is tight, that nothing holds up, and that sits exactly on the edge; only the calculated scalar field has all three.
+
+![K004: Tight is not enough: the echo needs all three](K004-echo-needs-three-things.svg)
+
+## K005 The collapse test looked at the wrong moment
+
+The echo lengths put the edge of collapse at zero on both grids, while the old rule put it at two wrong places.
+
+![K005: The collapse test looked at the wrong moment](K005-old-rule-missed-the-edge.svg)
+
+## K006 Critical exponent of solution 1: derived from the equations, checked against solved points
+
+The critical exponent of Choptuik's solution follows from the equations at infinite D with nothing fitted.
+
+![K006: Critical exponent of solution 1: derived from the equations, checked against solved points](K006-critical-exponent-derived.svg)
+
+## K007 A squashed collapse: what decides how far we can follow it
+
+A squash grows so slowly that 16 digits end the run after three echoes, so what a strongly squashed collapse turns into is not known.
+
+![K007: A squashed collapse: what decides how far we can follow it](K007-squashed-collapse-how-far.svg)

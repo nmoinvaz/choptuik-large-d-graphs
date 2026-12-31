@@ -1,0 +1,71 @@
+<!-- written by tools/graphs.py index from graphs.csv; edit graphs.csv instead -->
+
+# flips
+
+The field on the light cone: flips, rests, swings, the magnet. All topics: [INDEX.md](../INDEX.md)
+
+## F001 On the light cone, solutions 2, 3 and 4 make the same flip. They differ only in how long they wait for the next one
+
+At D 4 solutions 2, 3 and 4 share one flip of the field on the light cone and differ only in how long the field rests between two flips.
+
+![F001: On the light cone, solutions 2, 3 and 4 make the same flip. They differ only in how long they wait for the next one](F001-same-flip-longer-wait.svg)
+
+## F002 One formula gives the flip that all higher echoing solutions share
+
+One formula without a fitted number, w = 2 arcoth sqrt(D - 1), gives the flip that the higher echoing solutions share.
+
+![F002: One formula gives the flip that all higher echoing solutions share](F002-one-formula-for-the-flip.svg)
+
+## F003 An exact solution of Einstein's equations makes the flip that the higher echoing solutions share
+
+An exact solution of gravity with a scalar field rests, flips once and rests the other way round, and its flip is the one that solution 4 makes.
+
+![F003: An exact solution of Einstein's equations makes the flip that the higher echoing solutions share](F003-exact-solution-flips-once.svg)
+
+## F004 One family of exact solutions, set by one number c. It decides how long the field waits before it flips
+
+The closer the number c is to its critical value, the longer the field rests before it flips.
+
+![F004: One family of exact solutions, set by one number c. It decides how long the field waits before it flips](F004-one-number-sets-the-rest.svg)
+
+## F005 Every flip of the field lies on one straight line, from the light cone almost to the center
+
+At every depth from the light cone almost to the center the flip of solution 4 lies on one straight line whose slope follows from D alone.
+
+![F005: Every flip of the field lies on one straight line, from the light cone almost to the center](F005-every-flip-on-one-line.svg)
+
+## F006 The formula for one flip becomes exact near D = 5.2 in solutions 2, 3 and 4
+
+The formula for one flip misses by several times less in each higher solution, and the miss passes through zero near D 5.2 in solutions 2, 3 and 4.
+
+![F006: The formula for one flip becomes exact near D = 5.2 in solutions 2, 3 and 4](F006-flip-formula-exact-near-five.svg)
+
+## F007 One flip of an echoing solution is the flip of a small magnet
+
+The flip of an echoing solution obeys the law of a small magnet switched by a field sqrt(D - 1) times its holding field; the match holds for one flip, not for what triggers the next.
+
+![F007: One flip of an echoing solution is the flip of a small magnet](F007-one-flip-is-a-magnet.svg)
+
+## F008 Choptuik's solution: in four dimensions a magnet that never finishes its flip, next to three dimensions no magnet at all
+
+At D 4 Choptuik's solution follows a magnet that is switched before it finishes its flip, and next to D 3 it no longer does.
+
+![F008: Choptuik's solution: in four dimensions a magnet that never finishes its flip, next to three dimensions no magnet at all](F008-choptuik-swing-against-a-magnet.svg)
+
+## F009 One solution, Choptuik's, followed toward D = 3: each swing splits in two, and the middle falls quiet
+
+Toward D 3 each swing of Choptuik's solution splits into two bursts with a quiet middle.
+
+![F009: One solution, Choptuik's, followed toward D = 3: each swing splits in two, and the middle falls quiet](F009-swing-splits-toward-three.svg)
+
+## F010 One hump becomes two at D = 3.20
+
+The single hump in the swing of Choptuik's solution becomes two at D 3.20.
+
+![F010: One hump becomes two at D = 3.20](F010-one-hump-becomes-two.svg)
+
+## F011 The swing of Choptuik's solution, from 60 dimensions down to almost 3
+
+Choptuik's solution makes one hump per half echo, highest between D 4 and 10 and never at rest, until it splits into two below D 3.2.
+
+![F011: The swing of Choptuik's solution, from 60 dimensions down to almost 3](F011-choptuik-swing-at-every-d.svg)

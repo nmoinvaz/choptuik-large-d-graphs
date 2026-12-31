@@ -1,0 +1,65 @@
+<!-- written by tools/graphs.py index from graphs.csv; edit graphs.csv instead -->
+
+# solutions
+
+The solutions themselves: where they exist, their shapes, overviews. All topics: [INDEX.md](../INDEX.md)
+
+## S001 Every point of every echoing solution, by the method that made it
+
+4,418 points of 11 solutions are solved, and each range of D has its own best method.
+
+![S001: Every point of every echoing solution, by the method that made it](S001-every-point-by-method.svg)
+
+## S002 Choptuik's solution, solved from D = 3.0000056 to 100,000
+
+The echo period and the critical exponent of Choptuik's solution are known from D 3.0000056 to 100,000, and both approach their limits like 1/(D - 2).
+
+![S002: Choptuik's solution, solved from D = 3.0000056 to 100,000](S002-choptuik-solution-whole-range.svg)
+
+## S003 What a winding solution would look like
+
+A solution that both repeats and climbs would look like the right panel, and none has been found.
+
+![S003: What a winding solution would look like](S003-winding-solution-sketch.svg)
+
+## S004 Without an echo: one setting to find. With an echo: two settings to find at once
+
+An echo-free solution needs one setting to be right, an echoing solution needs two at once, which makes it harder to find.
+
+![S004: Without an echo: one setting to find. With an echo: two settings to find at once](S004-two-settings-with-an-echo.svg)
+
+## S005 Low D: how far down each solution is solved
+
+Solutions 1 to 3 are solved almost down to D 3 and pass a highest echo period there; the higher ones stop at a D that rises with their number.
+
+![S005: Low D: how far down each solution is solved](S005-lowest-dimension-solved.svg)
+
+## S006 What pulses is the collapsing field, and gravity follows it
+
+The scalar field swings back and forth, gravity is strong in every swing and weak at every turn, and only strong gravity can hold light.
+
+![S006: What pulses is the collapsing field, and gravity follows it](S006-field-swings-gravity-follows.svg)
+
+## S007 The collapsing field here is the simplest kind: one number at each point
+
+A scalar field has one number and no direction at each point, so it can collapse perfectly round, which an electromagnetic field cannot.
+
+![S007: The collapsing field here is the simplest kind: one number at each point](S007-scalar-field-has-no-direction.svg)
+
+## S008 Gravity echoes again and again, faster and faster
+
+The echoes never end, yet all of them fit into 1.03 times the length of the first, and every enlargement by 31 shows the same picture.
+
+![S008: Gravity echoes again and again, faster and faster](S008-echoes-repeat-31-times-faster.svg)
+
+## S009 What pins down an echoing solution: 3 free curves, 3 curves that must match
+
+An echoing solution has as many conditions as free curves, three each, so such solutions are expected one by one and not in a continuous family.
+
+![S009: What pins down an echoing solution: 3 free curves, 3 curves that must match](S009-three-free-curves-three-matches.svg)
+
+## S010 The map goes on: no top found up to solution 125
+
+No last solution was found up to number 125: each has a higher frequency and a larger amplitude, by steps that shrink but do not reach zero.
+
+![S010: The map goes on: no top found up to solution 125](S010-solutions-go-on-without-a-top.svg)
