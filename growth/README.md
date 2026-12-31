@@ -267,3 +267,9 @@ Counted in half turns of the phase of the waves inside the solution, the growing
 The same fact as G043 in the round: each further growing mode of a solution turns the phase by half a turn, so the modes alternate between two opposite directions that solutions 2, 3 and 4 share.
 
 ![G044: The ways to grow land close to one line, first on one side, then on the other](G044-growing-modes-around-a-circle.svg)
+
+## G045 What the half-turn rule still misses is the same for all three solutions, and only for fast growth
+
+After one half turn per way to grow, nothing is left up to a growth rate of about 2.45; above it an extra turn sets in that depends on the growth rate and not on the solution.
+
+![G045: What the half-turn rule still misses is the same for all three solutions, and only for fast growth](G045-turn-left-over-by-the-rule.svg)
