@@ -153,3 +153,9 @@ Only the last pair of light rings ends at a common distance of the center's pole
 Above the end of its real light rings the hidden ring of Choptuik's solution has a hidden horizon beyond it, always deeper in the complex distance from D 3.5 to 10; that horizon runs in to the center at each flip. The nearly constant gap of 0.025 first drawn here belonged to one choice of coordinates.
 
 ![L025: The hidden light ring stays outside a hidden horizon](L025-hidden-ring-beside-singular-point.svg)
+
+## L026 The hidden horizon is always there. Only the light ring leaves the real distances.
+
+In solutions 1 to 3 a hidden horizon lies at a complex distance both below and above the end of the light rings and changes smoothly through it, so the horizon does not end the rings; the hidden ring always lies nearer to real distances than the horizon.
+
+![L026: The hidden horizon is always there. Only the light ring leaves the real distances.](L026-hidden-horizon-of-three-solutions.svg)

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="686" viewBox="0 0 1000 686" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#2686bf"]{fill:#2686bf}[stroke="#2686bf"]{stroke:#2686bf}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec7627"]{fill:#d6671c}[stroke="#ec7627"]{stroke:#d6671c}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1000" height="686" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The hidden horizon is always there. Only the light ring leaves the real distances.</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">How deep in the complex distance they lie. Depth 0 is a real distance. Round dots: hidden horizon, where it comes closest to real. Diamonds: the last light ring, real until its end.</text>
+<circle cx="28" cy="90" r="7" fill="#4a3aa7"/>
+<text x="41.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">Choptuik's solution</text>
+<circle cx="208" cy="90" r="7" fill="#2686bf"/>
+<text x="221.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 2</text>
+<circle cx="324" cy="90" r="7" fill="#84a83d"/>
+<text x="337.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 3</text>
+<circle cx="460" cy="90" r="7" fill="#0b0b0b"/>
+<text x="473.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">horizon</text>
+<polygon points="560.0,83.0 567.0,90.0 560.0,97.0 553.0,90.0" fill="#0b0b0b" stroke="#ffffff" stroke-width="1.2"/>
+<text x="573.0" y="95.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">light ring</text>
+<line x1="76.0" y1="122.0" x2="76.0" y2="582.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="597.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3</text>
+<line x1="442.7" y1="122.0" x2="442.7" y2="582.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="442.7" y="597.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.5</text>
+<line x1="809.3" y1="122.0" x2="809.3" y2="582.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="809.3" y="597.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="76.0" y1="582.0" x2="956.0" y2="582.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="586.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="76.0" y1="438.2" x2="956.0" y2="438.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="442.2" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.1</text>
+<line x1="76.0" y1="294.5" x2="956.0" y2="294.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="298.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="76.0" y1="150.8" x2="956.0" y2="150.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="154.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.3</text>
+<line x1="76.0" y1="582.0" x2="956.0" y2="582.0" stroke="#52514e" stroke-width="1"/>
+<line x1="76.0" y1="122.0" x2="76.0" y2="582.0" stroke="#52514e" stroke-width="1"/>
+<text x="516.0" y="616.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">spacetime dimension D</text>
+<text x="38.9" y="352.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 38.9 352.0)">depth (imaginary part of the distance, light cone = 1)</text>
+<line x1="112.7" y1="572.0" x2="415.3" y2="572.0" stroke="#4a3aa7" stroke-width="3.2"/>
+<polyline fill="none" stroke="#4a3aa7" stroke-width="2" stroke-opacity=".8" points="415.3,582.0 442.7,513.2 461.0,492.8 534.3,436.4 589.3,404.8 607.7,395.3 681.0,361.3 699.3,353.5 736.0,338.6 809.3,311.1"/>
+<polygon points="442.7,507.2 448.7,513.2 442.7,519.2 436.7,513.2" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="461.0,486.8 467.0,492.8 461.0,498.8 455.0,492.8" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="534.3,430.4 540.3,436.4 534.3,442.4 528.3,436.4" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="589.3,398.8 595.3,404.8 589.3,410.8 583.3,404.8" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="607.7,389.3 613.7,395.3 607.7,401.3 601.7,395.3" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="681.0,355.3 687.0,361.3 681.0,367.3 675.0,361.3" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="699.3,347.5 705.3,353.5 699.3,359.5 693.3,353.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="736.0,332.6 742.0,338.6 736.0,344.6 730.0,338.6" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="809.3,305.1 815.3,311.1 809.3,317.1 803.3,311.1" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="110.8" cy="436.5" r="7.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.3"><title>solution 1, D 3.0475: 0.1012</title></circle>
+<circle cx="222.7" cy="351.7" r="7.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.3"><title>solution 1, D 3.2: 0.1602</title></circle>
+<circle cx="296.0" cy="316.0" r="7.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.3"><title>solution 1, D 3.3: 0.1850</title></circle>
+<circle cx="369.1" cy="286.5" r="7.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.3"><title>solution 1, D 3.3997: 0.2056</title></circle>
+<circle cx="405.8" cy="273.2" r="7.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.3"><title>solution 1, D 3.4497: 0.2148</title></circle>
+<circle cx="442.7" cy="260.7" r="7.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.3"><title>solution 1, D 3.5: 0.2235</title></circle>
+<circle cx="589.3" cy="216.9" r="7.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.3"><title>solution 1, D 3.7: 0.2540</title></circle>
+<circle cx="736.0" cy="179.5" r="7.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.3"><title>solution 1, D 3.9: 0.2800</title></circle>
+<circle cx="809.3" cy="162.6" r="7.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="1.3"><title>solution 1, D 4: 0.2918</title></circle>
+<line x1="112.7" y1="576.0" x2="619.0" y2="576.0" stroke="#2686bf" stroke-width="3.2"/>
+<polyline fill="none" stroke="#2686bf" stroke-width="2" stroke-opacity=".8" points="619.0,582.0 620.1,570.9 623.1,560.9 626.0,554.3 633.3,542.2 648.0,525.2 685.6,495.4 758.9,460.2 905.6,403.2"/>
+<polygon points="648.0,519.2 654.0,525.2 648.0,531.2 642.0,525.2" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="685.6,489.4 691.6,495.4 685.6,501.4 679.6,495.4" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="758.9,454.2 764.9,460.2 758.9,466.2 752.9,460.2" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="905.6,397.2 911.6,403.2 905.6,409.2 899.6,403.2" fill="#2686bf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="759.0" cy="295.3" r="7.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.3"><title>solution 2, D 3.9313: 0.1994</title></circle>
+<circle cx="905.6" cy="277.4" r="7.5" fill="#2686bf" stroke="#ffffff" stroke-width="1.3"><title>solution 2, D 4.1313: 0.2119</title></circle>
+<line x1="112.7" y1="580.0" x2="714.3" y2="580.0" stroke="#84a83d" stroke-width="3.2"/>
+<polyline fill="none" stroke="#84a83d" stroke-width="2" stroke-opacity=".8" points="714.3,582.0 716.2,572.7 718.4,568.5 721.3,564.2 728.7,556.2 736.0,550.0 772.7,528.0"/>
+<polygon points="736.0,544.0 742.0,550.0 736.0,556.0 730.0,550.0" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"/>
+<polygon points="772.7,522.0 778.7,528.0 772.7,534.0 766.7,528.0" fill="#84a83d" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="442.7" cy="425.5" r="7.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.3"><title>solution 3, D 3.5: 0.1089</title></circle>
+<circle cx="736.0" cy="391.6" r="7.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.3"><title>solution 3, D 3.9: 0.1325</title></circle>
+<circle cx="772.7" cy="387.3" r="7.5" fill="#84a83d" stroke="#ffffff" stroke-width="1.3"><title>solution 3, D 3.95: 0.1354</title></circle>
+<text x="105.3" y="172.3" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">horizon of Choptuik's solution: no change where its rings end, D = 3.463</text>
+<text x="142.0" y="556.1" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">rings real: depth 0</text>
+<text x="442.7" y="556.1" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">rings end here, one by one</text>
+<text x="16.0" y="674.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/ring_map_complex.csv, ring_map_above.csv; raw I1335-lightpage, I1335-hidring-macm3, I1335-waves2-surface, I1326-lowd-mm5, #1335</text>
+<text x="16.0" y="658.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="658.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; coordinates that follow light in and out; depths depend on this choice</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="674" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
