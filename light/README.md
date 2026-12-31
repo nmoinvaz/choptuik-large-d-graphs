@@ -162,6 +162,6 @@ In solutions 1 to 3 a hidden horizon lies at a complex distance both below and a
 
 ## L027 A center that never flipped would have light rings without end
 
-A self-similar collapse with a steady rate kappa has infinitely many light rings exactly when kappa^2 > 8/(10 - D) (derived); the echoing solutions' centers run faster than that up to D 6.4, and their flips leave only a few of the rings.
+A self-similar collapse with a steady rate kappa has infinitely many light rings exactly when kappa^2 > 8/(10 - D) (derived, confirmed with light rays); the centers of the echoing solutions run faster than that up to D 6.4 on average, but all their ring pairs lie near the first dip and are not the later ripples.
 
 ![L027: A center that never flipped would have light rings without end](L027-rings-without-end.svg)
