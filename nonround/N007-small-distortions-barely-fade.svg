@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="900" viewBox="0 0 960 900" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="960" height="900" fill="#ffffff"/>
+<text x="60.0" y="34.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Small out-of-round distortions of a collapse fade at four dimensions, but only just</text>
+<text x="60.0" y="50.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Change of a two-lobed distortion per swing of the echo. Above the zero line it grows, below it fades. Two programs agree at D 3.85, 3.9, 3.95, 4 and 5.</text>
+<line x1="137.1" y1="96.0" x2="137.1" y2="366.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="137.1" y="381.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.5</text>
+<line x1="372.4" y1="96.0" x2="372.4" y2="366.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="372.4" y="381.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="607.6" y1="96.0" x2="607.6" y2="366.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="607.6" y="381.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4.5</text>
+<line x1="842.9" y1="96.0" x2="842.9" y2="366.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="842.9" y="381.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="90.0" y1="353.7" x2="890.0" y2="353.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="357.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-50</text>
+<line x1="90.0" y1="292.4" x2="890.0" y2="292.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="296.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="90.0" y1="231.0" x2="890.0" y2="231.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="235.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+50</text>
+<line x1="90.0" y1="169.6" x2="890.0" y2="169.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="173.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+100</text>
+<line x1="90.0" y1="108.3" x2="890.0" y2="108.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="112.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+150</text>
+<line x1="90.0" y1="366.0" x2="890.0" y2="366.0" stroke="#52514e" stroke-width="1"/>
+<line x1="90.0" y1="96.0" x2="90.0" y2="366.0" stroke="#52514e" stroke-width="1"/>
+<text x="490.0" y="400.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="46.5" y="231.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 46.5 231.0)">change per swing (%)</text>
+<line x1="90.0" y1="292.4" x2="890.0" y2="292.4" stroke="#52514e" stroke-width="1.6"/>
+<g><circle cx="90.0" cy="102.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.4: +154.8 % per swing</title></g>
+<g><circle cx="137.1" cy="153.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.5: +113.3 % per swing</title></g>
+<g><circle cx="160.6" cy="177.8" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.55: +93.3 % per swing</title></g>
+<g><circle cx="184.1" cy="199.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.6: +75.5 % per swing</title></g>
+<g><circle cx="207.6" cy="218.9" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.65: +59.9 % per swing</title></g>
+<g><circle cx="231.2" cy="235.3" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.7: +46.5 % per swing</title></g>
+<g><circle cx="278.2" cy="261.6" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.8: +25.0 % per swing</title></g>
+<g><circle cx="301.8" cy="272.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.85: +16.5 % per swing</title></g>
+<g><circle cx="325.3" cy="281.2" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.9: +9.1 % per swing</title></g>
+<g><circle cx="348.8" cy="289.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 3.95: +2.7 % per swing</title></g>
+<g><circle cx="372.4" cy="296.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 4: -3.0 % per swing</title></g>
+<g><circle cx="490.0" cy="320.0" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 4.25: -22.5 % per swing</title></g>
+<g><circle cx="607.6" cy="333.7" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 4.5: -33.7 % per swing</title></g>
+<g><circle cx="725.3" cy="342.1" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 4.75: -40.5 % per swing</title></g>
+<g><circle cx="842.9" cy="347.4" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>D 5: -44.9 % per swing</title></g>
+<text x="376.4" y="232.4" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">four dimensions: −3 % per swing</text>
+<line x1="372.4" y1="240.4" x2="372.4" y2="286.4" stroke="#52514e" stroke-width="1.2"/>
+<text x="227.5" y="175.8" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">grows</text>
+<text x="664.1" y="362.4" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">fades</text>
+<text x="60.0" y="460.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">At four dimensions, large distortions may grow instead</text>
+<text x="60.0" y="476.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">The same change per swing against the size of the distortion, read from published simulations. The bars are the range over how the curve is read.</text>
+<line x1="90.0" y1="522.0" x2="90.0" y2="822.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="837.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="340.0" y1="522.0" x2="340.0" y2="822.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="340.0" y="837.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.05</text>
+<line x1="590.0" y1="522.0" x2="590.0" y2="822.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="590.0" y="837.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.1</text>
+<line x1="840.0" y1="522.0" x2="840.0" y2="822.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="840.0" y="837.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.15</text>
+<line x1="90.0" y1="767.5" x2="890.0" y2="767.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="771.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="90.0" y1="658.4" x2="890.0" y2="658.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="662.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+20</text>
+<line x1="90.0" y1="549.3" x2="890.0" y2="549.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="553.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+40</text>
+<line x1="90.0" y1="822.0" x2="890.0" y2="822.0" stroke="#52514e" stroke-width="1"/>
+<line x1="90.0" y1="522.0" x2="90.0" y2="822.0" stroke="#52514e" stroke-width="1"/>
+<text x="490.0" y="856.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">size of the distortion (field at the pole minus field at the equator)</text>
+<text x="52.9" y="672.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 52.9 672.0)">change per swing (%)</text>
+<line x1="90.0" y1="767.5" x2="890.0" y2="767.5" stroke="#52514e" stroke-width="1.6"/>
+<polyline fill="none" stroke="#52514e" stroke-width="2" stroke-dasharray="6 4" points="90.0,783.5 100.0,783.5 110.0,783.4 120.0,783.3 130.0,783.1 140.0,782.8 150.0,782.4 160.0,782.0 170.0,781.6 180.0,781.0 190.0,780.4 200.0,779.8 210.0,779.1 220.0,778.3 230.0,777.4 240.0,776.5 250.0,775.5 260.0,774.5 270.0,773.4 280.0,772.2 290.0,771.0 300.0,769.7 310.0,768.3 320.0,766.9 330.0,765.4 340.0,763.8 350.0,762.2 360.0,760.4 370.0,758.7 380.0,756.8 390.0,754.9 400.0,752.9 410.0,750.8 420.0,748.7 430.0,746.4 440.0,744.1 450.0,741.8 460.0,739.3 470.0,736.8 480.0,734.2 490.0,731.5 500.0,728.7 510.0,725.9 520.0,723.0 530.0,719.9 540.0,716.8 550.0,713.7 560.0,710.4 570.0,707.0 580.0,703.6 590.0,700.0 600.0,696.4 610.0,692.6 620.0,688.8 630.0,684.9 640.0,680.9 650.0,676.7 660.0,672.5 670.0,668.2 680.0,663.7 690.0,659.2 700.0,654.5 710.0,649.8 720.0,644.9 730.0,639.9 740.0,634.8 750.0,629.6 760.0,624.2 770.0,618.8 780.0,613.2 790.0,607.4 800.0,601.6 810.0,595.6 820.0,589.5 830.0,583.2 840.0,576.8 850.0,570.3 860.0,563.6 870.0,556.8"/>
+<line x1="93.1" y1="803.2" x2="93.1" y2="784.6" stroke="#eb6834" stroke-width="2"/>
+<g><circle cx="93.1" cy="787.9" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>Baumgarte Fig. 12, size 0.0006: -3.7 % per swing</title></g>
+<line x1="323.3" y1="782.6" x2="323.3" y2="763.9" stroke="#eb6834" stroke-width="2"/>
+<g><circle cx="323.3" cy="769.3" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>Baumgarte Fig. 12, size 0.0467: -0.3 % per swing</title></g>
+<line x1="822.7" y1="588.0" x2="822.7" y2="545.3" stroke="#eb6834" stroke-width="2"/>
+<g><circle cx="822.7" cy="573.8" r="5.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/><title>Baumgarte Fig. 12, size 0.1465: +35.5 % per swing</title></g>
+<line x1="113.3" y1="783.7" x2="113.3" y2="781.9" stroke="#1baf7a" stroke-width="2"/>
+<g><circle cx="113.3" cy="782.5" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="2"/><title>GBH Fig. 14 (psi2), size 0.0047: -2.8 % per swing</title></g>
+<line x1="229.3" y1="779.1" x2="229.3" y2="769.3" stroke="#1baf7a" stroke-width="2"/>
+<g><circle cx="229.3" cy="773.3" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="2"/><title>GBH Fig. 14 (psi2), size 0.0279: -1.1 % per swing</title></g>
+<line x1="339.3" y1="765.4" x2="339.3" y2="747.5" stroke="#1baf7a" stroke-width="2"/>
+<g><circle cx="339.3" cy="758.8" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="2"/><title>GBH Fig. 14 (psi2), size 0.0499: +1.6 % per swing</title></g>
+<line x1="113.3" y1="792.3" x2="113.3" y2="787.9" stroke="#1baf7a" stroke-width="2"/>
+<g><circle cx="113.3" cy="790.8" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="2"/><title>GBH Fig. 15 (f2), size 0.0047: -4.3 % per swing</title></g>
+<line x1="229.3" y1="798.5" x2="229.3" y2="779.0" stroke="#1baf7a" stroke-width="2"/>
+<g><circle cx="229.3" cy="782.7" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="2"/><title>GBH Fig. 15 (f2), size 0.0279: -2.8 % per swing</title></g>
+<line x1="339.3" y1="796.3" x2="339.3" y2="766.3" stroke="#1baf7a" stroke-width="2"/>
+<g><circle cx="339.3" cy="777.3" r="5.5" fill="#1baf7a" stroke="#ffffff" stroke-width="2"/><title>GBH Fig. 15 (f2), size 0.0499: -1.8 % per swing</title></g>
+<g><circle cx="90.0" cy="783.5" r="5.5" fill="#4a3aa7" stroke="#ffffff" stroke-width="2"/><title>calculated here for a distortion of no size</title></g>
+<text x="110.0" y="549.3" font-size="14" fill="#4a3aa7" text-anchor="start" font-weight="600">calculated here, vanishing size</text>
+<text x="110.0" y="569.3" font-size="14" fill="#eb6834" text-anchor="start" font-weight="600">simulated by Baumgarte (2018)</text>
+<text x="110.0" y="589.3" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="600">simulated by Gundlach, Baumgarte and Hilditch (2024)</text>
+<text x="110.0" y="609.3" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">(two of their curves, so two dots at each size)</text>
+<text x="110.0" y="629.3" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">dashed: a curve through the largest simulated point; it crosses zero at size 0.045</text>
+<text x="16.0" y="888.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Lower dots: rates read from Fig. 12 of arXiv:1807.10342 and Figs. 14 and 15 of arXiv:2404.15839.  ·  solution 1</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="944" y="888" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="898" viewBox="0 0 1120 898" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#ffffff"]{fill:#201f1d}[stroke="#ffffff"]{stroke:#201f1d}}</style>
+<rect width="1120" height="898" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Choptuik's solution: shapes that lock to the echo and light rings that end follow the same rule</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Up: the square of the gap between two partners. Above zero they are two separate things, below zero one swinging pair. Both cross zero smoothly.</text>
+<circle cx="22.0" cy="88.0" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>two separate partners (gap is real)</title></circle>
+<text x="34.0" y="92.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">two separate partners (gap is real)</text>
+<circle cx="311.0" cy="88.0" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>one swinging pair, or no real ring (gap is imaginary)</title></circle>
+<text x="323.0" y="92.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">one swinging pair, or no real ring (gap is imaginary)</text>
+<line x1="726.0" y1="88.0" x2="752.0" y2="88.0" stroke="#52514e" stroke-width="2"/>
+<text x="760.0" y="92.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">curve through the blue dots only</text>
+<line x1="195.0" y1="148.0" x2="195.0" y2="418.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="195.0" y="433.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4.8</text>
+<line x1="333.7" y1="148.0" x2="333.7" y2="418.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="333.7" y="433.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4.9</text>
+<line x1="472.4" y1="148.0" x2="472.4" y2="418.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="472.4" y="433.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="84.0" y1="418.0" x2="514.0" y2="418.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="422.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-30</text>
+<line x1="84.0" y1="343.0" x2="514.0" y2="343.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="347.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-20</text>
+<line x1="84.0" y1="268.0" x2="514.0" y2="268.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="272.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-10</text>
+<line x1="84.0" y1="193.0" x2="514.0" y2="193.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="197.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="84.0" y1="418.0" x2="514.0" y2="418.0" stroke="#52514e" stroke-width="1"/>
+<line x1="84.0" y1="148.0" x2="84.0" y2="418.0" stroke="#52514e" stroke-width="1"/>
+<text x="299.0" y="452.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="46.9" y="283.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 46.9 283.0)">gap squared (thousandths)</text>
+<text x="84.0" y="136.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">Out-of-round shape with 2 highs, near D = 4.86</text>
+<line x1="84.0" y1="193.0" x2="514.0" y2="193.0" stroke="#0b0b0b" stroke-width="1.6"/>
+<polyline fill="none" stroke="#52514e" stroke-width="2" points="125.6,377.3 128.1,371.2 130.5,365.1 132.9,359.2 135.4,353.3 137.8,347.6 140.3,342.0 142.7,336.4 145.2,331.0 147.6,325.7 150.0,320.4 152.5,315.3 154.9,310.3 157.4,305.4 159.8,300.6 162.3,295.8 164.7,291.2 167.1,286.7 169.6,282.3 172.0,278.0 174.5,273.8 176.9,269.7 179.4,265.6 181.8,261.7 184.2,257.9 186.7,254.2 189.1,250.6 191.6,247.0 194.0,243.6 196.5,240.3 198.9,237.0 201.3,233.9 203.8,230.8 206.2,227.9 208.7,225.0 211.1,222.3 213.5,219.6 216.0,217.1 218.4,214.6 220.9,212.2 223.3,209.9 225.8,207.7 228.2,205.6 230.6,203.6 233.1,201.7 235.5,199.9 238.0,198.1 240.4,196.5 242.9,194.9 245.3,193.5 247.7,192.1 250.2,190.8 252.6,189.6 255.1,188.5 257.5,187.5 260.0,186.6 262.4,185.8 264.8,185.0 267.3,184.4 269.7,183.8 272.2,183.3 274.6,182.9 277.1,182.6 279.5,182.4 281.9,182.3 284.4,182.2 286.8,182.2 289.3,182.4 291.7,182.6 294.2,182.8 296.6,183.2 299.0,183.7 301.5,184.2 303.9,184.8 306.4,185.6 308.8,186.3 311.3,187.2 313.7,188.2 316.1,189.2 318.6,190.3 321.0,191.5 323.5,192.8 325.9,194.2 328.4,195.6 330.8,197.1 333.2,198.7 335.7,200.4 338.1,202.2 340.6,204.0 343.0,205.9 345.5,207.9 347.9,210.0 350.3,212.1 352.8,214.3 355.2,216.6 357.7,219.0 360.1,221.5 362.6,224.0 365.0,226.6 367.4,229.3 369.9,232.1 372.3,234.9 374.8,237.8 377.2,240.8 379.7,243.8 382.1,247.0 384.5,250.2 387.0,253.4 389.4,256.8 391.9,260.2 394.3,263.7 396.8,267.2 399.2,270.9 401.6,274.6 404.1,278.4 406.5,282.2 409.0,286.1 411.4,290.1 413.8,294.2 416.3,298.3 418.7,302.5 421.2,306.7 423.6,311.1 426.1,315.5 428.5,319.9 430.9,324.5 433.4,329.1 435.8,333.7 438.3,338.5 440.7,343.3 443.2,348.1 445.6,353.1 448.0,358.0 450.5,363.1 452.9,368.2 455.4,373.4 457.8,378.7 460.3,384.0 462.7,389.4 465.1,394.8 467.6,400.3 470.0,405.9 472.5,411.5 474.9,417.2"/>
+<circle cx="125.6" cy="377.7" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 4.75: -24.622 thousandths</title></circle>
+<circle cx="167.2" cy="286.3" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 4.78: -12.443 thousandths</title></circle>
+<circle cx="195.0" cy="242.0" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 4.8: -6.533 thousandths</title></circle>
+<circle cx="222.7" cy="210.3" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 4.82: -2.313 thousandths</title></circle>
+<circle cx="264.3" cy="185.4" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 4.85: +1.018 thousandths</title></circle>
+<circle cx="299.0" cy="184.1" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 4.875: +1.191 thousandths</title></circle>
+<circle cx="333.7" cy="199.5" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 4.9: -0.867 thousandths</title></circle>
+<circle cx="403.0" cy="277.0" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 4.95: -11.194 thousandths</title></circle>
+<circle cx="472.4" cy="410.8" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 5: -29.043 thousandths</title></circle>
+<line x1="705.4" y1="148.0" x2="705.4" y2="418.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="705.4" y="433.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5.8</text>
+<line x1="859.0" y1="148.0" x2="859.0" y2="418.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="859.0" y="433.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="1012.6" y1="148.0" x2="1012.6" y2="418.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="1012.6" y="433.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.2</text>
+<line x1="644.0" y1="367.4" x2="1074.0" y2="367.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="371.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-20</text>
+<line x1="644.0" y1="283.0" x2="1074.0" y2="283.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="287.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-10</text>
+<line x1="644.0" y1="198.6" x2="1074.0" y2="198.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="202.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="644.0" y1="418.0" x2="1074.0" y2="418.0" stroke="#52514e" stroke-width="1"/>
+<line x1="644.0" y1="148.0" x2="644.0" y2="418.0" stroke="#52514e" stroke-width="1"/>
+<text x="859.0" y="452.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="606.9" y="283.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 606.9 283.0)">gap squared (thousandths)</text>
+<text x="644.0" y="136.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">The other such shape, near D = 6</text>
+<line x1="644.0" y1="198.6" x2="1074.0" y2="198.6" stroke="#0b0b0b" stroke-width="1.6"/>
+<polyline fill="none" stroke="#52514e" stroke-width="2" points="667.0,392.4 669.5,386.3 671.9,380.4 674.3,374.5 676.7,368.8 679.1,363.1 681.5,357.5 683.9,352.0 686.4,346.7 688.8,341.3 691.2,336.1 693.6,331.0 696.0,326.0 698.4,321.0 700.8,316.2 703.3,311.4 705.7,306.7 708.1,302.1 710.5,297.6 712.9,293.2 715.3,288.9 717.7,284.6 720.2,280.5 722.6,276.4 725.0,272.4 727.4,268.5 729.8,264.7 732.2,260.9 734.6,257.3 737.1,253.7 739.5,250.3 741.9,246.9 744.3,243.6 746.7,240.3 749.1,237.2 751.5,234.1 754.0,231.2 756.4,228.3 758.8,225.4 761.2,222.7 763.6,220.1 766.0,217.5 768.5,215.0 770.9,212.6 773.3,210.3 775.7,208.0 778.1,205.8 780.5,203.7 782.9,201.7 785.4,199.8 787.8,197.9 790.2,196.2 792.6,194.5 795.0,192.8 797.4,191.3 799.8,189.8 802.3,188.4 804.7,187.1 807.1,185.9 809.5,184.7 811.9,183.6 814.3,182.6 816.7,181.7 819.2,180.8 821.6,180.0 824.0,179.3 826.4,178.7 828.8,178.1 831.2,177.6 833.6,177.2 836.1,176.8 838.5,176.5 840.9,176.3 843.3,176.2 845.7,176.1 848.1,176.1 850.5,176.2 853.0,176.3 855.4,176.6 857.8,176.8 860.2,177.2 862.6,177.6 865.0,178.1 867.5,178.7 869.9,179.3 872.3,180.0 874.7,180.8 877.1,181.6 879.5,182.5 881.9,183.5 884.4,184.5 886.8,185.6 889.2,186.8 891.6,188.0 894.0,189.3 896.4,190.7 898.8,192.1 901.3,193.6 903.7,195.1 906.1,196.7 908.5,198.4 910.9,200.2 913.3,202.0 915.7,203.8 918.2,205.8 920.6,207.8 923.0,209.8 925.4,211.9 927.8,214.1 930.2,216.4 932.6,218.6 935.1,221.0 937.5,223.4 939.9,225.9 942.3,228.4 944.7,231.0 947.1,233.7 949.5,236.4 952.0,239.2 954.4,242.0 956.8,244.9 959.2,247.9 961.6,250.9 964.0,253.9 966.5,257.0 968.9,260.2 971.3,263.4 973.7,266.7 976.1,270.1 978.5,273.4 980.9,276.9 983.4,280.4 985.8,284.0 988.2,287.6 990.6,291.2 993.0,294.9 995.4,298.7 997.8,302.5 1000.3,306.4 1002.7,310.3 1005.1,314.3 1007.5,318.3 1009.9,322.4 1012.3,326.6 1014.7,330.7 1017.2,335.0 1019.6,339.3 1022.0,343.6 1024.4,348.0 1026.8,352.4 1029.2,356.9 1031.6,361.4 1034.1,366.0 1036.5,370.6 1038.9,375.3 1041.3,380.0 1043.7,384.8 1046.1,389.6 1048.5,394.4 1051.0,399.3"/>
+<circle cx="667.0" cy="392.4" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 5.75: -22.972 thousandths</title></circle>
+<circle cx="743.8" cy="243.9" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 5.85: -5.368 thousandths</title></circle>
+<circle cx="782.2" cy="202.6" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 5.9: -0.467 thousandths</title></circle>
+<circle cx="820.6" cy="180.9" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 5.95: +2.098 thousandths</title></circle>
+<circle cx="859.0" cy="178.0" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 6: +2.439 thousandths</title></circle>
+<circle cx="897.4" cy="191.8" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 6.05: +0.807 thousandths</title></circle>
+<circle cx="935.8" cy="221.9" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 6.1: -2.761 thousandths</title></circle>
+<circle cx="974.2" cy="267.1" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 6.15: -8.118 thousandths</title></circle>
+<circle cx="1051.0" cy="399.4" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 6.25: -23.794 thousandths</title></circle>
+<line x1="97.0" y1="522.0" x2="97.0" y2="792.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="97.0" y="807.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25</text>
+<line x1="227.3" y1="522.0" x2="227.3" y2="792.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="227.3" y="807.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">30</text>
+<line x1="357.6" y1="522.0" x2="357.6" y2="792.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="357.6" y="807.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">35</text>
+<line x1="487.9" y1="522.0" x2="487.9" y2="792.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="487.9" y="807.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">40</text>
+<line x1="84.0" y1="766.3" x2="514.0" y2="766.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="770.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-100</text>
+<line x1="84.0" y1="702.0" x2="514.0" y2="702.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="706.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-50</text>
+<line x1="84.0" y1="637.7" x2="514.0" y2="637.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="641.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="84.0" y1="573.4" x2="514.0" y2="573.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="577.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="84.0" y1="792.0" x2="514.0" y2="792.0" stroke="#52514e" stroke-width="1"/>
+<line x1="84.0" y1="522.0" x2="84.0" y2="792.0" stroke="#52514e" stroke-width="1"/>
+<text x="299.0" y="826.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="40.5" y="657.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 40.5 657.0)">gap squared (thousandths)</text>
+<text x="84.0" y="510.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">The same shape, locked for good from D = 32</text>
+<line x1="84.0" y1="637.7" x2="514.0" y2="637.7" stroke="#0b0b0b" stroke-width="1.6"/>
+<polyline fill="none" stroke="#52514e" stroke-width="2" points="99.1,783.5 101.6,781.0 104.0,778.5 106.5,776.1 108.9,773.6 111.4,771.2 113.8,768.8 116.3,766.5 118.7,764.1 121.2,761.8 123.6,759.4 126.1,757.1 128.5,754.9 130.9,752.6 133.4,750.4 135.8,748.1 138.3,745.9 140.7,743.7 143.2,741.6 145.6,739.4 148.1,737.3 150.5,735.1 153.0,733.0 155.4,730.9 157.9,728.9 160.3,726.8 162.8,724.8 165.2,722.8 167.7,720.7 170.1,718.8 172.6,716.8 175.0,714.8 177.5,712.9 179.9,710.9 182.4,709.0 184.8,707.1 187.3,705.2 189.7,703.4 192.2,701.5 194.6,699.7 197.1,697.8 199.5,696.0 202.0,694.2 204.4,692.4 206.9,690.7 209.3,688.9 211.8,687.2 214.2,685.4 216.7,683.7 219.1,682.0 221.6,680.3 224.0,678.6 226.4,677.0 228.9,675.3 231.3,673.6 233.8,672.0 236.2,670.4 238.7,668.8 241.1,667.2 243.6,665.6 246.0,664.0 248.5,662.4 250.9,660.9 253.4,659.3 255.8,657.8 258.3,656.3 260.7,654.8 263.2,653.2 265.6,651.7 268.1,650.3 270.5,648.8 273.0,647.3 275.4,645.9 277.9,644.4 280.3,643.0 282.8,641.5 285.2,640.1 287.7,638.7 290.1,637.3 292.6,635.9 295.0,634.5 297.5,633.1 299.9,631.7 302.4,630.3 304.8,629.0 307.3,627.6 309.7,626.3 312.2,624.9 314.6,623.6 317.1,622.3 319.5,620.9 321.9,619.6 324.4,618.3 326.8,617.0 329.3,615.7 331.7,614.4 334.2,613.1 336.6,611.8 339.1,610.6 341.5,609.3 344.0,608.0 346.4,606.7 348.9,605.5 351.3,604.2 353.8,603.0 356.2,601.7 358.7,600.5 361.1,599.2 363.6,598.0 366.0,596.8 368.5,595.5 370.9,594.3 373.4,593.1 375.8,591.9 378.3,590.6 380.7,589.4 383.2,588.2 385.6,587.0 388.1,585.8 390.5,584.6 393.0,583.3 395.4,582.1 397.9,580.9 400.3,579.7 402.8,578.5 405.2,577.3 407.7,576.1 410.1,574.9 412.6,573.7 415.0,572.5 417.4,571.3 419.9,570.1 422.3,568.9 424.8,567.7 427.2,566.5 429.7,565.3 432.1,564.1 434.6,562.9 437.0,561.7 439.5,560.4 441.9,559.2 444.4,558.0 446.8,556.8 449.3,555.6 451.7,554.4 454.2,553.1 456.6,551.9 459.1,550.7 461.5,549.5 464.0,548.2 466.4,547.0 468.9,545.7 471.3,544.5 473.8,543.2 476.2,542.0 478.7,540.7 481.1,539.5 483.6,538.2 486.0,536.9 488.5,535.7"/>
+<circle cx="99.1" cy="783.5" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 25.08: -113.402 thousandths</title></circle>
+<circle cx="125.2" cy="757.9" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 26.08: -93.505 thousandths</title></circle>
+<circle cx="176.8" cy="713.4" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 28.06: -58.902 thousandths</title></circle>
+<circle cx="202.6" cy="693.8" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 29.052: -43.591 thousandths</title></circle>
+<circle cx="229.1" cy="675.1" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 30.069: -29.101 thousandths</title></circle>
+<circle cx="254.3" cy="658.7" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 31.034: -16.357 thousandths</title></circle>
+<circle cx="280.0" cy="643.2" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 32.021: -4.236 thousandths</title></circle>
+<circle cx="306.4" cy="628.3" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 33.033: +7.315 thousandths</title></circle>
+<circle cx="332.9" cy="614.4" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 34.052: +18.155 thousandths</title></circle>
+<circle cx="385.6" cy="589.4" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 36.073: +37.581 thousandths</title></circle>
+<circle cx="436.3" cy="568.3" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 38.02: +53.961 thousandths</title></circle>
+<circle cx="488.5" cy="549.2" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 40.02: +68.817 thousandths</title></circle>
+<line x1="685.0" y1="522.0" x2="685.0" y2="792.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="685.0" y="807.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.45</text>
+<line x1="787.3" y1="522.0" x2="787.3" y2="792.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="787.3" y="807.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.455</text>
+<line x1="889.7" y1="522.0" x2="889.7" y2="792.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="889.7" y="807.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.46</text>
+<line x1="992.1" y1="522.0" x2="992.1" y2="792.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="992.1" y="807.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.465</text>
+<line x1="644.0" y1="708.9" x2="1074.0" y2="708.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="712.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="644.0" y1="605.1" x2="1074.0" y2="605.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="638.0" y="609.1" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="644.0" y1="792.0" x2="1074.0" y2="792.0" stroke="#52514e" stroke-width="1"/>
+<line x1="644.0" y1="522.0" x2="644.0" y2="792.0" stroke="#52514e" stroke-width="1"/>
+<text x="859.0" y="826.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="619.6" y="657.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 619.6 657.0)">gap squared (thousandths)</text>
+<text x="644.0" y="510.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">The two light rings, near D = 3.463</text>
+<line x1="644.0" y1="708.9" x2="1074.0" y2="708.9" stroke="#0b0b0b" stroke-width="1.6"/>
+<polyline fill="none" stroke="#52514e" stroke-width="2" points="679.0,546.3 681.2,547.7 683.4,549.1 685.6,550.4 687.8,551.8 690.0,553.1 692.2,554.5 694.4,555.8 696.7,557.2 698.9,558.6 701.1,559.9 703.3,561.3 705.5,562.6 707.7,564.0 709.9,565.3 712.2,566.7 714.4,568.1 716.6,569.4 718.8,570.8 721.0,572.1 723.2,573.5 725.4,574.8 727.6,576.2 729.9,577.6 732.1,578.9 734.3,580.3 736.5,581.6 738.7,583.0 740.9,584.3 743.1,585.7 745.4,587.1 747.6,588.4 749.8,589.8 752.0,591.1 754.2,592.5 756.4,593.8 758.6,595.2 760.9,596.6 763.1,597.9 765.3,599.3 767.5,600.6 769.7,602.0 771.9,603.3 774.1,604.7 776.3,606.1 778.6,607.4 780.8,608.8 783.0,610.1 785.2,611.5 787.4,612.8 789.6,614.2 791.8,615.6 794.1,616.9 796.3,618.3 798.5,619.6 800.7,621.0 802.9,622.3 805.1,623.7 807.3,625.1 809.5,626.4 811.8,627.8 814.0,629.1 816.2,630.5 818.4,631.8 820.6,633.2 822.8,634.6 825.0,635.9 827.3,637.3 829.5,638.6 831.7,640.0 833.9,641.3 836.1,642.7 838.3,644.1 840.5,645.4 842.7,646.8 845.0,648.1 847.2,649.5 849.4,650.8 851.6,652.2 853.8,653.6 856.0,654.9 858.2,656.3 860.5,657.6 862.7,659.0 864.9,660.3 867.1,661.7 869.3,663.1 871.5,664.4 873.7,665.8 875.9,667.1 878.2,668.5 880.4,669.8 882.6,671.2 884.8,672.6 887.0,673.9 889.2,675.3 891.4,676.6 893.7,678.0 895.9,679.3 898.1,680.7 900.3,682.1 902.5,683.4 904.7,684.8 906.9,686.1 909.1,687.5 911.4,688.8 913.6,690.2 915.8,691.6 918.0,692.9 920.2,694.3 922.4,695.6 924.6,697.0 926.9,698.3 929.1,699.7 931.3,701.1 933.5,702.4 935.7,703.8 937.9,705.1 940.1,706.5 942.4,707.8 944.6,709.2 946.8,710.6 949.0,711.9 951.2,713.3 953.4,714.6 955.6,716.0 957.8,717.3 960.1,718.7 962.3,720.1 964.5,721.4 966.7,722.8 968.9,724.1 971.1,725.5 973.3,726.8 975.6,728.2 977.8,729.6 980.0,730.9 982.2,732.3 984.4,733.6 986.6,735.0 988.8,736.3 991.0,737.7 993.3,739.0 995.5,740.4 997.7,741.8 999.9,743.1 1002.1,744.5 1004.3,745.8 1006.5,747.2 1008.8,748.5 1011.0,749.9 1013.2,751.3 1015.4,752.6 1017.6,754.0 1019.8,755.3 1022.0,756.7 1024.2,758.0 1026.5,759.4 1028.7,760.8 1030.9,762.1"/>
+<circle cx="679.0" cy="546.8" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 3.44971: +3.122 thousandths</title></circle>
+<circle cx="838.9" cy="644.4" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 3.45752: +1.242 thousandths</title></circle>
+<circle cx="886.9" cy="673.8" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 3.45986: +0.676 thousandths</title></circle>
+<circle cx="934.9" cy="703.3" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>D 3.46221: +0.109 thousandths</title></circle>
+<circle cx="982.9" cy="732.8" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 3.46455: -0.459 thousandths</title></circle>
+<circle cx="1030.9" cy="762.3" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>D 3.46689: -1.028 thousandths</title></circle>
+<text x="1068.0" y="542.0" font-size="12" fill="#52514e" text-anchor="end" font-weight="normal">here the line uses the three orange dots nearest zero</text>
+<text x="16.0" y="886.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">n3/gap1060 (l = 2 rates) and ring_end states, #1335</text>
+<text x="16.0" y="870.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="870.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Numerical evidence, the rates are not reviewed. The first two shapes need a cubic curve; a parabola misses the first lock.</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="886" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
