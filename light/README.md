@@ -177,3 +177,9 @@ A solution has light rings only while one number from the curvature, the boost a
 All light rings of the echoing solutions lie in the first ripple of a steady core; the later ripples, without end when kappa^2 > 8/(10 - D), hold no ring of theirs.
 
 ![L029: A self-similar core that never reverses has light rings without end](L029-real-rings-lie-in-first-ripple.svg)
+
+## L030 A collapsing fluid has no light ring
+
+Light circles only where V is level. It never is, so the critical collapse of a fluid, radiation (k = 1/3) among them, keeps no light ring.
+
+![L030: A collapsing fluid has no light ring](L030-collapsing-radiation-has-no-ring.svg)
