@@ -93,3 +93,9 @@ Two conditions for two numbers give separate points. On the whole map the lines 
 What smooth and analytic mean for the solutions: only the third kind is looked for. A drawing from the formula \|1 - y\|^s of a kink at the light cone, not a computed solution.
 
 ![S015: Smooth to the eye is not enough: a kink can hide in the slope](S015-kink-can-hide-in-the-slope.svg)
+
+## S016 Walk once around the shaded area and the arrow turns five times: there are five solutions inside
+
+The misfit is a complex number, drawn as an arrow. Around each solution it turns exactly once, always the same way, and around the edge of the computed area five times. So that area holds five solutions, unless two that turn opposite ways hide in one cell of the grid.
+
+![S016: Walk once around the shaded area and the arrow turns five times: there are five solutions inside](S016-misfit-as-an-arrow.svg)

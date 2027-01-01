@@ -58,6 +58,7 @@ S: the solutions themselves: where they exist, their shapes, overviews. With pic
 | [S013](solutions/S013-six-separate-solutions.svg) | Six separate solutions in four dimensions: the field at the center over one full echo | The solutions are separate: each has its own echo length and its own size, and none is a small change of another. | 1 to 6 | 4 | current |
 | [S014](solutions/S014-solutions-where-two-lines-cross.svg) | A solution sits only where both parts of the misfit are zero: where a blue line crosses an orange one | Two conditions for two numbers give separate points. On the whole map the lines cross five times, within 0.0007 of solutions 1 to 5, which were computed on their own. | 1 2 3 4 5 | infinity | current |
 | [S015](solutions/S015-kink-can-hide-in-the-slope.svg) | Smooth to the eye is not enough: a kink can hide in the slope | What smooth and analytic mean for the solutions: only the third kind is looked for. A drawing from the formula \|1 - y\|^s of a kink at the light cone, not a computed solution. |  |  | current |
+| [S016](solutions/S016-misfit-as-an-arrow.svg) | Walk once around the shaded area and the arrow turns five times: there are five solutions inside | The misfit is a complex number, drawn as an arrow. Around each solution it turns exactly once, always the same way, and around the edge of the computed area five times. So that area holds five solutions, unless two that turn opposite ways hide in one cell of the grid. | 1 2 3 4 5 | infinity | current |
 
 ## flips
 
