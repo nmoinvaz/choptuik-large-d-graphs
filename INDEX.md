@@ -57,6 +57,7 @@ S: the solutions themselves: where they exist, their shapes, overviews. With pic
 | [S012](solutions/S012-solution-is-a-repeating-curve.svg) | In infinitely many dimensions Choptuik's solution is a curve that repeats itself, smaller and smaller | At D = infinity the equations describe a curve that moves with its own curvature. Its slope angle is the scalar field at the center and its length the proper time left. Choptuik's solution is the curve that equals itself after enlarging by e^1.64389 = 5.175. | 1 | infinity | current |
 | [S013](solutions/S013-six-separate-solutions.svg) | Six separate solutions in four dimensions: the field at the center over one full echo | The solutions are separate: each has its own echo length and its own size, and none is a small change of another. | 1 to 6 | 4 | current |
 | [S014](solutions/S014-solutions-where-two-lines-cross.svg) | A solution sits only where both parts of the misfit are zero: where a blue line crosses an orange one | Two conditions for two numbers give separate points. On the whole map the lines cross five times, within 0.0007 of solutions 1 to 5, which were computed on their own. | 1 2 3 4 5 | infinity | current |
+| [S015](solutions/S015-kink-can-hide-in-the-slope.svg) | Smooth to the eye is not enough: a kink can hide in the slope | What smooth and analytic mean for the solutions: only the third kind is looked for. A drawing from the formula \|1 - y\|^s of a kink at the light cone, not a computed solution. |  |  | current |
 
 ## flips
 
