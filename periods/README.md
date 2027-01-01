@@ -117,3 +117,9 @@ The step dips (14.4 at D 20) and then heads for 16. What the scaling law has too
 One formula with three fitted numbers repairs the calculated law at low D: the miss of the period falls from up to 8 % to at most 0.2 % at D 9 to 34 for solutions 4 to 11.
 
 ![P019: The phase missing from the scaling law is a sum of two logarithms](P019-missing-phase-is-two-logarithms.svg)
+
+## P020 At D = 9 to 34 each solution still has the number that it has at D = infinity
+
+Besides its echo each solution carries one number, the size left over in the scaling law, that is the same at D 9 to 34 as at infinite D. Changing it by 5 percent makes the fit nearly twice as bad.
+
+![P020: At D = 9 to 34 each solution still has the number that it has at D = infinity](P020-each-solution-keeps-its-number.svg)

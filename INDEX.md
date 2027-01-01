@@ -31,6 +31,7 @@ P: the echo period: against D, against the solution number, formulas for it. Wit
 | [P017](periods/P017-hidden-points-stop-the-formula.svg) | Why our formula stops at low D: hidden points beside the real dimensions, where it breaks | Solutions 2, 3 and 4 have singular points at complex D beside the real axis, Choptuik's solution has none in reach, and the derived formula works only above them. | 1 to 4 | 3 to 7 | current |
 | [P018](periods/P018-step-dips-then-heads-for-16.svg) | The step from one solution's period to the next heads for 16 | The step dips (14.4 at D 20) and then heads for 16. What the scaling law has too much depends on the solution number alone at D 9 to 28 and dies out. | 2 to 11 | 11 to 28 | current |
 | [P019](periods/P019-missing-phase-is-two-logarithms.svg) | The phase missing from the scaling law is a sum of two logarithms | One formula with three fitted numbers repairs the calculated law at low D: the miss of the period falls from up to 8 % to at most 0.2 % at D 9 to 34 for solutions 4 to 11. | 3 to 11 | 5 to 50 | current |
+| [P020](periods/P020-each-solution-keeps-its-number.svg) | At D = 9 to 34 each solution still has the number that it has at D = infinity | Besides its echo each solution carries one number, the size left over in the scaling law, that is the same at D 9 to 34 as at infinite D. Changing it by 5 percent makes the fit nearly twice as bad. | 4 to 11 | 9 to 34 | current |
 
 ## solutions
 
