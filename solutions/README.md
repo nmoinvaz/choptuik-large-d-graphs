@@ -105,3 +105,9 @@ The misfit is a complex number, drawn as an arrow. Around each solution it turns
 A sum of two arrows must swell by coth(half the logarithm), nothing fitted. At shorter periods solutions 3 to 5 follow this within 1 to 15 % up to -0.7. At longer periods the misfit swells about twice as much, so one more term or a changed arrow is at work there.
 
 ![S017: Left of the solutions the misfit is the sum of two arrows. Right of them it is more than that](S017-misfit-against-two-arrows.svg)
+
+## S018 The turning arrow has a backward twin: its tip runs on an ellipse, not on a circle
+
+The misfit at D = infinity is a resting arrow, one that turns once per solution, and one that turns backward, 0.35 to 0.50 as long and growing with the number. With all three 2 to 5 % is left (9 % where resting and turning are equal), with two up to 45 %. The calculated length ratio then holds on both sides.
+
+![S018: The turning arrow has a backward twin: its tip runs on an ellipse, not on a circle](S018-turning-arrow-runs-on-ellipse.svg)

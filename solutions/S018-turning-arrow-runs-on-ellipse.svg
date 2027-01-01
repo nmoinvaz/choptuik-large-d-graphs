@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="624" viewBox="0 0 900 624" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="900" height="624" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The turning arrow has a backward twin: its tip runs on an ellipse, not on a circle</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">The misfit in infinite dimension, computed. Every dot is one choice of period and amplitude.</text>
+<text x="62.0" y="118.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">Where the tip goes, resting arrow taken out</text>
+<line x1="62.0" y1="324.0" x2="442.0" y2="324.0" stroke="#e7e6e2" stroke-width="1"/>
+<line x1="252.0" y1="134.0" x2="252.0" y2="514.0" stroke="#e7e6e2" stroke-width="1"/>
+<circle cx="252.0" cy="324.0" r="115.2" fill="none" stroke="#0b0b0b" stroke-width="2" stroke-dasharray="6 6"/>
+<ellipse cx="252.0" cy="324.0" rx="167.7" ry="62.6" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="316.1" cy="372.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.00</title></circle>
+<circle cx="359.0" cy="347.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.05</title></circle>
+<circle cx="391.4" cy="323.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.10</title></circle>
+<circle cx="409.4" cy="299.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.15</title></circle>
+<circle cx="410.8" cy="280.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.20</title></circle>
+<circle cx="395.2" cy="265.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.25</title></circle>
+<circle cx="364.3" cy="255.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.30</title></circle>
+<circle cx="321.2" cy="252.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.35</title></circle>
+<circle cx="270.6" cy="253.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.40</title></circle>
+<circle cx="217.9" cy="261.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.45</title></circle>
+<circle cx="168.7" cy="272.6" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.50</title></circle>
+<circle cx="128.0" cy="287.8" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.55</title></circle>
+<circle cx="100.1" cy="305.3" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.60</title></circle>
+<circle cx="87.8" cy="323.9" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.65</title></circle>
+<circle cx="92.3" cy="342.2" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.70</title></circle>
+<circle cx="112.9" cy="358.7" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.75</title></circle>
+<circle cx="147.5" cy="372.2" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.80</title></circle>
+<circle cx="192.4" cy="381.6" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.85</title></circle>
+<circle cx="243.0" cy="386.0" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.90</title></circle>
+<circle cx="294.2" cy="385.0" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 3.95</title></circle>
+<circle cx="340.8" cy="378.6" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.00</title></circle>
+<circle cx="378.4" cy="367.6" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.05</title></circle>
+<circle cx="403.3" cy="352.6" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.10</title></circle>
+<circle cx="413.0" cy="334.9" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.15</title></circle>
+<circle cx="406.5" cy="316.1" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.20</title></circle>
+<circle cx="384.6" cy="298.1" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.25</title></circle>
+<circle cx="349.3" cy="282.4" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.30</title></circle>
+<circle cx="304.2" cy="270.7" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.35</title></circle>
+<circle cx="253.6" cy="264.2" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.40</title></circle>
+<circle cx="202.5" cy="263.5" r="5.5" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.45</title></circle>
+<circle cx="155.9" cy="268.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.50</title></circle>
+<circle cx="118.4" cy="279.7" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.55</title></circle>
+<circle cx="93.6" cy="295.1" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.60</title></circle>
+<circle cx="84.1" cy="313.4" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.65</title></circle>
+<circle cx="90.7" cy="332.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.70</title></circle>
+<circle cx="113.0" cy="351.3" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.75</title></circle>
+<circle cx="148.8" cy="366.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.80</title></circle>
+<circle cx="194.7" cy="377.7" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.85</title></circle>
+<circle cx="246.4" cy="382.7" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.90</title></circle>
+<circle cx="299.0" cy="381.3" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 4.95</title></circle>
+<circle cx="347.3" cy="373.5" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.00</title></circle>
+<circle cx="388.1" cy="360.3" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.05</title></circle>
+<circle cx="416.4" cy="342.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.10</title></circle>
+<circle cx="429.2" cy="322.9" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.15</title></circle>
+<circle cx="425.3" cy="303.0" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.20</title></circle>
+<circle cx="404.9" cy="285.5" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.25</title></circle>
+<circle cx="370.1" cy="272.7" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.30</title></circle>
+<circle cx="324.2" cy="266.3" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.35</title></circle>
+<circle cx="271.9" cy="267.3" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.40</title></circle>
+<circle cx="218.5" cy="276.0" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.45</title></circle>
+<circle cx="169.2" cy="291.5" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.3"><title>number 5.50</title></circle>
+<text x="334.9" y="225.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">one arrow alone</text>
+<text x="188.7" y="301.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">with its backward twin</text>
+<text x="252.0" y="550.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">real part, in lengths of the turning arrow</text>
+<text x="32" y="324.0" font-size="14" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 32 324.0)">imaginary part</text>
+<text x="136.8" y="530.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">-1</text>
+<text x="54.0" y="443.2" font-size="12" fill="#52514e" text-anchor="end" font-weight="normal">-1</text>
+<text x="252.0" y="530.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">0</text>
+<text x="54.0" y="328.0" font-size="12" fill="#52514e" text-anchor="end" font-weight="normal">0</text>
+<text x="367.2" y="530.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">1</text>
+<text x="54.0" y="212.8" font-size="12" fill="#52514e" text-anchor="end" font-weight="normal">1</text>
+<circle cx="76" cy="144" r="5.5" fill="#2a78d6"/>
+<text x="86.0" y="149.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">near solution 3</text>
+<circle cx="188" cy="144" r="5.5" fill="#2294a8"/>
+<text x="198.0" y="149.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">near solution 4</text>
+<circle cx="300" cy="144" r="5.5" fill="#1baf7a"/>
+<text x="310.0" y="149.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">near solution 5</text>
+<text x="530.0" y="118.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">What the arrows leave unexplained</text>
+<line x1="565.0" y1="134.0" x2="565.0" y2="514.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="565.0" y="529.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-2</text>
+<line x1="635.0" y1="134.0" x2="635.0" y2="514.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="635.0" y="529.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-1</text>
+<line x1="705.0" y1="134.0" x2="705.0" y2="514.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="705.0" y="529.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="775.0" y1="134.0" x2="775.0" y2="514.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="775.0" y="529.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="845.0" y1="134.0" x2="845.0" y2="514.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="845.0" y="529.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="530.0" y1="514.0" x2="880.0" y2="514.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="518.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="530.0" y1="438.0" x2="880.0" y2="438.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="442.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="530.0" y1="362.0" x2="880.0" y2="362.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="366.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="530.0" y1="286.0" x2="880.0" y2="286.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="290.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">30</text>
+<line x1="530.0" y1="210.0" x2="880.0" y2="210.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="214.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">40</text>
+<line x1="530.0" y1="134.0" x2="880.0" y2="134.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="138.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="530.0" y1="514.0" x2="880.0" y2="514.0" stroke="#52514e" stroke-width="1"/>
+<line x1="530.0" y1="134.0" x2="530.0" y2="514.0" stroke="#52514e" stroke-width="1"/>
+<text x="705.0" y="548.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">calculated ln(turning / resting)</text>
+<text x="499.2" y="324.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 499.2 324.0)">left over, % of the longer arrow</text>
+<circle cx="537.0" cy="486.8" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="551.0" cy="483.8" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="565.0" cy="479.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="579.0" cy="473.9" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="593.0" cy="466.2" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="607.0" cy="456.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="621.0" cy="442.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="635.0" cy="425.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="649.0" cy="403.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="663.0" cy="375.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="677.0" cy="338.4" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="691.0" cy="292.3" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="705.0" cy="233.3" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="719.0" cy="202.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="733.0" cy="197.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="747.0" cy="193.9" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="761.0" cy="190.4" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="775.0" cy="187.2" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="789.0" cy="184.3" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="803.0" cy="181.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="817.0" cy="179.3" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="831.0" cy="177.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="845.0" cy="176.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="859.0" cy="175.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="873.0" cy="174.3" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.3"/>
+<text x="740.0" y="160.6" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">two arrows</text>
+<circle cx="537.0" cy="496.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="551.0" cy="496.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="565.0" cy="495.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="579.0" cy="495.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="593.0" cy="495.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="607.0" cy="495.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="621.0" cy="495.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="635.0" cy="494.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="649.0" cy="494.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="663.0" cy="493.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="677.0" cy="493.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="691.0" cy="493.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="705.0" cy="446.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="719.0" cy="494.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="733.0" cy="496.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="747.0" cy="497.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="761.0" cy="496.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="775.0" cy="495.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="789.0" cy="493.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="803.0" cy="491.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="817.0" cy="488.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="831.0" cy="486.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="845.0" cy="483.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="859.0" cy="481.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<circle cx="873.0" cy="478.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.3"/>
+<text x="691.0" y="426.6" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">with the backward twin</text>
+<text x="16.0" y="612.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/inner_conv/data/miss_map.csv</text>
+<text x="16.0" y="596.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="596.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">left: the line where the turning arrow is 6 times as long as the resting one; slow changes of length and angle are fitted. Open: does the twin belong to the solutions, or to the way the misfit is measured?</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="612" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
