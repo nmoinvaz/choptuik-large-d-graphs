@@ -210,6 +210,7 @@ L: light rays, light rings, turns of light. With pictures: [light/](light/README
 | [L029](light/L029-real-rings-lie-in-first-ripple.svg) | A self-similar core that never reverses has light rings without end | All light rings of the echoing solutions lie in the first ripple of a steady core; the later ripples, without end when kappa^2 > 8/(10 - D), hold no ring of theirs. | 1 to 4 | 3.2 to 3.9 | current |
 | [L030](light/L030-collapsing-radiation-has-no-ring.svg) | A collapsing fluid has no light ring | Light circles only where V is level. It never is, so the critical collapse of a fluid, radiation (k = 1/3) among them, keeps no light ring. | fluid, Evans and Coleman | 4 | current |
 | [L031](light/L031-rings-end-closer-to-four.svg) | Each further solution holds light closer to four dimensions, but so far none holds it at four | The last pair of light rings ends at a D that comes closer to 4 with each solution, 0.537, 0.260, 0.130 and 0.073 below it. Whether the ends stay below 4 is open. | 1 2 3 4 5 | 3.05 to 4 | current |
+| [L032](light/L032-half-an-echo-on-lights-clock.svg) | On the clock of light at the edge, half an echo takes the same time from solution 2 on | On the clock that light keeps at the past light cone half an echo lasts 2 artanh(1/sqrt(D - 1)), the boost of one exact reversal of the field at the center. At D = 4 solution 6 meets it to 7e-6. Nothing is fitted. | 1 to 6 | 4, 5, 6 | current |
 
 ## waves
 

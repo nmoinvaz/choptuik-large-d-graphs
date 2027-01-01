@@ -189,3 +189,9 @@ Light circles only where V is level. It never is, so the critical collapse of a 
 The last pair of light rings ends at a D that comes closer to 4 with each solution, 0.537, 0.260, 0.130 and 0.073 below it. Whether the ends stay below 4 is open.
 
 ![L031: Each further solution holds light closer to four dimensions, but so far none holds it at four](L031-rings-end-closer-to-four.svg)
+
+## L032 On the clock of light at the edge, half an echo takes the same time from solution 2 on
+
+On the clock that light keeps at the past light cone half an echo lasts 2 artanh(1/sqrt(D - 1)), the boost of one exact reversal of the field at the center. At D = 4 solution 6 meets it to 7e-6. Nothing is fitted.
+
+![L032: On the clock of light at the edge, half an echo takes the same time from solution 2 on](L032-half-an-echo-on-lights-clock.svg)
