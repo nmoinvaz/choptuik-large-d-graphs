@@ -87,3 +87,9 @@ After a collapse that spreads out, spacetime at the center is undisturbed again,
 After a collapse that spreads out, clocks near the center have lost more time than those farther out. The center has aged the least.
 
 ![K014: After the collapse the center is the youngest place: its clock has lost the most time](K014-center-is-the-youngest-place.svg)
+
+## K015 Why solution 1 is the easiest to hit: it fills the whole border between the two endings
+
+Every change that leads from one ending to the other has to cross the border, and on the border sits solution 1. So one setting is enough to reach it. A solution with three growing modes needs three settings right at once.
+
+![K015: Why solution 1 is the easiest to hit: it fills the whole border between the two endings](K015-border-between-two-endings.svg)
