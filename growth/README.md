@@ -279,3 +279,9 @@ After one half turn per way to grow, nothing is left up to a growth rate of abou
 Every way to grow was found, 3, 5, 7, 9 for solutions 2, 3, 4, 5, all real. The lines were written down before the dots. One half turn of a wave adds one way to grow.
 
 ![G046: The growing modes of the higher solutions come half a turn of a wave apart, and solution k has 2k - 1 of them](G046-growth-rates-follow-half-turns.svg)
+
+## G047 Each further solution sits where the next mode starts to grow. Without an echo that adds one growing mode, with an oscillating field two
+
+The field of a solution is itself a mode that neither grows nor decays. So each solution sits where one more mode passes from decay to growth. A real rate brings one mode, an oscillating one brings its mirror image too. Explained, not proved.
+
+![G047: Each further solution sits where the next mode starts to grow. Without an echo that adds one growing mode, with an oscillating field two](G047-why-each-solution-adds-two.svg)
