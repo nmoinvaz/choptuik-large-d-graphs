@@ -171,3 +171,9 @@ Read for each arm by itself at solutions 8 to 28: the near arm's open angle goes
 The open angle of the far arm less that of the near arm falls from 0.40 turns at solution 1 to zero near 38 and to -0.17 at 100, ever more slowly. Where both arms were measured alone (8 to 28) the spiral gives the same gap within 0.0001.
 
 ![S028: The gap between the two angles closes at solution 38 and opens again on the other side](S028-gap-between-the-arms-closes.svg)
+
+## S029 The far arm's open part turns on a hinge: from solution 5 to 50 its tip stays on a circle
+
+Logarithm of the length and angle that the calculation leaves open for the far arm. A circle set by solutions 5 to 28 is hit within 0.3 % there and 0.1 % at 50; 3.7 % at 70 and 17 % at 100 are missed. Above 28 the near arm is taken from its straight line, so this is a description that a measurement at 50 and 100 can refute.
+
+![S029: The far arm's open part turns on a hinge: from solution 5 to 50 its tip stays on a circle](S029-far-arm-on-a-hinge.svg)
