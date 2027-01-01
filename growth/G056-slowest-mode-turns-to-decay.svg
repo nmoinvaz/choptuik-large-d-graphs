@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="612" viewBox="0 0 900 612" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="900" height="612" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">From solution 22 on, the slowest mode of a weak extra field decays instead of growing</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">A second field, too weak to act on gravity, on each solution in infinite dimension. Growth rate of its slowest pair of modes, computed.</text>
+<line x1="276.0" y1="106.0" x2="276.0" y2="506.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="276.0" y="521.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="489.3" y1="106.0" x2="489.3" y2="506.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="489.3" y="521.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="702.7" y1="106.0" x2="702.7" y2="506.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="702.7" y="521.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">30</text>
+<line x1="84.0" y1="431.9" x2="724.0" y2="431.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="435.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="84.0" y1="283.8" x2="724.0" y2="283.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="287.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.10</text>
+<line x1="84.0" y1="135.6" x2="724.0" y2="135.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="139.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.20</text>
+<line x1="84.0" y1="506.0" x2="724.0" y2="506.0" stroke="#52514e" stroke-width="1"/>
+<line x1="84.0" y1="106.0" x2="84.0" y2="506.0" stroke="#52514e" stroke-width="1"/>
+<text x="404.0" y="540.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the solution</text>
+<text x="34.1" y="306.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 34.1 306.0)">growth rate of the slowest pair</text>
+<rect x="84.0" y="431.9" width="640.0" height="74.1" fill="#eb6834" opacity="0.16"/>
+<line x1="84.0" y1="431.9" x2="724.0" y2="431.9" stroke="#0b0b0b" stroke-width="2"/>
+<polyline fill="none" stroke="#52514e" stroke-width="1.5" points="105.3,125.3 126.7,184.5 148.0,225.6 169.3,256.6 190.7,281.1 212.0,301.4 233.3,318.5 254.7,333.2 276.0,346.2 297.3,357.6 404.0,401.0 446.7,414.0 468.0,419.9 489.3,425.5 510.7,430.7 532.0,435.7 553.3,440.4 574.7,444.9 596.0,449.2 617.3,453.3 638.7,457.2 660.0,461.0"/>
+<circle cx="105.3" cy="125.3" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="126.7" cy="184.5" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="148.0" cy="225.6" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="169.3" cy="256.6" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="190.7" cy="281.1" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="212.0" cy="301.4" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="233.3" cy="318.5" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="254.7" cy="333.2" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="276.0" cy="346.2" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="297.3" cy="357.6" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="404.0" cy="401.0" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="446.7" cy="414.0" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="468.0" cy="419.9" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="489.3" cy="425.5" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="510.7" cy="430.7" r="6.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="532.0" cy="435.7" r="6.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="553.3" cy="440.4" r="6.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="574.7" cy="444.9" r="6.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="596.0" cy="449.2" r="6.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="617.3" cy="453.3" r="6.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="638.7" cy="457.2" r="6.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="660.0" cy="461.0" r="6.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="404.0" cy="400.8" r="11" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<circle cx="446.7" cy="413.4" r="11" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<circle cx="489.3" cy="424.5" r="11" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<circle cx="532.0" cy="433.7" r="11" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<circle cx="596.0" cy="446.0" r="11" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<circle cx="702.7" cy="463.0" r="11" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<text x="254.7" y="306.0" font-size="17" fill="#2a78d6" text-anchor="start" font-weight="normal">grows</text>
+<text x="254.7" y="476.4" font-size="17" fill="#eb6834" text-anchor="start" font-weight="normal">decays</text>
+<line x1="521.3" y1="420.1" x2="521.3" y2="350.4" stroke="#52514e" stroke-width="1.2"/>
+<text x="521.3" y="343.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">changes between 21 and 22</text>
+<circle cx="425.3333333333333" cy="209.7" r="11" fill="none" stroke="#0b0b0b" stroke-width="1.8"/>
+<text x="445.3" y="214.7" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast, written before the calculation</text>
+<text x="16.0" y="600.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/inner_conv/data/mode_field.csv; low_pair_runs.csv (being finished)</text>
+<text x="16.0" y="584.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="584.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the solution itself is not affected: its own rates are larger by exactly 2, so its number of growing modes stays 2k − 1</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="600" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

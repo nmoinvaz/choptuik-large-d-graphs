@@ -333,3 +333,9 @@ A kink on the light cone grows unless it is smoother than s = (D - 2) Delta/(8 a
 The half-turn rule, with its curves read from solutions 4 to 6 at the same D, gives all 13 rates of solution 7 within 0.40 % at D 5 and 1.5 % at D 6. Three rates at D 5 had been seen before, none at D 6. At D 6 the slow rates of solutions 4 and 5 are not settled, so fewer are used.
 
 ![G055: The thirteen ways solution 7 can grow were predicted before its numbers were opened](G055-thirteen-rates-of-solution-seven-forecast.svg)
+
+## G056 From solution 22 on, the slowest mode of a weak extra field decays instead of growing
+
+Growth rate of the slowest pair of modes of a test field at D = infinity: 0.207 at solution 2, 0.0008 at 21, -0.0025 at 22, -0.0196 at 28. Forecasts written before hit within 0.0021. The solution's own rates are larger by exactly 2, so its count 2k - 1 stays.
+
+![G056: From solution 22 on, the slowest mode of a weak extra field decays instead of growing](G056-slowest-mode-turns-to-decay.svg)
