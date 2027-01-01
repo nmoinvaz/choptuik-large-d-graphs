@@ -136,14 +136,26 @@ The derivation leaves one length and one angle open for each solution. From 1 to
 
 ![S022: What is still missing is one vector for each solution, and it moves along a smooth curve](S022-missing-vector-on-a-spiral.svg)
 
-## S023 A growing term is missing from our derivation, and the swing at the center fits it best
+## S023 A growing term is missing from our derivation
 
-Each idea has three constants, set by solutions 8 to 30. At 100 the form without a growing term misses by 0.83, the one with the frequency by 0.21, the one with the swing of the field at the center by 0.08. The derivation by hand gives no such term, so the two disagree.
+Each idea has three constants, set by solutions 8 to 30. At 100 the form without a growing term misses by 0.83, with the frequency by 0.21, with the swing of the field at the center by 0.08. With two dying terms added the last two do equally well, so the shape of the growing term is open.
 
-![S023: A growing term is missing from our derivation, and the swing at the center fits it best](S023-growing-term-is-missing.svg)
+![S023: A growing term is missing from our derivation](S023-growing-term-is-missing.svg)
 
 ## S024 The difference: what each idea gets wrong, solution by solution
 
 Idea minus data for the open length, constants from solutions 8 to 30. The form with the swing of the field at the center ends 0.08 off at 100 and bends toward level, the frequency form 0.21 off and still sinking. Below solution 8 both are too large, 0.27 at 3: a piece that dies out quickly is missing too.
 
 ![S024: The difference: what each idea gets wrong, solution by solution](S024-what-each-idea-gets-wrong.svg)
+
+## S025 The open length is three vectors: a big one, one that pulls back, and a quick one that dies out
+
+The open length, as a logarithm, is a slowly growing piece (5.4 to 18.4), a growing one against it (0.9 to 10.5) and one that dies out (1.6 to 0.3). Five constants from solutions 5 to 30 forecast 50 and 100 within 0.004. Not derived; how the constant is split is a choice.
+
+![S025: The open length is three vectors: a big one, one that pulls back, and a quick one that dies out](S025-open-length-as-three-vectors.svg)
+
+## S026 Three arms on hinges draw the spiral: a faster one, a small one that turns backward, a big slow one at the end
+
+Arms of fixed length (3.39, 0.31, 5.63) and steady speed (1.00, 0.85 backward, 0.43 turns), with the logarithm of the frequency as the clock, draw the open vector of solutions 1 to 100 within 0.18 rms. Nine fitted numbers: a drawing, no derivation.
+
+![S026: Three arms on hinges draw the spiral: a faster one, a small one that turns backward, a big slow one at the end](S026-three-arms-draw-the-spiral.svg)
