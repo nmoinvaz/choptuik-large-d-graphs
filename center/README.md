@@ -75,3 +75,9 @@ The center alone does not set the echo. A tiny push once per half echo allows ot
 The flip of the field at the center repeats twice in every echo. Leaving the solution is another event and happens once: after it the orange copy forms a black hole and the blue one fades.
 
 ![C012: Every white dot is a flip. The tipping happens only once](C012-every-dot-is-a-flip.svg)
+
+## C013 Before the runs part, the pole beside each flip is the same in all three, so it cannot choose the way
+
+The strength of the pole is 1/sqrt(D - 1), set by the dimension alone, and the pole is the same in the solution and in both copies while they are together. The sign of the small change decides which way the copy tips.
+
+![C013: Before the runs part, the pole beside each flip is the same in all three, so it cannot choose the way](C013-pole-same-in-all-runs.svg)

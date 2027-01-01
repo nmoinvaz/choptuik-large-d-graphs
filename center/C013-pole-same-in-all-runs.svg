@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="758" viewBox="0 0 900 758" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#2686bf"]{fill:#2686bf}[stroke="#2686bf"]{stroke:#2686bf}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec7627"]{fill:#d6671c}[stroke="#ec7627"]{stroke:#d6671c}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="900" height="758" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Before the runs part, the pole beside each flip is the same in all three, so it cannot choose the way</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Choptuik's solution in four dimensions and two copies changed by 1 part in 100,000. Dots: measured; bars: spread of three readings.</text>
+<circle cx="84" cy="94" r="7" fill="#4a3aa7"/>
+<text x="98.0" y="99.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">Choptuik's solution</text>
+<circle cx="274" cy="94" r="7" fill="#eb6834"/>
+<text x="288.0" y="99.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">a hair more field</text>
+<circle cx="464" cy="94" r="7" fill="#2a78d6"/>
+<text x="478.0" y="99.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">a hair less field</text>
+<text x="76.0" y="142.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="700">Strength of the pole</text>
+<line x1="76.0" y1="156.0" x2="76.0" y2="356.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="371.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="327.6" y1="156.0" x2="327.6" y2="356.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="327.6" y="371.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="579.2" y1="156.0" x2="579.2" y2="356.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="579.2" y="371.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="830.8" y1="156.0" x2="830.8" y2="356.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="830.8" y="371.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="76.0" y1="356.0" x2="856.0" y2="356.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="360.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="76.0" y1="316.0" x2="856.0" y2="316.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="320.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="76.0" y1="276.0" x2="856.0" y2="276.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="280.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="76.0" y1="236.0" x2="856.0" y2="236.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="240.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="76.0" y1="196.0" x2="856.0" y2="196.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="200.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.8</text>
+<line x1="76.0" y1="156.0" x2="856.0" y2="156.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="160.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="76.0" y1="356.0" x2="856.0" y2="356.0" stroke="#52514e" stroke-width="1"/>
+<line x1="76.0" y1="156.0" x2="76.0" y2="356.0" stroke="#52514e" stroke-width="1"/>
+<text x="466.0" y="390.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">time toward the end of the collapse</text>
+<text x="38.9" y="256.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 38.9 256.0)">strength</text>
+<line x1="516.3" x2="516.3" y1="156" y2="356" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="524.3" y="172.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">here the copies leave</text>
+<line x1="76.0" x2="856.0" y1="240.5" y2="240.5" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="86.1" y="258.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">1/sqrt(3) = 0.577, fixed by the dimension alone</text>
+<line x1="201.8" x2="201.8" y1="239.3" y2="235.3" stroke="#2a78d6" stroke-width="3"/><circle cx="201.8" cy="239.3" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>-1e-5 flip 1.09: 0.5837 to 0.6036</title></circle>
+<line x1="419.5" x2="419.5" y1="237.8" y2="232.9" stroke="#2a78d6" stroke-width="3"/><circle cx="419.5" cy="237.8" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>-1e-5 flip 2.82: 0.5912 to 0.6154</title></circle>
+<line x1="598.1" x2="598.1" y1="195.8" y2="195.8" stroke="#2a78d6" stroke-width="3"/><circle cx="598.1" cy="195.8" r="7" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2.5"><title>-1e-5 flip 4.24: 0.8008 to 0.8008</title></circle>
+<text x="586.1" y="199.8" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">not reliable</text>
+<line x1="669.8" x2="669.8" y1="253.8" y2="244.3" stroke="#2a78d6" stroke-width="3"/><circle cx="669.8" cy="249.0" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>-1e-5 flip 4.81: 0.5108 to 0.5583</title></circle>
+<line x1="213.1" x2="213.1" y1="239.3" y2="235.3" stroke="#4a3aa7" stroke-width="3"/><circle cx="213.1" cy="239.3" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0 flip 1.09: 0.5837 to 0.6036</title></circle>
+<line x1="430.8" x2="430.8" y1="237.0" y2="233.9" stroke="#4a3aa7" stroke-width="3"/><circle cx="430.8" cy="237.0" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0 flip 2.82: 0.5951 to 0.6107</title></circle>
+<line x1="647.2" x2="647.2" y1="234.6" y2="233.9" stroke="#4a3aa7" stroke-width="3"/><circle cx="647.2" cy="234.6" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0 flip 4.54: 0.607 to 0.6105</title></circle>
+<line x1="224.5" x2="224.5" y1="239.3" y2="235.3" stroke="#eb6834" stroke-width="3"/><circle cx="224.5" cy="239.3" r="7" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>1e-5 flip 1.09: 0.5837 to 0.6036</title></circle>
+<line x1="442.1" x2="442.1" y1="236.9" y2="233.6" stroke="#eb6834" stroke-width="3"/><circle cx="442.1" cy="233.8" r="7" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>1e-5 flip 2.82: 0.5953 to 0.6119</title></circle>
+<text x="76.0" y="434.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="700">Distance of the pole from real time</text>
+<line x1="76.0" y1="448.0" x2="76.0" y2="648.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="663.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="327.6" y1="448.0" x2="327.6" y2="648.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="327.6" y="663.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="579.2" y1="448.0" x2="579.2" y2="648.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="579.2" y="663.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="830.8" y1="448.0" x2="830.8" y2="648.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="830.8" y="663.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="76.0" y1="648.0" x2="856.0" y2="648.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="652.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="76.0" y1="581.3" x2="856.0" y2="581.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="585.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="76.0" y1="514.7" x2="856.0" y2="514.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="518.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="76.0" y1="448.0" x2="856.0" y2="448.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="452.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="76.0" y1="648.0" x2="856.0" y2="648.0" stroke="#52514e" stroke-width="1"/>
+<line x1="76.0" y1="448.0" x2="76.0" y2="648.0" stroke="#52514e" stroke-width="1"/>
+<text x="466.0" y="682.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">time toward the end of the collapse</text>
+<text x="38.9" y="548.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 38.9 548.0)">distance (radii of the light cone)</text>
+<line x1="516.3" x2="516.3" y1="448" y2="648" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="524.3" y="464.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">here the copies leave</text>
+<line x1="201.8" x2="201.8" y1="599.0" y2="598.6" stroke="#2a78d6" stroke-width="3"/><circle cx="201.8" cy="599.0" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>-1e-5 flip 1.09: 0.147 to 0.1481</title></circle>
+<line x1="419.5" x2="419.5" y1="598.7" y2="598.3" stroke="#2a78d6" stroke-width="3"/><circle cx="419.5" cy="598.7" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>-1e-5 flip 2.82: 0.1478 to 0.149</title></circle>
+<line x1="598.1" x2="598.1" y1="599.4" y2="599.4" stroke="#2a78d6" stroke-width="3"/><circle cx="598.1" cy="599.4" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>-1e-5 flip 4.24: 0.1457 to 0.1457</title></circle>
+<line x1="669.8" x2="669.8" y1="485.4" y2="483.9" stroke="#2a78d6" stroke-width="3"/><circle cx="669.8" cy="484.2" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>-1e-5 flip 4.81: 0.4877 to 0.4923</title></circle>
+<line x1="213.1" x2="213.1" y1="599.0" y2="598.6" stroke="#4a3aa7" stroke-width="3"/><circle cx="213.1" cy="599.0" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0 flip 1.09: 0.147 to 0.1481</title></circle>
+<line x1="430.8" x2="430.8" y1="598.8" y2="598.5" stroke="#4a3aa7" stroke-width="3"/><circle cx="430.8" cy="598.8" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0 flip 2.82: 0.1475 to 0.1485</title></circle>
+<line x1="647.2" x2="647.2" y1="598.7" y2="598.6" stroke="#4a3aa7" stroke-width="3"/><circle cx="647.2" cy="598.6" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0 flip 4.54: 0.1479 to 0.1481</title></circle>
+<line x1="224.5" x2="224.5" y1="599.0" y2="598.6" stroke="#eb6834" stroke-width="3"/><circle cx="224.5" cy="599.0" r="7" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>1e-5 flip 1.09: 0.147 to 0.1481</title></circle>
+<line x1="442.1" x2="442.1" y1="598.9" y2="598.6" stroke="#eb6834" stroke-width="3"/><circle cx="442.1" cy="598.8" r="7" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>1e-5 flip 2.82: 0.1473 to 0.1481</title></circle>
+<text x="16.0" y="746.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">family_referee.py evolution, flow_period solution 1</text>
+<text x="16.0" y="730.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="730.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the strength is read 1 to 7 % too high even for the exact solution</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="746" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
+</svg>

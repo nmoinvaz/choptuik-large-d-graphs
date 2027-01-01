@@ -102,6 +102,7 @@ C: the center and the core. With pictures: [center/](center/README.md)
 | [C010](center/C010-pole-at-complex-time.svg) | Beside every reversal of the field stands a pole at complex time, and its strength is 1 ÷ √(D − 1) | The center's pole beside each reversal has the derived strength 1/sqrt(D - 1), met with a median difference of 5e-5 at 250 states of solutions 1 to 5. | 1 to 5 | 3 to 11 | current |
 | [C011](center/C011-center-alone-bounces-back.svg) | The center's reversal by itself is a bounce. In the solutions a small field around the core leaves it standing | The center alone does not set the echo. A tiny push once per half echo allows other echo lengths; only a field that is smooth on the light cone picks one. | 2 to 5 | 3.5 to 6 | current |
 | [C012](center/C012-every-dot-is-a-flip.svg) | Every white dot is a flip. The tipping happens only once | The flip of the field at the center repeats twice in every echo. Leaving the solution is another event and happens once: after it the orange copy forms a black hole and the blue one fades. | 1 | 4 | current |
+| [C013](center/C013-pole-same-in-all-runs.svg) | Before the runs part, the pole beside each flip is the same in all three, so it cannot choose the way | The strength of the pole is 1/sqrt(D - 1), set by the dimension alone, and the pole is the same in the solution and in both copies while they are together. The sign of the small change decides which way the copy tips. | 1 | 4 | current |
 
 ## growth
 
