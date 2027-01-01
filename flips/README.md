@@ -129,3 +129,9 @@ At D 4 the exact flip is the straight line joining two rest points in Christodou
 The speed of the flip follows (1 - g^2)(sqrt(D - 1) + g) with nothing fitted; the largest miss falls from solution to solution: 0.147, 0.014, 0.002 for solutions 2, 3, 4 at D 4, and 0.017 and 0.002, 0.030 and 0.004, 0.027 and 0.012 for neighbors at D 3.5, 5, 6.
 
 ![F021: One formula gives the flip at D = 3.5, 4, 5 and 6](F021-one-formula-at-four-dimensions.svg)
+
+## F022 Both fields rest, flip, and rest again: Earth's magnetic field at irregular times, ours like a clock
+
+Both fields stay at one of two resting values and flip between them. Ours flips twice in every echo, at equal times, and by the equation of a small magnet in an outside field; Earth's flips come at irregular times and have another cause.
+
+![F022: Both fields rest, flip, and rest again: Earth's magnetic field at irregular times, ours like a clock](F022-earth-flips-and-ours.svg)
