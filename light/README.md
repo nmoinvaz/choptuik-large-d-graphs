@@ -165,3 +165,15 @@ In solutions 1 to 3 a hidden horizon lies at a complex distance both below and a
 A self-similar collapse with a steady rate kappa has infinitely many light rings exactly when kappa^2 > 8/(10 - D) (derived, confirmed with light rays); the centers of the echoing solutions run faster than that up to D 6.4 on average, but all their ring pairs lie near the first dip and are not the later ripples.
 
 ![L027: A center that never flipped would have light rings without end](L027-rings-without-end.svg)
+
+## L028 Where the light rings end, and where the horizon at complex distance ends
+
+A solution has light rings only while one number from the curvature, the boost after one turn around the center, is at most zero; that forecasts the ends of the last ring pairs without following light (solution 1 to 1e-5 in D, 2 to 4 to 0.001, 0.011, 0.007); the horizon at complex distance ends in the center's pole.
+
+![L028: Where the light rings end, and where the horizon at complex distance ends](L028-where-the-light-rings-end.svg)
+
+## L029 A self-similar core that never reverses has light rings without end
+
+All light rings of the echoing solutions lie in the first ripple of a steady core; the later ripples, without end when kappa^2 > 8/(10 - D), hold no ring of theirs.
+
+![L029: A self-similar core that never reverses has light rings without end](L029-real-rings-lie-in-first-ripple.svg)
