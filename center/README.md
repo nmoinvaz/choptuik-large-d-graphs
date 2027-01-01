@@ -69,3 +69,9 @@ The center's pole beside each reversal has the derived strength 1/sqrt(D - 1), m
 The center alone does not set the echo. A tiny push once per half echo allows other echo lengths; only a field that is smooth on the light cone picks one.
 
 ![C011: The center's reversal by itself is a bounce. In the solutions a small field around the core leaves it standing](C011-center-alone-bounces-back.svg)
+
+## C012 Every white dot is a flip. The tipping happens only once
+
+The flip of the field at the center repeats twice in every echo. Leaving the solution is another event and happens once: after it the orange copy forms a black hole and the blue one fades.
+
+![C012: Every white dot is a flip. The tipping happens only once](C012-every-dot-is-a-flip.svg)

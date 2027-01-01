@@ -135,3 +135,9 @@ Solution 2 joins another solution at a complex dimension. It is not one of ours:
 The slope keeps falling, by less each time. A constant plus one over the solution number fits at D 6, where the forecast 0.7196 met the solved 0.7198. At D 5 the same rule missed: forecast 0.7982, solved 0.8003.
 
 ![P022: Each further solution adds a little less size for the same extra time](P022-each-solution-adds-less-size.svg)
+
+## P023 How much longer the echo gets from one solution to the next: one line for all of them
+
+One rule gives the step between neighboring echoes from D 3.5 to 5.5 within 1.1 % from solution 3 on, with no number fitted to the steps. It fails below D 3.5. Its constant, taken from D = 6, is a conjecture.
+
+![P023: How much longer the echo gets from one solution to the next: one line for all of them](P023-one-line-for-every-step.svg)
