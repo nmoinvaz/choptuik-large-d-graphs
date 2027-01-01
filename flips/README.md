@@ -6,7 +6,7 @@ The field on the light cone: flips, rests, swings, the magnet. All topics: [INDE
 
 ## F001 On the light cone, solutions 2, 3 and 4 make the same flip. They differ only in how long they wait for the next one
 
-At D 4 solutions 2, 3 and 4 share one flip of the field on the light cone and differ only in how long the field rests between two flips.
+At D 4 solutions 2, 3 and 4 share one flip of the field on the light cone and differ only in how long the field keeps its steady rate between two flips.
 
 ![F001: On the light cone, solutions 2, 3 and 4 make the same flip. They differ only in how long they wait for the next one](F001-same-flip-longer-wait.svg)
 
@@ -18,13 +18,13 @@ One formula without a fitted number, w = 2 arcoth sqrt(D - 1), gives the flip th
 
 ## F003 An exact solution of Einstein's equations makes the flip that the higher echoing solutions share
 
-An exact solution of gravity with a scalar field rests, flips once and rests the other way round, and its flip is the one that solution 4 makes.
+An exact solution of gravity with a scalar field drifts steadily, flips once and drifts steadily the other way, and its flip is the one that solution 4 makes.
 
 ![F003: An exact solution of Einstein's equations makes the flip that the higher echoing solutions share](F003-exact-solution-flips-once.svg)
 
 ## F004 One family of exact solutions, set by one number c. It decides how long the field waits before it flips
 
-The closer the number c is to its critical value, the longer the field rests before it flips.
+The closer the number c is to its critical value, the longer the field waits before it flips.
 
 ![F004: One family of exact solutions, set by one number c. It decides how long the field waits before it flips](F004-one-number-sets-the-rest.svg)
 
@@ -66,7 +66,7 @@ The single hump in the swing of Choptuik's solution becomes two at D 3.20.
 
 ## F011 The swing of Choptuik's solution, from 60 dimensions down to almost 3
 
-Choptuik's solution makes one hump per half echo, highest between D 4 and 10 and never at rest, until it splits into two below D 3.2.
+Choptuik's solution makes one hump per half echo, highest between D 4 and 10 and never steady, until it splits into two below D 3.2.
 
 ![F011: The swing of Choptuik's solution, from 60 dimensions down to almost 3](F011-choptuik-swing-at-every-d.svg)
 
@@ -100,11 +100,11 @@ At every D from 4 to 60 the faster parts of the push are cut exponentially, at n
 
 ![F016: The filter is there at every D, and it cuts faster waves exponentially](F016-filter-cuts-fast-waves-exponentially.svg)
 
-## F017 The end of one flip runs into the start of the next, so the field never rests perfectly
+## F017 The end of one flip runs into the start of the next, so the field is never perfectly steady
 
 The two exact tails alone, with nothing fitted, give how far the field stays from rest across a whole rest; a small wave of one read-off strength accounts for most of what is left at the bottom.
 
-![F017: The end of one flip runs into the start of the next, so the field never rests perfectly](F017-one-flip-runs-into-the-next.svg)
+![F017: The end of one flip runs into the start of the next, so the field is never perfectly steady](F017-one-flip-runs-into-the-next.svg)
 
 ## F018 The small wave between flips swings from one sign to the other in even steps of the echo
 
@@ -130,8 +130,14 @@ The speed of the flip follows (1 - g^2)(sqrt(D - 1) + g) with nothing fitted; th
 
 ![F021: One formula gives the flip at D = 3.5, 4, 5 and 6](F021-one-formula-at-four-dimensions.svg)
 
-## F022 Both fields rest, flip, and rest again: Earth's magnetic field at irregular times, ours like a clock
+## F022 Both fields keep one direction, flip, and keep the other: Earth's magnetic field at irregular times, ours like a clock
 
 Both fields stay at one of two resting values and flip between them. Ours flips twice in every echo, at equal times, and by the equation of a small magnet in an outside field; Earth's flips come at irregular times and have another cause.
 
-![F022: Both fields rest, flip, and rest again: Earth's magnetic field at irregular times, ours like a clock](F022-earth-flips-and-ours.svg)
+![F022: Both fields keep one direction, flip, and keep the other: Earth's magnetic field at irregular times, ours like a clock](F022-earth-flips-and-ours.svg)
+
+## F023 Between two flips the field keeps moving, and it is gravity that stands still
+
+What is steady between two flips is the rate of the field and the strength of gravity, not the field. At a flip gravity falls from 1/(D - 2) to 1/(D - 2)^2, derived from the exact flip; solution 6 meets it within 1 part in 75,000 at D 4.
+
+![F023: Between two flips the field keeps moving, and it is gravity that stands still](F023-field-moves-gravity-stands-still.svg)

@@ -138,7 +138,7 @@ Every pair of light rings found for solutions 1 to 4 ends at the D where light s
 
 ## L023 The longer an echoing solution waits, the more often light goes around in it
 
-At one D the turns of light on the steady ring grow in a straight line with the time the field rests, less steeply at higher D.
+At one D the turns of light on the steady ring grow in a straight line with the time between two flips, less steeply at higher D.
 
 ![L023: The longer an echoing solution waits, the more often light goes around in it](L023-longer-wait-more-turns.svg)
 

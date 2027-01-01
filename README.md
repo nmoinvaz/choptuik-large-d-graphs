@@ -57,7 +57,7 @@ The echo periods of solutions 1 to 7 follow from the equations at infinite D alo
 
 ### F001 On the light cone, solutions 2, 3 and 4 make the same flip. They differ only in how long they wait for the next one
 
-At D 4 solutions 2, 3 and 4 share one flip of the field on the light cone and differ only in how long the field rests between two flips.
+At D 4 solutions 2, 3 and 4 share one flip of the field on the light cone and differ only in how long the field keeps its steady rate between two flips.
 
 ![F001: On the light cone, solutions 2, 3 and 4 make the same flip. They differ only in how long they wait for the next one](flips/F001-same-flip-longer-wait.svg)
 
