@@ -57,3 +57,9 @@ Up to a squash of 16 % the collapse gets more squashed at the size of linear the
 Started near solution 2 or 3 and tuned in one number, the collapse ends on the uniform collapse: three calculated numbers are met with nothing fitted. The one number only tuned where the collapse was aimed.
 
 ![K009: Tuned in one number, a collapse near solution 2 or 3 runs onto the homogeneous collapse](K009-runs-end-on-uniform-collapse.svg)
+
+## K010 No collapse stays on Choptuik's solution: half end in a black hole, half in nothing at all
+
+Close to the threshold every collapse leaves Choptuik's solution. A little more field ends in a black hole, a little less spreads out. The closer the start, the longer it stays.
+
+![K010: No collapse stays on Choptuik's solution: half end in a black hole, half in nothing at all](K010-black-hole-or-nothing.svg)
