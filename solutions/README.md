@@ -129,3 +129,9 @@ The backward twin of the misfit's turning arrow grows as 1 - 13.5/omega^2: 0.50 
 A lost part grows with exp of the field's energy at the center summed over the phase and divided by omega. The second harmonic of the inverse factor over its mean gives 0.494, 0.587, 0.629 and 0.702 at solutions 5, 8, 10 and 15, where 0.50, 0.60, 0.64 and 0.73 were read. On a line of the map 0.02 to 0.04 more is read above 9.
 
 ![S021: The backward arrow can be calculated from the field at the center alone, with nothing fitted](S021-backward-arrow-from-the-center.svg)
+
+## S022 What is still missing is one vector for each solution, and it moves along a smooth curve
+
+The derivation leaves one length and one angle open for each solution. From 1 to 50 the logarithm of the length goes from 2.83 to 8.90 and levels off, the angle from -1.10 to -1.56 turns. The curve is smooth, so a formula can be looked for. It is read from the solved solutions, not derived.
+
+![S022: What is still missing is one vector for each solution, and it moves along a smooth curve](S022-missing-vector-on-a-spiral.svg)
