@@ -141,3 +141,9 @@ The slope keeps falling, by less each time. A constant plus one over the solutio
 One rule gives the step between neighboring echoes from D 3.5 to 5.5 within 1.1 % from solution 3 on, with no number fitted to the steps. It fails below D 3.5. Its constant, taken from D = 6, is a conjecture.
 
 ![P023: How much longer the echo gets from one solution to the next: one line for all of them](P023-one-line-for-every-step.svg)
+
+## P024 Solution 7's echo was forecast before its value was read, and it landed there
+
+The step from solution 6 to 7 was forecast as 1.9161 at D 6 and 1.3793 at D 7, and the solved values are 1.9168 and 1.3797. The steps climb toward the rule 8 w0/(D - 2).
+
+![P024: Solution 7's echo was forecast before its value was read, and it landed there](P024-solution-seven-lands-on-forecast.svg)
