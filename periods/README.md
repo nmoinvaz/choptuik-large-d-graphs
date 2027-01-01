@@ -111,3 +111,9 @@ Solutions 2, 3 and 4 have singular points at complex D beside the real axis, Cho
 The step dips (14.4 at D 20) and then heads for 16. What the scaling law has too much depends on the solution number alone at D 9 to 28 and dies out.
 
 ![P018: The step from one solution's period to the next heads for 16](P018-step-dips-then-heads-for-16.svg)
+
+## P019 The phase missing from the scaling law is a sum of two logarithms
+
+One formula with three fitted numbers repairs the calculated law at low D: the miss of the period falls from up to 8 % to at most 0.2 % at D 9 to 34 for solutions 4 to 11.
+
+![P019: The phase missing from the scaling law is a sum of two logarithms](P019-missing-phase-is-two-logarithms.svg)
