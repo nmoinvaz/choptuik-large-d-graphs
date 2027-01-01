@@ -291,3 +291,9 @@ The field of a solution is itself a mode that neither grows nor decays. So each 
 At D = 5 the six solutions have 1, 3, 5, 7, 9 and 11 growing modes, all real. The half-turn rule, with two constants set at D = 4 from solutions 2 to 4, gives every rate of solution 6 within 2.7 %.
 
 ![G048: Solution 6 has eleven ways to grow: each further solution adds two](G048-solution-6-eleven-growing-modes.svg)
+
+## G049 What the half-turn rule misses depends on the growth rate, not on the solution
+
+The constants of the half-turn rule are two functions of the growth rate alone at D 4 and 5: all solutions from 3 up fall on the same two curves within 0.015. At D 6 they do not.
+
+![G049: What the half-turn rule misses depends on the growth rate, not on the solution](G049-one-curve-for-all-solutions.svg)
