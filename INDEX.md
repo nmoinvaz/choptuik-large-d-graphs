@@ -205,6 +205,7 @@ L: light rays, light rings, turns of light. With pictures: [light/](light/README
 | [L028](light/L028-where-the-light-rings-end.svg) | Where the light rings end, and where the horizon at complex distance ends | A solution has light rings only while one number from the curvature, the boost after one turn around the center, is at most zero; that forecasts the ends of the last ring pairs without following light (solution 1 to 1e-5 in D, 2 to 4 to 0.001, 0.011, 0.007); the horizon at complex distance ends in the center's pole. | 1 to 4 | 3.3 to 4.23 | current |
 | [L029](light/L029-real-rings-lie-in-first-ripple.svg) | A self-similar core that never reverses has light rings without end | All light rings of the echoing solutions lie in the first ripple of a steady core; the later ripples, without end when kappa^2 > 8/(10 - D), hold no ring of theirs. | 1 to 4 | 3.2 to 3.9 | current |
 | [L030](light/L030-collapsing-radiation-has-no-ring.svg) | A collapsing fluid has no light ring | Light circles only where V is level. It never is, so the critical collapse of a fluid, radiation (k = 1/3) among them, keeps no light ring. | fluid, Evans and Coleman | 4 | current |
+| [L031](light/L031-rings-end-closer-to-four.svg) | Each further solution holds light closer to four dimensions, but so far none holds it at four | The last pair of light rings ends at a D that comes closer to 4 with each solution, 0.537, 0.260, 0.130 and 0.073 below it. Whether the ends stay below 4 is open. | 1 2 3 4 5 | 3.05 to 4 | current |
 
 ## waves
 

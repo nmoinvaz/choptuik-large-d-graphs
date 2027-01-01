@@ -183,3 +183,9 @@ All light rings of the echoing solutions lie in the first ripple of a steady cor
 Light circles only where V is level. It never is, so the critical collapse of a fluid, radiation (k = 1/3) among them, keeps no light ring.
 
 ![L030: A collapsing fluid has no light ring](L030-collapsing-radiation-has-no-ring.svg)
+
+## L031 Each further solution holds light closer to four dimensions, but so far none holds it at four
+
+The last pair of light rings ends at a D that comes closer to 4 with each solution, 0.537, 0.260, 0.130 and 0.073 below it. Whether the ends stay below 4 is open.
+
+![L031: Each further solution holds light closer to four dimensions, but so far none holds it at four](L031-rings-end-closer-to-four.svg)
