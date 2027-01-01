@@ -327,3 +327,9 @@ Choptuik's solution balances gravity against the spreading of the field. A littl
 A kink on the light cone grows unless it is smoother than s = (D - 2) Delta/(8 arcoth sqrt(D - 1)). By the rule for the step of the echo this limit rises by exactly 2 a solution from D 6 up; computed: 1.992 and 1.998 at D 6.
 
 ![G054: Each further solution asks for a smoother disturbance, in six dimensions by two steps every time](G054-smoothness-needed-per-solution.svg)
+
+## G055 The thirteen ways solution 7 can grow were predicted before its numbers were opened
+
+The half-turn rule, with its curves read from solutions 4 to 6 at the same D, gives all 13 rates of solution 7 within 0.40 % at D 5 and 1.5 % at D 6. Three rates at D 5 had been seen before, none at D 6. At D 6 the slow rates of solutions 4 and 5 are not settled, so fewer are used.
+
+![G055: The thirteen ways solution 7 can grow were predicted before its numbers were opened](G055-thirteen-rates-of-solution-seven-forecast.svg)
