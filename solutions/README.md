@@ -141,3 +141,9 @@ The derivation leaves one length and one angle open for each solution. From 1 to
 Each idea has three constants, set by solutions 8 to 30. At 100 the form without a growing term misses by 0.83, the one with the frequency by 0.21, the one with the swing of the field at the center by 0.08. The derivation by hand gives no such term, so the two disagree.
 
 ![S023: A growing term is missing from our derivation, and the swing at the center fits it best](S023-growing-term-is-missing.svg)
+
+## S024 The difference: what each idea gets wrong, solution by solution
+
+Idea minus data for the open length, constants from solutions 8 to 30. The form with the swing of the field at the center ends 0.08 off at 100 and bends toward level, the frequency form 0.21 off and still sinking. Below solution 8 both are too large, 0.27 at 3: a piece that dies out quickly is missing too.
+
+![S024: The difference: what each idea gets wrong, solution by solution](S024-what-each-idea-gets-wrong.svg)
