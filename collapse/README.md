@@ -81,3 +81,9 @@ In a collapse just below the threshold a clock at the center runs at 28 % of its
 After a collapse that spreads out, spacetime at the center is undisturbed again, but a clock there has lost time that it never gets back. When a black hole forms the loss goes on.
 
 ![K013: The distortion goes away with the field, but the clock at the center stays behind for good](K013-clock-stays-behind-for-good.svg)
+
+## K014 After the collapse the center is the youngest place: its clock has lost the most time
+
+After a collapse that spreads out, clocks near the center have lost more time than those farther out. The center has aged the least.
+
+![K014: After the collapse the center is the youngest place: its clock has lost the most time](K014-center-is-the-youngest-place.svg)

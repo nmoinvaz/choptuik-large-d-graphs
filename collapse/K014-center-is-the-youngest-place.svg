@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="584" viewBox="0 0 900 584" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="900" height="584" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">After the collapse the center is the youngest place: its clock has lost the most time</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Time lost by clocks standing still at each distance, after the field has come in and flown out again. Four dimensions, full equations.</text>
+<line x1="76.0" y1="118.0" x2="76.0" y2="478.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="493.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="336.0" y1="118.0" x2="336.0" y2="478.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="336.0" y="493.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="596.0" y1="118.0" x2="596.0" y2="478.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="596.0" y="493.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="856.0" y1="118.0" x2="856.0" y2="478.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="856.0" y="493.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">30</text>
+<line x1="76.0" y1="478.0" x2="856.0" y2="478.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="482.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="76.0" y1="406.0" x2="856.0" y2="406.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="410.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="76.0" y1="334.0" x2="856.0" y2="334.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="338.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="76.0" y1="262.0" x2="856.0" y2="262.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="266.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="76.0" y1="190.0" x2="856.0" y2="190.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="194.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="76.0" y1="118.0" x2="856.0" y2="118.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="122.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="76.0" y1="478.0" x2="856.0" y2="478.0" stroke="#52514e" stroke-width="1"/>
+<line x1="76.0" y1="118.0" x2="76.0" y2="478.0" stroke="#52514e" stroke-width="1"/>
+<text x="466.0" y="512.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">distance from the center</text>
+<text x="45.2" y="298.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 45.2 298.0)">time lost against a clock far away</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="4" points="76.3,161.6 84.6,173.2 92.9,195.9 101.2,220.0 109.5,242.1 117.9,261.5 126.2,278.1 134.5,292.2 142.8,304.1 151.1,314.4 159.5,323.4 167.8,331.4 176.1,338.5 184.4,344.9 192.7,350.7 201.1,356.0 209.4,360.9 217.7,365.4 226.0,369.6 234.3,373.6 242.7,377.3 251.0,380.8 259.3,384.0 267.6,387.2 275.9,390.1 284.3,393.0 292.6,395.6 300.9,398.2 309.2,400.7 317.5,403.1 325.9,405.3 334.2,407.5 342.5,409.6 350.8,411.6 359.1,413.6 367.5,415.5 375.8,417.3 384.1,419.1 392.4,420.8 400.7,422.5 409.1,424.1 417.4,425.7 425.7,427.2 434.0,428.7 442.3,430.1 450.7,431.5 459.0,432.8 467.3,434.0 475.6,435.1 483.9,436.2 492.3,437.2 500.6,438.2 508.9,439.2 517.2,440.2 525.5,441.1 533.9,442.0 542.2,442.8 550.5,443.6 558.8,444.4 567.1,445.2 575.5,445.9 583.8,446.5 592.1,447.2 600.4,447.8 608.7,448.4 617.1,449.0 625.4,449.5 633.7,450.0 642.0,450.5 650.3,450.9 658.7,451.3 667.0,451.7 675.3,452.1 683.6,452.4 691.9,452.8 700.3,453.1 708.6,453.5 716.9,453.8 725.2,454.1 733.5,454.4 741.9,454.7 750.2,455.0 758.5,455.3 766.8,455.5 775.1,455.8 783.5,456.1 791.8,456.3 800.1,456.6 808.4,456.8 816.7,457.1 825.1,457.3 833.4,457.5 841.7,457.8 850.0,458.0"/>
+<circle cx="76.3" cy="161.6" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="88.3" y="151.6" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">center: 8.8 lost</text>
+<circle cx="209.4" cy="360.9" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="221.4" y="350.9" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">3.3 lost</text>
+<circle cx="592.1" cy="447.2" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="604.1" y="437.2" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">where the field started: 0.9 lost</text>
+<text x="16.0" y="572.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">own evolution in polar slicing, 3200 points</text>
+<text x="16.0" y="556.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="556.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; one unit of time is the time light needs for one unit of distance; the run lasts 43.6</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="572" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
+</svg>
