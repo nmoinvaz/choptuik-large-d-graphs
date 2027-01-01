@@ -297,3 +297,9 @@ At D = 5 the six solutions have 1, 3, 5, 7, 9 and 11 growing modes, all real. Th
 The constants of the half-turn rule are two functions of the growth rate alone at D 4 and 5: all solutions from 3 up fall on the same two curves within 0.015. At D 6 they do not.
 
 ![G049: What the half-turn rule misses depends on the growth rate, not on the solution](G049-one-curve-for-all-solutions.svg)
+
+## G050 Two different shifts: between solutions, and inside one solution
+
+The shift by two compares two kinds of ripples on one and the same solution: those of a weak field and those of the solution itself, which grow faster by exactly 2. It is not the distance between solutions.
+
+![G050: Two different shifts: between solutions, and inside one solution](G050-two-different-shifts.svg)
