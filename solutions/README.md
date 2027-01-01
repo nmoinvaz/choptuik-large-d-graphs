@@ -99,3 +99,9 @@ What smooth and analytic mean for the solutions: only the third kind is looked f
 The misfit is a complex number, drawn as an arrow. Around each solution it turns exactly once, always the same way, and around the edge of the computed area five times. So that area holds five solutions, unless two that turn opposite ways hide in one cell of the grid.
 
 ![S016: Walk once around the shaded area and the arrow turns five times: there are five solutions inside](S016-misfit-as-an-arrow.svg)
+
+## S017 Left of the solutions the misfit is the sum of two arrows. Right of them it is more than that
+
+A sum of two arrows must swell by coth(half the logarithm), nothing fitted. At shorter periods solutions 3 to 5 follow this within 1 to 15 % up to -0.7. At longer periods the misfit swells about twice as much, so one more term or a changed arrow is at work there.
+
+![S017: Left of the solutions the misfit is the sum of two arrows. Right of them it is more than that](S017-misfit-against-two-arrows.svg)
