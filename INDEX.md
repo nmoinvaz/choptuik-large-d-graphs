@@ -29,6 +29,7 @@ P: the echo period: against D, against the solution number, formulas for it. Wit
 | [P015](periods/P015-one-more-turn-per-solution.svg) | One rule ties the echo to the field at the center: every solved solution lies on its curve, but nothing yet says where on it | The waves in the resting regions gain one full turn from each solution to the next, which ties the size of the field at the center to the length of the echo; a second rule is still missing. | 2 to 5 | 4 to 6 | current |
 | [P016](periods/P016-derived-formula-miss.svg) | Our formula for the length of the echo, derived with nothing fitted: how far it misses | With nothing fitted, the series derived at infinite D gives the periods of solutions 1 to 7 within 0.02 % down to D 3.15, 4.3, 6, 5.5, 6, 7.4 and 9.3, and ever better above; below those D it stops working. | 1 to 7 | 3.15 to 60 | current |
 | [P017](periods/P017-hidden-points-stop-the-formula.svg) | Why our formula stops at low D: hidden points beside the real dimensions, where it breaks | Solutions 2, 3 and 4 have singular points at complex D beside the real axis, Choptuik's solution has none in reach, and the derived formula works only above them. | 1 to 4 | 3 to 7 | current |
+| [P018](periods/P018-step-dips-then-heads-for-16.svg) | The step from one solution's period to the next heads for 16 | The step dips (14.4 at D 20) and then heads for 16. What the scaling law has too much depends on the solution number alone at D 9 to 28 and dies out. | 2 to 11 | 11 to 28 | current |
 
 ## solutions
 

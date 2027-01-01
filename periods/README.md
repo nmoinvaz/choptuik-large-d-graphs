@@ -105,3 +105,9 @@ With nothing fitted, the series derived at infinite D gives the periods of solut
 Solutions 2, 3 and 4 have singular points at complex D beside the real axis, Choptuik's solution has none in reach, and the derived formula works only above them.
 
 ![P017: Why our formula stops at low D: hidden points beside the real dimensions, where it breaks](P017-hidden-points-stop-the-formula.svg)
+
+## P018 The step from one solution's period to the next heads for 16
+
+The step dips (14.4 at D 20) and then heads for 16. What the scaling law has too much depends on the solution number alone at D 9 to 28 and dies out.
+
+![P018: The step from one solution's period to the next heads for 16](P018-step-dips-then-heads-for-16.svg)
