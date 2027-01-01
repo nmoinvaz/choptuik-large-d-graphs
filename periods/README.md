@@ -102,7 +102,7 @@ With nothing fitted, the series derived at infinite D gives the periods of solut
 
 ## P017 Why our formula stops at low D: hidden points beside the real dimensions, where it breaks
 
-Solutions 2, 3 and 4 have singular points at complex D beside the real axis, Choptuik's solution has none in reach, and the derived formula works only above them.
+Solutions 2, 3 and 4 have singular points at complex D beside the real axis, Choptuik's solution has none in reach, and the derived formula works only above them. **Status: replaced by P021.**
 
 ![P017: Why our formula stops at low D: hidden points beside the real dimensions, where it breaks](P017-hidden-points-stop-the-formula.svg)
 
@@ -123,3 +123,9 @@ One formula with three fitted numbers repairs the calculated law at low D: the m
 Besides its echo each solution carries one number, the size left over in the scaling law, that is the same at D 9 to 34 as at infinite D. Changing it by 5 percent makes the fit nearly twice as bad.
 
 ![P020: At D = 9 to 34 each solution still has the number that it has at D = infinity](P020-each-solution-keeps-its-number.svg)
+
+## P021 Once around a point at complex dimension, solution 2 has turned into another solution
+
+Solution 2 joins another solution at a complex dimension. It is not one of ours: back at dimension 4 its echo and its field are complex.
+
+![P021: Once around a point at complex dimension, solution 2 has turned into another solution](P021-solution-2-joins-a-complex-one.svg)
