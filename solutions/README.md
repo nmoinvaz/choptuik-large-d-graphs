@@ -123,3 +123,9 @@ On the line where the resting and the turning arrow are equally long, the sum of
 The backward twin of the misfit's turning arrow grows as 1 - 13.5/omega^2: 0.50 at solution 5, 0.64 at 10. Five values between 9 and 11, unseen when the curve was written, lie within 0.02. So the ratio comes close to 1 and does not reach it, if the curve holds beyond 15.
 
 ![S020: The ellipse gets flatter from solution to solution. By the formula it never closes](S020-ellipse-gets-flatter.svg)
+
+## S021 The backward arrow can be calculated from the field at the center alone, with nothing fitted
+
+A lost part grows with exp of the field's energy at the center summed over the phase and divided by omega. The second harmonic of the inverse factor over its mean gives 0.494, 0.587, 0.629 and 0.702 at solutions 5, 8, 10 and 15, where 0.50, 0.60, 0.64 and 0.73 were read. On a line of the map 0.02 to 0.04 more is read above 9.
+
+![S021: The backward arrow can be calculated from the field at the center alone, with nothing fitted](S021-backward-arrow-from-the-center.svg)
