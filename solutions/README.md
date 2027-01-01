@@ -189,3 +189,9 @@ Open length of the far arm, as a logarithm, at solutions 8, 12, 16, 20 and 28. T
 The center of each solution at infinite D is a curve; its steepest slope against a light ray's is 0.772, 0.915, 0.963 and 0.967 at solutions 1, 5, 50 and 100. The mean square of the field gives the same slope through Halldorsson's exact curve within 0.0003 at all 60. The calculated limit is 0.973, so the corners stay round.
 
 ![S031: Higher solutions get sharper, but they never become a zigzag of light](S031-sharper-but-never-a-zigzag.svg)
+
+## S032 The near arm grows in step with the number of the solution
+
+Size of the part that starts near the center, infinite D, with the error of finite order taken out: 2.63 times the number of the solution within 3 percent from 8 to 50 (free power 1.01 +- 0.03). As read at finite order the power was 1.18. Found in the data, not derived; 75 and 100 are forecasts.
+
+![S032: The near arm grows in step with the number of the solution](S032-near-arm-grows-in-step.svg)

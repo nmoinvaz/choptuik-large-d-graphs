@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="572" viewBox="0 0 900 572" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="900" height="572" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The near arm grows in step with the number of the solution</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Infinite dimension. One of the two vectors that cancel at every solution: the one that starts near the center, with the error of finite order taken out.</text>
+<line x1="86.0" y1="452.0" x2="646.0" y2="452.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="456.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0</text>
+<line x1="86.0" y1="391.7" x2="646.0" y2="391.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="395.7" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">50</text>
+<line x1="86.0" y1="331.3" x2="646.0" y2="331.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="335.3" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">100</text>
+<line x1="86.0" y1="271.0" x2="646.0" y2="271.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="275.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">150</text>
+<line x1="86.0" y1="210.6" x2="646.0" y2="210.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="214.6" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">200</text>
+<line x1="86.0" y1="150.3" x2="646.0" y2="150.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="154.3" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">250</text>
+<text x="86.0" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">0</text>
+<text x="189.7" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">20</text>
+<text x="293.4" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">40</text>
+<text x="397.1" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">60</text>
+<text x="500.8" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">80</text>
+<text x="604.5" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">100</text>
+<line x1="86.0" y1="452.0" x2="646.0" y2="452.0" stroke="#52514e" stroke-width="1"/>
+<text x="366.0" y="498.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the solution</text>
+<text x="34" y="277.0" font-size="14" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 34 277.0)">length of the near arm</text>
+<line x1="86.0" y1="452.0" x2="345.3" y2="293.2" stroke="#0b0b0b" stroke-width="2"/><line x1="345.3" y1="293.2" x2="625.3" y2="121.6" stroke="#0b0b0b" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="127.5" y1="429.1" x2="127.5" y2="424.1" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="127.5" cy="426.7" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="138.5" y="441.7" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">8</text>
+<line x1="148.2" y1="417.9" x2="148.2" y2="410.3" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="148.2" cy="414.3" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="159.2" y="429.3" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">12</text>
+<line x1="169.0" y1="406.2" x2="169.0" y2="396.0" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="169.0" cy="401.4" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="180.0" y="416.4" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">16</text>
+<line x1="189.7" y1="394.5" x2="189.7" y2="381.8" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="189.7" cy="388.5" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="200.7" y="403.5" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">20</text>
+<line x1="231.2" y1="372.4" x2="231.2" y2="354.8" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="231.2" cy="364.0" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="242.2" y="379.0" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">28</text>
+<line x1="272.7" y1="346.5" x2="272.7" y2="323.1" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="272.7" cy="335.4" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="283.7" y="350.4" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">36</text>
+<line x1="345.3" y1="306.8" x2="345.3" y2="274.7" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="345.3" cy="291.5" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="356.3" y="306.5" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="normal">50</text>
+<circle cx="474.9" cy="213.7" r="8" fill="#fcfcfb" stroke="#eb6834" stroke-width="2.6"/>
+<text x="487.9" y="228.7" font-size="13" fill="#eb6834" text-anchor="start" font-weight="normal">75</text>
+<circle cx="604.5" cy="134.3" r="8" fill="#fcfcfb" stroke="#eb6834" stroke-width="2.6"/>
+<text x="617.5" y="149.3" font-size="13" fill="#eb6834" text-anchor="start" font-weight="normal">100</text>
+<text x="672.0" y="162.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">dots: measured</text>
+<text x="672.0" y="183.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">bars: 10 % either way</text>
+<text x="672.0" y="204.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<text x="672.0" y="225.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">line: 2.63 times the number</text>
+<text x="672.0" y="246.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<text x="672.0" y="267.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">rings: written down before</text>
+<text x="672.0" y="288.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">they are measured tonight</text>
+<text x="16.0" y="560.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">sizes: a_k of solver/inner_conv/limit_next.py and the far arm from arms_apart.py (branch wip/i1326-arms), taken to zero order error</text>
+<text x="16.0" y="544.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="544.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">found in the data at solutions 8 to 50, not derived. The correction was fitted at solution 8 and used at all</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="560" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
