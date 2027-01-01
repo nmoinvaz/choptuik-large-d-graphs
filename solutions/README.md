@@ -136,11 +136,11 @@ The derivation leaves one length and one angle open for each solution. From 1 to
 
 ![S022: What is still missing is one vector for each solution, and it moves along a smooth curve](S022-missing-vector-on-a-spiral.svg)
 
-## S023 A growing term is missing from our derivation
+## S023 The open length turns back at solution 45, and a smooth start alone does not do that
 
-Each idea has three constants, set by solutions 8 to 30. At 100 the form without a growing term misses by 0.83, with the frequency by 0.21, with the swing of the field at the center by 0.08. With two dying terms added the last two do equally well, so the shape of the growing term is open.
+Each idea has three constants, set by solutions 8 to 30. At 100 the form that only levels off misses by 0.83, those with a part that pulls back by 0.21 and 0.08. That part is no term of its own: it is most likely the far arm, whose length grows again beyond omega 7.3.
 
-![S023: A growing term is missing from our derivation](S023-growing-term-is-missing.svg)
+![S023: The open length turns back at solution 45, and a smooth start alone does not do that](S023-open-length-turns-back.svg)
 
 ## S024 The difference: what each idea gets wrong, solution by solution
 
