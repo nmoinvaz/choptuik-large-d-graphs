@@ -111,3 +111,9 @@ At D 4 the least rate of the center between two reversals falls with the number 
 The pointed curves of C017 are the slope of the field. The turn itself takes 0.37 from fast moment to fast moment for solutions 4 to 6, while the stretch between turns grows, so higher solutions look more pointed.
 
 ![C018: The same echo, seen twice: the field, and how fast it moves](C018-field-and-its-speed.svg)
+
+## C019 Stretched to the same length, the quiet stretches of solutions 4, 5 and 6 become one curve in their middle
+
+In the middle of a quiet stretch the speed of the center depends only on the share of the way that is over. Forecast, then found, for solutions 4 to 6 at D 5 and for 5 and 6 at D 6. Not derived. The speed is not one function of itself: at the same speed the slopes differ by 50 %.
+
+![C019: Stretched to the same length, the quiet stretches of solutions 4, 5 and 6 become one curve in their middle](C019-quiet-stretches-share-one-curve.svg)
