@@ -63,3 +63,9 @@ Started near solution 2 or 3 and tuned in one number, the collapse ends on the u
 Close to the threshold every collapse leaves Choptuik's solution. A little more field ends in a black hole, a little less spreads out. The closer the start, the longer it stays.
 
 ![K010: No collapse stays on Choptuik's solution: half end in a black hole, half in nothing at all](K010-black-hole-or-nothing.svg)
+
+## K011 The energy is never lost: it flies out again, or part of it stays behind in a black hole
+
+Below the threshold of black-hole formation all the energy of the pulse leaves the center again at the speed of light; the total stays within 0.1 %. Above it part of the energy is trapped.
+
+![K011: The energy is never lost: it flies out again, or part of it stays behind in a black hole](K011-energy-is-never-lost.svg)

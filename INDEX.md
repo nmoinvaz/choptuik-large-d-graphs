@@ -256,6 +256,7 @@ K: tuned collapses, squashed collapses, the critical exponent, why nature picks 
 | [K008](collapse/K008-squash-grows-as-theory-says.svg) | A slightly squashed collapse gets more squashed as fast as the simple theory says | Up to a squash of 16 % the collapse gets more squashed at the size of linear theory within 3 %, neither slowed nor sped up; both finer grids confirm it up to 1.3 % at D 3.5 and 6 % at D 3.4. | 1 | 3.4, 3.5 | current |
 | [K009](collapse/K009-runs-end-on-uniform-collapse.svg) | Tuned in one number, a collapse near solution 2 or 3 runs onto the homogeneous collapse | Started near solution 2 or 3 and tuned in one number, the collapse ends on the uniform collapse: three calculated numbers are met with nothing fitted. The one number only tuned where the collapse was aimed. | 2, 3 | 4 | current |
 | [K010](collapse/K010-black-hole-or-nothing.svg) | No collapse stays on Choptuik's solution: half end in a black hole, half in nothing at all | Close to the threshold every collapse leaves Choptuik's solution. A little more field ends in a black hole, a little less spreads out. The closer the start, the longer it stays. | 1 | 4 | current |
+| [K011](collapse/K011-energy-is-never-lost.svg) | The energy is never lost: it flies out again, or part of it stays behind in a black hole | Below the threshold of black-hole formation all the energy of the pulse leaves the center again at the speed of light; the total stays within 0.1 %. Above it part of the energy is trapped. | none | 4 | current |
 
 ## echofree
 
