@@ -117,3 +117,9 @@ The pointed curves of C017 are the slope of the field. The turn itself takes 0.3
 In the middle of a quiet stretch the speed of the center depends only on the share of the way that is over. Forecast, then found, for solutions 4 to 6 at D 5 and for 5 and 6 at D 6. Not derived. The speed is not one function of itself: at the same speed the slopes differ by 50 %.
 
 ![C019: Stretched to the same length, the quiet stretches of solutions 4, 5 and 6 become one curve in their middle](C019-quiet-stretches-share-one-curve.svg)
+
+## C020 Solution 7 was not solved when this pattern was found. It falls on the same curve, and its slowest moment was predicted
+
+A blind test of C019. All four forecasts of the curve hold within 0.008, and the slowest rate at D 5 is 1.3107 where 1.311 was written down. Two ideas for the cause failed: a steady push on the center, and a boost angle that grows evenly.
+
+![C020: Solution 7 was not solved when this pattern was found. It falls on the same curve, and its slowest moment was predicted](C020-solution-seven-meets-shared-curve.svg)
