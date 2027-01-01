@@ -51,3 +51,9 @@ A map of which results explain each other and which eight links were missing on 
 What happens is known almost everywhere; the main open question is what sets the length of the echo at low D, where one of two rules is found.
 
 ![M008: The big picture: six questions about collapsing fields, and how far we are](M008-the-big-picture.svg)
+
+## M009 What is tied to what in the repeating collapse solutions
+
+The period, the dimension and the solution number hold most of the map together. Light rings and the waves on them form a group of their own. Two open lines lead to the collapse at the threshold.
+
+![M009: What is tied to what in the repeating collapse solutions](M009-map-of-relations.svg)
