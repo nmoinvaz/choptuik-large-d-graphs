@@ -111,3 +111,9 @@ A sum of two arrows must swell by coth(half the logarithm), nothing fitted. At s
 The misfit at D = infinity is a resting arrow, one that turns once per solution, and one that turns backward, 0.35 to 0.50 as long and growing with the number. With all three 2 to 5 % is left (9 % where resting and turning are equal), with two up to 45 %. The calculated length ratio then holds on both sides.
 
 ![S018: The turning arrow has a backward twin: its tip runs on an ellipse, not on a circle](S018-turning-arrow-runs-on-ellipse.svg)
+
+## S019 Three arrows, head to tail: each time the last tip comes back to the start, there is a solution
+
+On the line where the resting and the turning arrow are equally long, the sum of the three is zero at solutions 3, 4 and 5 and nowhere between. The three arrows leave 3 % of the computed misfit over.
+
+![S019: Three arrows, head to tail: each time the last tip comes back to the start, there is a solution](S019-three-arrows-in-motion.svg)
