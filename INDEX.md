@@ -148,6 +148,7 @@ G: growing modes of round disturbances, growth lines, counts, dots that meet. Wi
 | [G043](growth/G043-growing-modes-half-turns-apart.svg) | The ways an echoing solution can grow come half a turn apart | Counted in half turns of the phase of the waves inside the solution, the growing modes of solutions 2, 3 and 4 near D 4 lie one half turn apart on one line, with nothing fitted. | 2 to 4 | 4, 4.13 | current |
 | [G044](growth/G044-growing-modes-around-a-circle.svg) | The ways to grow land close to one line, first on one side, then on the other | The same fact as G043 in the round: each further growing mode of a solution turns the phase by half a turn, so the modes alternate between two opposite directions that solutions 2, 3 and 4 share. | 2 to 4 | 4, 4.13 | current |
 | [G045](growth/G045-turn-left-over-by-the-rule.svg) | What the half-turn rule still misses is the same for all three solutions, and only for fast growth | After one half turn per way to grow, nothing is left up to a growth rate of about 2.45; above it an extra turn sets in that depends on the growth rate and not on the solution. | 2 to 4 | 4, 4.13 | current |
+| [G046](growth/G046-growth-rates-follow-half-turns.svg) | The growing modes of the higher solutions come half a turn of a wave apart, and solution k has 2k - 1 of them | Every way to grow was found, 3, 5, 7 for solutions 2, 3, 4, all real. The lines were written down before the dots. One half turn of a wave adds one way to grow. | 2 to 5 | 3.3 to 7 | current |
 
 ## nonround
 

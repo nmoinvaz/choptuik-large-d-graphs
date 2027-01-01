@@ -273,3 +273,9 @@ The same fact as G043 in the round: each further growing mode of a solution turn
 After one half turn per way to grow, nothing is left up to a growth rate of about 2.45; above it an extra turn sets in that depends on the growth rate and not on the solution.
 
 ![G045: What the half-turn rule still misses is the same for all three solutions, and only for fast growth](G045-turn-left-over-by-the-rule.svg)
+
+## G046 The growing modes of the higher solutions come half a turn of a wave apart, and solution k has 2k - 1 of them
+
+Every way to grow was found, 3, 5, 7 for solutions 2, 3, 4, all real. The lines were written down before the dots. One half turn of a wave adds one way to grow.
+
+![G046: The growing modes of the higher solutions come half a turn of a wave apart, and solution k has 2k - 1 of them](G046-growth-rates-follow-half-turns.svg)
