@@ -303,3 +303,9 @@ The constants of the half-turn rule are two functions of the growth rate alone a
 The shift by two compares two kinds of ripples on one and the same solution: those of a weak field and those of the solution itself, which grow faster by exactly 2. It is not the distance between solutions.
 
 ![G050: Two different shifts: between solutions, and inside one solution](G050-two-different-shifts.svg)
+
+## G051 Four dimensions: all eleven ways solution 6 can grow were forecast before it was solved
+
+The eleven growth rates of solution 6 at D = 4 were written down from solutions 3, 4 and 5 before it was solved there, and all came out within 0.4 %.
+
+![G051: Four dimensions: all eleven ways solution 6 can grow were forecast before it was solved](G051-eleven-forecast-before-solving.svg)
