@@ -81,3 +81,9 @@ The flip of the field at the center repeats twice in every echo. Leaving the sol
 The strength of the pole is 1/sqrt(D - 1), set by the dimension alone, and the pole is the same in the solution and in both copies while they are together. The sign of the small change decides which way the copy tips.
 
 ![C013: Before the runs part, the pole beside each flip is the same in all three, so it cannot choose the way](C013-pole-same-in-all-runs.svg)
+
+## C014 The flip sits between two equal charges, where their fields cancel
+
+Continued to complex time, the rate of the field at the center is the electric field of two equal charges in a plane, one on each side of real time. Each charge is the residue 1/sqrt(D - 1). Between them the fields cancel: that is the flip.
+
+![C014: The flip sits between two equal charges, where their fields cancel](C014-flip-between-two-charges.svg)
