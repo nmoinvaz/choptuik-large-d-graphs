@@ -99,3 +99,9 @@ Beside every flip two singularities stand at complex time, mirror images of each
 As real time passes between the two singularities the field first falls, stops, and then rises: that is the flip.
 
 ![C016: A flip is what you feel while you pass between the two](C016-passing-between-the-two.svg)
+
+## C017 The center slows down in the quiet stretch, more in each solution, but stays above the critical rate
+
+At D 4 the least rate of the center between two reversals falls with the number of the solution but stays above sqrt(8/(10 - D)), below which a steady core has no endless light rings. So it does not explain why the last light rings of solution 6 end at a lower D than those of solution 5.
+
+![C017: The center slows down in the quiet stretch, more in each solution, but stays above the critical rate](C017-center-slows-but-stays-above.svg)
