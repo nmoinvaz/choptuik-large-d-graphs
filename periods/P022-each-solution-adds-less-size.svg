@@ -66,8 +66,9 @@
 <circle cx="322.3" cy="532.8" r="8" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"><title>D 4, 3 to 4: 0.97694</title></circle>
 <circle cx="486.5" cy="541.6" r="8" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"><title>D 4, 4 to 5: 0.96518</title></circle>
 <text x="144.1" y="531.2" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">D = 4</text>
-<polyline fill="none" stroke="#7a7668" stroke-width="2" points="158.1,642.0 322.3,653.8 486.5,661.7"/>
+<polyline fill="none" stroke="#7a7668" stroke-width="2" points="158.1,642.0 322.3,653.8 486.5,661.7 650.7,665.3"/>
 <circle cx="486.5" cy="661.7" r="8" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"><title>D 5, 4 to 5: 0.80501</title></circle>
+<circle cx="650.7" cy="665.3" r="8" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"><title>D 5, 5 to 6: 0.80027</title></circle>
 <circle cx="158.1" cy="642.0" r="8" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"><title>D 5, 2 to 3: 0.83132</title></circle>
 <circle cx="322.3" cy="653.8" r="8" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"><title>D 5, 3 to 4: 0.81565</title></circle>
 <text x="144.1" y="646.0" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">D = 5</text>
@@ -79,8 +80,7 @@
 <text x="144.1" y="686.8" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">D = 6</text>
 <circle cx="650.7" cy="547.2" r="8" fill="#fcfcfb" stroke="#0b0b0b" stroke-width="2.5"><title>forecast D 4: 0.9577</title></circle>
 <text x="664.7" y="551.2" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast, not solved yet</text>
-<circle cx="650.7" cy="666.9" r="8" fill="#fcfcfb" stroke="#7a7668" stroke-width="2.5"><title>forecast D 5: 0.7982</title></circle>
-<text x="664.7" y="670.9" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast, not solved yet</text>
+<text x="664.7" y="669.3" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast 0.7982, solved 0.8003</text>
 <text x="664.7" y="729.6" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast 0.7196, solved 0.7198</text>
 <text x="16.0" y="872.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">flow_period.py center, period_closure.csv</text>
 <text x="16.0" y="856.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>

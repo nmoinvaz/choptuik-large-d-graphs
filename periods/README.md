@@ -132,6 +132,6 @@ Solution 2 joins another solution at a complex dimension. It is not one of ours:
 
 ## P022 Each further solution adds a little less size for the same extra time
 
-The slope keeps falling, by less each time, like a constant plus one over the solution number. At D 6 the forecast 0.7196 was met at 0.7198. The value D / (2 (D - 2)) is passed at every D, so it is no limit.
+The slope keeps falling, by less each time. A constant plus one over the solution number fits at D 6, where the forecast 0.7196 met the solved 0.7198. At D 5 the same rule missed: forecast 0.7982, solved 0.8003.
 
 ![P022: Each further solution adds a little less size for the same extra time](P022-each-solution-adds-less-size.svg)
