@@ -147,3 +147,9 @@ What is steady between two flips is the rate of the field and the strength of gr
 The exact flip is what higher solutions approach below about D 5.4. Above, their flip is another one: the dip goes deeper than the rule, and a higher solution comes only a little closer.
 
 ![F024: The simple rule for the dip of gravity holds below about 5.4 dimensions and fails above](F024-gravity-dip-rule-fails-above-five.svg)
+
+## F025 A flip starts at the light cone and runs inward to the center, just where the exact solution puts it
+
+The flip is a shell that runs inward. The exact flip gives its path with no fitted number, and solutions 3 to 6 follow it within 2 % down to one and a half times their core's size.
+
+![F025: A flip starts at the light cone and runs inward to the center, just where the exact solution puts it](F025-flip-runs-inward-on-exact-path.svg)
