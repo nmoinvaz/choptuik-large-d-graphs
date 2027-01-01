@@ -76,29 +76,31 @@
 <line x1="76.0" y1="474.0" x2="76.0" y2="714.0" stroke="#52514e" stroke-width="1"/>
 <text x="466.0" y="748.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">time toward the end of the collapse</text>
 <text x="19.7" y="594.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 19.7 594.0)">size of the ripple</text>
-<polyline fill="none" stroke="#eb6834" stroke-width="3" points="76.0,714.0 86.6,699.3 97.1,686.0 107.7,684.0 118.3,682.5 128.8,681.3 139.4,677.4 149.9,677.6 160.5,676.6 171.1,675.2 181.6,674.7 192.2,673.7 202.8,672.5 213.3,671.0 223.9,669.6 234.5,667.5 245.0,665.1 255.6,662.4 266.1,659.6 276.7,656.9 287.3,653.3 297.8,649.9 308.4,646.4 319.0,639.7 329.5,634.5 340.1,629.1 350.7,623.8 361.2,619.2 371.8,615.0 382.4,611.3 392.9,608.4 403.5,606.5 414.0,604.6 424.6,603.7 435.2,603.0 445.7,602.3 456.3,601.5 466.9,600.2 477.4,598.4 488.0,596.1 498.6,593.3 509.1,590.1 519.7,586.7 530.2,583.2 540.8,579.7 551.4,575.6 561.9,569.2 572.5,563.0 583.1,557.2 593.6,551.6 604.2,546.2 614.8,541.5 625.3,537.5 635.9,534.0 646.4,531.7 657.0,529.7 667.6,528.4 678.1,527.6 688.7,526.6 699.3,525.2 709.8,522.9 720.4,519.8 731.0,516.0 741.5,512.3 752.1,509.0 762.7,506.8 773.2,506.2 783.8,507.1 794.3,508.7 804.9,510.9 815.5,513.5 826.0,514.2 836.6,512.9 847.2,511.6"/>
+<polyline fill="none" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="6 5" points="127.5,698.0 708.8,514.6"/>
+<text x="451.3" y="538.1" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">dashed: the known rate</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="3" points="76.0,714.0 86.6,709.9 97.1,705.0 107.7,700.0 118.3,695.5 128.8,691.1 139.4,687.8 149.9,685.1 160.5,683.0 171.1,681.6 181.6,680.6 192.2,679.8 202.8,678.8 213.3,677.5 223.9,675.7 234.5,673.5 245.0,670.7 255.6,667.7 266.1,664.4 276.7,661.1 287.3,657.7 297.8,652.6 308.4,646.1 319.0,640.4 329.5,634.3 340.1,629.5 350.7,623.5 361.2,618.7 371.8,614.7 382.4,610.7 392.9,607.9 403.5,605.8 414.0,604.0 424.6,602.9 435.2,602.2 445.7,601.5 456.3,600.6 466.9,599.3 477.4,597.4 488.0,595.0 498.6,592.1 509.1,588.9 519.7,585.5 530.2,581.9 540.8,578.4 551.4,574.3 561.9,567.9 572.5,561.7 583.1,555.8 593.6,550.3 604.2,544.9 614.8,540.3 625.3,536.1 635.9,532.8 646.4,530.4 657.0,528.4 667.6,527.0 678.1,526.2 688.7,525.2 699.3,523.8 709.8,521.7 720.4,518.7 731.0,515.1 741.5,511.5 752.1,508.4 762.7,506.2 773.2,505.3 783.8,505.7 794.3,506.8 804.9,508.2 815.5,509.9 826.0,511.7 836.6,510.6 847.2,508.8"/>
 <circle cx="76.0" cy="714.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="118.3" cy="682.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="160.5" cy="676.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="202.8" cy="672.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="245.0" cy="665.1" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="287.3" cy="653.3" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="329.5" cy="634.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="371.8" cy="615.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="414.0" cy="604.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="456.3" cy="601.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="498.6" cy="593.3" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="540.8" cy="579.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="583.1" cy="557.2" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="625.3" cy="537.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="667.6" cy="528.4" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="709.8" cy="522.9" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="752.1" cy="509.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="794.3" cy="508.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="836.6" cy="512.9" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="118.3" cy="695.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="160.5" cy="683.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="202.8" cy="678.8" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="245.0" cy="670.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="287.3" cy="657.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="329.5" cy="634.3" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="371.8" cy="614.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="414.0" cy="604.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="456.3" cy="600.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="498.6" cy="592.1" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="540.8" cy="578.4" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="583.1" cy="555.8" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="625.3" cy="536.1" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="667.6" cy="527.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="709.8" cy="521.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752.1" cy="508.4" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="794.3" cy="506.8" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="836.6" cy="510.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
 <text x="502.8" y="662.0" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="normal">it grows about 100 times in every half echo (1.72 on this axis)</text>
 <text x="16.0" y="808.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">family_referee.py evolution, flow_period solution 1</text>
 <text x="16.0" y="792.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="792.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the ripple is the largest difference of the field along one light ray</text>
+<text x="30.0" y="792.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the ripple is the largest difference of the field from a run that starts without the nudge</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="808" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
 </svg>

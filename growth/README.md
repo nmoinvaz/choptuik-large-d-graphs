@@ -312,7 +312,7 @@ The eleven growth rates of solution 6 at D = 4 were written down from solutions 
 
 ## G052 A ripple is the small difference between a solution and a nudged copy of it
 
-A small disturbance of a solution grows at a steady rate until the copy leaves the solution. Here it grows 100 times per half echo, the one growing mode of Choptuik's solution.
+A small disturbance of a solution grows at a steady rate until the copy leaves the solution. Here it grows 100 times per half echo, the one growing mode of Choptuik's solution; its growth follows the rate of the critical exponent.
 
 ![G052: A ripple is the small difference between a solution and a nudged copy of it](G052-what-a-ripple-is.svg)
 
