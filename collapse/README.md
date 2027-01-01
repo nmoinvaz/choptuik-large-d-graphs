@@ -69,3 +69,9 @@ Close to the threshold every collapse leaves Choptuik's solution. A little more 
 Below the threshold of black-hole formation all the energy of the pulse leaves the center again at the speed of light; the total stays within 0.1 %. Above it part of the energy is trapped.
 
 ![K011: The energy is never lost: it flies out again, or part of it stays behind in a black hole](K011-energy-is-never-lost.svg)
+
+## K012 Collapse distorts spacetime: time at the center slows down, and comes back unless a black hole forms
+
+In a collapse just below the threshold a clock at the center runs at 28 % of its normal speed at the worst moment and then recovers. Above the threshold it all but stops as a black hole forms.
+
+![K012: Collapse distorts spacetime: time at the center slows down, and comes back unless a black hole forms](K012-time-slows-at-the-center.svg)
