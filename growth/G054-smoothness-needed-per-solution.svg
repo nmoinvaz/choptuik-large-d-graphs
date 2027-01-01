@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="900" height="660" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Each further solution asks for a smoother disturbance, in six dimensions by two steps every time</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">A rough spot on the light cone grows by itself unless it is smooth enough. Up: how many times its slope must be smooth. Lines: a formula from the echo alone, nothing fitted.</text>
+<circle cx="96" cy="92" r="7" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="110.0" y="97.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">six dimensions</text>
+<circle cx="96" cy="116" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="110.0" y="121.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">four dimensions</text>
+<line x1="255.0" y1="152.0" x2="255.0" y2="572.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="255.0" y="587.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="475.0" y1="152.0" x2="475.0" y2="572.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="475.0" y="587.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="695.0" y1="152.0" x2="695.0" y2="572.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="695.0" y="587.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="90.0" y1="572.0" x2="860.0" y2="572.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="576.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="90.0" y1="440.8" x2="860.0" y2="440.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="444.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="90.0" y1="309.5" x2="860.0" y2="309.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="313.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="90.0" y1="178.2" x2="860.0" y2="178.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="182.2" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">15</text>
+<line x1="90.0" y1="572.0" x2="860.0" y2="572.0" stroke="#52514e" stroke-width="1"/>
+<line x1="90.0" y1="152.0" x2="90.0" y2="572.0" stroke="#52514e" stroke-width="1"/>
+<text x="475.0" y="606.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the solution</text>
+<text x="59.2" y="362.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 59.2 362.0)">smoothness needed at the light cone</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2" stroke-opacity="0.6" points="145.0,489.9 255.0,439.8 365.0,389.4 475.0,338.3 585.0,286.5 695.0,234.5 805.0,182.2"/>
+<circle cx="475.0" cy="339.8" r="7.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="463.0" y="331.8" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">8.85</text>
+<circle cx="585.0" cy="287.5" r="7.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="573.0" y="279.5" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">10.84</text>
+<circle cx="695.0" cy="235.0" r="7.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="683.0" y="227.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">12.84</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" stroke-opacity="0.6" points="145.0,537.7 255.0,495.3 365.0,459.1 475.0,422.4 585.0,385.8 695.0,348.8"/>
+<circle cx="145.0" cy="529.2" r="7.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="157.0" y="549.2" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">1.63</text>
+<circle cx="255.0" cy="494.6" r="7.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="267.0" y="514.6" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">2.95</text>
+<circle cx="365.0" cy="459.0" r="7.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="377.0" y="479.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">4.30</text>
+<circle cx="475.0" cy="422.4" r="7.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="487.0" y="442.4" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">5.70</text>
+<circle cx="585.0" cy="385.8" r="7.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="597.0" y="405.8" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">7.09</text>
+<circle cx="695.0" cy="348.8" r="7.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="707.0" y="368.8" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">8.50</text>
+<text x="574.0" y="215.0" font-size="14" fill="#eb6834" text-anchor="end" font-weight="700">2 more for each solution</text>
+<text x="596.0" y="440.8" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="700">1.4 more for each solution</text>
+<text x="16.0" y="648.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">flow_period_cone.csv, flow_period.csv, solutions_all_D.csv</text>
+<text x="16.0" y="632.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="632.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the exact two rests on the rule for the echo's step, which is not proved; the formula is for high solutions, solution 1 at four dimensions lies above it</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="648" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
+</svg>

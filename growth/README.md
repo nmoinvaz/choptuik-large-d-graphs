@@ -321,3 +321,9 @@ A small disturbance of a solution grows at a steady rate until the copy leaves t
 Choptuik's solution balances gravity against the spreading of the field. A little more field ends in a black hole, a little less spreads out.
 
 ![G053: Why a small change grows: gravity and spreading are exactly in balance, and the change tips it](G053-why-a-small-change-grows.svg)
+
+## G054 Each further solution asks for a smoother disturbance, in six dimensions by two steps every time
+
+A kink on the light cone grows unless it is smoother than s = (D - 2) Delta/(8 arcoth sqrt(D - 1)). By the rule for the step of the echo this limit rises by exactly 2 a solution from D 6 up; computed: 1.992 and 1.998 at D 6.
+
+![G054: Each further solution asks for a smoother disturbance, in six dimensions by two steps every time](G054-smoothness-needed-per-solution.svg)

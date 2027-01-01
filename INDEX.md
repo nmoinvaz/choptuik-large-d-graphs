@@ -171,6 +171,7 @@ G: growing modes of round disturbances, growth lines, counts, dots that meet. Wi
 | [G051](growth/G051-eleven-forecast-before-solving.svg) | Four dimensions: all eleven ways solution 6 can grow were forecast before it was solved | The eleven growth rates of solution 6 at D = 4 were written down from solutions 3, 4 and 5 before it was solved there, and all came out within 0.4 %. | 1 to 6 | 4 | current |
 | [G052](growth/G052-what-a-ripple-is.svg) | A ripple is the small difference between a solution and a nudged copy of it | A small disturbance of a solution grows at a steady rate until the copy leaves the solution. Here it grows 100 times per half echo, the one growing mode of Choptuik's solution; its growth follows the rate of the critical exponent. | 1 | 4 | current |
 | [G053](growth/G053-why-a-small-change-grows.svg) | Why a small change grows: gravity and spreading are exactly in balance, and the change tips it | Choptuik's solution balances gravity against the spreading of the field. A little more field ends in a black hole, a little less spreads out. | 1 | 4 | current |
+| [G054](growth/G054-smoothness-needed-per-solution.svg) | Each further solution asks for a smoother disturbance, in six dimensions by two steps every time | A kink on the light cone grows unless it is smoother than s = (D - 2) Delta/(8 arcoth sqrt(D - 1)). By the rule for the step of the echo this limit rises by exactly 2 a solution from D 6 up; computed: 1.992 and 1.998 at D 6. | 1 2 3 4 5 6 7 | 4 6 | current |
 
 ## nonround
 
