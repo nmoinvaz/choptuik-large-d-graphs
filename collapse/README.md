@@ -99,3 +99,9 @@ Every change that leads from one ending to the other has to cross the border, an
 At D 12 a collapse started next to solution 2 and tuned in its strength alone goes over to solution 1 and leaves it at the critical rate, if the end point of the frame is refitted inside the run.
 
 ![K016: Started next to solution 2 and tuned in one number, a collapse ends up on Choptuik's solution](K016-from-solution-two-to-choptuik.svg)
+
+## K017 In our own four dimensions too: started next to solution 2, a collapse ends up on Choptuik's solution
+
+At D 4 four of seven starts next to solution 2, tuned in their strength alone, go over to solution 1 and leave it at the critical rate; two more reach it disturbed, one is not resolved.
+
+![K017: In our own four dimensions too: started next to solution 2, a collapse ends up on Choptuik's solution](K017-from-solution-two-to-choptuik-four-dimensions.svg)
