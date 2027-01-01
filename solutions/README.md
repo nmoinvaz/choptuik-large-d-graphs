@@ -126,7 +126,7 @@ The backward twin of the misfit's turning arrow grows as 1 - 13.5/omega^2: 0.50 
 
 ## S021 The backward arrow can be calculated from the field at the center alone, with nothing fitted
 
-A lost part grows with exp of the field's energy at the center summed over the phase and divided by omega. The second harmonic of the inverse factor over its mean gives 0.494, 0.587, 0.629 and 0.702 at solutions 5, 8, 10 and 15, where 0.50, 0.60, 0.64 and 0.73 were read. On a line of the map 0.02 to 0.04 more is read above 9.
+A lost part grows with the factor e^P of LADDER_LAW.md, at the center exp of the field's energy summed over the phase and divided by omega. The second harmonic of the inverse factor over its mean gives 0.494, 0.587, 0.629 and 0.702 at solutions 5, 8, 10 and 15, where 0.50, 0.60, 0.64 and 0.73 were read. On a line of the map 0.02 to 0.04 more is read above 9.
 
 ![S021: The backward arrow can be calculated from the field at the center alone, with nothing fitted](S021-backward-arrow-from-the-center.svg)
 
@@ -159,3 +159,9 @@ The open length, as a logarithm, is a slowly growing piece (5.4 to 18.4), a grow
 Arms of fixed length (3.39, 0.31, 5.63) and steady speed (1.00, 0.85 backward, 0.43 turns), with the logarithm of the frequency as the clock, draw the open vector of solutions 1 to 100 within 0.18 rms. Nine fitted numbers: a drawing, no derivation.
 
 ![S026: Three arms on hinges draw the spiral: a faster one, a small one that turns backward, a big slow one at the end](S026-three-arms-draw-the-spiral.svg)
+
+## S027 Each arm alone is simpler: the near one keeps its angle, the far one keeps its length
+
+Read for each arm by itself at solutions 8 to 28: the near arm's open angle goes to -1/4 turn (-0.232 to -0.248) and its length grows (logarithm 3.52 to 4.99); the far arm's length stays (3.51 to 3.79) and its angle drifts by 0.21 turns. So the unexplained growth sits in the near arm.
+
+![S027: Each arm alone is simpler: the near one keeps its angle, the far one keeps its length](S027-each-arm-alone.svg)
