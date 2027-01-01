@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" font-family="system-ui, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="732" viewBox="0 0 900 732" font-family="system-ui, sans-serif">
 <style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#2686bf"]{fill:#2686bf}[stroke="#2686bf"]{stroke:#2686bf}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec7627"]{fill:#d6671c}[stroke="#ec7627"]{stroke:#d6671c}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
-<rect width="900" height="700" fill="#fcfcfb"/>
+<rect width="900" height="732" fill="#fcfcfb"/>
 <text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">No collapse stays on Choptuik's solution: half end in a black hole, half in nothing at all</text>
 <text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Sixteen collapses in four dimensions, each started next to the solution and run with the full equations. Numerical evidence.</text>
 <line x1="76" x2="106" y1="94" y2="94" stroke="#4a3aa7" stroke-width="9"/>
@@ -9,64 +9,65 @@
 <text x="348.0" y="99.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">a black hole forms</text>
 <line x1="490" x2="520" y1="94" y2="94" stroke="#2a78d6" stroke-width="9"/>
 <text x="528.0" y="99.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">everything spreads out and is gone</text>
-<line x1="120.0" y1="134.0" x2="120.0" y2="594.0" stroke="#e7e6e2" stroke-width="1"/>
-<text x="120.0" y="609.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
-<line x1="366.7" y1="134.0" x2="366.7" y2="594.0" stroke="#e7e6e2" stroke-width="1"/>
-<text x="366.7" y="609.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
-<line x1="613.3" y1="134.0" x2="613.3" y2="594.0" stroke="#e7e6e2" stroke-width="1"/>
-<text x="613.3" y="609.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
-<line x1="860.0" y1="134.0" x2="860.0" y2="594.0" stroke="#e7e6e2" stroke-width="1"/>
-<text x="860.0" y="609.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1.5</text>
-<line x1="120.0" y1="594.0" x2="860.0" y2="594.0" stroke="#e7e6e2" stroke-width="1"/>
-<text x="114.0" y="598.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
-<line x1="120.0" y1="458.7" x2="860.0" y2="458.7" stroke="#e7e6e2" stroke-width="1"/>
-<text x="114.0" y="462.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
-<line x1="120.0" y1="323.4" x2="860.0" y2="323.4" stroke="#e7e6e2" stroke-width="1"/>
-<text x="114.0" y="327.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
-<line x1="120.0" y1="188.1" x2="860.0" y2="188.1" stroke="#e7e6e2" stroke-width="1"/>
-<text x="114.0" y="192.1" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
-<line x1="120.0" y1="594.0" x2="860.0" y2="594.0" stroke="#52514e" stroke-width="1"/>
-<line x1="120.0" y1="134.0" x2="120.0" y2="594.0" stroke="#52514e" stroke-width="1"/>
-<text x="490.0" y="628.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">time, in echoes</text>
-<text x="102.0" y="364.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 102.0 364.0)">starting change of the field</text>
-<text x="112.0" y="159.6" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+10 %</text>
-<line x1="120.0" x2="161.1" y1="155.6" y2="155.6" stroke="#4a3aa7" stroke-width="13"/><line x1="161.1" x2="315.3" y1="155.6" y2="155.6" stroke="#eb6834" stroke-width="13"/>
-<text x="112.0" y="186.7" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+3 %</text>
-<line x1="120.0" x2="284.4" y1="182.7" y2="182.7" stroke="#4a3aa7" stroke-width="13"/><line x1="284.4" x2="366.7" y1="182.7" y2="182.7" stroke="#eb6834" stroke-width="13"/>
-<text x="112.0" y="213.8" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+1 %</text>
-<line x1="120.0" x2="335.8" y1="209.8" y2="209.8" stroke="#4a3aa7" stroke-width="13"/><line x1="335.8" x2="448.9" y1="209.8" y2="209.8" stroke="#eb6834" stroke-width="13"/>
-<text x="112.0" y="240.8" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.3 %</text>
-<line x1="120.0" x2="376.9" y1="236.8" y2="236.8" stroke="#4a3aa7" stroke-width="13"/><line x1="376.9" x2="541.4" y1="236.8" y2="236.8" stroke="#eb6834" stroke-width="13"/>
-<text x="112.0" y="267.9" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.1 %</text>
-<line x1="120.0" x2="407.8" y1="263.9" y2="263.9" stroke="#4a3aa7" stroke-width="13"/><line x1="407.8" x2="561.9" y1="263.9" y2="263.9" stroke="#eb6834" stroke-width="13"/>
-<text x="112.0" y="294.9" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.03 %</text>
-<line x1="120.0" x2="531.1" y1="290.9" y2="290.9" stroke="#4a3aa7" stroke-width="13"/><line x1="531.1" x2="613.3" y1="290.9" y2="290.9" stroke="#eb6834" stroke-width="13"/>
-<text x="112.0" y="322.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.01 %</text>
-<line x1="120.0" x2="592.8" y1="318.0" y2="318.0" stroke="#4a3aa7" stroke-width="13"/><line x1="592.8" x2="685.3" y1="318.0" y2="318.0" stroke="#eb6834" stroke-width="13"/>
-<text x="112.0" y="349.1" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.003 %</text>
-<line x1="120.0" x2="623.6" y1="345.1" y2="345.1" stroke="#4a3aa7" stroke-width="13"/><line x1="623.6" x2="788.1" y1="345.1" y2="345.1" stroke="#eb6834" stroke-width="13"/>
-<text x="112.0" y="414.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.003 %</text>
-<line x1="120.0" x2="623.6" y1="410.0" y2="410.0" stroke="#4a3aa7" stroke-width="13"/><line x1="623.6" x2="736.7" y1="410.0" y2="410.0" stroke="#2a78d6" stroke-width="13"/>
-<text x="112.0" y="441.1" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.01 %</text>
-<line x1="120.0" x2="582.5" y1="437.1" y2="437.1" stroke="#4a3aa7" stroke-width="13"/><line x1="582.5" x2="685.3" y1="437.1" y2="437.1" stroke="#2a78d6" stroke-width="13"/>
-<text x="112.0" y="468.1" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.03 %</text>
-<line x1="120.0" x2="520.8" y1="464.1" y2="464.1" stroke="#4a3aa7" stroke-width="13"/><line x1="520.8" x2="633.9" y1="464.1" y2="464.1" stroke="#2a78d6" stroke-width="13"/>
-<text x="112.0" y="495.2" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.1 %</text>
-<line x1="120.0" x2="418.1" y1="491.2" y2="491.2" stroke="#4a3aa7" stroke-width="13"/><line x1="418.1" x2="531.1" y1="491.2" y2="491.2" stroke="#2a78d6" stroke-width="13"/>
-<text x="112.0" y="522.2" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.3 %</text>
-<line x1="120.0" x2="376.9" y1="518.2" y2="518.2" stroke="#4a3aa7" stroke-width="13"/><line x1="376.9" x2="490.0" y1="518.2" y2="518.2" stroke="#2a78d6" stroke-width="13"/>
-<text x="112.0" y="549.3" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-1 %</text>
-<line x1="120.0" x2="335.8" y1="545.3" y2="545.3" stroke="#4a3aa7" stroke-width="13"/><line x1="335.8" x2="438.6" y1="545.3" y2="545.3" stroke="#2a78d6" stroke-width="13"/>
-<text x="112.0" y="576.4" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-3 %</text>
-<line x1="120.0" x2="274.2" y1="572.4" y2="572.4" stroke="#4a3aa7" stroke-width="13"/><line x1="274.2" x2="376.9" y1="572.4" y2="572.4" stroke="#2a78d6" stroke-width="13"/>
-<text x="112.0" y="603.4" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-10 %</text>
-<line x1="120.0" x2="171.4" y1="599.4" y2="599.4" stroke="#4a3aa7" stroke-width="13"/><line x1="171.4" x2="284.4" y1="599.4" y2="599.4" stroke="#2a78d6" stroke-width="13"/>
-<line x1="120.0" x2="860.0" y1="377.5" y2="377.5" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="6 5"/>
-<text x="855.1" y="369.5" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">no change at all: it would stay for ever</text>
-<text x="855.1" y="182.7" font-size="14" fill="#0b0b0b" text-anchor="end" font-weight="700">a little more field</text>
-<text x="855.1" y="566.9" font-size="14" fill="#0b0b0b" text-anchor="end" font-weight="700">a little less field</text>
-<text x="16.0" y="688.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">family_referee.py evolution, flow_period solution 1</text>
-<text x="16.0" y="672.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="672.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">follows: the field differs by less than 0.3; black hole: 2m/r above 0.75; gone: 2m/r below 0.02</text>
-<a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="688" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
+<text x="112.0" y="148.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">starting change</text>
+<line x1="120.0" y1="156.0" x2="120.0" y2="626.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="120.0" y="641.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="366.7" y1="156.0" x2="366.7" y2="626.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="366.7" y="641.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="613.3" y1="156.0" x2="613.3" y2="626.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="613.3" y="641.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="860.0" y1="156.0" x2="860.0" y2="626.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="860.0" y="641.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1.5</text>
+<line x1="120.0" y1="599.9" x2="860.0" y2="599.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="114.0" y="603.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="120.0" y1="469.3" x2="860.0" y2="469.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="114.0" y="473.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="120.0" y1="338.8" x2="860.0" y2="338.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="114.0" y="342.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="120.0" y1="208.2" x2="860.0" y2="208.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="114.0" y="212.2" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="120.0" y1="626.0" x2="860.0" y2="626.0" stroke="#52514e" stroke-width="1"/>
+<line x1="120.0" y1="156.0" x2="120.0" y2="626.0" stroke="#52514e" stroke-width="1"/>
+<text x="490.0" y="660.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">time, in echoes</text>
+
+<text x="112.0" y="180.9" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+10 %</text>
+<line x1="120.0" x2="161.1" y1="176.9" y2="176.9" stroke="#4a3aa7" stroke-width="13"/><line x1="161.1" x2="315.3" y1="176.9" y2="176.9" stroke="#eb6834" stroke-width="13"/>
+<text x="112.0" y="207.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+3 %</text>
+<line x1="120.0" x2="284.4" y1="203.0" y2="203.0" stroke="#4a3aa7" stroke-width="13"/><line x1="284.4" x2="366.7" y1="203.0" y2="203.0" stroke="#eb6834" stroke-width="13"/>
+<text x="112.0" y="233.1" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+1 %</text>
+<line x1="120.0" x2="335.8" y1="229.1" y2="229.1" stroke="#4a3aa7" stroke-width="13"/><line x1="335.8" x2="448.9" y1="229.1" y2="229.1" stroke="#eb6834" stroke-width="13"/>
+<text x="112.0" y="259.2" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.3 %</text>
+<line x1="120.0" x2="376.9" y1="255.2" y2="255.2" stroke="#4a3aa7" stroke-width="13"/><line x1="376.9" x2="541.4" y1="255.2" y2="255.2" stroke="#eb6834" stroke-width="13"/>
+<text x="112.0" y="285.3" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.1 %</text>
+<line x1="120.0" x2="407.8" y1="281.3" y2="281.3" stroke="#4a3aa7" stroke-width="13"/><line x1="407.8" x2="561.9" y1="281.3" y2="281.3" stroke="#eb6834" stroke-width="13"/>
+<text x="112.0" y="311.4" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.03 %</text>
+<line x1="120.0" x2="531.1" y1="307.4" y2="307.4" stroke="#4a3aa7" stroke-width="13"/><line x1="531.1" x2="613.3" y1="307.4" y2="307.4" stroke="#eb6834" stroke-width="13"/>
+<text x="112.0" y="337.6" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.01 %</text>
+<line x1="120.0" x2="592.8" y1="333.6" y2="333.6" stroke="#4a3aa7" stroke-width="13"/><line x1="592.8" x2="685.3" y1="333.6" y2="333.6" stroke="#eb6834" stroke-width="13"/>
+<text x="112.0" y="363.7" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.003 %</text>
+<line x1="120.0" x2="623.6" y1="359.7" y2="359.7" stroke="#4a3aa7" stroke-width="13"/><line x1="623.6" x2="788.1" y1="359.7" y2="359.7" stroke="#eb6834" stroke-width="13"/>
+<text x="112.0" y="426.3" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.003 %</text>
+<line x1="120.0" x2="623.6" y1="422.3" y2="422.3" stroke="#4a3aa7" stroke-width="13"/><line x1="623.6" x2="736.7" y1="422.3" y2="422.3" stroke="#2a78d6" stroke-width="13"/>
+<text x="112.0" y="452.4" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.01 %</text>
+<line x1="120.0" x2="582.5" y1="448.4" y2="448.4" stroke="#4a3aa7" stroke-width="13"/><line x1="582.5" x2="685.3" y1="448.4" y2="448.4" stroke="#2a78d6" stroke-width="13"/>
+<text x="112.0" y="478.6" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.03 %</text>
+<line x1="120.0" x2="520.8" y1="474.6" y2="474.6" stroke="#4a3aa7" stroke-width="13"/><line x1="520.8" x2="633.9" y1="474.6" y2="474.6" stroke="#2a78d6" stroke-width="13"/>
+<text x="112.0" y="504.7" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.1 %</text>
+<line x1="120.0" x2="418.1" y1="500.7" y2="500.7" stroke="#4a3aa7" stroke-width="13"/><line x1="418.1" x2="531.1" y1="500.7" y2="500.7" stroke="#2a78d6" stroke-width="13"/>
+<text x="112.0" y="530.8" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.3 %</text>
+<line x1="120.0" x2="376.9" y1="526.8" y2="526.8" stroke="#4a3aa7" stroke-width="13"/><line x1="376.9" x2="490.0" y1="526.8" y2="526.8" stroke="#2a78d6" stroke-width="13"/>
+<text x="112.0" y="556.9" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-1 %</text>
+<line x1="120.0" x2="335.8" y1="552.9" y2="552.9" stroke="#4a3aa7" stroke-width="13"/><line x1="335.8" x2="438.6" y1="552.9" y2="552.9" stroke="#2a78d6" stroke-width="13"/>
+<text x="112.0" y="583.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-3 %</text>
+<line x1="120.0" x2="274.2" y1="579.0" y2="579.0" stroke="#4a3aa7" stroke-width="13"/><line x1="274.2" x2="376.9" y1="579.0" y2="579.0" stroke="#2a78d6" stroke-width="13"/>
+<text x="112.0" y="609.1" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-10 %</text>
+<line x1="120.0" x2="171.4" y1="605.1" y2="605.1" stroke="#4a3aa7" stroke-width="13"/><line x1="171.4" x2="284.4" y1="605.1" y2="605.1" stroke="#2a78d6" stroke-width="13"/>
+<line x1="120.0" x2="860.0" y1="391.0" y2="391.0" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="855.1" y="383.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">no change at all: it would stay for ever</text>
+<text x="855.1" y="203.0" font-size="14" fill="#0b0b0b" text-anchor="end" font-weight="700">a little more field</text>
+<text x="855.1" y="576.4" font-size="14" fill="#0b0b0b" text-anchor="end" font-weight="700">a little less field</text>
+<text x="16.0" y="720.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">family_referee.py evolution, flow_period solution 1</text>
+<text x="16.0" y="704.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="704.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">change: a bump of this height on a field of size about 1; follows: differs by less than 0.3; black hole: 2m/r above 0.75; gone: 2m/r below 0.02</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="720" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
 </svg>
