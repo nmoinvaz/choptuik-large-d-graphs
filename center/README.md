@@ -105,3 +105,9 @@ As real time passes between the two singularities the field first falls, stops, 
 At D 4 the least rate of the center between two reversals falls with the number of the solution but stays above sqrt(8/(10 - D)), below which a steady core has no endless light rings. So it does not explain why the last light rings of solution 6 end at a lower D than those of solution 5.
 
 ![C017: The center slows down in the quiet stretch, more in each solution, but stays above the critical rate](C017-center-slows-but-stays-above.svg)
+
+## C018 The same echo, seen twice: the field, and how fast it moves
+
+The pointed curves of C017 are the slope of the field. The turn itself takes 0.37 from fast moment to fast moment for solutions 4 to 6, while the stretch between turns grows, so higher solutions look more pointed.
+
+![C018: The same echo, seen twice: the field, and how fast it moves](C018-field-and-its-speed.svg)

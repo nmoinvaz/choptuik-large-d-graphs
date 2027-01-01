@@ -112,6 +112,7 @@ C: the center and the core. With pictures: [center/](center/README.md)
 | [C015](center/C015-where-the-singularities-are.svg) | Only one singularity is in our time: the end of the collapse. The pairs sit beside time, not in it | Beside every flip two singularities stand at complex time, mirror images of each other. They crowd toward the end of the collapse, the only singularity at real time. | 1 | 4 | current |
 | [C016](center/C016-passing-between-the-two.svg) | A flip is what you feel while you pass between the two | As real time passes between the two singularities the field first falls, stops, and then rises: that is the flip. | 4 | 4 | current |
 | [C017](center/C017-center-slows-but-stays-above.svg) | The center slows down in the quiet stretch, more in each solution, but stays above the critical rate | At D 4 the least rate of the center between two reversals falls with the number of the solution but stays above sqrt(8/(10 - D)), below which a steady core has no endless light rings. So it does not explain why the last light rings of solution 6 end at a lower D than those of solution 5. | 1 2 3 4 5 6 | 4 | current |
+| [C018](center/C018-field-and-its-speed.svg) | The same echo, seen twice: the field, and how fast it moves | The pointed curves of C017 are the slope of the field. The turn itself takes 0.37 from fast moment to fast moment for solutions 4 to 6, while the stretch between turns grows, so higher solutions look more pointed. | 4 | 4 | current |
 
 ## growth
 
