@@ -93,3 +93,9 @@ After a collapse that spreads out, clocks near the center have lost more time th
 Every change that leads from one ending to the other has to cross the border, and on the border sits solution 1. So one setting is enough to reach it. A solution with three growing modes needs three settings right at once.
 
 ![K015: Why solution 1 is the easiest to hit: it fills the whole border between the two endings](K015-border-between-two-endings.svg)
+
+## K016 Started next to solution 2 and tuned in one number, a collapse ends up on Choptuik's solution
+
+At D 12 a collapse started next to solution 2 and tuned in its strength alone goes over to solution 1 and leaves it at the critical rate, if the end point of the frame is refitted inside the run.
+
+![K016: Started next to solution 2 and tuned in one number, a collapse ends up on Choptuik's solution](K016-from-solution-two-to-choptuik.svg)

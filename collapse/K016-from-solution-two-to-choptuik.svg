@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#2686bf"]{fill:#2686bf}[stroke="#2686bf"]{stroke:#2686bf}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec7627"]{fill:#d6671c}[stroke="#ec7627"]{stroke:#d6671c}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="900" height="620" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Started next to solution 2 and tuned in one number, a collapse ends up on Choptuik's solution</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">One collapse in twelve dimensions, run with the full equations. Each dot compares it with both solutions once per half echo. Down is closer.</text>
+<line x1="90.0" y1="112.0" x2="90.0" y2="532.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="90.0" y="547.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="273.3" y1="112.0" x2="273.3" y2="532.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="273.3" y="547.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="456.7" y1="112.0" x2="456.7" y2="532.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="456.7" y="547.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="640.0" y1="112.0" x2="640.0" y2="532.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="640.0" y="547.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15</text>
+<line x1="823.3" y1="112.0" x2="823.3" y2="532.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="823.3" y="547.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="90.0" y1="532.0" x2="860.0" y2="532.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="536.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0001</text>
+<line x1="90.0" y1="502.6" x2="860.0" y2="502.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="506.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0002</text>
+<line x1="90.0" y1="463.7" x2="860.0" y2="463.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="467.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0005</text>
+<line x1="90.0" y1="434.3" x2="860.0" y2="434.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="438.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.001</text>
+<line x1="90.0" y1="405.0" x2="860.0" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="409.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.002</text>
+<line x1="90.0" y1="366.1" x2="860.0" y2="366.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="370.1" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.005</text>
+<line x1="90.0" y1="336.7" x2="860.0" y2="336.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="340.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.01</text>
+<line x1="90.0" y1="307.3" x2="860.0" y2="307.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="311.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.02</text>
+<line x1="90.0" y1="268.4" x2="860.0" y2="268.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="272.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.05</text>
+<line x1="90.0" y1="239.0" x2="860.0" y2="239.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="243.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.1</text>
+<line x1="90.0" y1="209.7" x2="860.0" y2="209.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="213.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="90.0" y1="170.8" x2="860.0" y2="170.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="174.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="90.0" y1="141.4" x2="860.0" y2="141.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="145.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="90.0" y1="112.0" x2="860.0" y2="112.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="116.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="90.0" y1="532.0" x2="860.0" y2="532.0" stroke="#52514e" stroke-width="1"/>
+<line x1="90.0" y1="112.0" x2="90.0" y2="532.0" stroke="#52514e" stroke-width="1"/>
+<text x="475.0" y="566.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">half echoes since the start</text>
+<text x="33.7" y="322.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 33.7 322.0)">how far the collapse is from each solution (1 = completely different)</text>
+<polyline fill="none" stroke="#2686bf" stroke-width="1.5" stroke-opacity="0.5" points="90.0,329.2 126.7,239.4 163.3,186.5 200.0,173.5 236.7,182.8 273.3,183.0 310.0,187.1 346.7,180.9 383.3,181.4 420.0,181.5 456.7,181.5 493.3,181.5 530.0,181.4 566.7,181.5 603.3,181.5 640.0,181.4 676.7,181.0 713.3,176.7 750.0,156.5 786.7,143.0"/>
+<circle cx="90.0" cy="329.2" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.012</title></circle>
+<circle cx="126.7" cy="239.4" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.099</title></circle>
+<circle cx="163.3" cy="186.5" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.34</title></circle>
+<circle cx="200.0" cy="173.5" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.47</title></circle>
+<circle cx="236.7" cy="182.8" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.38</title></circle>
+<circle cx="273.3" cy="183.0" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.37</title></circle>
+<circle cx="310.0" cy="187.1" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.34</title></circle>
+<circle cx="346.7" cy="180.9" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="383.3" cy="181.4" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="420.0" cy="181.5" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="456.7" cy="181.5" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="493.3" cy="181.5" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="530.0" cy="181.4" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="566.7" cy="181.5" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="603.3" cy="181.5" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="640.0" cy="181.4" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="676.7" cy="181.0" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="713.3" cy="176.7" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.44</title></circle>
+<circle cx="750.0" cy="156.5" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.7</title></circle>
+<circle cx="786.7" cy="143.0" r="7" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>0.96</title></circle>
+<polyline fill="none" stroke="#4a3aa7" stroke-width="1.5" stroke-opacity="0.5" points="90.0,166.3 126.7,162.7 163.3,181.6 200.0,234.6 236.7,279.5 273.3,282.2 310.0,252.3 346.7,355.8 383.3,476.9 420.0,437.1 456.7,444.8 493.3,448.4 530.0,477.8 566.7,466.3 603.3,471.4 640.0,521.4 676.7,361.8 713.3,252.8 750.0,170.7 786.7,143.5"/>
+<circle cx="90.0" cy="166.3" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.56</title></circle>
+<circle cx="126.7" cy="162.7" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.6</title></circle>
+<circle cx="163.3" cy="181.6" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.39</title></circle>
+<circle cx="200.0" cy="234.6" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.11</title></circle>
+<circle cx="236.7" cy="279.5" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.039</title></circle>
+<circle cx="273.3" cy="282.2" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.036</title></circle>
+<circle cx="310.0" cy="252.3" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.073</title></circle>
+<circle cx="346.7" cy="355.8" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.0064</title></circle>
+<circle cx="383.3" cy="476.9" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.00037</title></circle>
+<circle cx="420.0" cy="437.1" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.00094</title></circle>
+<circle cx="456.7" cy="444.8" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.00078</title></circle>
+<circle cx="493.3" cy="448.4" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.00072</title></circle>
+<circle cx="530.0" cy="477.8" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.00036</title></circle>
+<circle cx="566.7" cy="466.3" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.00047</title></circle>
+<circle cx="603.3" cy="471.4" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.00042</title></circle>
+<circle cx="640.0" cy="521.4" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.00013</title></circle>
+<circle cx="676.7" cy="361.8" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.0055</title></circle>
+<circle cx="713.3" cy="252.8" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.072</title></circle>
+<circle cx="750.0" cy="170.7" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.5</title></circle>
+<circle cx="786.7" cy="143.5" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>0.95</title></circle>
+<text x="110.2" y="330.8" font-size="13" fill="#2686bf" text-anchor="start" font-weight="normal">starts close to solution 2</text>
+<text x="530.0" y="161.7" font-size="13" fill="#2686bf" text-anchor="middle" font-weight="normal">distance to solution 2</text>
+<text x="134.0" y="135.5" font-size="13" fill="#4a3aa7" text-anchor="start" font-weight="normal">distance to solution 1, Choptuik's</text>
+<text x="603.3" y="504.8" font-size="13" fill="#4a3aa7" text-anchor="end" font-weight="normal">stays on Choptuik's solution for about ten half echoes</text>
+<text x="684.0" y="327.2" font-size="13" fill="#4a3aa7" text-anchor="end" font-weight="normal">then leaves</text>
+<text x="16.0" y="608.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/matter/aim_tune.py, start 0.001 of a growing mode away from solution 2</text>
+<text x="16.0" y="592.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="592.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the lowest level is set by the grid: on a finer grid it is ten times lower; a second program has not repeated it yet</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="608" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
+</svg>
