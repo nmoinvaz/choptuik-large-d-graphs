@@ -61,6 +61,6 @@
 <text x="433.0" y="498.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">fast way</text>
 <text x="16.0" y="558.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/inner_conv/data/ladder_law_parts.csv and ladder_law_parts_at_solutions.csv, arms_apart.py (branch wip/i1326-arms)</text>
 <text x="16.0" y="542.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="542.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">correction: 0.911 times the square root of S/S0, a law found from four runs of solution 8 and not derived; a fifth run tests it now</text>
+<text x="30.0" y="542.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">correction: 0.911 times the square root of S/S0, a law found from four runs of solution 8 and not derived; a fifth run met it within 0.001</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="558" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>
