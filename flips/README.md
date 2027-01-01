@@ -28,17 +28,17 @@ The closer the number c is to its critical value, the longer the field rests bef
 
 ![F004: One family of exact solutions, set by one number c. It decides how long the field waits before it flips](F004-one-number-sets-the-rest.svg)
 
-## F005 Every flip of the field lies on one straight line, from the light cone almost to the center
+## F005 The flips of solution 4 lie on one straight line from the light cone inward, but not at the center
 
-At every depth from the light cone almost to the center the flip of solution 4 lies on one straight line whose slope follows from D alone.
+At depths from 0.24 to 0.92 inside the light cone the flip of solution 4 lies on one straight line whose slope follows from D alone; the core departs from it.
 
-![F005: Every flip of the field lies on one straight line, from the light cone almost to the center](F005-every-flip-on-one-line.svg)
+![F005: The flips of solution 4 lie on one straight line from the light cone inward, but not at the center](F005-every-flip-on-one-line.svg)
 
-## F006 The formula for one flip becomes exact near D = 5.2 in solutions 2, 3 and 4
+## F006 The miss of the flip formula changes sign near D = 5.2 in solutions 2, 3 and 4
 
 The formula for one flip misses by several times less in each higher solution, and the miss passes through zero near D 5.2 in solutions 2, 3 and 4.
 
-![F006: The formula for one flip becomes exact near D = 5.2 in solutions 2, 3 and 4](F006-flip-formula-exact-near-five.svg)
+![F006: The miss of the flip formula changes sign near D = 5.2 in solutions 2, 3 and 4](F006-flip-formula-exact-near-five.svg)
 
 ## F007 One flip of an echoing solution is the flip of a small magnet
 
@@ -90,7 +90,7 @@ The slowest part of the square wave passes in full, the fast parts do not; a for
 
 ## F015 From a square wave to Choptuik's solution, at four values of D
 
-One simple wave put through the magnet's law gives Choptuik's solution on the light cone within 5 % from D 4 to 60; its height is read off, not derived.
+One simple wave put through the magnet's law gives Choptuik's solution on the light cone within 5.2 % from D 4 to 60; its height is read off, not derived.
 
 ![F015: From a square wave to Choptuik's solution, at four values of D](F015-one-wave-rebuilds-choptuik.svg)
 

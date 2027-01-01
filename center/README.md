@@ -42,7 +42,7 @@ As D falls to 3 the center's pole comes within 0.00023 of real time in Choptuik'
 
 ## C007 The center's flip is the same flip in every solution, only its size differs
 
-Scaled with one number, the distance of the pole from real time, the center's flip is one curve for all higher solutions at one D (1 to 3 % at D 3.5, 5 and 6); solution 1 strays a little.
+Scaled with the distance of the pole from real time, the center's flip is nearly one curve at one D: solutions 3 and 4 differ by 2 to 3 % within three pole distances at D 3.5 to 6, solution 2 by 7 % at D 4.
 
 ![C007: The center's flip is the same flip in every solution, only its size differs](C007-one-flip-in-every-solution.svg)
 
@@ -54,7 +54,7 @@ The pole's distance shrinks with a longer echo, roughly like the half echo to th
 
 ## C009 The two peaks beside the flip tell how far away the pole is
 
-The pole's distance times the root of the two peak rates beside the flip is one function of D for solutions 2 to 5, within 0.6 % up to D 8.5, and tends to the bare pole's value toward D 3; the simple power of the echo length is only right to 20 %.
+The pole's distance times the root of the two peak rates beside the flip differs by at most 0.6 % between solutions 2 to 5 at one D, and tends to the bare pole's value toward D 3; the simple power of the echo length is only right to 20 %.
 
 ![C009: The two peaks beside the flip tell how far away the pole is](C009-two-peaks-tell-pole-distance.svg)
 

@@ -72,7 +72,7 @@ The two real light rings meet at D 3.4627 and go on as a hidden ring and its mir
 
 ## L012 Light rings of the echoing collapse solutions
 
-Each solution has as many pairs of light rings as its number, each pair meets at its own D and goes on as a hidden ring, which tells where waves with many lobes stop growing; a second pair of Choptuik's solution just above D 3 was found later (F1355).
+Near D 3.05 solutions 1, 2 and 3 have one, two and three pairs of light rings, and closer to D 3 each has one more; each pair meets at its own D and goes on as a hidden ring, which tells where waves with many lobes stop growing.
 
 ![L012: Light rings of the echoing collapse solutions](L012-every-light-ring-by-dimension.svg)
 
@@ -100,11 +100,11 @@ The new forecast of how long light stays above the end of the rings met all five
 
 ![L016: How long light stays after its rings are gone: the forecast came first, then the light](L016-stay-of-light-as-forecast.svg)
 
-## L017 Just before a black hole forms, light starts to circle at 3.4 dimensions, but not at 4 or 5
+## L017 Just before a black hole forms, light circles more and more at 3.4 dimensions, but levels off near one turn at 4 and 5
 
-At D 3.4 light circles more and more as a collapse comes closer to the threshold, at D 4 and 5 it never makes a full turn.
+At D 3.4 light circles more and more as a collapse comes closer to the threshold; at D 4 and 5 it levels off near one turn, at most 1.04 (shell data at D 4).
 
-![L017: Just before a black hole forms, light starts to circle at 3.4 dimensions, but not at 4 or 5](L017-light-circles-before-a-black-hole.svg)
+![L017: Just before a black hole forms, light circles more and more at 3.4 dimensions, but levels off near one turn at 4 and 5](L017-light-circles-before-a-black-hole.svg)
 
 ## L018 Solution 2: its two light rings, and where they merge
 
@@ -130,11 +130,11 @@ Gravity's pulsing moves the end of a further pair of light rings by pushing the 
 
 ![L021: The missing part is gravity's beat, pushing the light in step](L021-echo-pushes-the-ring-ends.svg)
 
-## L022 Every pair of light rings ends where light swings a whole number of times in half an echo
+## L022 Every pair of light rings found ends where light swings a whole number of times in half an echo
 
-Every pair of light rings ends at the D where light swings a whole number of times around its ring in half an echo.
+Every pair of light rings found for solutions 1 to 4 ends at the D where light swings a whole number of times around its ring in half an echo.
 
-![L022: Every pair of light rings ends where light swings a whole number of times in half an echo](L022-ring-pairs-end-at-whole-swings.svg)
+![L022: Every pair of light rings found ends where light swings a whole number of times in half an echo](L022-ring-pairs-end-at-whole-swings.svg)
 
 ## L023 The longer an echoing solution waits, the more often light goes around in it
 
@@ -160,11 +160,11 @@ In solutions 1 to 3 a hidden horizon lies at a complex distance both below and a
 
 ![L026: The hidden horizon is always there. Only the light ring leaves the real distances.](L026-hidden-horizon-of-three-solutions.svg)
 
-## L027 A center that never flipped would have light rings without end
+## L027 A center that never flipped, and ran fast enough, would have light rings without end
 
 A self-similar collapse with a steady rate kappa has infinitely many light rings exactly when kappa^2 > 8/(10 - D) (derived, confirmed with light rays); the centers of the echoing solutions run faster than that up to D 6.4 on average, but all their ring pairs lie near the first dip and are not the later ripples.
 
-![L027: A center that never flipped would have light rings without end](L027-rings-without-end.svg)
+![L027: A center that never flipped, and ran fast enough, would have light rings without end](L027-rings-without-end.svg)
 
 ## L028 Where the light rings end, and where the horizon at complex distance ends
 
@@ -172,11 +172,11 @@ A solution has light rings only while one number from the curvature, the boost a
 
 ![L028: Where the light rings end, and where the horizon at complex distance ends](L028-where-the-light-rings-end.svg)
 
-## L029 A self-similar core that never reverses has light rings without end
+## L029 A self-similar core that never reverses, and runs fast enough, has light rings without end
 
 All light rings of the echoing solutions lie in the first ripple of a steady core; the later ripples, without end when kappa^2 > 8/(10 - D), hold no ring of theirs.
 
-![L029: A self-similar core that never reverses has light rings without end](L029-real-rings-lie-in-first-ripple.svg)
+![L029: A self-similar core that never reverses, and runs fast enough, has light rings without end](L029-real-rings-lie-in-first-ripple.svg)
 
 ## L030 A collapsing fluid has no light ring
 
@@ -190,8 +190,8 @@ The last pair of light rings ends at a D that comes closer to 4 with each soluti
 
 ![L031: Each further solution holds light closer to four dimensions, but so far none holds it at four](L031-rings-end-closer-to-four.svg)
 
-## L032 On the clock of light at the edge, half an echo takes the same time from solution 2 on
+## L032 On the clock of light at the edge, half an echo takes nearly the same time from solution 2 on
 
-On the clock that light keeps at the past light cone half an echo lasts 2 artanh(1/sqrt(D - 1)), the boost of one exact reversal of the field at the center. At D = 4 solution 6 meets it to 7e-6. Nothing is fitted.
+On the clock that light keeps at the past light cone half an echo lasts close to 2 artanh(1/sqrt(D - 1)), the boost of one exact reversal of the field at the center: solution 2 misses by 1 to 2 %, solution 6 at D = 4 by 7e-6. Nothing is fitted. That all higher solutions tend to it is numerical evidence.
 
-![L032: On the clock of light at the edge, half an echo takes the same time from solution 2 on](L032-half-an-echo-on-lights-clock.svg)
+![L032: On the clock of light at the edge, half an echo takes nearly the same time from solution 2 on](L032-half-an-echo-on-lights-clock.svg)

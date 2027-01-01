@@ -10,11 +10,11 @@ At infinite D the echo period shrinks with the solution number toward zero, and 
 
 ![P001: The echoing solutions at infinite dimension](P001-echo-shrinks-with-solution-number.svg)
 
-## P002 Every echoing solution found so far
+## P002 The echoing solutions 1 to 11 across the dimensions
 
 At low D a higher solution has a longer echo, and between about D 44 and 93 the order turns over.
 
-![P002: Every echoing solution found so far](P002-echo-period-of-every-solution.svg)
+![P002: The echoing solutions 1 to 11 across the dimensions](P002-echo-period-of-every-solution.svg)
 
 ## P003 The critical solution's echo period at every D
 
@@ -24,15 +24,15 @@ Toward D = 3 the echo period of Choptuik's solution does not simply fall to zero
 
 ## P004 Each solution stays longer on the same plateau
 
-The next solution waits longer at the same static level, which adds an even step to the echo up to about D 20; above D 44 to 93 the next echo is the shorter one.
+The next solution waits longer at the same static level, which adds a nearly even step to the echo up to about D 20; above D 44 to 93 the next echo is the shorter one.
 
 ![P004: Each solution stays longer on the same plateau](P004-each-solution-waits-longer.svg)
 
-## P005 The steps between neighboring periods level off
+## P005 The steps between neighboring periods sit near 15.3 (D - 2)^-1.5 here
 
-The step between neighboring echo periods scales as (D - 2)^-1.5 with a height near 15.3 in the solved range.
+The step between neighboring echo periods scales roughly as (D - 2)^-1.5, with a height near 15.3 in this range; at D 20 it dips to 14.4 and is forecast to head for 16.
 
-![P005: The steps between neighboring periods level off](P005-steps-level-off-at-15.svg)
+![P005: The steps between neighboring periods sit near 15.3 (D - 2)^-1.5 here](P005-steps-level-off-at-15.svg)
 
 ## P006 The periods of high solutions tend to one curve
 
@@ -46,17 +46,17 @@ The rule for the echo period misses along a smooth curve, so three solutions tel
 
 ![P007: The rule is a little wrong each time, but wrong in a pattern](P007-period-rule-misses-in-a-pattern.svg)
 
-## P008 One formula for the echo period of every solution, 1 to 50
+## P008 One formula for the echo period of solutions 1 to 50, above the D it was fitted on
 
-One formula with about 50 fitted numbers gives the echo period of solutions 1 to 50 at nearly every solved point from D 4 up within 0.01 %.
+One formula with about 50 fitted numbers gives the echo period of solutions 1 to 50 within 0.01 % where it was fitted; below the fitted D it fails, by 8.4 % for solution 5 at D 4.
 
-![P008: One formula for the echo period of every solution, 1 to 50](P008-one-formula-for-every-period.svg)
+![P008: One formula for the echo period of solutions 1 to 50, above the D it was fitted on](P008-one-formula-for-every-period.svg)
 
-## P009 At low D the solutions go up in even steps
+## P009 At low D the solutions go up in nearly even steps
 
-At one low D each solution's echo is longer than the last by the same step, and only Choptuik's solution leaves the line, below D 6.
+At one low D each solution's echo is longer than the last by nearly the same step (within 1.6 % at D 4), and only Choptuik's solution leaves the line, below D 6.
 
-![P009: At low D the solutions go up in even steps](P009-even-steps-at-low-d.svg)
+![P009: At low D the solutions go up in nearly even steps](P009-even-steps-at-low-d.svg)
 
 ## P010 An atom and a collapse miss their simple rule in the same smooth way
 
@@ -82,11 +82,11 @@ The echo periods of solutions 1 to 7 follow from the equations at infinite D alo
 
 ![P013: Echo length by dimension: derived from the equations, checked against solved points](P013-period-derived-from-infinite-d.svg)
 
-## P014 From D = 6 up, each further echoing solution adds about two half turns. Below that it adds fewer
+## P014 From D 6 to about 100, each further echoing solution adds about two half turns. Below that it adds fewer
 
-From D 6 up each further echoing solution adds about two half turns of the field on the light cone, below that fewer, and the echo period follows from this count.
+From D 6 to about 100 each further echoing solution adds about two half turns of the field on the light cone, below that fewer, and the echo period follows from this count; at infinite D the first steps add up to 3.06.
 
-![P014: From D = 6 up, each further echoing solution adds about two half turns. Below that it adds fewer](P014-half-turns-each-solution-adds.svg)
+![P014: From D 6 to about 100, each further echoing solution adds about two half turns. Below that it adds fewer](P014-half-turns-each-solution-adds.svg)
 
 ## P015 One rule ties the echo to the field at the center: every solved solution lies on its curve, but nothing yet says where on it
 
@@ -96,7 +96,7 @@ The waves in the resting regions gain one full turn from each solution to the ne
 
 ## P016 Our formula for the length of the echo, derived with nothing fitted: how far it misses
 
-With nothing fitted, the series derived at infinite D gives the periods of solutions 1 to 7 within 0.02 % down to D 3.15, 4.3, 6, 5.5, 6, 7.4 and 9.3, and ever better above; below those D it stops working.
+With nothing fitted, the series derived at infinite D gives the periods of solutions 1 to 7 within about 0.02 % from D 3.15, 4.3, 6, 5.5, 6, 7.4 and 9.3 up, and ever better above; lower D are not compared here.
 
 ![P016: Our formula for the length of the echo, derived with nothing fitted: how far it misses](P016-derived-formula-miss.svg)
 

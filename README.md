@@ -42,11 +42,11 @@ The echo period and the critical exponent of Choptuik's solution are known from 
 
 ![S002: Choptuik's solution, solved from D = 3.0000056 to 100,000](solutions/S002-choptuik-solution-whole-range.svg)
 
-### P002 Every echoing solution found so far
+### P002 The echoing solutions 1 to 11 across the dimensions
 
 At low D a higher solution has a longer echo, and between about D 44 and 93 the order turns over.
 
-![P002: Every echoing solution found so far](periods/P002-echo-period-of-every-solution.svg)
+![P002: The echoing solutions 1 to 11 across the dimensions](periods/P002-echo-period-of-every-solution.svg)
 
 ### P013 Echo length by dimension: derived from the equations, checked against solved points
 
@@ -72,15 +72,15 @@ The two light rings of Choptuik's solution close in on each other and vanish tog
 
 ![L019: Choptuik's solution: its two light rings, and where they merge](light/L019-choptuik-two-rings-merge.svg)
 
-### L022 Every pair of light rings ends where light swings a whole number of times in half an echo
+### L022 Every pair of light rings found ends where light swings a whole number of times in half an echo
 
-Every pair of light rings ends at the D where light swings a whole number of times around its ring in half an echo.
+Every pair of light rings found for solutions 1 to 4 ends at the D where light swings a whole number of times around its ring in half an echo.
 
-![L022: Every pair of light rings ends where light swings a whole number of times in half an echo](light/L022-ring-pairs-end-at-whole-swings.svg)
+![L022: Every pair of light rings found ends where light swings a whole number of times in half an echo](light/L022-ring-pairs-end-at-whole-swings.svg)
 
 ### W011 Light rings hold a wave, and the held wave grows
 
-A light ring holds a wave that grows there, and without a ring the wave leaks out through the light cone and hardly grows.
+A light ring holds a wave that grows there; above the end of the rings the wave leaks out through the light cone and grows less, 1.08 times per half echo at D 3.5.
 
 ![W011: Light rings hold a wave, and the held wave grows](waves/W011-light-rings-hold-a-wave.svg)
 
@@ -92,7 +92,7 @@ Choptuik's solution goes out of round with two lobes below D 3.97, and shapes wi
 
 ### G012 Solutions 2 to 10 on one scale: k / (D - 2), k the number of the solution
 
-On the scale solution number over D - 2 the two lowest growth dots of every solution from 2 to 10 meet at nearly the same place, 0.116 to 0.138.
+On the scale solution number over D - 2 the two lowest growth dots of solutions 2 to 7, 9 and 10 meet at nearly the same place, 0.116 to 0.138.
 
 ![G012: Solutions 2 to 10 on one scale: k / (D - 2), k the number of the solution](growth/G012-lowest-dots-meet-on-one-scale.svg)
 

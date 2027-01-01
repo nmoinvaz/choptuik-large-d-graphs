@@ -4,11 +4,11 @@
 
 The solutions themselves: where they exist, their shapes, overviews. All topics: [INDEX.md](../INDEX.md)
 
-## S001 Every point of every echoing solution, by the method that made it
+## S001 Every point of solutions 1 to 11 as of 29 December, by the method that made it
 
-4,418 points of 11 solutions are solved, and each range of D has its own best method.
+On 29 December 4,418 points of 11 solutions were solved, and each range of D had its own best method; solutions 4 and 5 have since been solved down to D 3.15 and D 4.
 
-![S001: Every point of every echoing solution, by the method that made it](S001-every-point-by-method.svg)
+![S001: Every point of solutions 1 to 11 as of 29 December, by the method that made it](S001-every-point-by-method.svg)
 
 ## S002 Choptuik's solution, solved from D = 3.0000056 to 100,000
 
@@ -30,7 +30,7 @@ An echo-free solution needs one setting to be right, an echoing solution needs t
 
 ## S005 Low D: how far down each solution is solved
 
-Solutions 1 to 3 are solved almost down to D 3 and pass a highest echo period there; the higher ones stop at a D that rises with their number.
+Solutions 1 to 3 are solved almost down to D 3 and pass a highest echo period there; solution 4 is solved down to D 3.15 and solution 5 to D 4, and the higher ones stop at a D that rises with their number.
 
 ![S005: Low D: how far down each solution is solved](S005-lowest-dimension-solved.svg)
 

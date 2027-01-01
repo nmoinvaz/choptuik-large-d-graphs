@@ -42,7 +42,7 @@ The critical exponent of Choptuik's solution follows from the equations at infin
 
 ## K007 A squashed collapse: what decides how far we can follow it
 
-A squash grows so slowly that 16 digits end the run after three echoes, so what a strongly squashed collapse turns into is not known.
+At D 3.8 and 3.9 a squash grows so slowly that 16 digits end the run while it is small; at D 3.5 and 3.4 it is followed to 16 % and 15 % (confirmed on both finer grids up to 1.3 % and 6 %), and what a strongly squashed collapse turns into is not known.
 
 ![K007: A squashed collapse: what decides how far we can follow it](K007-squashed-collapse-how-far.svg)
 

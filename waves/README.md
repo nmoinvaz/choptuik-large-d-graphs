@@ -46,15 +46,15 @@ With nothing fitted the hidden ring gives the growth rate of ripples on Choptuik
 
 ![W007: The hidden ring sets how fast ripples fade, up to four dimensions](W007-hidden-ring-sets-the-fading.svg)
 
-## W008 What happens to a change of shape as the dimension goes down
+## W008 What happens to a weak extra wave on solution 1 as the dimension goes down
 
-As D falls waves with few highs start to grow first and finer ones later, all of them before the light rings appear.
+As D falls a weak extra wave with few highs starts to grow first and finer ones later, all before the light rings appear; a change of the solution itself starts earlier.
 
-![W008: What happens to a change of shape as the dimension goes down](W008-waves-grow-as-d-falls.svg)
+![W008: What happens to a weak extra wave on solution 1 as the dimension goes down](W008-waves-grow-as-d-falls.svg)
 
 ## W009 What happens where the light rings end: every l starts to grow
 
-Below D 3.463 waves of every l grow on Choptuik's solution, above it only a limited number of them.
+On a weak extra wave on solution 1: below D 3.463 every number of highs grows, above it only a limited number.
 
 ![W009: What happens where the light rings end: every l starts to grow](W009-every-l-grows-below-ring-end.svg)
 
@@ -66,7 +66,7 @@ The finer the wave, the lower the D at which it starts to grow, and these D clos
 
 ## W011 Light rings hold a wave, and the held wave grows
 
-A light ring holds a wave that grows there, and without a ring the wave leaks out through the light cone and hardly grows.
+A light ring holds a wave that grows there; above the end of the rings the wave leaks out through the light cone and grows less, 1.08 times per half echo at D 3.5.
 
 ![W011: Light rings hold a wave, and the held wave grows](W011-light-rings-hold-a-wave.svg)
 

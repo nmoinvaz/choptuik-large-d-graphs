@@ -6,7 +6,7 @@ Growing modes of round disturbances, growth lines, counts, dots that meet. All t
 
 ## G001 The shift by two, at infinite dimension
 
-At infinite D every growth rate of a solution is the rate of a weak field on it plus 2, and solution n has 2n - 1 growing disturbances.
+At infinite D every growth rate of a solution is the rate of a weak field on it plus 2, and solutions 1 to 11 have 1, 3, 5 and so on to 21 growing disturbances.
 
 ![G001: The shift by two, at infinite dimension](G001-growth-rates-shifted-by-two.svg)
 
@@ -24,7 +24,7 @@ A growth dot farther right stands for a disturbance that grows faster, and a dot
 
 ## G004 The dots do not lie on a straight line: they bend
 
-The growth dots of every solution bend the same way, a little more each time, and with that bend the forecast of solution 11 is right to 0.1 % of a step.
+The growth dots of solutions 8 to 11 bend the same way, a little more each time, and the bend of solutions 8 to 10 carried on gives solution 11 to 0.1 % of a step, checked after it was solved.
 
 ![G004: The dots do not lie on a straight line: they bend](G004-growth-dots-bend.svg)
 
@@ -72,7 +72,7 @@ As D falls the two lowest growth dots of solution 4 run into each other near D 3
 
 ## G012 Solutions 2 to 10 on one scale: k / (D - 2), k the number of the solution
 
-On the scale solution number over D - 2 the two lowest growth dots of every solution from 2 to 10 meet at nearly the same place, 0.116 to 0.138.
+On the scale solution number over D - 2 the two lowest growth dots of solutions 2 to 7, 9 and 10 meet at nearly the same place, 0.116 to 0.138.
 
 ![G012: Solutions 2 to 10 on one scale: k / (D - 2), k the number of the solution](G012-lowest-dots-meet-on-one-scale.svg)
 
@@ -84,15 +84,15 @@ How the growth rate of the front dot leaves 2 follows from the solution at infin
 
 ## G014 The other dots are the tones of an averaged background
 
-All growth dots but the front one are the tones of the solution with its echo averaged out, and adding the echo back as a small correction brings them within 0.025.
+All growth dots of solutions 2 to 6 but the front one are the tones of the solution with its echo averaged out, and adding the echo back as a small correction brings them within 0.025.
 
 ![G014: The other dots are the tones of an averaged background](G014-dots-as-averaged-tones.svg)
 
-## G015 The curve closes only because the frequencies are folded
+## G015 At their real frequencies the growth dots climb one gently bent line
 
-At their real frequencies the growth dots lie on a straight line; the closed curve comes only from folding.
+At their real frequencies the growth dots lie close to a straight line, bent by a few percent of a step; the closed curve comes only from folding.
 
-![G015: The curve closes only because the frequencies are folded](G015-growth-dots-lie-on-a-line.svg)
+![G015: At their real frequencies the growth dots climb one gently bent line](G015-growth-dots-lie-on-a-line.svg)
 
 ## G016 Solution 3: the two dots meet at about D = 25.7 and split
 
@@ -102,7 +102,7 @@ The two lowest growth dots of solution 3 meet at about D 25.7 and turn into two 
 
 ## G017 Solution 20: its ladder of dots, forecast blind
 
-A forecast from the averaged echo alone, made before the solve, hits the nine well solved dots of solution 20 within 1.3 % of a step.
+A forecast from the averaged echo alone, stored before it was scored, hits the nine well solved dots of solution 20 within 1.3 % of a step.
 
 ![G017: Solution 20: its ladder of dots, forecast blind](G017-solution-20-ladder-forecast-blind.svg)
 
@@ -174,7 +174,7 @@ All 19 growth dots of solution 20 landed on forecasts made from solutions 9 to 1
 
 ## G029 Where the two lowest dots meet: the steps seem to settle near 7.2
 
-The two lowest growth dots of every solution meet, a step of 6.5 to 7.2 dimensions higher each time, and the step seems to settle near 7.2.
+The two lowest growth dots of solutions 2 to 7, 9 and 10 meet, each a step of 6.5 to 7.2 dimensions higher than the one before, and the step seems to settle near 7.2.
 
 ![G029: Where the two lowest dots meet: the steps seem to settle near 7.2](G029-lowest-dots-meet-every-seven-dimensions.svg)
 
@@ -198,13 +198,13 @@ Without the part of the geometry's response that adds up outward from the center
 
 ## G033 Why the pull rule was off at solution 10
 
-The pull rule missed because it compared solutions at the wrong moment; compared at equal strength it brings solution 10 under the pass mark.
+The pull rule missed because it read roughly between solved points and compared solutions at the wrong moment; with both mended it brings solution 10 under the pass mark.
 
 ![G033: Why the pull rule was off at solution 10](G033-pull-rule-fixed-at-equal-strength.svg)
 
 ## G034 The two lowest dots follow the echo
 
-The two lowest dots of every solution meet when its echo is 1.57 to 1.65 times as long as at infinite D.
+The two lowest dots of solutions 2 to 9 meet when the echo is 1.57 to 1.65 times as long as at infinite D.
 
 ![G034: The two lowest dots follow the echo](G034-lowest-dots-follow-the-echo.svg)
 
@@ -234,7 +234,7 @@ The straight line from solutions 5 to 10, with its bend at the end, forecast the
 
 ## G039 Where the two lowest growth rates of a solution meet, derived from the equations
 
-The D at which the two lowest rates of solutions 2 to 7 meet follow from the equations at infinite D, 19.23 to 53.1.
+The D at which the two lowest rates of solutions 2 to 6 meet follow from the equations at infinite D, 19.23 to 45.9; solution 7 comes out 0.2 above its solved curve.
 
 ![G039: Where the two lowest growth rates of a solution meet, derived from the equations](G039-meeting-dimensions-derived.svg)
 
@@ -258,13 +258,13 @@ With the echo term added, each unit of strength brings one growing mode in both 
 
 ## G043 The ways an echoing solution can grow come half a turn apart
 
-Counted in half turns of the phase of the waves inside the solution, the growing modes of solutions 2, 3 and 4 near D 4 lie one half turn apart on one line, with nothing fitted.
+Counted in half turns of the phase of the waves inside the solution, the growing modes of solutions 2, 3 and 4 near D 4 lie about one half turn apart on one line, with constants fitted at D 4; the rule holds from D 3.4 to 5 and fails above 5.5.
 
 ![G043: The ways an echoing solution can grow come half a turn apart](G043-growing-modes-half-turns-apart.svg)
 
 ## G044 The ways to grow land close to one line, first on one side, then on the other
 
-The same fact as G043 in the round: each further growing mode of a solution turns the phase by half a turn, so the modes alternate between two opposite directions that solutions 2, 3 and 4 share.
+Each further growing mode of a solution turns the phase by about half a turn; odd and even modes sit at places fitted at D 4, which solutions 2, 3 and 4 share.
 
 ![G044: The ways to grow land close to one line, first on one side, then on the other](G044-growing-modes-around-a-circle.svg)
 
@@ -276,7 +276,7 @@ After one half turn per way to grow, nothing is left up to a growth rate of abou
 
 ## G046 The growing modes of the higher solutions come half a turn of a wave apart, and solution k has 2k - 1 of them
 
-Every way to grow was found, 3, 5, 7, 9 for solutions 2, 3, 4, 5, all real. The lines were written down before the dots. One half turn of a wave adds one way to grow.
+At 43 of 51 states from D 3.3 to 7 solutions 2, 3, 4, 5 show 3, 5, 7, 9 growing modes, all real, and no state has more. The lines, with constants fitted at D 4, were written down before most of the dots.
 
 ![G046: The growing modes of the higher solutions come half a turn of a wave apart, and solution k has 2k - 1 of them](G046-growth-rates-follow-half-turns.svg)
 
