@@ -195,3 +195,9 @@ The last pair of light rings ends at a D that comes closer to 4 with each soluti
 On the clock that light keeps at the past light cone half an echo lasts close to 2 artanh(1/sqrt(D - 1)), the boost of one exact reversal of the field at the center: solution 2 misses by 1 to 2 %, solution 6 at D = 4 by 7e-6. Nothing is fitted. That all higher solutions tend to it is numerical evidence.
 
 ![L032: On the clock of light at the edge, half an echo takes nearly the same time from solution 2 on](L032-half-an-echo-on-lights-clock.svg)
+
+## L033 No light rings in our four dimensions, in any of the six solutions: the climb stops at 5 and turns back
+
+The D where the last pair of light rings ends rises from solution 1 to 5 and falls at 6, and all six lie below D 4. None of nine simple rules carries the ends of solutions 5 and 6.
+
+![L033: No light rings in our four dimensions, in any of the six solutions: the climb stops at 5 and turns back](L033-ring-ends-turn-back.svg)
