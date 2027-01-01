@@ -105,6 +105,6 @@
 <text x="146.2" y="220.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">weak wave, no reaction</text>
 <text x="16.0" y="590.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/mode_tones_finite_table.csv; solved rates from chain_finite_rates.csv and chain_finite_pairs.csv</text>
 <text x="16.0" y="574.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="574.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; that the reaction is all that is missing is not proved</text>
+<text x="30.0" y="574.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">that the reaction is all that is missing is not proved</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="590" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

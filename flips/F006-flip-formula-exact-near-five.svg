@@ -139,6 +139,6 @@
 <text x="720.8" y="673.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="700">exact at D = 5.23</text>
 <text x="16.0" y="828.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/reversal.csv and raw I1326-s4low-win2, #1326</text>
 <text x="16.0" y="812.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="812.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the crossings are read between neighboring dots, and why they meet is not known</text>
+<text x="30.0" y="812.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the crossings are read between neighboring dots, and why they meet is not known</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="828" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

@@ -2,6 +2,7 @@
 
 Every graph of the project on scalar fields that collapse at the edge of a black hole, in any number of dimensions D.
 [INDEX.md](INDEX.md) lists all of them with what each one says; every topic folder shows its graphs with pictures.
+Graphs show computed results. What is proved says so on the graph.
 
 ## Names
 

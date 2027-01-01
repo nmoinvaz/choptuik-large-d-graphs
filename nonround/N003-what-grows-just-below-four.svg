@@ -68,6 +68,6 @@
 <text x="215.4" y="298.0" font-size="13" fill="#1baf7a" text-anchor="start" font-weight="normal">gravity's twisting ripples</text>
 <text x="16.0" y="590.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">vector_waves_ends.csv, wave_lobes_zeros.csv, scalar_waves_cross.csv (solver/newmath)</text>
 <text x="16.0" y="574.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="574.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the point at 2 lobes rests on runs at D 3.85, 3.9, 3.95 and 4</text>
+<text x="30.0" y="574.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the point at 2 lobes rests on runs at D 3.85, 3.9, 3.95 and 4</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="590" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

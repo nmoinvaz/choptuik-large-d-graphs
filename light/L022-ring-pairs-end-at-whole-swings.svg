@@ -59,7 +59,5 @@
 <circle cx="22" cy="114" r="8" fill="none" stroke="#0b0b0b" stroke-width="2"/>
 <text x="38.0" y="118.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast before it was found</text>
 <text x="16.0" y="686.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">ring_resonance_count.csv and RING_MAP.md; solution 4 and the ringed dots: ring_resonance_further*.csv, #1335</text>
-<text x="16.0" y="670.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="670.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="686" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

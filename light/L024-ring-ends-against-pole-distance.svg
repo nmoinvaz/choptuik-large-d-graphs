@@ -129,6 +129,6 @@
 <text x="238.2" y="499.8" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
 <text x="16.0" y="684.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">raw I1326-lowd-mm5, I1326-low4-mm5, I1326-s4low-win2, I1328-rt-low-grids; ring ends: RING_MAP.md, #1335</text>
 <text x="16.0" y="668.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="668.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; solution 4's last pair ends near D = 3.93; the end of solution 2 at D = 3.048 is left out, no solved state is close enough</text>
+<text x="30.0" y="668.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solution 4's last pair ends near D = 3.93; the end of solution 2 at D = 3.048 is left out, no solved state is close enough</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="684" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

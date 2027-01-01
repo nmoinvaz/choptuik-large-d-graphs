@@ -130,6 +130,6 @@
 <text x="1068.0" y="542.0" font-size="12" fill="#52514e" text-anchor="end" font-weight="normal">here the line uses the three orange dots nearest zero</text>
 <text x="16.0" y="886.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">n3/gap1060 (l = 2 rates) and ring_end states, #1335</text>
 <text x="16.0" y="870.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="870.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Numerical evidence, the rates are not reviewed. The first two shapes need a cubic curve; a parabola misses the first lock.</text>
+<text x="30.0" y="870.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the rates are not reviewed. The first two shapes need a cubic curve; a parabola misses the first lock.</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="886" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

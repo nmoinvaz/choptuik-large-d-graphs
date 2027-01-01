@@ -74,7 +74,5 @@
 <line x1="866.0" y1="342.0" x2="892.0" y2="342.0" stroke="#e34948" stroke-width="3"/>
 <text x="900.0" y="347.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">D = 3.06</text>
 <text x="16.0" y="678.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver states of solution 1 on 96 harmonics (M 64 at D 3.0475), #1326</text>
-<text x="16.0" y="662.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="662.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="678" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

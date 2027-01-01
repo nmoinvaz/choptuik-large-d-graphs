@@ -68,6 +68,6 @@
 <text x="370.9" y="358.3" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">solution 2, the shortest echo, also starts a little off</text>
 <text x="16.0" y="610.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/rt/data/rt_modes.csv, solver/newmath/period_closure.csv, #1326</text>
 <text x="16.0" y="594.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="594.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence at one D per solution; number in a dot: the way to grow, slowest first</text>
+<text x="30.0" y="594.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">one D per solution; number in a dot: the way to grow, slowest first</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="610" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

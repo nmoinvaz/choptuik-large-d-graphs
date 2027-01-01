@@ -104,6 +104,6 @@
 <text x="66.0" y="572.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">A second relation would cross the curves at the dots. It is not found: it has to come from the reversal inside the core.</text>
 <text x="16.0" y="620.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/period_closure.csv, #1326</text>
 <text x="16.0" y="604.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="604.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the formal argument for the rule has a gap</text>
+<text x="30.0" y="604.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the formal argument for the rule has a gap</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="620" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

@@ -562,6 +562,6 @@
 <text x="1002.5" y="527.0" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="normal">sits 0.2 to 0.5 above the line.</text>
 <text x="16.0" y="758.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/growth_low_d.csv, #1326</text>
 <text x="16.0" y="742.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="742.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the slowest modes of solution 5 from D 5 up and of solution 4 from D 6 up did not all settle and are left out; above D 5.5 the rule fails</text>
+<text x="30.0" y="742.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the slowest modes of solution 5 from D 5 up and of solution 4 from D 6 up did not all settle and are left out; above D 5.5 the rule fails</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1164" y="758" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

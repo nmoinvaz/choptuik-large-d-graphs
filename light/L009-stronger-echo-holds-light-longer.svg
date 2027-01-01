@@ -64,6 +64,6 @@
 <text x="844.0" y="384.0" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">below: no ring</text>
 <text x="16.0" y="772.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">computed; three echoes shown for the rays that stay; the ring ends at 3.46 dimensions</text>
 <text x="16.0" y="756.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="756.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; between 3 and 4 dimensions these are continued equations, not a real space</text>
+<text x="30.0" y="756.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">between 3 and 4 dimensions these are continued equations, not a real space</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="772" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

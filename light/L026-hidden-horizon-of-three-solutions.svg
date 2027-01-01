@@ -71,6 +71,6 @@
 <text x="442.7" y="556.1" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">rings end here, one by one</text>
 <text x="16.0" y="674.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/ring_map_complex.csv, ring_map_above.csv; raw I1335-lightpage, I1335-hidring-macm3, I1335-waves2-surface, I1326-lowd-mm5, #1335</text>
 <text x="16.0" y="658.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="658.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; coordinates that follow light in and out; depths depend on this choice</text>
+<text x="30.0" y="658.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">coordinates that follow light in and out; depths depend on this choice</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="674" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

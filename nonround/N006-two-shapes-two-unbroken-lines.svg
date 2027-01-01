@@ -1003,6 +1003,6 @@
 <circle cx="754.7" cy="1364.6" r="5" fill="#7a7668"><title>D 40.02: rate -0.7468</title></circle>
 <text x="16.0" y="1468.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scalar_waves (to 6.15), mode_scalar_grid (5.25 to 52), mode_scalar (55 up); runs of 30 Dec 2026</text>
 <text x="16.0" y="1452.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="1452.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence, not yet reviewed; one grid only at 3.4 to 3.475, 4.25 to 6.15 and 28 to 33</text>
+<text x="30.0" y="1452.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">not reviewed; one grid only at 3.4 to 3.475, 4.25 to 6.15 and 28 to 33</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="1468" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

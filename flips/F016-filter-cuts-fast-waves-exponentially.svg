@@ -110,6 +110,6 @@
 <circle cx="839.1" cy="526.7" r="6.5" fill="#e34948" stroke="#ffffff" stroke-width="1.3"/>
 <text x="16.0" y="662.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">hp/data/states; raw I1326-quiet-mm5; #1326</text>
 <text x="16.0" y="646.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="646.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the thin lines only join the dots of one D, the dashed line is a guide</text>
+<text x="30.0" y="646.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the thin lines only join the dots of one D, the dashed line is a guide</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="662" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

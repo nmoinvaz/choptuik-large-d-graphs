@@ -88,6 +88,6 @@
 <text x="345.0" y="375.7" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">10 to 60: no reliable rate</text>
 <text x="16.0" y="570.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/inner_conv/data/mode_scalar.csv, mode_scalar_grid.csv; solver/newmath/scalar_waves_cross.csv</text>
 <text x="16.0" y="554.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="554.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; three programs, one color each; orange agrees with green at 5 and 6 dimensions to 0.001</text>
+<text x="30.0" y="554.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">three programs, one color each; orange agrees with green at 5 and 6 dimensions to 0.001</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="570" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

@@ -58,6 +58,6 @@
 <circle cx="722.3" cy="307.7" r="7" fill="#e34948" stroke="#ffffff" stroke-width="1.4"><title>D 3.6, solution 4: wait 6.399, turns 3.656, line 3.645</title></circle>
 <text x="16.0" y="678.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/ring_static_turns.csv, #1335</text>
 <text x="16.0" y="662.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="662.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the slope of each line is read from the dots, not derived</text>
+<text x="30.0" y="662.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the slope of each line is read from the dots, not derived</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="678" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

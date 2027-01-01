@@ -340,6 +340,6 @@
 <circle class="t" cx="936.4" cy="861.2" r="3.5" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>k = 0.88: 0.5251 turns at energy 1.179</title></circle>
 <text x="16.0" y="974.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/fluid_rings.py  ·  fluid_rings_curves.csv  ·  fluid_rings_scan.csv</text>
 <text x="16.0" y="958.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="958.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">equations checked symbolically; solutions: numerical evidence, float64</text>
+<text x="30.0" y="958.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">equations checked symbolically; solutions: float64</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="974" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

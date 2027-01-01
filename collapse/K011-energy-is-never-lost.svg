@@ -71,6 +71,6 @@
 <text x="250.6" y="502.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">all the energy, at every moment: 98.9 to 100.0 % of the start (1 % is the error of the calculation)</text>
 <text x="16.0" y="828.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">own evolution in polar slicing, 3200 points</text>
 <text x="16.0" y="812.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="812.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the lower run stops when 2m/r reaches 0.97, close to a black hole</text>
+<text x="30.0" y="812.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the lower run stops when 2m/r reaches 0.97, close to a black hole</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="828" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
 </svg>

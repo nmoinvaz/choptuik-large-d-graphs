@@ -35,6 +35,6 @@
 <text x="605.6" y="231.6" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">10.9 lost when the run stops</text>
 <text x="16.0" y="614.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">own evolution in polar slicing, 3200 points</text>
 <text x="16.0" y="598.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="598.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; same units as the distance: light crosses one unit of distance in one unit of time</text>
+<text x="30.0" y="598.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">same units as the distance: light crosses one unit of distance in one unit of time</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="614" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
 </svg>

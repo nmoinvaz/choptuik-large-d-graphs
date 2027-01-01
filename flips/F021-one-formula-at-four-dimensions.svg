@@ -259,6 +259,6 @@
 <text x="646.2" y="498.8" font-size="12.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">largest miss, solution 4: 0.0273, 5: 0.0124</text>
 <text x="16.0" y="858.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">raw I1326-quiet-mm5, I1326-lowd-mm5, I1326-low4-mm5, I1326-low5-mm5, I1326-s4low-win2, #1326</text>
 <text x="16.0" y="842.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="842.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">dots: numerical evidence; the formula is proved for the exact solution, not that echoing solutions tend to it</text>
+<text x="30.0" y="842.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">dots: the formula is proved for the exact solution, not that echoing solutions tend to it</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1084" y="858" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

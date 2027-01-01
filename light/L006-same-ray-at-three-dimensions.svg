@@ -44,6 +44,6 @@
 <text x="736.0" y="123.8" font-size="14" fill="#eb6834" text-anchor="start" font-weight="700">D 3.5: leaves</text>
 <text x="16.0" y="506.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">light_trap.py drift; closed spells of D 3.5, those of 3.45 and 3.475 differ by at most 0.02</text>
 <text x="16.0" y="490.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="490.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; solution 1 at D between 3 and 4 is a continued equation, not a spacetime</text>
+<text x="30.0" y="490.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solution 1 at D between 3 and 4 is a continued equation, not a spacetime</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="506" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

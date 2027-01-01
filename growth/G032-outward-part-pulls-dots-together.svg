@@ -41,6 +41,6 @@
 <text x="247.4" y="469.9" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">they meet at D 19.2</text>
 <text x="16.0" y="598.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">mode_reaction_pairs.csv and chain_finite_pairs.csv in solver/newmath</text>
 <text x="16.0" y="582.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="582.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence, solution 2 only</text>
+<text x="30.0" y="582.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solution 2 only</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="598" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

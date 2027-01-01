@@ -337,6 +337,6 @@
 <circle cx="954.0" cy="543.1" r="3.6" fill="#eb6834" stroke="#ffffff" stroke-width="0.8"/>
 <text x="16.0" y="694.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">hp/data/states; raw I1326-quiet-mm5; #1326</text>
 <text x="16.0" y="678.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="678.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the push is read from the solved field, its slowest wave alone rebuilds the field within 5 %</text>
+<text x="30.0" y="678.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the push is read from the solved field, its slowest wave alone rebuilds the field within 5 %</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="694" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

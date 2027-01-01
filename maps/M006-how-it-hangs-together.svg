@@ -172,5 +172,5 @@
 <circle cx="800" cy="1137" r="14" fill="#4a3aa7"/>
 <text x="800" y="1142" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
 <text x="824.0" y="1142.0" font-size="14.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">Does 1 − x have a limit as D goes to 3?</text>
-<text x="30.0" y="1186.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">Numbers and tests: GAPS.md and relations.csv beside this file. State of 31 December 2026. All numerical evidence unless a box says otherwise; the links found today are not reviewed.</text>
+<text x="30.0" y="1186.0" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">Numbers and tests: GAPS.md and relations.csv beside this file. State of 31 December 2026. the links found today are not reviewed.</text>
 </svg>

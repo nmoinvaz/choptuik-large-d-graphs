@@ -495,6 +495,6 @@
 <text x="1059.0" y="619.7" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="normal">at its dot it is the solution’s own field</text>
 <text x="16.0" y="744.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/why_count_lines.csv, why_count_curves.csv, why_count_toy.csv, #1326</text>
 <text x="16.0" y="728.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="728.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; each dot at the left is a computed rate; gaps are places where two modes meet and have complex rates</text>
+<text x="30.0" y="728.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">each dot at the left is a computed rate; gaps are places where two modes meet and have complex rates</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1224" y="744" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

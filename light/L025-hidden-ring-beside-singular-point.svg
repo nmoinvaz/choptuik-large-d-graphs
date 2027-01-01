@@ -127,6 +127,6 @@
 <text x="825.9" y="413.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">the horizon always beyond the ring</text>
 <text x="16.0" y="660.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/ring_map_complex.csv; states: raw I1335-hidring-macm3, #1335</text>
 <text x="16.0" y="644.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="644.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; in coordinates that follow light in and out; distances in the complex plane depend on this choice</text>
+<text x="30.0" y="644.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">in coordinates that follow light in and out; distances in the complex plane depend on this choice</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1084" y="660" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

@@ -131,6 +131,6 @@
 <text x="849.6" y="528.5" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 3, step</text>
 <text x="16.0" y="638.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">raw I1326-quiet-mm5, I1326-low4-mm5, I1326-low5-mm5, I1326-s4low-win2, #1326</text>
 <text x="16.0" y="622.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="622.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence, D 3.2 to 6.8; thin lines only join the dots of one solution</text>
+<text x="30.0" y="622.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">D 3.2 to 6.8; thin lines only join the dots of one solution</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="638" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

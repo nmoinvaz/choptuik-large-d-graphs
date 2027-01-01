@@ -49,7 +49,5 @@
 <text x="445.6" y="400.1" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">start</text>
 <text x="445.6" y="536.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="700">half an echo later</text>
 <text x="16.0" y="674.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solution 4 at D = 4, half period 7.50576; numbers 1 to 7: the order of the moments in between, evenly spaced</text>
-<text x="16.0" y="658.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="658.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="674" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

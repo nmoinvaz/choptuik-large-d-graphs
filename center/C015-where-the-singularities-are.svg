@@ -89,6 +89,6 @@
 <text x="87.1" y="619.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">real time</text>
 <text x="16.0" y="836.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">flow_period solution 1, rational approximation</text>
 <text x="16.0" y="820.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="820.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; time is the clock at the center, in units of the time left at one of the flips</text>
+<text x="30.0" y="820.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">time is the clock at the center, in units of the time left at one of the flips</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="836" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
 </svg>

@@ -41,6 +41,6 @@
 <text x="713.1" y="154.1" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">forecast 3.952, being computed now</text>
 <text x="16.0" y="536.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">notes/RING_MAP.md, RING_RESONANCES.md</text>
 <text x="16.0" y="520.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="520.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; the forecast assumes that the steps keep shrinking as they did</text>
+<text x="30.0" y="520.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the forecast assumes that the steps keep shrinking as they did</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="536" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
 </svg>

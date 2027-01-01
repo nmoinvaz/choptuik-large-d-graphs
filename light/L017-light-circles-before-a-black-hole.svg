@@ -57,7 +57,7 @@
 <text x="742.1" y="415.8" font-size="15" fill="#2a78d6" text-anchor="end" font-weight="600">4 dimensions</text>
 <text x="742.1" y="471.8" font-size="15" fill="#1baf7a" text-anchor="end" font-weight="600">5 dimensions</text>
 <text x="742.1" y="218.7" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">open dots: the program's grid sets the limit here</text>
-<text x="16.0" y="630.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">one shape of starting pulse, numerical evidence</text>
+<text x="16.0" y="630.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">one shape of starting pulse</text>
 <text x="16.0" y="614.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
 <text x="30.0" y="614.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">at 3.4 dimensions the program follows two to three echoes only</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="844" y="630" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>

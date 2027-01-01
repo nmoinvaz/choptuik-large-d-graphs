@@ -70,6 +70,6 @@
 <circle cx="586.5" cy="178.3" r="7" fill="#1baf7a" stroke="#ffffff" stroke-width="1.4"><title>D 3.4, echo 2.08: 14.85 %, theory 14.48 %</title></circle>
 <text x="16.0" y="638.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/matter/data/axi_lowD_D3.5_compare.csv, axi_lowD_D3.4_compare.csv, #1335</text>
 <text x="16.0" y="622.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="622.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence; largest l = 2 part of the angular metric function</text>
+<text x="30.0" y="622.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">largest l = 2 part of the angular metric function</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="638" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

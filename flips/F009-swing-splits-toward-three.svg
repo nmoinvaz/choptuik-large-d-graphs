@@ -56,7 +56,5 @@
 <text x="456.0" y="230.5" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="700">one hump</text>
 <text x="471.2" y="552.1" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="700">quiet middle</text>
 <text x="16.0" y="698.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">raw I1328-rt-low-grids, I1335-lightpage, I1335-hidring-macm3; #1326</text>
-<text x="16.0" y="682.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="682.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="698" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

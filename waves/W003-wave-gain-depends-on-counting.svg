@@ -307,7 +307,5 @@
 <rect x="280" y="348" width="14" height="14" rx="2" fill="#eb6834"/>
 <text x="300.0" y="360.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">loses</text>
 <text x="16.0" y="416.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">ring_waves_pulse_series.csv: a weak test wave with 4 lobes on solution 1</text>
-<text x="16.0" y="400.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="400.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="984" y="416" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

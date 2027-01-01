@@ -118,6 +118,6 @@
 <text x="614.2" y="463.8" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">you must cross the border</text>
 <text x="16.0" y="668.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">own evolution in polar slicing, 700 points, 11 steps of bisection for each width</text>
 <text x="16.0" y="652.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="652.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">numerical evidence for the border; that collapses on it approach solution 1 is known since Choptuik (1993)</text>
+<text x="30.0" y="652.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">that collapses on it approach solution 1 is known since Choptuik (1993)</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="668" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
 </svg>
