@@ -93,3 +93,9 @@ Continued to complex time, the rate of the field at the center is the electric f
 Beside every flip two singularities stand at complex time, mirror images of each other. They crowd toward the end of the collapse, the only singularity at real time.
 
 ![C015: Only one singularity is in our time: the end of the collapse. The pairs sit beside time, not in it](C015-where-the-singularities-are.svg)
+
+## C016 A flip is what you feel while you pass between the two
+
+As real time passes between the two singularities the field first falls, stops, and then rises: that is the flip.
+
+![C016: A flip is what you feel while you pass between the two](C016-passing-between-the-two.svg)
