@@ -309,3 +309,9 @@ The shift by two compares two kinds of ripples on one and the same solution: tho
 The eleven growth rates of solution 6 at D = 4 were written down from solutions 3, 4 and 5 before it was solved there, and all came out within 0.4 %.
 
 ![G051: Four dimensions: all eleven ways solution 6 can grow were forecast before it was solved](G051-eleven-forecast-before-solving.svg)
+
+## G052 A ripple is the small difference between a solution and a nudged copy of it
+
+A small disturbance of a solution grows at a steady rate until the copy leaves the solution. Here it grows 100 times per half echo, the one growing mode of Choptuik's solution.
+
+![G052: A ripple is the small difference between a solution and a nudged copy of it](G052-what-a-ripple-is.svg)

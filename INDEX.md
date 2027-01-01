@@ -158,6 +158,7 @@ G: growing modes of round disturbances, growth lines, counts, dots that meet. Wi
 | [G049](growth/G049-one-curve-for-all-solutions.svg) | What the half-turn rule misses depends on the growth rate, not on the solution | The constants of the half-turn rule are two functions of the growth rate alone at D 4 and 5: all solutions from 3 up fall on the same two curves within 0.015. At D 6 they do not. | 3 to 6 | 4, 5 | current |
 | [G050](growth/G050-two-different-shifts.svg) | Two different shifts: between solutions, and inside one solution | The shift by two compares two kinds of ripples on one and the same solution: those of a weak field and those of the solution itself, which grow faster by exactly 2. It is not the distance between solutions. | 1 to 6; 2 | 4 to 12; infinity | current |
 | [G051](growth/G051-eleven-forecast-before-solving.svg) | Four dimensions: all eleven ways solution 6 can grow were forecast before it was solved | The eleven growth rates of solution 6 at D = 4 were written down from solutions 3, 4 and 5 before it was solved there, and all came out within 0.4 %. | 1 to 6 | 4 | current |
+| [G052](growth/G052-what-a-ripple-is.svg) | A ripple is the small difference between a solution and a nudged copy of it | A small disturbance of a solution grows at a steady rate until the copy leaves the solution. Here it grows 100 times per half echo, the one growing mode of Choptuik's solution. | 1 | 4 | current |
 
 ## nonround
 
