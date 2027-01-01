@@ -87,3 +87,9 @@ The strength of the pole is 1/sqrt(D - 1), set by the dimension alone, and the p
 Continued to complex time, the rate of the field at the center is the electric field of two equal charges in a plane, one on each side of real time. Each charge is the residue 1/sqrt(D - 1). Between them the fields cancel: that is the flip.
 
 ![C014: The flip sits between two equal charges, where their fields cancel](C014-flip-between-two-charges.svg)
+
+## C015 Only one singularity is in our time: the end of the collapse. The pairs sit beside time, not in it
+
+Beside every flip two singularities stand at complex time, mirror images of each other. They crowd toward the end of the collapse, the only singularity at real time.
+
+![C015: Only one singularity is in our time: the end of the collapse. The pairs sit beside time, not in it](C015-where-the-singularities-are.svg)
