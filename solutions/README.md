@@ -177,3 +177,9 @@ The open angle of the far arm less that of the near arm falls from 0.40 turns at
 Logarithm of the length and angle that the calculation leaves open for the far arm. A circle set by solutions 5 to 28 is hit within 0.3 % there and 0.1 % at 50; 3.7 % at 70 and 17 % at 100 are missed. Above 28 the near arm is taken from its straight line, so this is a description that a measurement at 50 and 100 can refute.
 
 ![S029: The far arm's open part turns on a hinge: from solution 5 to 50 its tip stays on a circle](S029-far-arm-on-a-hinge.svg)
+
+## S030 Two ways to measure the far arm agree once the same correction is applied to both
+
+Open length of the far arm, as a logarithm, at solutions 8, 12, 16, 20 and 28. The stored values and the tangent's differ by 0.38 to 0.47; with 0.911 times the square root of S/S0 taken off both, a law fitted to four runs of solution 8, they differ by at most 0.048. The law is not derived.
+
+![S030: Two ways to measure the far arm agree once the same correction is applied to both](S030-two-ways-measure-far-arm.svg)
