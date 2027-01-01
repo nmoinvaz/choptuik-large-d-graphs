@@ -141,3 +141,9 @@ Both fields stay at one of two resting values and flip between them. Ours flips 
 What is steady between two flips is the rate of the field and the strength of gravity, not the field. At a flip gravity falls from 1/(D - 2) to 1/(D - 2)^2, derived from the exact flip; solution 6 meets it within 1 part in 75,000 at D 4.
 
 ![F023: Between two flips the field keeps moving, and it is gravity that stands still](F023-field-moves-gravity-stands-still.svg)
+
+## F024 The simple rule for the dip of gravity holds below about 5.4 dimensions and fails above
+
+The exact flip is what higher solutions approach below about D 5.4. Above, their flip is another one: the dip goes deeper than the rule, and a higher solution comes only a little closer.
+
+![F024: The simple rule for the dip of gravity holds below about 5.4 dimensions and fails above](F024-gravity-dip-rule-fails-above-five.svg)
