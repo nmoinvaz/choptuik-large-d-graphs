@@ -159,6 +159,7 @@ G: growing modes of round disturbances, growth lines, counts, dots that meet. Wi
 | [G050](growth/G050-two-different-shifts.svg) | Two different shifts: between solutions, and inside one solution | The shift by two compares two kinds of ripples on one and the same solution: those of a weak field and those of the solution itself, which grow faster by exactly 2. It is not the distance between solutions. | 1 to 6; 2 | 4 to 12; infinity | current |
 | [G051](growth/G051-eleven-forecast-before-solving.svg) | Four dimensions: all eleven ways solution 6 can grow were forecast before it was solved | The eleven growth rates of solution 6 at D = 4 were written down from solutions 3, 4 and 5 before it was solved there, and all came out within 0.4 %. | 1 to 6 | 4 | current |
 | [G052](growth/G052-what-a-ripple-is.svg) | A ripple is the small difference between a solution and a nudged copy of it | A small disturbance of a solution grows at a steady rate until the copy leaves the solution. Here it grows 100 times per half echo, the one growing mode of Choptuik's solution. | 1 | 4 | current |
+| [G053](growth/G053-why-a-small-change-grows.svg) | Why a small change grows: gravity and spreading are exactly in balance, and the change tips it | Choptuik's solution balances gravity against the spreading of the field. A little more field ends in a black hole, a little less spreads out. | 1 | 4 | current |
 
 ## nonround
 

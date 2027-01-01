@@ -315,3 +315,9 @@ The eleven growth rates of solution 6 at D = 4 were written down from solutions 
 A small disturbance of a solution grows at a steady rate until the copy leaves the solution. Here it grows 100 times per half echo, the one growing mode of Choptuik's solution.
 
 ![G052: A ripple is the small difference between a solution and a nudged copy of it](G052-what-a-ripple-is.svg)
+
+## G053 Why a small change grows: gravity and spreading are exactly in balance, and the change tips it
+
+Choptuik's solution balances gravity against the spreading of the field. A little more field ends in a black hole, a little less spreads out.
+
+![G053: Why a small change grows: gravity and spreading are exactly in balance, and the change tips it](G053-why-a-small-change-grows.svg)
