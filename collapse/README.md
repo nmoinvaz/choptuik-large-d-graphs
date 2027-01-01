@@ -75,3 +75,9 @@ Below the threshold of black-hole formation all the energy of the pulse leaves t
 In a collapse just below the threshold a clock at the center runs at 28 % of its normal speed at the worst moment and then recovers. Above the threshold it all but stops as a black hole forms.
 
 ![K012: Collapse distorts spacetime: time at the center slows down, and comes back unless a black hole forms](K012-time-slows-at-the-center.svg)
+
+## K013 The distortion goes away with the field, but the clock at the center stays behind for good
+
+After a collapse that spreads out, spacetime at the center is undisturbed again, but a clock there has lost time that it never gets back. When a black hole forms the loss goes on.
+
+![K013: The distortion goes away with the field, but the clock at the center stays behind for good](K013-clock-stays-behind-for-good.svg)

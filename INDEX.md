@@ -258,6 +258,7 @@ K: tuned collapses, squashed collapses, the critical exponent, why nature picks 
 | [K010](collapse/K010-black-hole-or-nothing.svg) | No collapse stays on Choptuik's solution: half end in a black hole, half in nothing at all | Close to the threshold every collapse leaves Choptuik's solution. A little more field ends in a black hole, a little less spreads out. The closer the start, the longer it stays. | 1 | 4 | current |
 | [K011](collapse/K011-energy-is-never-lost.svg) | The energy is never lost: it flies out again, or part of it stays behind in a black hole | Below the threshold of black-hole formation all the energy of the pulse leaves the center again at the speed of light; the total stays within 0.1 %. Above it part of the energy is trapped. | none | 4 | current |
 | [K012](collapse/K012-time-slows-at-the-center.svg) | Collapse distorts spacetime: time at the center slows down, and comes back unless a black hole forms | In a collapse just below the threshold a clock at the center runs at 28 % of its normal speed at the worst moment and then recovers. Above the threshold it all but stops as a black hole forms. | none | 4 | current |
+| [K013](collapse/K013-clock-stays-behind-for-good.svg) | The distortion goes away with the field, but the clock at the center stays behind for good | After a collapse that spreads out, spacetime at the center is undisturbed again, but a clock there has lost time that it never gets back. When a black hole forms the loss goes on. | none | 4 | current |
 
 ## echofree
 
