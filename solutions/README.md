@@ -117,3 +117,9 @@ The misfit at D = infinity is a resting arrow, one that turns once per solution,
 On the line where the resting and the turning arrow are equally long, the sum of the three is zero at solutions 3, 4 and 5 and nowhere between. The three arrows leave 3 % of the computed misfit over.
 
 ![S019: Three arrows, head to tail: each time the last tip comes back to the start, there is a solution](S019-three-arrows-in-motion.svg)
+
+## S020 The ellipse gets flatter from solution to solution. By the formula it never closes
+
+The backward twin of the misfit's turning arrow grows as 1 - 13.5/omega^2: 0.50 at solution 5, 0.64 at 10. Five values between 9 and 11, unseen when the curve was written, lie within 0.02. So the ratio comes close to 1 and does not reach it, if the curve holds beyond 15.
+
+![S020: The ellipse gets flatter from solution to solution. By the formula it never closes](S020-ellipse-gets-flatter.svg)

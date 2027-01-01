@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="598" viewBox="0 0 900 598" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="900" height="598" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The ellipse gets flatter from solution to solution. By the formula it never closes</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">The turning arrow of the misfit and its backward twin, infinite dimension. Left: the path of the tip. Right: how long the twin is.</text>
+<text x="40.0" y="114.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">Path of the tip</text>
+<ellipse cx="240.0" cy="272" rx="138.0" ry="46.0" fill="none" stroke="#1baf7a" stroke-width="2.6"/>
+<ellipse cx="240.0" cy="272" rx="150.9" ry="33.1" fill="none" stroke="#e7583e" stroke-width="2.6"/>
+<ellipse cx="240.0" cy="272" rx="164.4" ry="19.6" fill="none" stroke="#52514e" stroke-width="2.6" stroke-dasharray="7 5"/>
+<ellipse cx="240.0" cy="272" rx="174.5" ry="9.5" fill="none" stroke="#0b0b0b" stroke-width="2.6" stroke-dasharray="2 5"/>
+<circle cx="240.0" cy="272" r="92" fill="none" stroke="#e7e6e2" stroke-width="2"/>
+<text x="240.0" y="172.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">no twin: a circle</text>
+<line x1="150" y1="394" x2="180" y2="394" stroke="#1baf7a" stroke-width="2.6"/>
+<text x="190.0" y="399.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 5</text>
+<line x1="150" y1="416" x2="180" y2="416" stroke="#e7583e" stroke-width="2.6"/>
+<text x="190.0" y="421.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 10</text>
+<line x1="150" y1="438" x2="180" y2="438" stroke="#52514e" stroke-width="2.6" stroke-dasharray="7 5"/>
+<text x="190.0" y="443.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 20, forecast</text>
+<line x1="150" y1="460" x2="180" y2="460" stroke="#0b0b0b" stroke-width="2.6" stroke-dasharray="2 5"/>
+<text x="190.0" y="465.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 50, forecast</text>
+<text x="530.0" y="114.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">Length of the backward twin</text>
+<line x1="573.8" y1="132.0" x2="573.8" y2="492.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="573.8" y="507.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="646.7" y1="132.0" x2="646.7" y2="492.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="646.7" y="507.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="719.6" y1="132.0" x2="719.6" y2="492.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="719.6" y="507.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">30</text>
+<line x1="792.5" y1="132.0" x2="792.5" y2="492.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="792.5" y="507.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">40</text>
+<line x1="865.4" y1="132.0" x2="865.4" y2="492.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="865.4" y="507.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="530.0" y1="492.0" x2="880.0" y2="492.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="496.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="530.0" y1="381.2" x2="880.0" y2="381.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="385.2" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="530.0" y1="270.5" x2="880.0" y2="270.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="274.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.8</text>
+<line x1="530.0" y1="159.7" x2="880.0" y2="159.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="524.0" y="163.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="530.0" y1="492.0" x2="880.0" y2="492.0" stroke="#52514e" stroke-width="1"/>
+<line x1="530.0" y1="132.0" x2="530.0" y2="492.0" stroke="#52514e" stroke-width="1"/>
+<text x="705.0" y="526.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the solution</text>
+<text x="492.9" y="312.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 492.9 312.0)">twin over turning arrow</text>
+<line x1="530.0" y1="159.7" x2="880.0" y2="159.7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="872.7" y="151.7" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">1: the ellipse would be a line</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.6" points="537.3,445.4 540.9,431.4 544.6,418.7 548.2,407.3 551.9,396.9 555.5,387.5 559.2,378.9 562.8,370.9 566.5,363.5 570.1,356.7 573.8,350.4 577.4,344.5 581.0,338.9"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.6" stroke-dasharray="7 5" points="581.0,338.9 584.7,333.7 588.3,328.9 592.0,324.3 595.6,319.9 599.3,315.9 602.9,312.0 606.6,308.3 610.2,304.8 613.9,301.5 617.5,298.4 621.1,295.3 624.8,292.5 628.4,289.7 632.1,287.1 635.7,284.6 639.4,282.2 643.0,279.8 646.7,277.6 650.3,275.5 654.0,273.4 657.6,271.4 661.2,269.5 664.9,267.7 668.5,265.9 672.2,264.2 675.8,262.5 679.5,260.9 683.1,259.4 686.8,257.9 690.4,256.4 694.1,255.0 697.7,253.6 701.4,252.3 705.0,251.0 708.6,249.8 712.3,248.5 715.9,247.4 719.6,246.2 723.2,245.1 726.9,244.0 730.5,242.9 734.2,241.9 737.8,240.9 741.5,239.9 745.1,239.0 748.8,238.0 752.4,237.1 756.0,236.2 759.7,235.4 763.3,234.5 767.0,233.7 770.6,232.9 774.3,232.1 777.9,231.3 781.6,230.6 785.2,229.8 788.9,229.1 792.5,228.4 796.1,227.7 799.8,227.0 803.4,226.4 807.1,225.7 810.7,225.1 814.4,224.5 818.0,223.8 821.7,223.2 825.3,222.7 829.0,222.1 832.6,221.5 836.2,220.9 839.9,220.4 843.5,219.9 847.2,219.3 850.8,218.8 854.5,218.3 858.1,217.8 861.8,217.3 865.4,216.8"/>
+<text x="675.8" y="300.9" font-size="15" fill="#2a78d6" text-anchor="start" font-weight="normal">1 − 13.5/ω²</text>
+<text x="675.8" y="320.9" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">dashed: forecast</text>
+<line x1="537.3" y1="442.2" x2="537.3" y2="431.1" stroke="#1baf7a" stroke-width="5"/>
+<line x1="559.2" y1="392.3" x2="559.2" y2="375.7" stroke="#ec841a" stroke-width="5"/>
+<line x1="573.8" y1="364.6" x2="573.8" y2="348.0" stroke="#e7583e" stroke-width="5"/>
+<line x1="610.2" y1="331.4" x2="610.2" y2="287.1" stroke="#8f1f33" stroke-width="5"/>
+<circle cx="537.3" cy="436.6" r="6.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="559.2" cy="381.2" r="6.5" fill="#ec841a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="573.8" cy="359.1" r="6.5" fill="#e7583e" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="610.2" cy="309.2" r="6.5" fill="#a8283c" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="566.5" cy="368.2" r="3.6" fill="#0b0b0b"/>
+<circle cx="570.1" cy="362.4" r="3.6" fill="#0b0b0b"/>
+<circle cx="573.8" cy="354.7" r="3.6" fill="#0b0b0b"/>
+<circle cx="577.4" cy="345.2" r="3.6" fill="#0b0b0b"/>
+<circle cx="581.0" cy="334.6" r="3.6" fill="#0b0b0b"/>
+<circle cx="653.9583333333334" cy="408.9" r="6.5" fill="#ec841a"/>
+<text x="668.0" y="413.9" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">read at a solution, with its spread</text>
+<circle cx="653.9583333333334" cy="436.6" r="3.6" fill="#0b0b0b"/>
+<text x="668.0" y="441.6" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">read on a line of the map, unseen</text>
+<text x="668.0" y="457.6" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">when the curve was written</text>
+<text x="16.0" y="586.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/inner_conv/data/ladder_law_solutions.csv, ladder_inf_high.csv</text>
+<text x="16.0" y="570.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="570.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the curve is observed, not derived; its constant comes from solutions 5 to 15. ω = 2π/period. Below solution 5 the length depends on how the misfit is read</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="586" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
