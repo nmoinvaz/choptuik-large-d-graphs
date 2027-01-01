@@ -276,6 +276,6 @@ After one half turn per way to grow, nothing is left up to a growth rate of abou
 
 ## G046 The growing modes of the higher solutions come half a turn of a wave apart, and solution k has 2k - 1 of them
 
-Every way to grow was found, 3, 5, 7 for solutions 2, 3, 4, all real. The lines were written down before the dots. One half turn of a wave adds one way to grow.
+Every way to grow was found, 3, 5, 7, 9 for solutions 2, 3, 4, 5, all real. The lines were written down before the dots. One half turn of a wave adds one way to grow.
 
 ![G046: The growing modes of the higher solutions come half a turn of a wave apart, and solution k has 2k - 1 of them](G046-growth-rates-follow-half-turns.svg)
