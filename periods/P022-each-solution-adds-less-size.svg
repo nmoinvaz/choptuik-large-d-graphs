@@ -28,15 +28,15 @@
 <line x1="76.0" y1="118.0" x2="76.0" y2="378.0" stroke="#52514e" stroke-width="1"/>
 <text x="466.0" y="412.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">half an echo (log of the shrink factor)</text>
 <text x="51.6" y="248.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 51.6 248.0)">size of the field at the center</text>
-<circle cx="142.1" cy="351.4" r="8" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"><title>solution 2: 2.42361, 1.87822</title></circle>
+<circle cx="142.1" cy="351.4" r="8" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>solution 2: 2.42361, 1.87822</title></circle>
 <text x="155.1" y="366.4" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 2</text>
-<circle cx="286.2" cy="301.0" r="8" fill="#2686bf" stroke="#fcfcfb" stroke-width="2"><title>solution 3: 3.34739, 2.59595</title></circle>
+<circle cx="286.2" cy="301.0" r="8" fill="#84a83d" stroke="#fcfcfb" stroke-width="2"><title>solution 3: 3.34739, 2.59595</title></circle>
 <text x="299.2" y="316.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 3</text>
-<circle cx="432.5" cy="251.6" r="8" fill="#84a83d" stroke="#fcfcfb" stroke-width="2"><title>solution 4: 4.28506, 3.29890</title></circle>
+<circle cx="432.5" cy="251.6" r="8" fill="#ec7627" stroke="#fcfcfb" stroke-width="2"><title>solution 4: 4.28506, 3.29890</title></circle>
 <text x="445.5" y="266.6" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 4</text>
-<circle cx="580.4" cy="202.9" r="8" fill="#ec7627" stroke="#fcfcfb" stroke-width="2"><title>solution 5: 5.23305, 3.99210</title></circle>
+<circle cx="580.4" cy="202.9" r="8" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>solution 5: 5.23305, 3.99210</title></circle>
 <text x="593.4" y="217.9" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 5</text>
-<circle cx="729.3" cy="154.6" r="8" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>solution 6: 6.18753, 4.67914</title></circle>
+<circle cx="729.3" cy="154.6" r="8" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>solution 6: 6.18753, 4.67914</title></circle>
 <text x="742.3" y="169.6" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 6</text>
 <text x="76.0" y="464.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">Extra size divided by extra time, from one solution to the next</text>
 <line x1="158.1" y1="478.0" x2="158.1" y2="778.0" stroke="#e7e6e2" stroke-width="1"/>
@@ -61,25 +61,25 @@
 <line x1="76.0" y1="478.0" x2="76.0" y2="778.0" stroke="#52514e" stroke-width="1"/>
 <text x="466.0" y="812.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">from solution ... to the next one</text>
 <text x="32.5" y="628.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 32.5 628.0)">extra size / extra half echo</text>
-<polyline fill="none" stroke="#eb6834" stroke-width="2" points="158.1,527.2 322.3,532.8 486.5,541.6"/>
-<circle cx="158.1" cy="527.2" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>D 4, 2 to 3: 0.98440</title></circle>
-<circle cx="322.3" cy="532.8" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>D 4, 3 to 4: 0.97694</title></circle>
-<circle cx="486.5" cy="541.6" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>D 4, 4 to 5: 0.96518</title></circle>
+<polyline fill="none" stroke="#0b0b0b" stroke-width="2" points="158.1,527.2 322.3,532.8 486.5,541.6"/>
+<circle cx="158.1" cy="527.2" r="8" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"><title>D 4, 2 to 3: 0.98440</title></circle>
+<circle cx="322.3" cy="532.8" r="8" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"><title>D 4, 3 to 4: 0.97694</title></circle>
+<circle cx="486.5" cy="541.6" r="8" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"><title>D 4, 4 to 5: 0.96518</title></circle>
 <text x="144.1" y="531.2" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">D = 4</text>
-<polyline fill="none" stroke="#1baf7a" stroke-width="2" points="158.1,642.0 322.3,653.8 486.5,661.7"/>
-<circle cx="486.5" cy="661.7" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>D 5, 4 to 5: 0.80501</title></circle>
-<circle cx="158.1" cy="642.0" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>D 5, 2 to 3: 0.83132</title></circle>
-<circle cx="322.3" cy="653.8" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>D 5, 3 to 4: 0.81565</title></circle>
+<polyline fill="none" stroke="#7a7668" stroke-width="2" points="158.1,642.0 322.3,653.8 486.5,661.7"/>
+<circle cx="486.5" cy="661.7" r="8" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"><title>D 5, 4 to 5: 0.80501</title></circle>
+<circle cx="158.1" cy="642.0" r="8" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"><title>D 5, 2 to 3: 0.83132</title></circle>
+<circle cx="322.3" cy="653.8" r="8" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"><title>D 5, 3 to 4: 0.81565</title></circle>
 <text x="144.1" y="646.0" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">D = 5</text>
-<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="158.1,682.8 322.3,703.2 486.5,717.1 650.7,725.7"/>
-<circle cx="158.1" cy="682.8" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>D 6, 2 to 3: 0.77695</title></circle>
-<circle cx="322.3" cy="703.2" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>D 6, 3 to 4: 0.74967</title></circle>
-<circle cx="486.5" cy="717.1" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>D 6, 4 to 5: 0.73124</title></circle>
-<circle cx="650.7" cy="725.7" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>D 6, 5 to 6: 0.71980</title></circle>
+<polyline fill="none" stroke="#a6339a" stroke-width="2" points="158.1,682.8 322.3,703.2 486.5,717.1 650.7,725.7"/>
+<circle cx="158.1" cy="682.8" r="8" fill="#a6339a" stroke="#fcfcfb" stroke-width="2"><title>D 6, 2 to 3: 0.77695</title></circle>
+<circle cx="322.3" cy="703.2" r="8" fill="#a6339a" stroke="#fcfcfb" stroke-width="2"><title>D 6, 3 to 4: 0.74967</title></circle>
+<circle cx="486.5" cy="717.1" r="8" fill="#a6339a" stroke="#fcfcfb" stroke-width="2"><title>D 6, 4 to 5: 0.73124</title></circle>
+<circle cx="650.7" cy="725.7" r="8" fill="#a6339a" stroke="#fcfcfb" stroke-width="2"><title>D 6, 5 to 6: 0.71980</title></circle>
 <text x="144.1" y="686.8" font-size="13" fill="#0b0b0b" text-anchor="end" font-weight="normal">D = 6</text>
-<circle cx="650.7" cy="547.2" r="8" fill="#fcfcfb" stroke="#eb6834" stroke-width="2.5"><title>forecast D 4: 0.9577</title></circle>
+<circle cx="650.7" cy="547.2" r="8" fill="#fcfcfb" stroke="#0b0b0b" stroke-width="2.5"><title>forecast D 4: 0.9577</title></circle>
 <text x="664.7" y="551.2" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast, not solved yet</text>
-<circle cx="650.7" cy="666.9" r="8" fill="#fcfcfb" stroke="#1baf7a" stroke-width="2.5"><title>forecast D 5: 0.7982</title></circle>
+<circle cx="650.7" cy="666.9" r="8" fill="#fcfcfb" stroke="#7a7668" stroke-width="2.5"><title>forecast D 5: 0.7982</title></circle>
 <text x="664.7" y="670.9" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast, not solved yet</text>
 <text x="664.7" y="729.6" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">forecast 0.7196, solved 0.7198</text>
 <text x="16.0" y="872.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">flow_period.py center, period_closure.csv</text>
