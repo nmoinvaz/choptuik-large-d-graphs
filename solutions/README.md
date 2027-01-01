@@ -70,8 +70,8 @@ An echoing solution is a field profile that gravity turns into itself upside dow
 
 ![S011: The new way: start with one curve, run gravity forward, and ask for the same curve upside down](S011-new-way-to-find-solutions.svg)
 
-## S013 In infinitely many dimensions Choptuik's solution is a curve that repeats itself, smaller and smaller
+## S012 In infinitely many dimensions Choptuik's solution is a curve that repeats itself, smaller and smaller
 
 At D = infinity the equations describe a curve that moves with its own curvature. Its slope angle is the scalar field at the center and its length the proper time left. Choptuik's solution is the curve that equals itself after enlarging by e^1.64389 = 5.175.
 
-![S013: In infinitely many dimensions Choptuik's solution is a curve that repeats itself, smaller and smaller](S013-solution-is-a-repeating-curve.svg)
+![S012: In infinitely many dimensions Choptuik's solution is a curve that repeats itself, smaller and smaller](S012-solution-is-a-repeating-curve.svg)
