@@ -33,6 +33,7 @@ P: the echo period: against D, against the solution number, formulas for it. Wit
 | [P019](periods/P019-missing-phase-is-two-logarithms.svg) | The phase missing from the scaling law is a sum of two logarithms | One formula with three fitted numbers repairs the calculated law at low D: the miss of the period falls from up to 8 % to at most 0.2 % at D 9 to 34 for solutions 4 to 11. | 3 to 11 | 5 to 50 | current |
 | [P020](periods/P020-each-solution-keeps-its-number.svg) | At D = 9 to 34 each solution still has the number that it has at D = infinity | Besides its echo each solution carries one number, the size left over in the scaling law, that is the same at D 9 to 34 as at infinite D. Changing it by 5 percent makes the fit nearly twice as bad. | 4 to 11 | 9 to 34 | current |
 | [P021](periods/P021-solution-2-joins-a-complex-one.svg) | Once around a point at complex dimension, solution 2 has turned into another solution | Solution 2 joins another solution at a complex dimension. It is not one of ours: back at dimension 4 its echo and its field are complex. | 1 to 4 | 4, complex | current |
+| [P022](periods/P022-each-solution-adds-less-size.svg) | Each further solution adds a little less size for the same extra time | The slope keeps falling, by less each time, like a constant plus one over the solution number. At D 6 the forecast 0.7196 was met at 0.7198. The value D / (2 (D - 2)) is passed at every D, so it is no limit. | 2 3 4 5 6 | 4 5 6 | current |
 
 ## solutions
 

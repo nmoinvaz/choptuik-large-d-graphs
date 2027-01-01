@@ -129,3 +129,9 @@ Besides its echo each solution carries one number, the size left over in the sca
 Solution 2 joins another solution at a complex dimension. It is not one of ours: back at dimension 4 its echo and its field are complex.
 
 ![P021: Once around a point at complex dimension, solution 2 has turned into another solution](P021-solution-2-joins-a-complex-one.svg)
+
+## P022 Each further solution adds a little less size for the same extra time
+
+The slope keeps falling, by less each time, like a constant plus one over the solution number. At D 6 the forecast 0.7196 was met at 0.7198. The value D / (2 (D - 2)) is passed at every D, so it is no limit.
+
+![P022: Each further solution adds a little less size for the same extra time](P022-each-solution-adds-less-size.svg)
