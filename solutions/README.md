@@ -81,3 +81,9 @@ At D = infinity the equations describe a curve that moves with its own curvature
 The solutions are separate: each has its own echo length and its own size, and none is a small change of another.
 
 ![S013: Six separate solutions in four dimensions: the field at the center over one full echo](S013-six-separate-solutions.svg)
+
+## S014 A solution sits only where both parts of the misfit are zero: where a blue line crosses an orange one
+
+Two conditions for two numbers give separate points. On the whole map the lines cross five times, within 0.0007 of solutions 1 to 5, which were computed on their own.
+
+![S014: A solution sits only where both parts of the misfit are zero: where a blue line crosses an orange one](S014-solutions-where-two-lines-cross.svg)
