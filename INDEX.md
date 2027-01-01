@@ -52,6 +52,7 @@ S: the solutions themselves: where they exist, their shapes, overviews. With pic
 | [S009](solutions/S009-three-free-curves-three-matches.svg) | What pins down an echoing solution: 3 free curves, 3 curves that must match | An echoing solution has as many conditions as free curves, three each, so such solutions are expected one by one and not in a continuous family. | 1 | 4 | current |
 | [S010](solutions/S010-solutions-go-on-without-a-top.svg) | The map goes on: no top found up to solution 125 | No last solution was found up to number 125: each has a higher frequency and a larger amplitude, by steps that shrink but do not reach zero. | 1 to 125 | infinite | current |
 | [S011](solutions/S011-new-way-to-find-solutions.svg) | The new way: start with one curve, run gravity forward, and ask for the same curve upside down | An echoing solution is a field profile that gravity turns into itself upside down after half an echo; the flow program finds it by asking exactly that, piece by piece with gaps of 1e-8. | 4 | 4 | current |
+| [S013](solutions/S013-solution-is-a-repeating-curve.svg) | In infinitely many dimensions Choptuik's solution is a curve that repeats itself, smaller and smaller | At D = infinity the equations describe a curve that moves with its own curvature. Its slope angle is the scalar field at the center and its length the proper time left. Choptuik's solution is the curve that equals itself after enlarging by e^1.64389 = 5.175. | 1 | infinity | current |
 
 ## flips
 
