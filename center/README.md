@@ -63,3 +63,9 @@ The pole's distance times the root of the two peak rates beside the flip is one 
 The center's pole beside each reversal has the derived strength 1/sqrt(D - 1), met with a median difference of 5e-5 at 250 states of solutions 1 to 5.
 
 ![C010: Beside every reversal of the field stands a pole at complex time, and its strength is 1 ÷ √(D − 1)](C010-pole-at-complex-time.svg)
+
+## C011 The center's reversal by itself is a bounce. In the solutions a small field around the core leaves it standing
+
+The center alone does not set the echo. A tiny push once per half echo allows other echo lengths; only a field that is smooth on the light cone picks one.
+
+![C011: The center's reversal by itself is a bounce. In the solutions a small field around the core leaves it standing](C011-center-alone-bounces-back.svg)
