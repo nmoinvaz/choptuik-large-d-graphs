@@ -183,3 +183,9 @@ Logarithm of the length and angle that the calculation leaves open for the far a
 Open length of the far arm, as a logarithm, at solutions 8, 12, 16, 20 and 28. The stored values and the tangent's differ by 0.38 to 0.47; with 0.911 times the square root of S/S0 taken off both, a law fitted to four runs of solution 8, they differ by at most 0.048. The law is not derived.
 
 ![S030: Two ways to measure the far arm agree once the same correction is applied to both](S030-two-ways-measure-far-arm.svg)
+
+## S031 Higher solutions get sharper, but they never become a zigzag of light
+
+The center of each solution at infinite D is a curve; its steepest slope against a light ray's is 0.772, 0.915, 0.963 and 0.967 at solutions 1, 5, 50 and 100. The mean square of the field gives the same slope through Halldorsson's exact curve within 0.0003 at all 60. The calculated limit is 0.973, so the corners stay round.
+
+![S031: Higher solutions get sharper, but they never become a zigzag of light](S031-sharper-but-never-a-zigzag.svg)
