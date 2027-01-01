@@ -285,3 +285,9 @@ Every way to grow was found, 3, 5, 7, 9 for solutions 2, 3, 4, 5, all real. The 
 The field of a solution is itself a mode that neither grows nor decays. So each solution sits where one more mode passes from decay to growth. A real rate brings one mode, an oscillating one brings its mirror image too. Explained, not proved.
 
 ![G047: Each further solution sits where the next mode starts to grow. Without an echo that adds one growing mode, with an oscillating field two](G047-why-each-solution-adds-two.svg)
+
+## G048 Solution 6 has eleven ways to grow: each further solution adds two
+
+At D = 5 the six solutions have 1, 3, 5, 7, 9 and 11 growing modes, all real. The half-turn rule, with two constants set at D = 4 from solutions 2 to 4, gives every rate of solution 6 within 2.7 %.
+
+![G048: Solution 6 has eleven ways to grow: each further solution adds two](G048-solution-6-has-eleven-ways-to-grow.svg)
