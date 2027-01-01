@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="632" viewBox="0 0 900 632" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="900" height="632" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The gap between the two angles closes at solution 38 and opens again on the other side</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Infinite dimension. Open angle of the far arm minus that of the near arm. The spiral gives the same gap, so it can be followed to solution 100.</text>
+<line x1="84.0" y1="106.0" x2="84.0" y2="526.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="84.0" y="541.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="391.7" y1="106.0" x2="391.7" y2="526.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="391.7" y="541.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="699.4" y1="106.0" x2="699.4" y2="526.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="699.4" y="541.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="84.0" y1="513.3" x2="724.0" y2="513.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="517.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.2</text>
+<line x1="84.0" y1="386.0" x2="724.0" y2="386.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="390.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="84.0" y1="258.7" x2="724.0" y2="258.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="262.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.2</text>
+<line x1="84.0" y1="131.5" x2="724.0" y2="131.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="78.0" y="135.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.4</text>
+<line x1="84.0" y1="526.0" x2="724.0" y2="526.0" stroke="#52514e" stroke-width="1"/>
+<line x1="84.0" y1="106.0" x2="84.0" y2="526.0" stroke="#52514e" stroke-width="1"/>
+<text x="404.0" y="560.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the solution</text>
+<text x="40.5" y="316.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 40.5 316.0)">gap between the two open angles, in turns</text>
+<line x1="84.0" y1="386.0" x2="724.0" y2="386.0" stroke="#0b0b0b" stroke-width="2"/>
+<polygon fill="#2a78d6" opacity="0.18" points="90.2,130.3 96.3,155.5 102.5,171.3 108.6,184.3 114.8,195.8 120.9,206.3 127.1,216.0 133.2,225.2 139.4,233.8 145.5,241.9 151.7,249.7 157.8,257.2 164.0,264.4 170.2,271.2 176.3,277.9 182.5,284.3 188.6,290.4 194.8,296.4 200.9,302.2 207.1,307.8 213.2,313.3 219.4,318.6 225.5,323.7 231.7,328.7 237.8,333.6 244.0,338.3 250.2,342.9 256.3,347.4 262.5,351.8 268.6,356.0 274.8,360.2 280.9,364.3 287.1,368.2 293.2,372.1 299.4,375.9 305.5,379.5 311.7,383.1 317.8,386.6 324.0,390.1 330.2,393.4 336.3,396.7 342.5,399.9 348.6,403.0 354.8,406.0 360.9,409.0 367.1,411.9 373.2,414.8 379.4,417.6 385.5,420.3 391.7,422.9 422.5,435.3 453.2,446.2 484.0,456.0 514.8,464.7 545.5,472.1 576.3,478.7 607.1,484.2 637.8,489.0 668.6,493.0 699.4,496.1 699.4,386.0 90.2,386.0"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="90.2,130.3 96.3,155.5 102.5,171.3 108.6,184.3 114.8,195.8 120.9,206.3 127.1,216.0 133.2,225.2 139.4,233.8 145.5,241.9 151.7,249.7 157.8,257.2 164.0,264.4 170.2,271.2 176.3,277.9 182.5,284.3 188.6,290.4 194.8,296.4 200.9,302.2 207.1,307.8 213.2,313.3 219.4,318.6 225.5,323.7 231.7,328.7 237.8,333.6 244.0,338.3 250.2,342.9 256.3,347.4 262.5,351.8 268.6,356.0 274.8,360.2 280.9,364.3 287.1,368.2 293.2,372.1 299.4,375.9 305.5,379.5 311.7,383.1 317.8,386.6 324.0,390.1 330.2,393.4 336.3,396.7 342.5,399.9 348.6,403.0 354.8,406.0 360.9,409.0 367.1,411.9 373.2,414.8 379.4,417.6 385.5,420.3 391.7,422.9 422.5,435.3 453.2,446.2 484.0,456.0 514.8,464.7 545.5,472.1 576.3,478.7 607.1,484.2 637.8,489.0 668.6,493.0 699.4,496.1"/>
+<circle cx="90.2" cy="130.3" r="3.4" fill="#2a78d6"/>
+<circle cx="96.3" cy="155.5" r="3.4" fill="#2a78d6"/>
+<circle cx="102.5" cy="171.3" r="3.4" fill="#2a78d6"/>
+<circle cx="108.6" cy="184.3" r="3.4" fill="#2a78d6"/>
+<circle cx="114.8" cy="195.8" r="3.4" fill="#2a78d6"/>
+<circle cx="120.9" cy="206.3" r="3.4" fill="#2a78d6"/>
+<circle cx="127.1" cy="216.0" r="3.4" fill="#2a78d6"/>
+<circle cx="133.2" cy="225.2" r="3.4" fill="#2a78d6"/>
+<circle cx="139.4" cy="233.8" r="3.4" fill="#2a78d6"/>
+<circle cx="145.5" cy="241.9" r="3.4" fill="#2a78d6"/>
+<circle cx="151.7" cy="249.7" r="3.4" fill="#2a78d6"/>
+<circle cx="157.8" cy="257.2" r="3.4" fill="#2a78d6"/>
+<circle cx="164.0" cy="264.4" r="3.4" fill="#2a78d6"/>
+<circle cx="170.2" cy="271.2" r="3.4" fill="#2a78d6"/>
+<circle cx="176.3" cy="277.9" r="3.4" fill="#2a78d6"/>
+<circle cx="182.5" cy="284.3" r="3.4" fill="#2a78d6"/>
+<circle cx="188.6" cy="290.4" r="3.4" fill="#2a78d6"/>
+<circle cx="194.8" cy="296.4" r="3.4" fill="#2a78d6"/>
+<circle cx="200.9" cy="302.2" r="3.4" fill="#2a78d6"/>
+<circle cx="207.1" cy="307.8" r="3.4" fill="#2a78d6"/>
+<circle cx="213.2" cy="313.3" r="3.4" fill="#2a78d6"/>
+<circle cx="219.4" cy="318.6" r="3.4" fill="#2a78d6"/>
+<circle cx="225.5" cy="323.7" r="3.4" fill="#2a78d6"/>
+<circle cx="231.7" cy="328.7" r="3.4" fill="#2a78d6"/>
+<circle cx="237.8" cy="333.6" r="3.4" fill="#2a78d6"/>
+<circle cx="244.0" cy="338.3" r="3.4" fill="#2a78d6"/>
+<circle cx="250.2" cy="342.9" r="3.4" fill="#2a78d6"/>
+<circle cx="256.3" cy="347.4" r="3.4" fill="#2a78d6"/>
+<circle cx="262.5" cy="351.8" r="3.4" fill="#2a78d6"/>
+<circle cx="268.6" cy="356.0" r="3.4" fill="#2a78d6"/>
+<circle cx="274.8" cy="360.2" r="3.4" fill="#2a78d6"/>
+<circle cx="280.9" cy="364.3" r="3.4" fill="#2a78d6"/>
+<circle cx="287.1" cy="368.2" r="3.4" fill="#2a78d6"/>
+<circle cx="293.2" cy="372.1" r="3.4" fill="#2a78d6"/>
+<circle cx="299.4" cy="375.9" r="3.4" fill="#2a78d6"/>
+<circle cx="305.5" cy="379.5" r="3.4" fill="#2a78d6"/>
+<circle cx="311.7" cy="383.1" r="3.4" fill="#2a78d6"/>
+<circle cx="317.8" cy="386.6" r="3.4" fill="#2a78d6"/>
+<circle cx="324.0" cy="390.1" r="3.4" fill="#2a78d6"/>
+<circle cx="330.2" cy="393.4" r="3.4" fill="#2a78d6"/>
+<circle cx="336.3" cy="396.7" r="3.4" fill="#2a78d6"/>
+<circle cx="342.5" cy="399.9" r="3.4" fill="#2a78d6"/>
+<circle cx="348.6" cy="403.0" r="3.4" fill="#2a78d6"/>
+<circle cx="354.8" cy="406.0" r="3.4" fill="#2a78d6"/>
+<circle cx="360.9" cy="409.0" r="3.4" fill="#2a78d6"/>
+<circle cx="367.1" cy="411.9" r="3.4" fill="#2a78d6"/>
+<circle cx="373.2" cy="414.8" r="3.4" fill="#2a78d6"/>
+<circle cx="379.4" cy="417.6" r="3.4" fill="#2a78d6"/>
+<circle cx="385.5" cy="420.3" r="3.4" fill="#2a78d6"/>
+<circle cx="391.7" cy="422.9" r="3.4" fill="#2a78d6"/>
+<circle cx="422.5" cy="435.3" r="3.4" fill="#2a78d6"/>
+<circle cx="453.2" cy="446.2" r="3.4" fill="#2a78d6"/>
+<circle cx="484.0" cy="456.0" r="3.4" fill="#2a78d6"/>
+<circle cx="514.8" cy="464.7" r="3.4" fill="#2a78d6"/>
+<circle cx="545.5" cy="472.1" r="3.4" fill="#2a78d6"/>
+<circle cx="576.3" cy="478.7" r="3.4" fill="#2a78d6"/>
+<circle cx="607.1" cy="484.2" r="3.4" fill="#2a78d6"/>
+<circle cx="637.8" cy="489.0" r="3.4" fill="#2a78d6"/>
+<circle cx="668.6" cy="493.0" r="3.4" fill="#2a78d6"/>
+<circle cx="699.4" cy="496.1" r="3.4" fill="#2a78d6"/>
+<circle cx="133.2" cy="225.1" r="7" fill="none" stroke="#eb6834" stroke-width="3"/>
+<circle cx="157.8" cy="257.2" r="7" fill="none" stroke="#eb6834" stroke-width="3"/>
+<circle cx="182.5" cy="284.2" r="7" fill="none" stroke="#eb6834" stroke-width="3"/>
+<circle cx="207.1" cy="307.9" r="7" fill="none" stroke="#eb6834" stroke-width="3"/>
+<circle cx="256.3" cy="347.4" r="7" fill="none" stroke="#eb6834" stroke-width="3"/>
+<circle cx="316.7" cy="386.0" r="7" fill="#0b0b0b"/>
+<text x="322.7" y="370.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">gap closed: 38</text>
+<line x1="360.9" y1="396.0" x2="360.9" y2="462.4" stroke="#52514e" stroke-width="1.2"/>
+<text x="360.9" y="480.4" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">45: here the open length is largest</text>
+<text x="293.2" y="188.7" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">orange rings: the two arms, each measured alone</text>
+<text x="293.2" y="209.7" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">blue dots: read from the spiral</text>
+<text x="514.8" y="354.2" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">near arm ahead</text>
+<text x="102.5" y="366.9" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">far arm ahead</text>
+<text x="16.0" y="620.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/inner_conv/data/ladder_law_parts_at_solutions.csv, limit_next.py</text>
+<text x="16.0" y="604.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="604.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the calculated angle of each arm is taken off; the gap is what the calculation leaves open between them, whole and half turns left out</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="620" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

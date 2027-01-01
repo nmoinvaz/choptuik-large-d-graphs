@@ -165,3 +165,9 @@ Arms of fixed length (3.39, 0.31, 5.63) and steady speed (1.00, 0.85 backward, 0
 Read for each arm by itself at solutions 8 to 28: the near arm's open angle goes to -1/4 turn (-0.232 to -0.248) and its length grows (logarithm 3.52 to 4.99); the far arm's length stays (3.51 to 3.79) and its angle drifts by 0.21 turns. So the unexplained growth sits in the near arm.
 
 ![S027: Each arm alone is simpler: the near one keeps its angle, the far one keeps its length](S027-each-arm-alone.svg)
+
+## S028 The gap between the two angles closes at solution 38 and opens again on the other side
+
+The open angle of the far arm less that of the near arm falls from 0.40 turns at solution 1 to zero near 38 and to -0.17 at 100, ever more slowly. Where both arms were measured alone (8 to 28) the spiral gives the same gap within 0.0001.
+
+![S028: The gap between the two angles closes at solution 38 and opens again on the other side](S028-gap-between-the-arms-closes.svg)
