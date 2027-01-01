@@ -102,6 +102,6 @@ At D 12 a collapse started next to solution 2 and tuned in its strength alone go
 
 ## K017 In our own four dimensions too: started next to solution 2, a collapse ends up on Choptuik's solution
 
-At D 4 four of seven starts next to solution 2, tuned in their strength alone, go over to solution 1 and leave it at the critical rate; two more reach it disturbed, one is not resolved.
+At D 4 four of seven starts next to solution 2, tuned in their strength alone, go over to solution 1 and leave it at the critical rate; one more reaches it disturbed, two are not resolved.
 
 ![K017: In our own four dimensions too: started next to solution 2, a collapse ends up on Choptuik's solution](K017-solution-two-to-choptuik-four.svg)
