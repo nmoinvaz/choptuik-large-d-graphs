@@ -438,6 +438,6 @@ Waits from the dimension alone, from two conditions for a smooth light cone. For
 
 ## F073 The slowing of the center explains why the steps drift away toward three dimensions
 
-Miss of the formula for the added wait at 33 steps. With the slowing that the solved centers have, which grows from solution to solution, the typical miss falls from 1.64 to 0.64 percent and the drift toward D 3 is gone. Read over three other parts of the wait it is 0.58 to 0.78. This gives the reason for F067 and is no forecast of steps, since the slowing is taken from solved solutions. A first version that held the slowing fixed missed its bar.
+Miss of the formula for the added wait at 33 steps. With the slowing that the solved centers have, which grows from solution to solution, the typical miss falls from 1.64 to 0.64 percent and the drift toward D 3 is gone. Read over three other parts of the wait it is 0.58 to 0.78. This gives the reason for F067 and is no forecast of steps, since the slowing is taken from solved solutions. Only the turn during the wait is counted. The part of its two ends, left out here, would shorten the steps by about 1 percent up to D 4.15, so the small miss is partly luck.
 
 ![F073: The slowing of the center explains why the steps drift away toward three dimensions](F073-slowing-mends-the-steps.svg)
