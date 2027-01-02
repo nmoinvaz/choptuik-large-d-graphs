@@ -207,3 +207,9 @@ The core's wave over the tails of the later reversals at the solutions, D 4 and 
 The test that could have brought the closed loop down: at fields that are no solutions the calculated gain must not be 1. It is not, it follows the measured one round the turn, within 6 percent between solutions 3 and 4 and roughly between 2 and 3. Seven of 25 fields meet the bar set before, 10 percent and 0.05 of a turn.
 
 ![P034: The calculated wave follows the measured one around the turn, closely only for longer waits](P034-calculated-wave-follows-measured.svg)
+
+## P035 Most of the miss is one overall arrow, and one corrected number removes it
+
+Calculated minus measured gain at the 20 fields between solutions 2 and 3, D 4. The misses share one constant part. It is what comes out when the tails of the later reversals are 0.92 of their closed form, turned by -0.026 of a turn. That number is fitted here; a fit that does not know the center gives 0.85 to 0.94 and -0.037 to -0.001. The typical miss falls from 0.29 to 0.12.
+
+![P035: Most of the miss is one overall arrow, and one corrected number removes it](P035-one-overall-arrow-of-misses.svg)

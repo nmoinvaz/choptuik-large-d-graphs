@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="675" viewBox="0 0 1080 675" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="1080" height="675" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Most of the miss is one overall arrow, and one corrected number removes it</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Our dimension, 20 fields between solutions 2 and 3. Each arrow is the miss of one field: calculated minus measured. White: the mean of them all.</text>
+<text x="265.0" y="108.0" font-size="17" fill="#0b0b0b" text-anchor="middle" font-weight="normal">as calculated</text>
+<circle cx="265" cy="357" r="107.5" fill="none" stroke="#52514e" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="265.0" y="243.5" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">0.25</text>
+<circle cx="265" cy="357" r="215.0" fill="none" stroke="#52514e" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="265.0" y="136.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">0.5</text>
+<line x1="265.0" y1="357.0" x2="288.4" y2="317.1" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M293.5 308.5L292.3 319.4L284.6 314.8Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="260.8" y2="443.0" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M260.3 453.0L256.3 442.8L265.3 443.2Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="217.8" y2="477.3" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M214.2 486.7L213.6 475.7L222.0 479.0Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="196.4" y2="484.8" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M191.6 493.6L192.4 482.6L200.3 486.9Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="167.4" y2="452.3" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M160.3 459.3L164.3 449.1L170.6 455.5Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="172.3" y2="425.9" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M164.3 431.9L169.6 422.3L175.0 429.5Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="185.9" y2="407.0" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M177.5 412.3L183.5 403.2L188.3 410.8Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="263.4" y2="497.9" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M263.2 507.9L258.9 497.9L267.9 498.0Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="300.3" y2="509.2" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M302.6 518.9L295.9 510.2L304.7 508.2Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="289.9" y2="506.8" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M291.6 516.6L285.5 507.5L294.4 506.0Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="305.5" y2="510.2" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M308.1 519.9L301.2 511.4L309.9 509.1Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="384.5" y2="515.7" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M390.5 523.7L380.9 518.4L388.1 513.0Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="189.5" y2="406.9" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M181.1 412.4L187.0 403.2L192.0 410.7Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="193.9" y2="469.2" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M188.5 477.6L190.1 466.8L197.7 471.6Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="212.6" y2="379.4" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M203.4 383.4L210.8 375.3L214.4 383.6Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="206.1" y2="378.4" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M196.7 381.8L204.5 374.2L207.6 382.6Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="226.4" y2="371.9" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M217.1 375.4L224.8 367.7L228.0 376.1Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="232.1" y2="372.6" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M223.1 376.9L230.2 368.6L234.1 376.7Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="241.7" y2="373.4" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M233.5 379.1L239.1 369.7L244.3 377.0Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="165.3" y2="338.4" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M155.5 336.6L166.2 334.0L164.5 342.8Z" fill="#eb6834"/>
+<line x1="265.0" y1="357.0" x2="237.1" y2="423.0" stroke="#0b0b0b" stroke-width="5"/>
+<path d="M230.8 437.8L230.4 420.2L243.7 425.8Z" fill="#0b0b0b"/>
+<circle cx="265" cy="357" r="4" fill="#0b0b0b"/>
+<text x="265.0" y="607.0" font-size="16" fill="#0b0b0b" text-anchor="middle" font-weight="normal">typical miss 0.29, mean 0.20</text>
+<text x="795.0" y="108.0" font-size="17" fill="#0b0b0b" text-anchor="middle" font-weight="normal">with one corrected number</text>
+<circle cx="795" cy="357" r="107.5" fill="none" stroke="#52514e" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="795.0" y="243.5" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">0.25</text>
+<circle cx="795" cy="357" r="215.0" fill="none" stroke="#52514e" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="795.0" y="136.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">0.5</text>
+<line x1="795.0" y1="357.0" x2="816.5" y2="296.3" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M819.8 286.9L820.7 297.8L812.2 294.8Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="800.2" y2="382.6" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M802.1 392.4L795.7 383.5L804.6 381.7Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="774.5" y2="410.9" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M771.0 420.2L770.3 409.3L778.7 412.5Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="759.8" y2="419.2" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M754.8 427.9L755.8 417.0L763.7 421.4Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="749.9" y2="388.0" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M741.7 393.7L747.4 384.3L752.5 391.7Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="757.5" y2="370.2" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M748.1 373.6L756.0 366.0L759.0 374.5Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="766.7" y2="360.2" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M756.8 361.3L766.2 355.7L767.2 364.7Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="813.3" y2="369.8" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M821.4 375.6L810.7 373.5L815.8 366.1Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="831.5" y2="374.8" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M840.5 379.2L829.6 378.9L833.5 370.8Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="826.2" y2="373.6" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M835.1 378.3L824.1 377.6L828.4 369.7Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="834.0" y2="375.3" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M843.1 379.5L832.1 379.3L836.0 371.2Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="876.2" y2="379.6" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M885.8 382.2L875.0 383.9L877.4 375.2Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="782.8" y2="353.5" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M773.2 350.7L784.0 349.2L781.5 357.8Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="797.4" y2="355.0" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M805.2 348.7L800.3 358.5L794.6 351.5Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="790.7" y2="346.1" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M787.1 336.8L794.9 344.4L786.5 347.7Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="794.5" y2="342.5" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M794.2 332.5L799.0 342.4L790.0 342.7Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="793.2" y2="343.0" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M792.0 333.0L797.7 342.4L788.8 343.5Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="792.6" y2="343.1" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M791.0 333.2L797.1 342.3L788.2 343.8Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="792.4" y2="340.5" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M790.9 330.7L796.9 339.8L788.0 341.2Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="811.6" y2="327.7" stroke="#eb6834" stroke-width="2.2"/>
+<path d="M816.5 319.0L815.5 329.9L807.7 325.5Z" fill="#eb6834"/>
+<line x1="795.0" y1="357.0" x2="789.0" y2="348.9" stroke="#0b0b0b" stroke-width="5"/>
+<path d="M798.5 361.8L783.2 353.1L794.8 344.6Z" fill="#0b0b0b"/>
+<circle cx="795" cy="357" r="4" fill="#0b0b0b"/>
+<text x="795.0" y="607.0" font-size="16" fill="#0b0b0b" text-anchor="middle" font-weight="normal">typical miss 0.12, mean 0.01</text>
+<text x="16.0" y="663.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/rest_gain_held.csv; the corrected number: what the later reversals leave behind is 0.92 of its formula; fitted here, and 0.85 to 0.94 in a fit without the center</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1064" y="663" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
