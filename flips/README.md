@@ -381,3 +381,15 @@ From one solution to the next the wait grows by a piece, and about half of it is
 A review of F059: from the start and end of one wait of solution 5, the condition on the light cone in size and turn together gives the waits of solutions 3 to 6 within 1.8 percent and 4 to 6 within 0.7. It could not be refuted. Open are the two false roots, and the arrival at the next flip, which still comes from a solution. Solution 7 comes out at 13.20, equal steps give 13.05: a solve decides.
 
 ![F063: The turn of the gain alone misses the waits, its size alone gives one, both together give them all](F063-turn-and-size-give-all-waits.svg)
+
+## F064 From the dimension alone: the loop gives the ladder of waits, one for each solution
+
+No solved solution is put in: a center of one steady speed, the exact reversal and a smooth field on the light cone. The condition has one root for each solution and none besides at D 4. A review could not refute it. Limits: 2 to 4 percent too long from solution 4 on, since the slowing of the center is left out, solution 1 is 59 percent off, and at D 6 and 7 it fails.
+
+![F064: From the dimension alone: the loop gives the ladder of waits, one for each solution](F064-ladder-from-the-dimension-alone.svg)
+
+## F065 How much longer the next solution waits: one formula from the dimension alone
+
+The step of the wait from one solution to the next for a center of steady speed and long waits, in closed form with nothing fitted. It meets 65 solved steps from solution 3 on within 4.3 percent from D 3.2 to 12, and within 0.7 percent from D 4.3 to 5.3. Beyond D 12 it fails, and for the step from solution 1 to 2 it is up to 14 percent off. Above D 5.76 it is the older rule 4w/n.
+
+![F065: How much longer the next solution waits: one formula from the dimension alone](F065-formula-for-the-added-wait.svg)
