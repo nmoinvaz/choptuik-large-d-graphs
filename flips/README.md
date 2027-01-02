@@ -177,3 +177,9 @@ The part that grows until the next flip is not there in its final size after the
 A small wave between the center and the light cone obeys the equation of a particle with a centrifugal wall, as in alpha decay; there is no nuclear physics in it. At D 7 the center stands inside the wall, at D 6 at its edge, at D 5 and 4 outside. That is why its size does not matter for the step of the period at D 6 and 7, and does at D 4 and 5. The wave equation has a gap in its derivation.
 
 ![F029: Between the center and the light cone stands a wall, as in nuclear decay](F029-wall-before-the-light-cone.svg)
+
+## F030 At three dimensions stands a gravity wall: a waiting solution would sit on the edge of a black hole
+
+While the field waits, 2m/r^(D-3) on the light cone is 1/(D - 2), exact for the static solution and met by solutions 3 to 5; 1 is a horizon. So toward D = 3 a wait comes to the edge of a black hole, 0.998 at D 3.0017, and at D = 3 there is none. Whether this bends the curves of the echo near D 3 is not shown.
+
+![F030: At three dimensions stands a gravity wall: a waiting solution would sit on the edge of a black hole](F030-gravity-wall-at-three.svg)
