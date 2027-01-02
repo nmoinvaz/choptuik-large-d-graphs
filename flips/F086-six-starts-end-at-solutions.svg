@@ -47,6 +47,6 @@
 <circle cx="150.0" cy="406" r="8" fill="#1baf7a"/>
 <text x="274.3" y="359.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="normal">start from a short formula, center at one steady speed: 7.76</text>
 <text x="164.0" y="414.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="normal">arrived: 7.507</text>
-<text x="16.0" y="540.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Off by 0.5 % at solution 5 and 0.3 % at 4. The center's slowest speed is 20 % off at solution 5, 3 % in the green search. Seven older runs that got stuck on a known fault are not shown. Branch wip/i1326-climb</text>
+<text x="16.0" y="540.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Off by 0.3 % at solution 4 and 0.5 % at 5. Green: one machine so far. Not shown: seven older runs stuck on a known fault. Branch wip/i1326-climb</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="540" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>
