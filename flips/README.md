@@ -471,3 +471,9 @@ Distance of the center from the light cone over the edge of the wall, m w0 sqrt(
 The closed formula for the step takes the swinging and the non-swinging side of the center's wave separately, so it has a corner at D 98/17. The solved steps have none. The miss of the formula peaks within 0.02 of the corner for each pair of solutions and is lower for higher ones. That fits two waves that both count near the corner. The peak does not get narrower as fast as a simple estimate of that overlap says, so the idea is not confirmed.
 
 ![F078: Our formula has a corner at D = 5.76, the solved steps run smoothly through it](F078-corner-only-in-the-formula.svg)
+
+## F079 One boundary, two meanings: where the center's wave stops swinging, endless light rings stop, too
+
+The equation for the tail of a steady center is the same in the paper on light rings and in the formula for the step of the waits: its oscillation ends at F^2 = 8/(10 - D). Above that line a steady collapse has light rings without end, and the swing of the tail is part of the turn that each further solution adds, 56 percent of it at D 4. The speed F = 3/sqrt(D - 1) of very long waits meets the line at D 98/17, the corner of the step formula.
+
+![F079: One boundary, two meanings: where the center's wave stops swinging, endless light rings stop, too](F079-light-rings-and-the-waits.svg)
