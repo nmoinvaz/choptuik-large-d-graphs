@@ -204,7 +204,7 @@ Infinite D. ln of the factor of the far part in powers of alpha^2: the first ord
 
 ## S034 The second resonance of the far arm, calculated in full: size and direction
 
-Infinite D. Second order in alpha^2 of ln of the factor of the far part, in the complex plane, frequency 8 to 28. The line is derived from resonances of three and five waves, nothing fitted; the rings come from the equations' own recursion. 24 and 28 were derived first: 28.3+17.9i and -40.1+15.6i against 28.0+17.8i and -40.9+14.5i.
+Infinite D. Second order in alpha^2 of ln of the factor of the far part, frequency 8 to 28. The line is derived from resonances of three and five waves, nothing fitted; its band is the error of the integral over five waves. The rings come from the equations' own recursion and lie 1.2 to 2.2 from the line, inside the band. 24 and 28 were derived first.
 
 ![S034: The second resonance of the far arm, calculated in full: size and direction](S034-second-resonance-in-full.svg)
 
@@ -213,3 +213,9 @@ Infinite D. Second order in alpha^2 of ln of the factor of the far part, in the 
 Infinite D, length of the part that starts near the center against 1.5 ln omega + c + d/omega, fitted to solutions 8 to 75. The reading had treated both parts as nearly constant while the solution moves; with their growth in omega put in, the miss at 100 falls from 1.9 to 0.5 percent. The direction stays off by 0.02 to 0.04 turns.
 
 ![S035: Most of the miss at solution 100 came from our reading, not from the law](S035-miss-was-our-reading.svg)
+
+## S036 Followed from tiny waves, the far arm ends where solution 20 has it
+
+Infinite D, frequency 7.96 held. ln of the size and the angle of the far part's factor at eight shapes, none of them a solution. Extended to solution 20's shape: size -4.03 to -4.12, angle -0.59 to -0.65; read at the solution itself by another method: -4.145 and -0.666. The near part is below 1e-5 of it at all eight.
+
+![S036: Followed from tiny waves, the far arm ends where solution 20 has it](S036-far-arm-ends-at-solution-20.svg)
