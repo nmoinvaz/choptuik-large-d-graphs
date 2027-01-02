@@ -345,3 +345,9 @@ Growth rate of the slowest pair of modes of a test field at D = infinity: 0.207 
 Growth of a small error over half a period, e^(rate x half period), with the rate of the fastest growing mode. At D 4 it is 10 to the 2.0, 4.8, 7.6, 10.5, 13.3 and 16.2 for solutions 1 to 6, about 700 times more with each solution. It falls with the dimension and rises below D 4, since the waits get shorter or longer while the rate hardly changes. In solution 6 at D 4 a rounding error in double precision grows to order one within one wait.
 
 ![G057: Why solution 1 is easy to find: in one wait a small error grows 100 times, in solution 6 ten million billion times](G057-why-solution-one-is-easy.svg)
+
+## G058 In solution 1 a small error grows 100 ÷ (D − 3) times from one flip to the next, almost down to three dimensions
+
+Solution 1: (D - 3) e^(Delta/(2 gamma)) is 89 to 104 at 102 stored D from 3.00001 to 8, so gamma is nearly Delta/(2 ln(100/(D - 3))). It drifts to 89 at the lowest D and leaves the rule above D 8. Ecker, Ecker, Grumiller and Jechtl (arXiv:2602.10185) had noted that Delta/(2 gamma) grows without limit toward D = 3. Seen in stored values, not derived.
+
+![G058: In solution 1 a small error grows 100 ÷ (D − 3) times from one flip to the next, almost down to three dimensions](G058-growth-goes-like-hundred-over-distance.svg)
