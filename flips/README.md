@@ -513,3 +513,9 @@ The closed formula for the step is without error at D 4.69, 5.09 and 5.31 for th
 Evolutions of a steady center, the exact incoming reversal and a share of the slow fall of its rate, D 4. That share is bisected between a center that opens and one that collapses. On this edge the peak before the reversal stays within 1 percent and the flat piece after it within 5 percent when the reversal comes in 0.05 earlier or later in ln r. The time left L does not: 6.40, 6.84 and no end within the run. Without the slow fall (orange) the peak is 0.55 to 0.58 in place of 0.44. Tested with the fall of solution 6 only.
 
 ![F085: On the edge between spreading out and a black hole, the rise before a flip always comes out the same](F085-rise-on-the-edge.svg)
+
+## F086 Six different starts end at a true solution, even the one half way between two
+
+Search for the course of the center and the half period at D 4 from one demand, no wave that is not smooth on the past light cone at eight powers. Started at the calculated fall of solution 4, with h 3 percent long or short or a climb 20 percent too steep, it ends at h 7.481 to 7.485 on two machines, solved 7.506. Started half way it ends at 9.300, solved 9.344. The course itself is not fixed: least rate up to 20 percent off at solution 5, time left at a reversal 11 to 35 percent off. A start with a center of constant rate got stuck, in an older version of the program.
+
+![F086: Six different starts end at a true solution, even the one half way between two](F086-six-starts-end-at-solutions.svg)
