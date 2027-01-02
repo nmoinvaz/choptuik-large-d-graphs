@@ -387,3 +387,9 @@ Local power of 1/(D - 3) in the growth of a small error per half period, between
 Measured growth of the fastest mode over half a period h, ln G, less the integral of n/2 + sqrt(n (8 - n)(F^2 - 1))/2 over the half period, n = D - 2, F the solved rate of the center. The rate is the point where the two waves of a disturbance far from a center of constant rate meet, derived by hand. Left as it is, right with + (3/2) ln h, the weakening that belongs to such a point. For 29 points of solutions 3 to 6 from D 4.2 to 7 one cubic in D holds with rms 0.011, largest 0.031; the best power is 1.53. Eight changed formulas give rms 0.07 to 0.9. The remaining number, -2.94 at D 4.2 to -2.33 at 7, has no formula. Below D 4 the solutions part.
 
 ![G064: One formula for the growth of an error: what it leaves over is one number per dimension, for solutions 3 to 6](G064-one-formula-for-the-growth.svg)
+
+## G065 Tested blind: solution 7 lands on the curve, and beyond seven dimensions the curve bends up
+
+The number C(D) that the formula of G064 leaves over. Eight growth rates were forecast with C kept level above D 7 and then computed without knowledge of the forecast. Solution 7: ln G 32.322, 24.650, 19.789 at D 5, 6, 7 for 32.34, 24.67, 19.80. At D 8 solutions 4, 5, 6 give one number, -2.154, -2.157, -2.151, but 0.16 above the level line, at D 9 -1.85 and -1.79, 0.5 above. So one number per dimension holds to D 8 and how it goes on with D was forecast wrong.
+
+![G065: Tested blind: solution 7 lands on the curve, and beyond seven dimensions the curve bends up](G065-growth-formula-tested-blind.svg)
