@@ -525,3 +525,9 @@ Search for the course of the center and the half period at D 4 from one demand, 
 A center of constant rate 1.42 with Kol's exact reversal on its light cone, D 4, evolved by two programs written apart, the second without knowledge of the first. They agree within 0.5 percent before the reversal and 2 percent after it. The climb is 26 percent above that of solution 6 and the center disperses afterwards. In solutions 4 and 5 the middle of the reversal on the cone reaches the center only 4.4 and 5.2 lengths after the center has reversed: the climb is set by the center's own data. Both use the same closed form of the reversal.
 
 ![F087: Two separate programs agree: a steady center with the flip alone rises a quarter too high and then falls apart](F087-two-programs-agree.svg)
+
+## F088 The search began with a steady center and found the slow fall by itself
+
+Start, end and solved course for solution 4 at D 4. The start is a center of constant rate with the exact reversals, half period 7.756 from a closed form. The one demand is that no wave is left that is not smooth on the past light cone, at eight powers. End: 7.507, solved 7.506. From 2 to 6 after the reversal the rate is within 3 percent of the solved one, near the next reversal 6 to 7 percent high, right after the last one up to 35 percent low. One machine so far. The measure can read solution 4 at D 4 and 3.5 only: elsewhere the solved course itself leaves more than the bar.
+
+![F088: The search began with a steady center and found the slow fall by itself](F088-search-finds-the-slow-fall.svg)
