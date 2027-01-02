@@ -261,3 +261,9 @@ Solution 4 at D 4. Strength of gravity 2m/r over the plane of size and field for
 What the wave of the center and the waves of all later flips leave over at the light cone, with their sizes made equal. Only where it is zero is the field smooth. That gives one wait for each solution from the dimension alone, 1.8 to 4.8 percent too long, since the center keeps one steady speed here. Derived with assumptions.
 
 ![S043: The condition at the light cone: only at certain waits do the two waves cancel](S043-only-certain-waits-cancel.svg)
+
+## S044 Three rates change places: the swing starts as the fastest and ends as the slowest
+
+Rise of the leading edge on the light cone 2(sqrt(D - 1) - 1), swing of a small wave in a wait sqrt(n(8 - n))/2 and its fading n/2, n = D - 2. Swing and rise are equal at D 4.83, swing and fading at 6, rise and fading at 10. The measured rise at the center follows the leading edge up to about there and falls behind above. Among 22 crossings of such quantities 12 lie at a difficult dimension where 8 were expected by chance, so a match alone proves nothing.
+
+![S044: Three rates change places: the swing starts as the fastest and ends as the slowest](S044-three-rates-change-places.svg)
