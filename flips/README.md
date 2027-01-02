@@ -507,3 +507,9 @@ Half period h divided by the closed step, less the number k of the solution. Fro
 The closed formula for the step is without error at D 4.69, 5.09 and 5.31 for the steps 3 to 4, 4 to 5 and 5 to 6. The rate of the climb before a reversal falls below 2(sqrt(D - 1) - 1) at D 4.7 to 5.3 for solutions 3 to 6. Both move up with the number of the solution, in two of three readings of the climb. No reason is known, and both places depend on a threshold.
 
 ![F084: Our formula turns from too short to too long about where the rise at the center changes](F084-formula-turns-where-the-rise-changes.svg)
+
+## F085 On the edge between spreading out and a black hole, the rise before a flip always comes out the same
+
+Evolutions of a steady center, the exact incoming reversal and a share of the slow fall of its rate, D 4. That share is bisected between a center that opens and one that collapses. On this edge the peak before the reversal stays within 1 percent and the flat piece after it within 5 percent when the reversal comes in 0.05 earlier or later in ln r. The time left L does not: 6.40, 6.84 and no end within the run. Without the slow fall (orange) the peak is 0.55 to 0.58 in place of 0.44. Tested with the fall of solution 6 only.
+
+![F085: On the edge between spreading out and a black hole, the rise before a flip always comes out the same](F085-rise-on-the-edge.svg)
