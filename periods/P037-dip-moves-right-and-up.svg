@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="694" viewBox="0 0 1120 694" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1120" height="694" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The dip moves right and up as the dimension grows</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solution 4. How strong the center's wave comes back, read at different depths between center and light cone. 1 would be a closed loop.</text>
+<line x1="80.0" y1="582.0" x2="860.0" y2="582.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="587.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0.9</text>
+<line x1="80.0" y1="491.6" x2="860.0" y2="491.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="496.6" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0.95</text>
+<line x1="80.0" y1="401.2" x2="860.0" y2="401.2" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="70.0" y="406.2" font-size="14" fill="#0b0b0b" text-anchor="end" font-weight="normal">1</text>
+<line x1="80.0" y1="310.8" x2="860.0" y2="310.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="315.8" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">1.05</text>
+<line x1="80.0" y1="220.5" x2="860.0" y2="220.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="225.5" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">1.1</text>
+<line x1="80.0" y1="130.1" x2="860.0" y2="130.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="135.1" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">1.15</text>
+<text x="99.5" y="604.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">0.4</text>
+<text x="197.0" y="604.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">0.5</text>
+<text x="294.5" y="604.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">0.6</text>
+<text x="392.0" y="604.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">0.7</text>
+<text x="489.5" y="604.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">0.8</text>
+<text x="587.0" y="604.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">0.9</text>
+<text x="684.5" y="604.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">1</text>
+<text x="782.0" y="604.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">1.1</text>
+<text x="470.0" y="630.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">depth of the reading, ln(r/T)</text>
+<polyline points="99.5,328.9 148.2,406.5 197.0,469.2 245.8,507.9 294.5,517.6 343.2,500.1 392.0,460.9 440.8,409.7 489.5,355.0 538.2,303.6 587.0,260.4 635.7,228.2 684.5,208.2 733.2,200.6 782.0,204.4 830.7,218.5" fill="none" stroke="#2a78d6" stroke-width="2.5"/>
+<circle cx="99.5" cy="328.9" r="4" fill="#2a78d6"/>
+<circle cx="148.2" cy="406.5" r="4" fill="#2a78d6"/>
+<circle cx="197.0" cy="469.2" r="4" fill="#2a78d6"/>
+<circle cx="245.8" cy="507.9" r="4" fill="#2a78d6"/>
+<circle cx="294.5" cy="517.6" r="4" fill="#2a78d6"/>
+<circle cx="343.2" cy="500.1" r="4" fill="#2a78d6"/>
+<circle cx="392.0" cy="460.9" r="4" fill="#2a78d6"/>
+<circle cx="440.8" cy="409.7" r="4" fill="#2a78d6"/>
+<circle cx="489.5" cy="355.0" r="4" fill="#2a78d6"/>
+<circle cx="538.2" cy="303.6" r="4" fill="#2a78d6"/>
+<circle cx="587.0" cy="260.4" r="4" fill="#2a78d6"/>
+<circle cx="635.7" cy="228.2" r="4" fill="#2a78d6"/>
+<circle cx="684.5" cy="208.2" r="4" fill="#2a78d6"/>
+<circle cx="733.2" cy="200.6" r="4" fill="#2a78d6"/>
+<circle cx="782.0" cy="204.4" r="4" fill="#2a78d6"/>
+<circle cx="830.7" cy="218.5" r="4" fill="#2a78d6"/>
+<polyline points="99.5,271.4 148.2,306.7 197.0,345.2 245.8,381.0 294.5,408.1 343.2,424.0 392.0,426.5 440.8,416.1 489.5,393.6 538.2,362.2 587.0,324.6 635.7,284.3 684.5,244.0 733.2,206.0 782.0,172.2 830.7,144.0" fill="none" stroke="#1baf7a" stroke-width="2.5"/>
+<circle cx="99.5" cy="271.4" r="4" fill="#1baf7a"/>
+<circle cx="148.2" cy="306.7" r="4" fill="#1baf7a"/>
+<circle cx="197.0" cy="345.2" r="4" fill="#1baf7a"/>
+<circle cx="245.8" cy="381.0" r="4" fill="#1baf7a"/>
+<circle cx="294.5" cy="408.1" r="4" fill="#1baf7a"/>
+<circle cx="343.2" cy="424.0" r="4" fill="#1baf7a"/>
+<circle cx="392.0" cy="426.5" r="4" fill="#1baf7a"/>
+<circle cx="440.8" cy="416.1" r="4" fill="#1baf7a"/>
+<circle cx="489.5" cy="393.6" r="4" fill="#1baf7a"/>
+<circle cx="538.2" cy="362.2" r="4" fill="#1baf7a"/>
+<circle cx="587.0" cy="324.6" r="4" fill="#1baf7a"/>
+<circle cx="635.7" cy="284.3" r="4" fill="#1baf7a"/>
+<circle cx="684.5" cy="244.0" r="4" fill="#1baf7a"/>
+<circle cx="733.2" cy="206.0" r="4" fill="#1baf7a"/>
+<circle cx="782.0" cy="172.2" r="4" fill="#1baf7a"/>
+<circle cx="830.7" cy="144.0" r="4" fill="#1baf7a"/>
+<polyline points="99.5,285.5 148.2,280.3 197.0,285.5 245.8,298.0 294.5,313.7 343.2,329.1 392.0,341.0 440.8,344.1 489.5,336.5 538.2,315.9 587.0,281.7 635.7,234.0 684.5,173.8" fill="none" stroke="#eda100" stroke-width="2.5"/>
+<circle cx="99.5" cy="285.5" r="4" fill="#eda100"/>
+<circle cx="148.2" cy="280.3" r="4" fill="#eda100"/>
+<circle cx="197.0" cy="285.5" r="4" fill="#eda100"/>
+<circle cx="245.8" cy="298.0" r="4" fill="#eda100"/>
+<circle cx="294.5" cy="313.7" r="4" fill="#eda100"/>
+<circle cx="343.2" cy="329.1" r="4" fill="#eda100"/>
+<circle cx="392.0" cy="341.0" r="4" fill="#eda100"/>
+<circle cx="440.8" cy="344.1" r="4" fill="#eda100"/>
+<circle cx="489.5" cy="336.5" r="4" fill="#eda100"/>
+<circle cx="538.2" cy="315.9" r="4" fill="#eda100"/>
+<circle cx="587.0" cy="281.7" r="4" fill="#eda100"/>
+<circle cx="635.7" cy="234.0" r="4" fill="#eda100"/>
+<circle cx="684.5" cy="173.8" r="4" fill="#eda100"/>
+<polyline points="99.5,411.2 148.2,357.7 197.0,314.8 245.8,282.5 294.5,261.7 343.2,251.2 392.0,249.4 440.8,252.5 489.5,259.0 538.2,263.3 587.0,260.0 635.7,243.4 684.5,207.8 733.2,145.3" fill="none" stroke="#e87ba4" stroke-width="2.5"/>
+<circle cx="99.5" cy="411.2" r="4" fill="#e87ba4"/>
+<circle cx="148.2" cy="357.7" r="4" fill="#e87ba4"/>
+<circle cx="197.0" cy="314.8" r="4" fill="#e87ba4"/>
+<circle cx="245.8" cy="282.5" r="4" fill="#e87ba4"/>
+<circle cx="294.5" cy="261.7" r="4" fill="#e87ba4"/>
+<circle cx="343.2" cy="251.2" r="4" fill="#e87ba4"/>
+<circle cx="392.0" cy="249.4" r="4" fill="#e87ba4"/>
+<circle cx="440.8" cy="252.5" r="4" fill="#e87ba4"/>
+<circle cx="489.5" cy="259.0" r="4" fill="#e87ba4"/>
+<circle cx="538.2" cy="263.3" r="4" fill="#e87ba4"/>
+<circle cx="587.0" cy="260.0" r="4" fill="#e87ba4"/>
+<circle cx="635.7" cy="243.4" r="4" fill="#e87ba4"/>
+<circle cx="684.5" cy="207.8" r="4" fill="#e87ba4"/>
+<circle cx="733.2" cy="145.3" r="4" fill="#e87ba4"/>
+<polyline points="286.5,518.0 328.2,453.4 363.3,419.7 376.6,427.2 390.2,391.8 410.1,366.7 431.1,344.3 453.8,320.4 547.2,263.4" fill="none" stroke="#0b0b0b" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/>
+<circle cx="286.5" cy="518.0" r="11" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="328.2" cy="453.4" r="7" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="363.3" cy="419.7" r="7" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="376.6" cy="427.2" r="11" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="390.2" cy="391.8" r="7" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="410.1" cy="366.7" r="7" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="431.1" cy="344.3" r="11" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="453.8" cy="320.4" r="7" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="547.2" cy="263.4" r="11" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"/>
+<text x="900.0" y="122.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="normal">dimension and its dip</text>
+<circle cx="910" cy="149" r="11" fill="#e87ba4"/>
+<text x="932.0" y="154.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 5:  1.08 at 0.86</text>
+<circle cx="910" cy="183" r="7" fill="#0b0b0b"/>
+<text x="932.0" y="188.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 4.7:  1.04 at 0.76</text>
+<circle cx="910" cy="217" r="11" fill="#eda100"/>
+<text x="932.0" y="222.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 4.5:  1.03 at 0.74</text>
+<circle cx="910" cy="251" r="7" fill="#0b0b0b"/>
+<text x="932.0" y="256.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 4.3:  1.02 at 0.72</text>
+<circle cx="910" cy="285" r="7" fill="#0b0b0b"/>
+<text x="932.0" y="290.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 4.1:  1.01 at 0.70</text>
+<circle cx="910" cy="319" r="11" fill="#1baf7a"/>
+<text x="932.0" y="324.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 4:  0.99 at 0.68</text>
+<circle cx="910" cy="353" r="7" fill="#0b0b0b"/>
+<text x="932.0" y="358.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 3.9:  0.99 at 0.67</text>
+<circle cx="910" cy="387" r="7" fill="#0b0b0b"/>
+<text x="932.0" y="392.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 3.7:  0.97 at 0.63</text>
+<circle cx="910" cy="421" r="11" fill="#2a78d6"/>
+<text x="932.0" y="426.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 3.5:  0.94 at 0.59</text>
+<text x="900.0" y="484.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">big dots: the dips</text>
+<text x="900.0" y="506.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">dotted: the dip's path</text>
+<text x="900.0" y="528.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">white line: closed loop</text>
+<text x="16.0" y="682.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/story_oscillator.py, gain, on stored solutions; notes/STORY_OSCILLATOR.md</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="682" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

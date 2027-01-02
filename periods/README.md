@@ -214,8 +214,14 @@ Calculated minus measured gain at the 20 fields between solutions 2 and 3, D 4. 
 
 ![P035: Most of the miss is one overall arrow, and one corrected number removes it](P035-one-overall-arrow-of-misses.svg)
 
-## P036 The loop nearly closes at D = 4 and 4.5, and misses by 11 % at D = 5
+## P036 The loop nearly closes at D = 4 and 4.5, and misses by about a tenth at D = 5
 
-The gain of the loop must not depend on the depth at which it is read, so a flat stretch is the value to trust: 0.96 to 0.98 at D 4, 0.99 to 1.00 at D 4.5, 1.11 to 1.13 at D 5. Solutions 3 to 7. So at D 5 something is missing in the calculation, the same in every solution.
+The gain of the loop must not depend on the depth at which it is read, so a flat stretch is the value to trust. The curves use a table of the center's course; read directly from the stored solution 4 the flat values are 0.99, 1.03 and 1.08 at D 4, 4.5 and 5 (P037). So at D 5 8 to 13 percent are missing.
 
-![P036: The loop nearly closes at D = 4 and 4.5, and misses by 11 % at D = 5](P036-eleven-percent-missing-in-five.svg)
+![P036: The loop nearly closes at D = 4 and 4.5, and misses by about a tenth at D = 5](P036-eleven-percent-missing-in-five.svg)
+
+## P037 The dip moves right and up as the dimension grows
+
+Solution 4, read from stored solutions at nine dimensions. The dip shifts to the right and rises evenly with D and crosses 1 near D 4.1. A shift of the start of the center's clock by 0.09 at D 3.5 down to -0.03 at D 5 would put every dip on 1.
+
+![P037: The dip moves right and up as the dimension grows](P037-dip-moves-right-and-up.svg)
