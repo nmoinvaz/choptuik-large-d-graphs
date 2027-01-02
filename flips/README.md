@@ -514,11 +514,11 @@ Evolutions of a steady center, the exact incoming reversal and a share of the sl
 
 ![F085: On the edge between spreading out and a black hole, the rise before a flip always comes out the same](F085-rise-on-the-edge.svg)
 
-## F086 Seven searches from six different starts end at a true solution, one of them without any solved input
+## F086 Eight searches from six different starts end at a true solution, one of them without any solved input
 
-Search for the course of the center and the half period at D 4 from one demand, no wave that is not smooth on the past light cone at eight powers. From the calculated fall of solution 4 (two machines), h 3 percent long or short, or a climb 20 percent too steep: h 7.481 to 7.485, solved 7.506. From a center of constant rate, closed form only: 7.507. From half way: 9.300, solved 9.344. The course is not fixed in general: least rate 20 percent off at solution 5, 3 percent in the green search; the time left at a reversal 11 to 35 percent off. Seven runs of an older version stalled with a zero of chi above the path and are not counted. The green search is not yet repeated on a second machine.
+Search for the course of the center and the half period at D 4 from one demand, no wave that is not smooth on the past light cone at eight powers. From the calculated fall of solution 4 (two machines), h 3 percent long or short, or a climb 20 percent too steep: h 7.481 to 7.485, solved 7.506. From a center of constant rate, closed form only: 7.507. From half way: 9.300, solved 9.344. The course is not fixed in general: least rate 20 percent off at solution 5, 3 percent in the green search; the time left at a reversal 11 to 35 percent off. Seven runs of an older version stalled with a zero of chi above the path and are not counted. The green search was repeated on a second machine without any solved table at hand: 7.5072 after 7.5069.
 
-![F086: Seven searches from six different starts end at a true solution, one of them without any solved input](F086-six-starts-end-at-solutions.svg)
+![F086: Eight searches from six different starts end at a true solution, one of them without any solved input](F086-six-starts-end-at-solutions.svg)
 
 ## F087 Two separate programs agree: a steady center with the flip alone rises a quarter too high and then falls apart
 
@@ -528,7 +528,7 @@ A center of constant rate 1.42 with Kol's exact reversal on its light cone, D 4,
 
 ## F088 The search began with a steady center and found the slow fall by itself
 
-Start, end and solved course for solution 4 at D 4. The start is a center of constant rate with the exact reversals, half period 7.756 from a closed form. The one demand is that no wave is left that is not smooth on the past light cone, at eight powers. End: 7.507, solved 7.506. From 2 to 6 after the reversal the rate is within 3 percent of the solved one, near the next reversal 6 to 7 percent high, right after the last one up to 35 percent low. One machine so far. The measure can read solution 4 at D 4 and 3.5 only: elsewhere the solved course itself leaves more than the bar.
+Start, end and solved course for solution 4 at D 4. The start is a center of constant rate with the exact reversals, half period 7.756 from a closed form. The one demand is that no wave is left that is not smooth on the past light cone, at eight powers. End: 7.507, solved 7.506. From 2 to 6 after the reversal the rate is within 3 percent of the solved one, near the next reversal 6 to 7 percent high, right after the last one up to 35 percent low. Repeated on a second machine with the solved tables moved away: 7.5072. The measure can read solution 4 at D 4 and 3.5 only: elsewhere the solved course itself leaves more than the bar.
 
 ![F088: The search began with a steady center and found the slow fall by itself](F088-search-finds-the-slow-fall.svg)
 
