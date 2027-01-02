@@ -231,3 +231,15 @@ Infinite D. Frequencies from the balance of the near and the far part, read at s
 Infinite D. Echoing periods from the balance of the near and the far part; the worst case lets the sizes drift by 2 + 2 ln(omega) and the angle turn on. The error is largest near solution 300, 0.22 percent, and goes to zero above. The number of the solution stays uncertain: by 3 at 1000, by 66 at one million. A third part high up would make the periods 1 percent shorter.
 
 ![S038: Calculated to solution one million: the higher the solution, the more exactly we know its period](S038-periods-to-one-million.svg)
+
+## S039 From the equations of gravity to the length of a wait
+
+The fourteen formulas that carry the story of the higher solutions, in order of descent: one equation for the collapse (Navarro 1998), one shape at two speeds for the flip (Kol 2005) and the center, the small waves, the passage through a flip, the smooth light cone and the ladder. The condition on the light cone and the ladder are formal. The missing piece is the course of the center.
+
+![S039: From the equations of gravity to the length of a wait](S039-from-gravity-to-the-wait.svg)
+
+## S040 One collapse on the map of size and field: the flip is a straight line, the center bends
+
+Solution 4 at D 4. A flip begins on the light cone and runs in to the center along a straight line of slope 1 over the root of 3, not fitted. A center of steady speed would be a straight line, too. It is bent, since it slows down during a wait, and no formula for that is known.
+
+![S040: One collapse on the map of size and field: the flip is a straight line, the center bends](S040-collapse-on-size-and-field.svg)
