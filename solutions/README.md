@@ -192,7 +192,7 @@ The center of each solution at infinite D is a curve; its steepest slope against
 
 ## S032 The near arm grows in step with the number of the solution
 
-Size of the part that starts near the center, infinite D, with the derived error of finite order taken out: 3.39 times the number of the solution within 3.5 percent from 8 to 100 (free power 1.01). Solutions 75 and 100 were forecast before they were read, 100 to 1.7 percent. Found in the data, not derived.
+Size of the part that starts near the center, infinite D, with the derived error of finite order taken out: 3.39 times the number of the solution within 3.5 percent from 8 to 100 (free power 1.01). Solutions 75 and 100 were forecast before they were read, 100 to 1.7 percent. Found in the data, not derived. CORRECTION, 2 January 2027: above solution 20 both parts were read with a fault, about 0.05 to 0.25 in ln too large at 28 to 100. Their difference, which places the solutions, holds. The curve and the match at 100 are to be made again from a corrected reading.
 
 ![S032: The near arm grows in step with the number of the solution](S032-near-arm-grows-in-step.svg)
 
@@ -210,7 +210,7 @@ Infinite D. Second order in alpha^2 of ln of the factor of the far part, frequen
 
 ## S035 Most of the miss at solution 100 came from our reading, not from the law
 
-Infinite D, length of the part that starts near the center against 1.5 ln omega + c + d/omega, fitted to solutions 8 to 75. The reading had treated both parts as nearly constant while the solution moves; with their growth in omega put in, the miss at 100 falls from 1.9 to 0.5 percent. The direction stays off by 0.02 to 0.04 turns.
+Infinite D, length of the part that starts near the center against 1.5 ln omega + c + d/omega, fitted to solutions 8 to 75. The reading had treated both parts as nearly constant while the solution moves; with their growth in omega put in, the miss at 100 falls from 1.9 to 0.5 percent. The direction stays off by 0.02 to 0.04 turns. CORRECTION, 2 January 2027: above solution 20 both parts were read with a fault, about 0.05 to 0.25 in ln too large at 28 to 100. Their difference, which places the solutions, holds. The curve and the match at 100 are to be made again from a corrected reading.
 
 ![S035: Most of the miss at solution 100 came from our reading, not from the law](S035-miss-was-our-reading.svg)
 
