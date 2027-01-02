@@ -363,3 +363,15 @@ From one solution only the speed of the center in the first unit of time after a
 Solution 2 at D 4, disturbed by one growing error at a time: the change of the center's speed, in the flip's own units, against the change of the flip's size. Before the flip it stays below 0.6, three lengths after it reaches 4 and 14. So the flip is a reset only for the solutions themselves (F048). Off a solution the trailing edge carries the error on. From a draft, not yet reviewed.
 
 ![F060: An error hides before a flip and comes out after it, in the trailing edge](F060-error-comes-out-in-trailing-edge.svg)
+
+## F061 The trailing edge of a flip rings: even beats, and each swing is three to five times smaller
+
+How fast the center slows down after a flip, as the growth of artanh(1/F). At D 4 it swings in even beats of 0.74 with swings of 0.211, 0.070 and 0.013, at D 3.8 in beats of 0.62. At D 6 and 7 it does not swing. Taken as a series that falls by one factor and summed, the first two swings give the later level within 2 to 10 percent. No formula for the beat is known.
+
+![F061: The trailing edge of a flip rings: even beats, and each swing is three to five times smaller](F061-trailing-edge-rings.svg)
+
+## F062 Every added piece of wait splits into two halves
+
+From one solution to the next the wait grows by a piece, and about half of it is spent on the common course after the last flip, half off it. At D 5 the shares are 0.46 and 0.63, less clean. So the one half in the law of the time left is half of the wait: a difference that starts with the ratio of two flips' sizes and grows at twice that exponent shows in the middle.
+
+![F062: Every added piece of wait splits into two halves](F062-added-wait-splits-in-halves.svg)
