@@ -184,8 +184,14 @@ P029 pulled apart: the direction is the phase of the core's wave against the tai
 
 ![P030: Each solution is one more full turn of the center's wave](P030-each-solution-one-turn-more.svg)
 
-## P031 The wave from the center keeps nearly the same strength in every dimension
+## P031 With the loss at the flips, the wave keeps nearly one strength in solutions 3 and 4
 
-The core's wave at the end of a rest over the tails of the later reversals. With the calculated factor of the reversals that it passes, the size is 0.57 to 0.60 at six D that were forecast blind, for solution 4. It is no exact constant: 0.54 at D 5, 0.50 for solution 3 at D 3.5. Its phase, not shown, moves by 0.11 of a turn from D 3.5 to 5, so a part is still missing.
+The core's wave at the end of a rest over the tails of the later reversals. With the calculated factor of the reversals that it passes, the size is 0.57 to 0.60 at six D that were forecast blind, for solution 4. It is no exact constant: 0.54 at D 5, 0.50 for solution 3 at D 3.5. Its phase, not shown, moves by 0.11 of a turn from D 3.5 to 5, so a part is still missing. Solutions 5 and 6 do not keep to it, see P032.
 
-![P031: The wave from the center keeps nearly the same strength in every dimension](P031-same-strength-in-every-dimension.svg)
+![P031: With the loss at the flips, the wave keeps nearly one strength in solutions 3 and 4](P031-solutions-three-four-keep-strength.svg)
+
+## P032 The center's wave comes back with 0.7 to 1.1 of the strength that a closed loop needs
+
+The core's wave over the tails of the later reversals, with the loss at the reversals taken at each moment. At D 4 it is 0.74, 0.82, 0.87, 0.92 for solutions 3 to 6, its phase within 0.016 of a turn. But 1 is no limit: solution 6 passes it. So a part that depends on D and on the solution is missing in the calculation.
+
+![P032: The center's wave comes back with 0.7 to 1.1 of the strength that a closed loop needs](P032-strength-of-the-closed-loop.svg)
