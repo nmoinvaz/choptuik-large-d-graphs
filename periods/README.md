@@ -183,3 +183,9 @@ Each dot is a field at D 4 that is no solution. Its misfit on the light cone is 
 P029 pulled apart: the direction is the phase of the core's wave against the tails of the later reversals, the distance from the middle is half a period, at D 4. All solutions point the same way, since there both parts cancel. Between 2 and 3 the turn is computed on fields that are no solutions; farther out it is not yet.
 
 ![P030: Each solution is one more full turn of the center's wave](P030-each-solution-one-turn-more.svg)
+
+## P031 The wave from the center keeps nearly the same strength in every dimension
+
+The core's wave at the end of a rest over the tails of the later reversals. With the calculated factor of the reversals that it passes, the size is 0.57 to 0.60 at six D that were forecast blind, for solution 4. It is no exact constant: 0.54 at D 5, 0.50 for solution 3 at D 3.5. Its phase, not shown, moves by 0.11 of a turn from D 3.5 to 5, so a part is still missing.
+
+![P031: The wave from the center keeps nearly the same strength in every dimension](P031-same-strength-in-every-dimension.svg)
