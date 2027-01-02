@@ -207,3 +207,9 @@ Toward D 3 the flips of solution 3 stay close to Kol's exact solution and its wa
 A black hole reaches the strength that holds light at one distance. The static solution, close to which our solutions wait, has the same strength 1/(D - 2) at every distance, half of it in four dimensions and all of it only at D 3.
 
 ![F034: Where the gravity wall stands: at one ring in a black hole, everywhere at once in ours](F034-black-hole-wall-and-ours.svg)
+
+## F035 The dent comes with light from the center: close to three dimensions the center makes an extra burst
+
+The spike on the light cone follows the center's extra burst by 0.016, 0.006 and 0.002 of the half echo at D 3.01, 3.004 and 3.0017. At D 3.0017 the rate at the center even turns round for a moment. The light of the center's own flip arrives much earlier, at 0.29. At D 3.05 and above there is no such burst on the cone.
+
+![F035: The dent comes with light from the center: close to three dimensions the center makes an extra burst](F035-dent-is-light-from-center.svg)
