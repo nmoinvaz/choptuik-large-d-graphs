@@ -153,3 +153,9 @@ The exact flip is what higher solutions approach below about D 5.4. Above, their
 The flip is a shell that runs inward. The exact flip gives its path with no fitted number, and solutions 3 to 6 follow it within 2 % down to one and a half times their core's size.
 
 ![F025: A flip starts at the light cone and runs inward to the center, just where the exact solution puts it](F025-flip-runs-inward-on-exact-path.svg)
+
+## F026 Why a higher solution rests longer: what ends the rest starts out smaller
+
+In four dimensions the last flip fades at the same speed in all solutions (rate 5.46), and a small part grows at the same speed (rate 1.46) until the field flips again. Only its size at the start differs: about 15 times smaller in each next solution, so each rests 1.84 longer. Why it is smaller is open.
+
+![F026: Why a higher solution rests longer: what ends the rest starts out smaller](F026-what-ends-the-rest-starts-smaller.svg)
