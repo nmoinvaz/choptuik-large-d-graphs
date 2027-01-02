@@ -322,11 +322,11 @@ An idea from the round table, not a result: the boost is won back evenly and the
 
 ![F053: The next flip comes when the center has won back the boost that the last flip took, and its wave returns with gain one](F053-idea-boost-won-back.svg)
 
-## F054 A flip starts at the wall, and its way to the center takes the same share of every added wait
+## F054 The flip at the wall and the flip at the center lie apart by the same share of every added wait
 
-When the wait gets longer from one solution to the next, the time that a flip needs from the past light cone to the center grows with it by a fixed share, 79 percent at D 4 (0.798, 0.796, 0.789) and 60 percent at D 5 (0.598, 0.593). The values themselves compare two clocks and hold a fixed offset of order one; the shares do not.
+When the wait gets longer from one solution to the next, the time from the flip on the past light cone to the flip at the center grows with it by a fixed share, 79 percent at D 4 (0.798, 0.796, 0.789) and 60 percent at D 5 (0.598, 0.593). This is geometry and no signal: the flip runs inward at sqrt(D - 1) times the speed of light, so the flip at the wall does not cause the one at the center. The values hold a fixed offset between two clocks; the shares do not.
 
-![F054: A flip starts at the wall, and its way to the center takes the same share of every added wait](F054-delay-takes-a-fixed-share.svg)
+![F054: The flip at the wall and the flip at the center lie apart by the same share of every added wait](F054-delay-takes-a-fixed-share.svg)
 
 ## F055 The trailing edge of a flip counts most: a push right after it moves the next flip far more than one just before
 
