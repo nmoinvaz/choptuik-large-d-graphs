@@ -267,3 +267,9 @@ The rate of the field at the center is the wave times the clock there. In all 79
 The rate of the field at the center between two reversals depends nearly on the share of half a period alone, at D 4. So the center changes more slowly in a longer echo. With the courses of two solutions carried on, the condition of the closed loop gives the next one: h of solutions 5 and 6 within 0.04 and 0.06 percent. Carrying on the step of h itself does it within 0.05 and 0.12 percent.
 
 ![F044: The center runs nearly the same course in every solution, only stretched to the length of the echo](F044-center-runs-one-stretched-course.svg)
+
+## F045 The boost angle of the center grows along a nearly straight line
+
+The course of the center at D 4 in the quantity artanh(1/rate). Between 15 and 60 percent of the time it is a straight line, off by 0.014, 0.011, 0.004 and 0.003 for solutions 3 to 6. The slope grows from 0.81 to 1.09. Two readers of F044 came to this line on their own. At D 5 it fits worse. The bend at the end and a derivation are open.
+
+![F045: The boost angle of the center grows along a nearly straight line](F045-boost-angle-grows-evenly.svg)
