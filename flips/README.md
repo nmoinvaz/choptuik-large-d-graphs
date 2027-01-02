@@ -306,12 +306,12 @@ Counted toward one common end, the speed of the center after a flip is the same 
 
 ## F051 What takes a solution off the common course builds up at nearly the same pace in every dimension
 
-The difference of a solution from the common course after a flip (F050) grows like C e^(2x - h), x the time and h half an echo, with one number C for all solutions of a dimension. Free slopes are 1.8 to 2.2 at D 5, 6 and 7 and 2.4 to 2.5 at D 4. The part of the field that grows on the light cone has another pace, 1.5 to 2.9. So something builds up, but seen from the center it is not that part at its own pace. No reason for the 2 is known.
+The difference of a solution from the common course after a flip (F050) grows like C e^(2x - h), x the time and h half an echo, with one number C for all solutions of a dimension. Free slopes are 1.8 to 2.2 at D 5, 6 and 7 and 2.4 to 2.5 at D 4. The part of the field that grows on the light cone has another pace, 1.5 to 2.9. So something builds up, but seen from the center it is not that part at its own pace. A run of the whole field equations at D 4 finds the same pace, 2.4 to 2.7, in one growing shape. No reason for it is known.
 
 ![F051: What takes a solution off the common course builds up at nearly the same pace in every dimension](F051-build-up-off-the-common-course.svg)
 
 ## F052 When the next flip comes is settled as the wait begins, not on the way
 
-An idea from the round table, not a result: on its own clock a solution slides at one pace from early on, so the length of the wait can be read early. Against it: that clock counts to the solution's own end and so holds the length already. It fails for solution 3, in the last third, and at D 5 to 7.
+An idea from the round table, not a result: on its own clock a solution slides at one pace from early on, so the length of the wait can be read early. Against it: that clock counts to the solution's own end and so holds the length already. It fails for solution 3, in the last third, and at D 5 to 7. **Status: idea.**
 
 ![F052: When the next flip comes is settled as the wait begins, not on the way](F052-idea-settled-as-wait-begins.svg)
