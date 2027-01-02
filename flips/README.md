@@ -273,3 +273,9 @@ The rate of the field at the center between two reversals depends nearly on the 
 The course of the center at D 4 in the quantity artanh(1/rate). Between 15 and 60 percent of the time it is a straight line, off by 0.014, 0.011, 0.004 and 0.003 for solutions 3 to 6. The slope grows from 0.81 to 1.09. Two readers of F044 came to this line on their own. At D 5 it fits worse. The bend at the end and a derivation are open.
 
 ![F045: The boost angle of the center grows along a nearly straight line](F045-boost-angle-grows-evenly.svg)
+
+## F046 The center arrives at every flip alike, but leaves each one at a different speed
+
+The speed of the field at the center around a flip at D 4. From 1 to 0.3 before the flip solutions 3 to 6 agree within 5 percent, after it they differ by 13 to 41 percent. So the flip does not wipe out the past: the longer the echo, the faster the center leaves the flip.
+
+![F046: The center arrives at every flip alike, but leaves each one at a different speed](F046-arrives-alike-leaves-differently.svg)
