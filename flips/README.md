@@ -519,3 +519,9 @@ Evolutions of a steady center, the exact incoming reversal and a share of the sl
 Search for the course of the center and the half period at D 4 from one demand, no wave that is not smooth on the past light cone at eight powers. From the calculated fall of solution 4 (two machines), h 3 percent long or short, or a climb 20 percent too steep: h 7.481 to 7.485, solved 7.506. From a center of constant rate, closed form only: 7.507. From half way: 9.300, solved 9.344. The course is not fixed in general: least rate 20 percent off at solution 5, 3 percent in the green search; the time left at a reversal 11 to 35 percent off. Seven runs of an older version stalled with a zero of chi above the path and are not counted. The green search is not yet repeated on a second machine.
 
 ![F086: Seven searches from six different starts end at a true solution, one of them without any solved input](F086-six-starts-end-at-solutions.svg)
+
+## F087 Two separate programs agree: a steady center with the flip alone rises a quarter too high and then falls apart
+
+A center of constant rate 1.42 with Kol's exact reversal on its light cone, D 4, evolved by two programs written apart, the second without knowledge of the first. They agree within 0.5 percent before the reversal and 2 percent after it. The climb is 26 percent above that of solution 6 and the center disperses afterwards. In solutions 4 and 5 the middle of the reversal on the cone reaches the center only 4.4 and 5.2 lengths after the center has reversed: the climb is set by the center's own data. Both use the same closed form of the reversal.
+
+![F087: Two separate programs agree: a steady center with the flip alone rises a quarter too high and then falls apart](F087-two-programs-agree.svg)
