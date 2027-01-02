@@ -171,3 +171,9 @@ The part that grows until the field flips starts about 15 times smaller in each 
 The part that grows until the next flip is not there in its final size after the last flip. In four dimensions contributions up to 24 times larger come and nearly cancel, more so in higher solutions, and one unit of time after the light from the center's flip has arrived it is within 11 percent of its final size in solutions 3 to 6. Whether the light or a fixed share of the wait sets this moment is not separated. One dimension, one table.
 
 ![F028: What ends a wait is the small remainder of waves that nearly cancel](F028-wait-ends-by-a-remainder.svg)
+
+## F029 Between the center and the light cone stands a wall, as in nuclear decay
+
+A small wave between the center and the light cone obeys the equation of a particle with a centrifugal wall, as in alpha decay; there is no nuclear physics in it. At D 7 the center stands inside the wall, at D 6 at its edge, at D 5 and 4 outside. That is why its size does not matter for the step of the period at D 6 and 7, and does at D 4 and 5. The wave equation has a gap in its derivation.
+
+![F029: Between the center and the light cone stands a wall, as in nuclear decay](F029-wall-before-the-light-cone.svg)
