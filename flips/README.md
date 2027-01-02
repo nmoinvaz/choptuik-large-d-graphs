@@ -276,12 +276,18 @@ The course of the center at D 4 in the quantity artanh(1/rate). Between 15 and 6
 
 ## F046 The center arrives at every flip alike, but leaves each one at a different speed
 
-The speed of the field at the center around a flip at D 4. From 1 to 0.3 before the flip solutions 3 to 6 agree within 5 percent, after it they differ by 13 to 41 percent. So the flip does not wipe out the past: the longer the echo, the faster the center leaves the flip.
+The speed of the field at the center around a flip at D 4, counted against the time left. From 1 to 0.3 before the flip solutions 3 to 6 agree within 5 percent, after it they differ by 13 to 41 percent. This is no memory of the past: with the center's own clock they agree on both sides (F048). The time left at the flip is longer in the higher solutions.
 
 ![F046: The center arrives at every flip alike, but leaves each one at a different speed](F046-arrives-alike-leaves-differently.svg)
 
 ## F047 Seen from the light cone, the mass forgets the past at every flip
 
-The mass that the past light cone holds, 2m/r, around a flip at D 4. Solutions 4 to 6 agree to four digits from 1 before to 1 after the flip, solution 3 within 0.6 percent. So the mass on the light cone carries no memory of how long the echo was, although the center leaves the flip at a speed that depends on it (F046).
+The mass that the past light cone holds, 2m/r, around a flip at D 4. Solutions 4 to 6 agree to four digits from 1 before to 1 after the flip, solution 3 within 0.6 percent. So the mass on the light cone carries no memory of how long the echo was, and with its own clock the center has none either (F048).
 
 ![F047: Seen from the light cone, the mass forgets the past at every flip](F047-mass-forgets-at-every-flip.svg)
+
+## F048 With the center's own clock, every solution arrives at a flip alike and leaves it alike
+
+The rate of the field at the center in proper time, measured in the length of the flip itself, at D 4. Solutions 3 to 6 agree within 1 to 3 percent from 4 lengths before to 2 after the flip and within 6 percent at 4 after. So the flip is a full reset. The different speeds of F046 come from the time left until the end of the collapse, by which that speed is multiplied.
+
+![F048: With the center's own clock, every solution arrives at a flip alike and leaves it alike](F048-own-clock-makes-flips-alike.svg)
