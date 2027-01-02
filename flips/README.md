@@ -393,3 +393,9 @@ No solved solution is put in: a center of one steady speed, the exact reversal a
 The step of the wait from one solution to the next for a center of steady speed and long waits, in closed form with nothing fitted. It meets 65 solved steps from solution 3 on within 4.3 percent from D 3.2 to 12, and within 0.7 percent from D 4.3 to 5.3. Beyond D 12 it fails, and for the step from solution 1 to 2 it is up to 14 percent off. Above D 5.76 it is the older rule 4w/n.
 
 ![F065: How much longer the next solution waits: one formula from the dimension alone](F065-formula-for-the-added-wait.svg)
+
+## F066 Every solution has its own slowest speed of the center, and the dimension hardly changes it
+
+From solution 4 on the least rate of the field at the center during a rest changes by 2.4 to 4.7 percent over the dimensions solved, while the rest shortens to about a third. The higher the solution, the lower and the flatter. For solutions 2 and 3 it changes by 6 percent or more. No formula is known, and it is not the speed 3/sqrt(D - 1) of the formula in F065.
+
+![F066: Every solution has its own slowest speed of the center, and the dimension hardly changes it](F066-slowest-speed-belongs-to-solution.svg)
