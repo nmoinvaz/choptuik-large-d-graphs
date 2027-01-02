@@ -196,11 +196,11 @@ The core's wave over the tails of the later reversals, with the loss at the reve
 
 ![P032: The center's wave comes back with 0.7 to 1.1 of the strength that a closed loop needs](P032-strength-of-the-closed-loop.svg)
 
-## P033 The loop closes: calculated from the center, the returning wave has the right strength and direction
+## P033 Calculated from the center, the returning wave has nearly the right strength and direction
 
-The core's wave over the tails of the later reversals at the solutions, D 4 and 4.5. Orange takes the center as steady, blue adds the loss at the later reversals, green the change of the center's rate during a rest. Then the gain is 1.02 to 1.05 with no fitted number; at D 5 it is 1.11. The course of the center's rate is taken from the solved solutions, so this is no formula for the period.
+The core's wave over the tails of the later reversals at the solutions, D 4 and 4.5. Orange takes the center as steady, blue adds the loss at the later reversals, green the change of the center's rate during a rest. Then the gain is 1.02 to 1.05 with no fitted number; at D 5 it is 1.11. The course of the center's rate is taken from the solved solutions, so this is no formula for the period. Later correction: the sum leaves out a part at its end. With that part the strength is 0.86 to 0.93 in solution 4, so the loop is closed only to within 10 to 25 percent.
 
-![P033: The loop closes: calculated from the center, the returning wave has the right strength and direction](P033-the-loop-closes-at-one.svg)
+![P033: Calculated from the center, the returning wave has nearly the right strength and direction](P033-the-loop-closes-at-one.svg)
 
 ## P034 The calculated wave follows the measured one around the turn, closely only for longer waits
 
