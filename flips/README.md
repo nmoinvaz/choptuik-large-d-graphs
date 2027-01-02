@@ -354,7 +354,7 @@ An idea from the round table with a derived part: the space around the center am
 
 ## F059 How one wait begins and ends is enough: the loop then gives the lengths of the others
 
-From one solution only the speed of the center in the first unit of time after a flip and in the last half unit before the next one is taken, and the start of its clock. The condition of the loop then gives the waits of the other solutions within 0.7 percent at D 4 and 0.2 percent at D 5, forecast before the runs. Good to about half a percent, since choices in the calculation matter. Not yet reviewed.
+From one solution only the speed of the center in the first unit of time after a flip and in the last half unit before the next one is taken, and the start of its clock. The condition of the loop then gives the waits of the other solutions within 0.7 percent at D 4 and 0.2 percent at D 5, forecast before the runs. Good to about half a percent, since choices in the calculation matter. A review could not refute it (F063); the arrival at the next flip matters most, the start hardly.
 
 ![F059: How one wait begins and ends is enough: the loop then gives the lengths of the others](F059-one-wait-gives-the-others.svg)
 
@@ -375,3 +375,9 @@ How fast the center slows down after a flip, as the growth of artanh(1/F). At D 
 From one solution to the next the wait grows by a piece, and about half of it is spent on the common course after the last flip, half off it. At D 5 the shares are 0.46 and 0.63, less clean. So the one half in the law of the time left is half of the wait: a difference that starts with the ratio of two flips' sizes and grows at twice that exponent shows in the middle.
 
 ![F062: Every added piece of wait splits into two halves](F062-added-wait-splits-in-halves.svg)
+
+## F063 The turn of the gain alone misses the waits, its size alone gives one, both together give them all
+
+A review of F059: from the start and end of one wait of solution 5, the condition on the light cone in size and turn together gives the waits of solutions 3 to 6 within 1.8 percent and 4 to 6 within 0.7. It could not be refuted. Open are the two false roots, and the arrival at the next flip, which still comes from a solution. Solution 7 comes out at 13.20, equal steps give 13.05: a solve decides.
+
+![F063: The turn of the gain alone misses the waits, its size alone gives one, both together give them all](F063-turn-and-size-give-all-waits.svg)
