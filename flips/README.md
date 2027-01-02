@@ -489,3 +489,9 @@ Rate of the field at the center at D 4 over -ln of the time left, without any ex
 Gold: the center is faster than sqrt(8/(10 - D)), so the tail of a steady center of that speed swings. Orange: it is slower. The slow part opens at D 6.51, 6.05, 5.75, 5.57, 5.42 for solutions 2 to 6. In solution 6 it lasts 2.6 of 6.2 at D 6 and 3.4 of 4.8 at D 7. Taking the tail of a steady center at each moment is an approximation.
 
 ![F081: Above D = 5 a second part opens inside the wait, and it grows while the wait shrinks](F081-second-part-opens-above-five.svg)
+
+## F082 In solutions 3 to 6 the change near D = 5 comes first, and only then the slow part opens
+
+Blue: the dimension at which the rate of the last climb before a reversal falls 7 percent below 2(sqrt(D - 1) - 1), from a fit of the whole course with four constants in three windows. Orange: where the least speed falls below sqrt(8/(10 - D)). The first comes before the second in solutions 3 to 6, and they move in opposite directions, so the slow part does not cause the change. The blue values depend on the window.
+
+![F082: In solutions 3 to 6 the change near D = 5 comes first, and only then the slow part opens](F082-change-before-the-slow-part.svg)

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="564" viewBox="0 0 1120 564" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1120" height="564" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">In solutions 3 to 6 the change near D = 5 comes first, and only then the slow part opens</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">For each solution: the dimension at which the rise before the next flip gets slower than expected, and the one at which the slow part opens.</text>
+<line x1="180.0" y1="122.0" x2="180.0" y2="452.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="180.0" y="476.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">4</text>
+<line x1="325.8" y1="122.0" x2="325.8" y2="452.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="325.8" y="476.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">4.5</text>
+<line x1="471.7" y1="122.0" x2="471.7" y2="452.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="471.7" y="476.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">5</text>
+<line x1="617.5" y1="122.0" x2="617.5" y2="452.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="617.5" y="476.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">5.5</text>
+<line x1="763.3" y1="122.0" x2="763.3" y2="452.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="763.3" y="476.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">6</text>
+<text x="530.0" y="502.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="156.0" y="160.0" font-size="16" fill="#0b0b0b" text-anchor="end" font-weight="normal">solution 3</text>
+<line x1="379.5" y1="155.0" x2="450.3" y2="155.0" stroke="#2a78d6" stroke-width="10" stroke-linecap="round" opacity="0.5"/><circle cx="395.8" cy="155.0" r="9" fill="#2a78d6"/>
+<circle cx="777.4" cy="155.0" r="9" fill="#eb6834"/>
+<text x="156.0" y="226.0" font-size="16" fill="#0b0b0b" text-anchor="end" font-weight="normal">solution 4</text>
+<line x1="438.3" y1="221.0" x2="463.1" y2="221.0" stroke="#2a78d6" stroke-width="10" stroke-linecap="round" opacity="0.5"/><circle cx="462.3" cy="221.0" r="9" fill="#2a78d6"/>
+<circle cx="690.6" cy="221.0" r="9" fill="#eb6834"/>
+<text x="156.0" y="292.0" font-size="16" fill="#0b0b0b" text-anchor="end" font-weight="normal">solution 5</text>
+<line x1="316.9" y1="287.0" x2="516.8" y2="287.0" stroke="#2a78d6" stroke-width="10" stroke-linecap="round" opacity="0.5"/><circle cx="509.9" cy="287.0" r="9" fill="#2a78d6"/>
+<circle cx="637.3" cy="287.0" r="9" fill="#eb6834"/>
+<text x="156.0" y="358.0" font-size="16" fill="#0b0b0b" text-anchor="end" font-weight="normal">solution 6</text>
+<line x1="418.1" y1="353.0" x2="565.8" y2="353.0" stroke="#2a78d6" stroke-width="10" stroke-linecap="round" opacity="0.5"/><circle cx="548.8" cy="353.0" r="9" fill="#2a78d6"/>
+<circle cx="593.6" cy="353.0" r="9" fill="#eb6834"/>
+<text x="156.0" y="424.0" font-size="16" fill="#0b0b0b" text-anchor="end" font-weight="normal">solution 7</text>
+<line x1="484.8" y1="419.0" x2="603.2" y2="419.0" stroke="#2a78d6" stroke-width="10" stroke-linecap="round" opacity="0.5"/><circle cx="587.9" cy="419.0" r="9" fill="#2a78d6"/>
+<circle cx="905" cy="162" r="8" fill="#2a78d6"/><circle cx="905" cy="272" r="8" fill="#eb6834"/>
+<text x="923.0" y="167.0" font-size="15" fill="#2a78d6" text-anchor="start" font-weight="normal">the rise changes</text>
+<text x="923.0" y="187.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">bar: three ways</text>
+<text x="923.0" y="207.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">of reading it</text>
+<text x="923.0" y="277.0" font-size="15" fill="#eb6834" text-anchor="start" font-weight="normal">the slow part opens</text>
+<text x="923.0" y="297.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">solution 7: not</text>
+<text x="923.0" y="317.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">solved closely enough</text>
+<text x="16.0" y="552.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Rise: rate of the last climb before a flip falls 7 % below 2(√(D − 1) − 1), fitted. Data: solver/newmath/center_course_table.csv</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="552" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
