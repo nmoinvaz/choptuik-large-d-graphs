@@ -216,36 +216,42 @@ Calculated minus measured gain at the 20 fields between solutions 2 and 3, D 4. 
 
 ## P036 The loop nearly closes at D = 4 and 4.5, and misses by about a tenth at D = 5
 
-The gain of the loop must not depend on the depth at which it is read, so a flat stretch is the value to trust. The curves use a table of the center's course; read directly from the stored solution 4 the flat values are 0.99, 1.03 and 1.08 at D 4, 4.5 and 5 (P037). So at D 5 8 to 13 percent are missing. Most of this miss comes from the cut of the sum at 70 percent of the wait (P039). The dip itself is an error of the reading (P041).
+The gain of the loop must not depend on the depth at which it is read, so a flat stretch is the value to trust. The curves use a table of the center's course; read directly from the stored solution 4 the flat values are 0.99, 1.03 and 1.08 at D 4, 4.5 and 5 (P037). So at D 5 8 to 13 percent are missing. Most of this miss comes from the cut of the sum at 70 percent of the wait (P039). The dip itself is an error of the reading (P041). The start of the center's clock was misread away from D 4 (P042): numbers at D 3.5, 4.5 and 5 change.
 
 ![P036: The loop nearly closes at D = 4 and 4.5, and misses by about a tenth at D = 5](P036-eleven-percent-missing-in-five.svg)
 
 ## P037 The dip moves right and up as the dimension grows
 
-Solution 4, read from stored solutions at nine dimensions. The dip shifts to the right and rises evenly with D and crosses 1 near D 4.1. A shift of the start of the center's clock by 0.09 at D 3.5 down to -0.03 at D 5 would put every dip on 1. The dip itself is an error of the reading (P041).
+Solution 4, read from stored solutions at nine dimensions. The dip shifts to the right and rises evenly with D and crosses 1 near D 4.1. A shift of the start of the center's clock by 0.09 at D 3.5 down to -0.03 at D 5 would put every dip on 1. The dip itself is an error of the reading (P041). The start of the center's clock was misread away from D 4 (P042): numbers at D 3.5, 4.5 and 5 change.
 
 ![P037: The dip moves right and up as the dimension grows](P037-dip-moves-right-and-up.svg)
 
 ## P038 One shift of the start mends the strength, but not the direction
 
-A shift of the start of the center's clock changes strength and timing together. The shift that puts the strength on 1 takes the miss of the arrow from 0.17 to 0.35 at D 3.5, 0.02 to 0.04 at D 4, 0.07 to 0.02 at D 4.5 and 0.21 to 0.11 at D 5. So one shift of the start is not the whole cause. The dip itself is an error of the reading (P041).
+A shift of the start of the center's clock changes strength and timing together. The shift that puts the strength on 1 takes the miss of the arrow from 0.17 to 0.35 at D 3.5, 0.02 to 0.04 at D 4, 0.07 to 0.02 at D 4.5 and 0.21 to 0.11 at D 5. So one shift of the start is not the whole cause. The dip itself is an error of the reading (P041). The start of the center's clock was misread away from D 4 (P042): numbers at D 3.5, 4.5 and 5 change.
 
 ![P038: One shift of the start mends the strength, but not the direction](P038-one-shift-is-not-enough.svg)
 
 ## P039 Where we cut decides most of the miss
 
-The cut at 70 percent of the wait was chosen at D 4. With another cut the miss at D 5 falls from 0.21 to 0.07 and at D 3.5 from 0.17 to 0.05. So most of the miss away from D 4 is the choice of the cut. The best cut follows no rule in D.
+The cut at 70 percent of the wait was chosen at D 4. With another cut the miss at D 5 falls from 0.21 to 0.07 and at D 3.5 from 0.17 to 0.05. So most of the miss away from D 4 is the choice of the cut. The best cut follows no rule in D. The start of the center's clock was misread away from D 4 (P042): numbers at D 3.5, 4.5 and 5 change.
 
 ![P039: Where we cut decides most of the miss](P039-the-cut-decides-the-miss.svg)
 
 ## P040 The arrow walks to the closed loop and curls there, and at D = 5 it walks past
 
-Read at one fixed depth, 0.76, the sum over the center's wave stays near a closed loop from 60 to 90 percent of the wait: off by 0.01 to 0.12 at D 3.5 to 4.5, and by 0.10 to 0.27 at D 5. The depth was chosen after looking at the numbers.
+Read at one fixed depth, 0.76, the sum over the center's wave stays near a closed loop from 60 to 90 percent of the wait: off by 0.01 to 0.12 at D 3.5 to 4.5, and by 0.10 to 0.27 at D 5. The depth was chosen after looking at the numbers. The start of the center's clock was misread away from D 4 (P042): numbers at D 3.5, 4.5 and 5 change.
 
 ![P040: The arrow walks to the closed loop and curls there, and at D = 5 it walks past](P040-arrow-walks-to-closed-loop.svg)
 
 ## P041 The dip was made by our reading: without that error it is gone
 
-The relation of the loop holds for a small wave, and near the center the wave is not small. Taken far out, where it is small, and carried back, it gives no dip at any D. At D 4 to 5 the loop then closes within 7 percent, at D 3.5 it is 16 to 21 percent short. The slow rise comes from the end of the sum at 70 percent of the wait.
+The relation of the loop holds for a small wave, and near the center the wave is not small. Taken far out, where it is small, and carried back, it gives no dip at any D. At D 4 to 5 the loop then closes within 7 percent, at D 3.5 it is 16 to 21 percent short. The slow rise comes from the end of the sum at 70 percent of the wait. The start of the center's clock was misread away from D 4 (P042): numbers at D 3.5, 4.5 and 5 change.
 
 ![P041: The dip was made by our reading: without that error it is gone](P041-dip-was-our-reading.svg)
+
+## P042 With the right start, three solutions fall on one line
+
+Two programs misread where the center's clock starts against the light cone. With both corrected the strength of the returning wave is one function of D for solutions 4 to 6, within 0.01 up to D 4.5. So what is missing in the calculation depends on the dimension and not on the solution. Solution 3, with its short waits, stands off the line.
+
+![P042: With the right start, three solutions fall on one line](P042-right-start-one-line.svg)
