@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="752" viewBox="0 0 1120 752" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="1120" height="752" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Our formula turns from too short to too long about where the rise at the center changes</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">How far the formula for the added wait is off, between neighboring solutions. Ring: no error.</text>
+<line x1="90.0" y1="502.0" x2="850.0" y2="502.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="507.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">−2 %</text>
+<line x1="90.0" y1="438.7" x2="850.0" y2="438.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="443.7" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">−1 %</text>
+<line x1="90.0" y1="375.3" x2="850.0" y2="375.3" stroke="#0b0b0b" stroke-width="2"/>
+<text x="80.0" y="380.3" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0 %</text>
+<line x1="90.0" y1="312.0" x2="850.0" y2="312.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="317.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">+1 %</text>
+<line x1="90.0" y1="248.7" x2="850.0" y2="248.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="253.7" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">+2 %</text>
+<line x1="90.0" y1="185.3" x2="850.0" y2="185.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="190.3" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">+3 %</text>
+<line x1="90.0" y1="122.0" x2="850.0" y2="122.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="127.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">+4 %</text>
+<text x="133.0" y="526.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">4.5</text>
+<text x="276.4" y="526.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">5</text>
+<text x="419.8" y="526.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">5.5</text>
+<text x="563.2" y="526.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">6</text>
+<text x="706.6" y="526.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">6.5</text>
+<text x="850.0" y="526.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">7</text>
+<text x="470.0" y="552.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<line x1="495.7" y1="122.0" x2="495.7" y2="502.0" stroke="#eb6834" stroke-width="2"/>
+<text x="503.7" y="136.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">corner of the formula</text>
+<polyline points="104.3,417.6 118.7,410.3 133.0,402.8 147.4,395.2 161.7,387.7 176.0,380.4 190.4,373.3 204.7,366.5 219.1,360.0 233.4,353.6 247.7,347.3 262.1,341.0 276.4,334.6 290.8,327.8 305.1,320.6 319.4,313.0 333.8,304.7 348.1,295.8 362.5,286.2 376.8,276.0 391.1,265.2 405.5,253.9 419.8,242.2 434.2,230.3 448.5,218.3 462.8,206.0 477.2,193.2 491.5,176.2 505.8,168.7 520.2,180.5 534.5,191.0 548.9,200.1 563.2,208.2 577.5,215.2 591.9,221.3 606.2,226.7 620.6,231.3 634.9,235.4 649.2,238.9 663.6,241.9 677.9,244.5 692.3,246.7 706.6,248.6 720.9,250.2 735.3,251.6 749.6,252.7 764.0,253.5 778.3,254.2 792.6,254.9 807.0,255.8 821.3,256.8 835.7,257.6 850.0,258.0" fill="none" stroke="#2294a8" stroke-width="3.5"/>
+<text x="860.0" y="263.0" font-size="15" fill="#2294a8" text-anchor="start" font-weight="normal">solution 3 to 4</text>
+<circle cx="186.3" cy="375.3" r="9" fill="#2294a8" stroke="#0b0b0b" stroke-width="2"/>
+<polyline points="133.0,416.6 147.4,418.8 161.7,419.6 176.0,419.0 190.4,417.2 204.7,414.4 219.1,410.6 233.4,405.9 247.7,400.5 262.1,394.5 276.4,387.8 290.8,380.7 305.1,373.1 319.4,365.3 333.8,357.2 348.1,348.9 362.5,340.3 376.8,331.6 391.1,322.7 405.5,313.4 419.8,304.0 434.2,294.5 448.5,284.2 462.8,272.3 477.2,259.1 491.5,242.3 505.8,236.4 520.2,250.3 534.5,262.0 548.9,271.3 563.2,278.8 577.5,285.0 591.9,290.1 606.2,294.2 620.6,297.4 634.9,299.9 649.2,301.8 663.6,303.2 677.9,304.1 692.3,304.6 706.6,304.8 720.9,304.6 735.3,304.2 749.6,303.7 764.0,303.0 778.3,302.1 792.6,300.9 807.0,299.2 821.3,297.2 835.7,295.3 850.0,293.6" fill="none" stroke="#1baf7a" stroke-width="3.5"/>
+<text x="860.0" y="298.6" font-size="15" fill="#1baf7a" text-anchor="start" font-weight="normal">solution 4 to 5</text>
+<circle cx="300.9" cy="375.3" r="9" fill="#1baf7a" stroke="#0b0b0b" stroke-width="2"/>
+<polyline points="133.0,408.1 147.4,405.1 161.7,404.0 176.0,404.5 190.4,405.9 204.7,407.8 219.1,409.7 233.4,411.2 247.7,411.9 262.1,411.6 276.4,410.2 290.8,407.5 305.1,403.6 319.4,398.4 333.8,392.2 348.1,385.1 362.5,377.3 376.8,368.9 391.1,360.1 405.5,351.1 419.8,341.9 434.2,332.5 448.5,323.4 462.8,315.4 477.2,307.0 491.5,293.3 505.8,286.7 520.2,297.7 534.5,307.0 548.9,315.5 563.2,322.7 577.5,328.5 591.9,333.0 606.2,336.5 620.6,339.0 634.9,340.8 649.2,341.7 663.6,342.1 677.9,341.9 692.3,341.4 706.6,340.5 720.9,339.3 735.3,337.9 749.6,336.3 764.0,334.5 778.3,332.5 792.6,330.5 807.0,328.5 821.3,326.3 835.7,323.9 850.0,321.5" fill="none" stroke="#84a83d" stroke-width="3.5"/>
+<text x="860.0" y="330.5" font-size="15" fill="#84a83d" text-anchor="start" font-weight="normal">solution 5 to 6</text>
+<circle cx="365.7" cy="375.3" r="9" fill="#84a83d" stroke="#0b0b0b" stroke-width="2"/>
+<text x="90.0" y="586.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">where the rise before the next flip changes at the center (bar: three ways of reading it)</text>
+<line x1="184.6" y1="608" x2="256.3" y2="608" stroke="#2a78d6" stroke-width="8" stroke-linecap="round" opacity="0.5"/><circle cx="201.8" cy="608" r="7" fill="#2a78d6"/>
+<text x="419.8" y="613.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">solution 3</text>
+<line x1="244.9" y1="630" x2="267.8" y2="630" stroke="#2294a8" stroke-width="8" stroke-linecap="round" opacity="0.5"/><circle cx="267.8" cy="630" r="7" fill="#2294a8"/>
+<text x="419.8" y="635.0" font-size="14" fill="#2294a8" text-anchor="start" font-weight="normal">solution 4</text>
+<line x1="124.4" y1="652" x2="319.4" y2="652" stroke="#1baf7a" stroke-width="8" stroke-linecap="round" opacity="0.5"/><circle cx="313.7" cy="652" r="7" fill="#1baf7a"/>
+<text x="419.8" y="657.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="normal">solution 5</text>
+<line x1="224.8" y1="674" x2="368.2" y2="674" stroke="#84a83d" stroke-width="8" stroke-linecap="round" opacity="0.5"/><circle cx="351.0" cy="674" r="7" fill="#84a83d"/>
+<text x="419.8" y="679.0" font-size="14" fill="#84a83d" text-anchor="start" font-weight="normal">solution 6</text>
+<text x="16.0" y="740.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Seen in the data, no reason known. Data: solver/newmath/center_course_table.csv</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="740" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

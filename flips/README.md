@@ -501,3 +501,9 @@ Blue: the dimension at which the rate of the last climb before a reversal falls 
 Half period h divided by the closed step, less the number k of the solution. From D 6 to 9 h = 8 arcoth(sqrt(D - 1))/(D - 2) (k + (D - 5)/2) meets 89 solved values of solutions 4 to 7 within 1.2 percent with nothing fitted. Fits of a straight line give the slope 0.52 to 0.53 and the zero at D 5.14 to 5.18, so 1/2 and 5 are rounded and the formula drifts. It is a local match and no law: in solution 5 the rise per dimension, in half steps, is 1.05 from D 6 to 8, 1.17 at 10 to 12, 1.25 at 12 to 16 and 1.34 at 16 to 20, and no reason for 1/2 was found. Below D 5.8 it fails.
 
 ![F083: Where the ladder of waits begins: from D = 6 to 9 it rises by about half a step per dimension](F083-where-the-ladder-begins.svg)
+
+## F084 Our formula turns from too short to too long about where the rise at the center changes
+
+The closed formula for the step is without error at D 4.69, 5.09 and 5.31 for the steps 3 to 4, 4 to 5 and 5 to 6. The rate of the climb before a reversal falls below 2(sqrt(D - 1) - 1) at D 4.7 to 5.3 for solutions 3 to 6. Both move up with the number of the solution, in two of three readings of the climb. No reason is known, and both places depend on a threshold.
+
+![F084: Our formula turns from too short to too long about where the rise at the center changes](F084-formula-turns-where-the-rise-changes.svg)
