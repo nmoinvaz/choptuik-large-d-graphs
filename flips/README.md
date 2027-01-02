@@ -202,8 +202,8 @@ Toward D 3 the flips of solution 3 stay close to Kol's exact solution and its wa
 
 ![F033: Kol's exact flip holds almost down to three dimensions. Only there the end of the wait gets a dent](F033-wait-gets-a-dent.svg)
 
-## F034 A black hole's gravity wall stands at one distance. Ours is spread evenly over every distance
+## F034 Where the gravity wall stands: at one ring in a black hole, everywhere at once in ours
 
 A black hole reaches the strength that holds light at one distance. The static solution, close to which our solutions wait, has the same strength 1/(D - 2) at every distance, half of it in four dimensions and all of it only at D 3.
 
-![F034: A black hole's gravity wall stands at one distance. Ours is spread evenly over every distance](F034-black-hole-wall-and-ours.svg)
+![F034: Where the gravity wall stands: at one ring in a black hole, everywhere at once in ours](F034-black-hole-wall-and-ours.svg)
