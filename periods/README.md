@@ -180,7 +180,7 @@ Each dot is a field at D 4 that is no solution. Its misfit on the light cone is 
 
 ## P030 Each solution is one more full turn of the center's wave
 
-P029 pulled apart: the direction is the phase of the core's wave against the tails of the later reversals, the distance from the middle is half a period, at D 4. All solutions point the same way, since there both parts cancel. Between 2 and 3 the turn is computed on fields that are no solutions; farther out it is not yet.
+P029 pulled apart: the direction is the phase of the core's wave against the tails of the later reversals, the distance from the middle is half a period, at D 4. All solutions point the same way, since there both parts cancel. Between 2 and 3 and between 3 and 4 the wave makes 1.000 and 1.001 turns on fields that are no solutions; farther out it is not computed.
 
 ![P030: Each solution is one more full turn of the center's wave](P030-each-solution-one-turn-more.svg)
 
