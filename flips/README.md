@@ -327,3 +327,15 @@ An idea from the round table, not a result: the boost is won back evenly and the
 When the wait gets longer from one solution to the next, the time that a flip needs from the past light cone to the center grows with it by a fixed share, 79 percent at D 4 (0.798, 0.796, 0.789) and 60 percent at D 5 (0.598, 0.593). The values themselves compare two clocks and hold a fixed offset of order one; the shares do not.
 
 ![F054: A flip starts at the wall, and its way to the center takes the same share of every added wait](F054-delay-takes-a-fixed-share.svg)
+
+## F055 The trailing edge of a flip counts most: a push right after it moves the next flip far more than one just before
+
+The same small push near the center at D 4, at ten moments of a wait, and the shift of the next flip for it. Right after a flip it counts 86000 times more than just before the next one in solution 2, and 4.8 million times more in solution 3. So when the next flip comes is settled early in the wait. The push works through the growing errors of the solution.
+
+![F055: The trailing edge of a flip counts most: a push right after it moves the next flip far more than one just before](F055-trailing-edge-counts-most.svg)
+
+## F056 Nearly equal steps make every rule for the waits look good
+
+A test from the round table: the waits of neighboring solutions grow in nearly equal steps, so the last wait and the last step already give the next one within 0.4 percent. The field expert's two equations and the edges of a flip do no better. What the equations do is to calculate the step itself, within 0.8 percent at D 4.
+
+![F056: Nearly equal steps make every rule for the waits look good](F056-equal-steps-flatter-every-rule.svg)

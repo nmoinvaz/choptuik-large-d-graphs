@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="1120" height="700" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The trailing edge of a flip counts most: a push right after it moves the next flip far more than one just before</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">The same small push near the center, given at ten moments of a wait. Up: how far it moves the next flip. Each line on the scale is a hundred times more.</text>
+<rect x="110" y="116" width="180.0" height="440" fill="#e7e6e2" opacity="0.5"/><rect x="830.0" y="116" width="180.0" height="440" fill="#e7e6e2" opacity="0.5"/>
+<text x="200.0" y="106.0" font-size="16" fill="#0b0b0b" text-anchor="middle" font-weight="normal">trailing edge</text>
+<text x="920.0" y="106.0" font-size="16" fill="#0b0b0b" text-anchor="middle" font-weight="normal">leading edge</text>
+<line x1="110.0" y1="502.3" x2="1010.0" y2="502.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="100.0" y="507.3" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">1</text>
+<line x1="110.0" y1="395.0" x2="1010.0" y2="395.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="100.0" y="400.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">100</text>
+<line x1="110.0" y1="287.7" x2="1010.0" y2="287.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="100.0" y="292.7" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">10 thousand</text>
+<line x1="110.0" y1="180.4" x2="1010.0" y2="180.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="100.0" y="185.4" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">1 million</text>
+<text x="110.0" y="580.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">0 %</text>
+<text x="290.0" y="580.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">20 %</text>
+<text x="470.0" y="580.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">40 %</text>
+<text x="650.0" y="580.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">60 %</text>
+<text x="830.0" y="580.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">80 %</text>
+<text x="1010.0" y="580.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">100 %</text>
+<text x="560.0" y="606.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">moment of the push, as a share of the wait</text>
+<polyline points="155.0,272.3 245.0,300.6 335.0,342.5 425.0,361.9 515.0,386.2 605.0,418.1 695.0,455.0 785.0,495.5 875.0,530.6 965.0,537.0" fill="none" stroke="#3a59be" stroke-width="2.5"/>
+<circle cx="155.0" cy="272.3" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="245.0" cy="300.6" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="335.0" cy="342.5" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="425.0" cy="361.9" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="515.0" cy="386.2" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="605.0" cy="418.1" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="695.0" cy="455.0" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="785.0" cy="495.5" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="875.0" cy="530.6" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="965.0" cy="537.0" r="9" fill="#3a59be" stroke="#fcfcfb" stroke-width="2"/>
+<polyline points="155.0,138.5 245.0,222.4 335.0,255.0 425.0,297.1 515.0,362.7 605.0,383.1 695.0,409.1 785.0,474.2 875.0,479.6 965.0,497.0" fill="none" stroke="#2a78d6" stroke-width="2.5"/>
+<circle cx="155.0" cy="138.5" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="245.0" cy="222.4" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="335.0" cy="255.0" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="425.0" cy="297.1" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="515.0" cy="362.7" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="605.0" cy="383.1" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="695.0" cy="409.1" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="785.0" cy="474.2" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="875.0" cy="479.6" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="965.0" cy="497.0" r="9" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="173.0" y="136.6" font-size="15" fill="#2a78d6" text-anchor="start" font-weight="normal">solution 3</text>
+<text x="151.0" y="304.3" font-size="15" fill="#3a59be" text-anchor="start" font-weight="normal">solution 2</text>
+<circle cx="120" cy="637" r="9" fill="#3a59be"/><circle cx="300" cy="637" r="9" fill="#2a78d6"/>
+<text x="136.0" y="642.0" font-size="16" fill="#3a59be" text-anchor="start" font-weight="normal">solution 2</text>
+<text x="316.0" y="642.0" font-size="16" fill="#2a78d6" text-anchor="start" font-weight="normal">solution 3</text>
+<text x="16.0" y="688.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Four dimensions. Shift of the next flip on the light cone per size of the push. Data: notes/REST_KICK.md</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="688" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
