@@ -124,8 +124,8 @@ A blind test of C019. All four forecasts of the curve hold within 0.008, and the
 
 ![C020: Solution 7 was not solved when this pattern was found. It falls on the same curve, and its slowest moment was predicted](C020-solution-seven-meets-shared-curve.svg)
 
-## C021 Two rules for electric charges give the distance of the charges beside a flip, with nothing fitted
+## C021 One assumed shape of charge follows the distance of the charges beside a flip, but does not explain it
 
-The number K s, the distance of the pole from real time times the root of the two peak rates times sqrt(D - 1). Two rules give it: no force acts on a charge, and the total strength seen from afar is sqrt(D - 1). Nothing is fitted; the shape of the line of charge behind the pole was chosen before the comparison. All 134 states agree within 1.7 percent. The derivation is by hand and not yet reviewed.
+The number K s, the distance of the pole from real time times the root of the two peak rates times sqrt(D - 1), against a formula that agrees with 134 states within 1.7 percent. A review found that the formula does not explain them: one of its two rules holds (no force acts on a charge), the other belongs to an isolated bounce and not to the solutions, and the assumed shape of the charge decides the value. Simple curves without any physics do nearly as well, and above D 11 the formula is false.
 
-![C021: Two rules for electric charges give the distance of the charges beside a flip, with nothing fitted](C021-two-rules-place-the-charges.svg)
+![C021: One assumed shape of charge follows the distance of the charges beside a flip, but does not explain it](C021-two-rules-place-the-charges.svg)
