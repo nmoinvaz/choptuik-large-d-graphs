@@ -453,3 +453,9 @@ Forecast for the wait of solution 7 at D 4, made before it is solved: 13.055 wit
 On the light cone both edges are those of an exact solution (Kol 2005), within 0.0006 for solution 4. The leading edge grows at 2(s - 1) = 1.46, the trailing one settles at 2(s + 1) = 5.46, s the root of D - 1. At the center both edges are the same in every solution from 4 on in the flip's own units, but there is no formula for the leading one, and for the trailing one only an unconfirmed calculation of the slowing.
 
 ![F075: The two edges of a flip: solved by a formula on the light cone, only in part at the center](F075-two-edges-of-a-flip.svg)
+
+## F076 Why gravity drops to half in a flip: the field stops moving, and its slope holds only half the energy
+
+The exact flip (Kol 2005) at D 4, seen at fixed size. During a wait all energy is motion and 2m/r is one half. In the middle the field stands still in time, only its slope in space holds energy, half as much, and by Einstein's mass equation dm/dr = 4 pi r^2 times energy 2m/r is one quarter. In D dimensions the two values are 1/n and 1/n^2, n = D - 2.
+
+![F076: Why gravity drops to half in a flip: the field stops moving, and its slope holds only half the energy](F076-why-gravity-drops-to-half.svg)
