@@ -177,3 +177,9 @@ Nothing happens at D 4 where the growth of p passes sqrt2. From the dimensions b
 Each dot is a field at D 4 that is no solution. Its misfit on the light cone is the part of the tails of the later reversals (the ring) plus the core's wave (the arm from the ring to the dot). The arm makes one turn from solution 2 to 3. A solution sits where both parts cancel.
 
 ![P029: From one solution to the next the core's wave makes one full turn](P029-one-full-turn-between-solutions.svg)
+
+## P030 Each solution is one more full turn of the center's wave
+
+P029 pulled apart: the direction is the phase of the core's wave against the tails of the later reversals, the distance from the middle is half a period, at D 4. All solutions point the same way, since there both parts cancel. Between 2 and 3 the turn is computed on fields that are no solutions; farther out it is not yet.
+
+![P030: Each solution is one more full turn of the center's wave](P030-each-solution-one-turn-more.svg)

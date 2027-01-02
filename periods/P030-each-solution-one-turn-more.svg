@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="906" viewBox="0 0 1040 906" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="1040" height="906" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Each solution is one more full turn of the center's wave</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Our dimension, D = 4. Direction: where the wave from the center points, seen from what the later flips leave behind. Distance from the middle: half an echo.</text>
+<path d="M285 472H18" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="390" cy="472" r="119.3" fill="none" stroke="#e7e6e2" stroke-width="1.5"/>
+<circle cx="390" cy="472" r="175.5" fill="none" stroke="#e7e6e2" stroke-width="1.5"/>
+<circle cx="390" cy="472" r="232.7" fill="none" stroke="#e7e6e2" stroke-width="1.5"/>
+<circle cx="390" cy="472" r="289.7" fill="none" stroke="#e7e6e2" stroke-width="1.5"/>
+<circle cx="390" cy="472" r="347.1" fill="none" stroke="#e7e6e2" stroke-width="1.5"/>
+<polyline points="270.7,472.0 270.4,454.7 270.5,453.9 282.9,408.2 318.3,365.5 375.4,340.6 441.1,346.0 496.4,381.5 528.9,436.4 534.9,497.9 528.2,527.8 528.2,527.8 498.2,580.0 450.4,616.5 391.9,632.3 330.3,624.9 274.5,593.8 233.2,541.8 214.7,475.3 214.5,472.0" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="270.7" cy="472.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="270.4" cy="454.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="270.5" cy="453.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="282.9" cy="408.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="318.3" cy="365.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="375.4" cy="340.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="441.1" cy="346.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="496.4" cy="381.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="528.9" cy="436.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="534.9" cy="497.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="528.2" cy="527.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="528.2" cy="527.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="498.2" cy="580.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="450.4" cy="616.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="391.9" cy="632.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="330.3" cy="624.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="274.5" cy="593.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="233.2" cy="541.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="214.7" cy="475.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="214.5" cy="472.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="270.7" cy="472.0" r="11" fill="#3a59be" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="270.7" y="477.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">2</text>
+<circle cx="214.5" cy="472.0" r="11" fill="#2a78d6" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="214.5" y="477.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">3</text>
+<circle cx="157.3" cy="472.0" r="11" fill="#2294a8" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="157.3" y="477.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">4</text>
+<circle cx="100.3" cy="472.0" r="11" fill="#1baf7a" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="100.3" y="477.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">5</text>
+<circle cx="42.9" cy="472.0" r="11" fill="#84a83d" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="42.9" y="477.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">6</text>
+<circle cx="390" cy="472" r="3" fill="#52514e"/>
+<text x="390.0" y="496.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">middle: half an echo 0</text>
+<text x="775.0" y="162.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">big dots: solutions 2 to 6</text>
+<text x="775.0" y="185.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">All point the same way: there the</text>
+<text x="775.0" y="208.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">center's wave cancels what the</text>
+<text x="775.0" y="231.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">later flips leave behind.</text>
+<text x="775.0" y="254.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<text x="775.0" y="277.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">small dots: computed fields</text>
+<text x="775.0" y="300.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">between two solutions. They are</text>
+<text x="775.0" y="323.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">no solutions, and the wave</text>
+<text x="775.0" y="346.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">points elsewhere.</text>
+<text x="775.0" y="369.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<text x="775.0" y="392.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">no path yet: being computed</text>
+<text x="775.0" y="415.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<text x="775.0" y="438.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">Solution 1 is missing: it has no</text>
+<text x="775.0" y="461.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">wait, so nothing can be read.</text>
+<text x="16.0" y="894.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/rest_held.csv; notes/REST_LENGTH.md section 7</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1024" y="894" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
