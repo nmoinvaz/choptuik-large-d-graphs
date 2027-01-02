@@ -147,3 +147,9 @@ One rule gives the step between neighboring echoes from D 3.5 to 5.5 within 1.1 
 The step from solution 6 to 7 was forecast as 1.9161 at D 6 and 1.3793 at D 7, and the solved values are 1.9168 and 1.3797. The steps climb toward the rule 8 w0/(D - 2).
 
 ![P024: Solution 7's echo was forecast before its value was read, and it landed there](P024-solution-seven-lands-on-forecast.svg)
+
+## P025 From solution to solution the echo gets longer by an amount that settles near a formula
+
+At D 6 and 7 the step of the period closes in on 16 arcoth sqrt(D - 1)/(D - 2), which is derived with a gap and has no fitted number: 0.4 to 0.5 percent below it from solution 6 to 7. At D 4 and 5 a formula with one guessed constant is met within 1.2 percent from solution 3 on.
+
+![P025: From solution to solution the echo gets longer by an amount that settles near a formula](P025-step-settles-near-a-formula.svg)

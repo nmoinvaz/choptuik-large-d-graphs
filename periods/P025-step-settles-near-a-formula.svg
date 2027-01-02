@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="582" viewBox="0 0 900 582" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="900" height="582" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">From solution to solution the echo gets longer by an amount that settles near a formula</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Extra length of the echo from one solution to the next, in percent of the formula. All dots are solved; rings are forecasts for solution 8.</text>
+<line x1="84.0" y1="422.4" x2="584.0" y2="422.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="426.4" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">96</text>
+<line x1="84.0" y1="356.3" x2="584.0" y2="356.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="360.3" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">97</text>
+<line x1="84.0" y1="290.3" x2="584.0" y2="290.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="294.3" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">98</text>
+<line x1="84.0" y1="224.3" x2="584.0" y2="224.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="228.3" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">99</text>
+<line x1="84.0" y1="158.2" x2="584.0" y2="158.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="162.2" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">100</text>
+<line x1="84.0" y1="158.2" x2="584.0" y2="158.2" stroke="#0b0b0b" stroke-width="2"/>
+<text x="92.0" y="148.2" font-size="14.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">the formula</text>
+<text x="125.7" y="482.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">2 to 3</text>
+<text x="209.0" y="482.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">3 to 4</text>
+<text x="292.3" y="482.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">4 to 5</text>
+<text x="375.7" y="482.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">5 to 6</text>
+<text x="459.0" y="482.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">6 to 7</text>
+<text x="542.3" y="482.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">7 to 8</text>
+<line x1="84.0" y1="462.0" x2="584.0" y2="462.0" stroke="#52514e" stroke-width="1"/>
+<text x="334.0" y="508.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">from which solution to which</text>
+<text x="34" y="287.0" font-size="14" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 34 287.0)">percent of the formula</text>
+<circle cx="107.7" cy="299.6" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>D 4, 2 to 3: 97.86 %</title></circle>
+<circle cx="191.0" cy="196.5" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>D 4, 3 to 4: 99.42 %</title></circle>
+<circle cx="274.3" cy="214.1" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>D 4, 4 to 5: 99.15 %</title></circle>
+<circle cx="357.7" cy="166.2" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>D 4, 5 to 6: 99.88 %</title></circle>
+<circle cx="119.7" cy="243.8" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"><title>D 5, 2 to 3: 98.70 %</title></circle>
+<circle cx="203.0" cy="231.9" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"><title>D 5, 3 to 4: 98.88 %</title></circle>
+<circle cx="286.3" cy="176.9" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"><title>D 5, 4 to 5: 99.72 %</title></circle>
+<circle cx="369.7" cy="153.6" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"><title>D 5, 5 to 6: 100.07 %</title></circle>
+<circle cx="453.0" cy="158.9" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"><title>D 5, 6 to 7: 99.99 %</title></circle>
+<circle cx="131.7" cy="423.4" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>D 6, 2 to 3: 95.98 %</title></circle>
+<circle cx="215.0" cy="328.0" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>D 6, 3 to 4: 97.43 %</title></circle>
+<circle cx="298.3" cy="257.3" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>D 6, 4 to 5: 98.50 %</title></circle>
+<circle cx="381.7" cy="212.7" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>D 6, 5 to 6: 99.18 %</title></circle>
+<circle cx="465.0" cy="185.9" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>D 6, 6 to 7: 99.58 %</title></circle>
+<circle cx="548.3" cy="171.3" r="7" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2.5"/>
+<circle cx="143.7" cy="332.2" r="8" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>D 7, 2 to 3: 97.37 %</title></circle>
+<circle cx="227.0" cy="280.4" r="8" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>D 7, 3 to 4: 98.15 %</title></circle>
+<circle cx="310.3" cy="240.3" r="8" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>D 7, 4 to 5: 98.76 %</title></circle>
+<circle cx="393.7" cy="213.9" r="8" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>D 7, 5 to 6: 99.16 %</title></circle>
+<circle cx="477.0" cy="193.9" r="8" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>D 7, 6 to 7: 99.46 %</title></circle>
+<circle cx="560.3" cy="180.4" r="7" fill="#fcfcfb" stroke="#eda100" stroke-width="2.5"/>
+<circle cx="622" cy="147" r="8" fill="#eda100"/>
+<text x="638.0" y="152.0" font-size="15" fill="#eda100" text-anchor="start" font-weight="normal">D = 7</text>
+<circle cx="622" cy="172" r="8" fill="#2a78d6"/>
+<text x="638.0" y="177.0" font-size="15" fill="#2a78d6" text-anchor="start" font-weight="normal">D = 6</text>
+<text x="614.0" y="202.0" font-size="13.5" fill="#52514e" text-anchor="start" font-weight="normal">the formula is derived</text>
+<text x="614.0" y="227.0" font-size="13.5" fill="#52514e" text-anchor="start" font-weight="normal">for very high solutions</text>
+<text x="614.0" y="252.0" font-size="13.5" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<circle cx="622" cy="272" r="8" fill="#1baf7a"/>
+<text x="638.0" y="277.0" font-size="15" fill="#1baf7a" text-anchor="start" font-weight="normal">D = 5</text>
+<circle cx="622" cy="297" r="8" fill="#eb6834"/>
+<text x="638.0" y="302.0" font-size="15" fill="#eb6834" text-anchor="start" font-weight="normal">D = 4, our own</text>
+<text x="614.0" y="327.0" font-size="13.5" fill="#52514e" text-anchor="start" font-weight="normal">one constant in the formula</text>
+<text x="614.0" y="352.0" font-size="13.5" fill="#52514e" text-anchor="start" font-weight="normal">is a guess, not derived</text>
+<text x="16.0" y="570.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solutions_all_D.csv, flow_period.csv, flow_seven.csv; formula: period_step.py</text>
+<text x="16.0" y="554.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="554.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the derivation for D = 6 and 7 has a gap, see PERIOD_CLOSURE.md</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="570" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
