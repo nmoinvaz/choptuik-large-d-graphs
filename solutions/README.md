@@ -273,3 +273,9 @@ Rise of the leading edge on the light cone 2(sqrt(D - 1) - 1), swing of a small 
 Size, at the start of a wait, of the part that grows until the next reversal, D 4: 2.3e-3, 1.6e-4, 1.1e-5, 7.3e-7, 4.9e-8 for solutions 2 to 6, from the solved period by a formula that meets the measured sizes within 3 percent. Carried on with the last step it falls below 1e-16 between solutions 13 and 14. There a calculation with 16 digits would take any length of the wait for a solution. Each solution more needs 1.2 digits more.
 
 ![S045: With each solution, what tells a true one from a near miss gets 15 times smaller](S045-true-solution-or-near-miss.svg)
+
+## S046 Measured with better scales, the proof for solution 2 could have room to spare
+
+Closing number of the computer-assisted existence argument for solution 2 at D 4, which has to be below 1. Estimates with measured errors, rho 1e-6: 0.90 with one norm, 0.014 with a weight on the period, 7.3e-5 with one weight for each of 280 groups and its own constants, by two programs. With the rigorous float64 margin of the matrices: 45 with a weight on the period only (rho 1e-7), 0.067 to 0.096 with one weight per group, one program each. The defect of the approximate inverse is left out of the version with one weight per group. Derived by hand, not refereed. Nothing is proved.
+
+![S046: Measured with better scales, the proof for solution 2 could have room to spare](S046-proof-with-better-scales.svg)
