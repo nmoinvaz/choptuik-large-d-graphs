@@ -156,6 +156,6 @@ The flip is a shell that runs inward. The exact flip gives its path with no fitt
 
 ## F026 Why a higher solution rests longer: what ends the rest starts out smaller
 
-In four dimensions the last flip fades at the same speed in all solutions (rate 5.46), and a small part grows at the same speed (rate 1.46) until the field flips again. Only its size at the start differs: about 15 times smaller in each next solution, so each rests 1.84 longer. Why it is smaller is open.
+In four dimensions the last flip fades at the same speed in all solutions (rate 5.46), and a small part grows at the same speed (rate 1.46) until the field flips again. Only its size at the start differs: about 15 times smaller in each next solution. The dots on the left are calculated from the length of the rest; read from the solved curves alone they are 2.5e-3, 1.65e-4, 1.07e-5, 7.3e-7 and 4.9e-8, the same within 9 percent. The size and the length of the rest determine each other, so this is not yet the cause of the longer rest.
 
 ![F026: Why a higher solution rests longer: what ends the rest starts out smaller](F026-what-ends-the-rest-starts-smaller.svg)
