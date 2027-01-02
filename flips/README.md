@@ -297,3 +297,9 @@ The rate of the field at the center in proper time, measured in the length of th
 The time from a flip to the end of the collapse, on the center's clock and in lengths of the flip, tends to a limit that depends on D alone. The distance to it falls like e^(-h/2), h half an echo, at every D from 4 to 7. Two numbers from solutions 4 and 5 give solutions 6 and 7 within 0.004. No reason for the rate 1/2 and no formula for the limit are known.
 
 ![F049: After every flip the center heads for the same end, and the pace is the same in every dimension](F049-every-flip-aims-at-same-end.svg)
+
+## F050 After every flip all solutions run the same course, and leave it one by one
+
+Counted toward one common end, the speed of the center after a flip is the same course in every solution. Each solution leaves it at a time that grows by half the growth of its wait, at D 4 to 7. So the first part of a wait belongs to the flip before it and the rest to the one that follows. The curves at D 4 are good to about 4 percent.
+
+![F050: After every flip all solutions run the same course, and leave it one by one](F050-one-course-after-every-flip.svg)
