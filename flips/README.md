@@ -315,3 +315,9 @@ The difference of a solution from the common course after a flip (F050) grows li
 An idea from the round table, not a result: on its own clock a solution slides at one pace from early on, so the length of the wait can be read early. Against it: that clock counts to the solution's own end and so holds the length already. It fails for solution 3, in the last third, and at D 5 to 7.
 
 ![F052: When the next flip comes is settled as the wait begins, not on the way](F052-idea-settled-as-wait-begins.svg)
+
+## F053 The next flip comes when the center has won back the boost that the last flip took, and its wave returns with gain one
+
+An idea from the round table, not a result: the boost is won back evenly and the loop has gain one. Two equations give the length of the wait and one number of the course, with three constants of a flip from one solved solution at each D. Against it: equal steps between the waits do as well, other slopes of the line do as well as the boost of a flip, and nothing says why it comes back evenly.
+
+![F053: The next flip comes when the center has won back the boost that the last flip took, and its wave returns with gain one](F053-idea-boost-won-back.svg)
