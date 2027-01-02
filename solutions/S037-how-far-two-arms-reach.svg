@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="562" viewBox="0 0 900 562" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="900" height="562" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">From the two arms we can calculate every solution up to about number 160</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Infinite dimension. The arms were read at solutions 8 to 100 and carried on in 30 ways. How far the results lie apart, in steps to the next solution.</text>
+<rect x="80" y="231.5" width="540" height="81.0" fill="#e7e6e2" opacity="0.6"/>
+<line x1="80.0" y1="433.9" x2="620.0" y2="433.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="437.9" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">-2</text>
+<line x1="80.0" y1="353.0" x2="620.0" y2="353.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="357.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">-1</text>
+<line x1="80.0" y1="272.0" x2="620.0" y2="272.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="276.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0</text>
+<line x1="80.0" y1="191.0" x2="620.0" y2="191.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="195.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">+1</text>
+<line x1="80.0" y1="110.1" x2="620.0" y2="110.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="114.1" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">+2</text>
+<text x="80.0" y="462.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">100</text>
+<text x="211.7" y="462.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">150</text>
+<text x="343.4" y="462.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">200</text>
+<text x="475.1" y="462.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">250</text>
+<text x="606.8" y="462.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">300</text>
+<line x1="80.0" y1="442.0" x2="620.0" y2="442.0" stroke="#52514e" stroke-width="1"/>
+<text x="350.0" y="488.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the solution</text>
+<text x="30" y="272.0" font-size="14" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 30 272.0)">error, in steps to the next solution</text>
+<polygon fill="#2a78d6" opacity="0.55" points="80.0,272.0 93.2,268.6 106.3,264.9 124.8,259.5 145.9,253.6 177.5,244.2 211.7,233.6 243.3,224.5 277.6,214.9 343.4,197.5 422.4,177.2 501.5,160.0 606.8,142.5 606.8,406.0 501.5,373.6 422.4,350.2 343.4,327.9 277.6,311.2 243.3,302.8 211.7,295.4 177.5,288.6 145.9,282.5 124.8,278.6 106.3,275.9 93.2,274.0 80.0,272.0"/>
+<line x1="248.5" y1="195.1" x2="248.5" y2="348.9" stroke="#0b0b0b" stroke-width="2"/>
+<text x="248.5" y="187.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">about 160</text>
+<circle cx="106.3" cy="273.9" r="7" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="106.3" y="257.9" font-size="13.5" fill="#eb6834" text-anchor="middle" font-weight="normal">110</text>
+<circle cx="145.9" cy="277.5" r="7" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="145.9" y="261.5" font-size="13.5" fill="#eb6834" text-anchor="middle" font-weight="normal">125</text>
+<text x="644.0" y="158.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">blue: spread of the 30 ways</text>
+<text x="644.0" y="180.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<text x="644.0" y="202.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">gray band: closer to the right</text>
+<text x="644.0" y="224.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">solution than to its neighbor</text>
+<text x="644.0" y="246.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<text x="644.0" y="268.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">orange: 110 and 125, solved</text>
+<text x="644.0" y="290.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">on their own, not used</text>
+<text x="16.0" y="550.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">arms: arms_apart.py and sqrtlaw.py; balance: ladder_law_tail.py; solved: ladder_inf_beyond.csv</text>
+<text x="16.0" y="534.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="534.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">assumes that no third arm appears higher up; the swing of the far arm beyond 100 is bounded by a guess</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="550" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

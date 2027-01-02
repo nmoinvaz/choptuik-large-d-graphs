@@ -219,3 +219,9 @@ Infinite D, length of the part that starts near the center against 1.5 ln omega 
 Infinite D, frequency 7.96 held. ln of the size and the angle of the far part's factor at eight shapes, none of them a solution. Extended to solution 20's shape: size -4.03 to -4.12, angle -0.59 to -0.65; read at the solution itself by another method: -4.145 and -0.666. The near part is below 1e-5 of it at all eight.
 
 ![S036: Followed from tiny waves, the far arm ends where solution 20 has it](S036-far-arm-ends-at-solution-20.svg)
+
+## S037 From the two arms we can calculate every solution up to about number 160
+
+Infinite D. Frequencies from the balance of the near and the far part, read at solutions 8 to 100 and carried on in 30 ways. Half the spread reaches half a step to the next solution at 164. Solutions 110 and 125, solved on their own and not used, are met within 0.03 and 0.07 of a step. The period stays within 0.35 percent up to 2000, if no third part appears.
+
+![S037: From the two arms we can calculate every solution up to about number 160](S037-how-far-two-arms-reach.svg)
