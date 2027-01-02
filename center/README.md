@@ -123,3 +123,9 @@ In the middle of a quiet stretch the speed of the center depends only on the sha
 A blind test of C019. All four forecasts of the curve hold within 0.008, and the slowest rate at D 5 is 1.3107 where 1.311 was written down. Two ideas for the cause failed: a steady push on the center, and a boost angle that grows evenly.
 
 ![C020: Solution 7 was not solved when this pattern was found. It falls on the same curve, and its slowest moment was predicted](C020-solution-seven-meets-shared-curve.svg)
+
+## C021 Two rules for electric charges give the distance of the charges beside a flip, with nothing fitted
+
+The number K s, the distance of the pole from real time times the root of the two peak rates times sqrt(D - 1). Two rules give it: no force acts on a charge, and the total strength seen from afar is sqrt(D - 1). Nothing is fitted; the shape of the line of charge behind the pole was chosen before the comparison. All 134 states agree within 1.7 percent. The derivation is by hand and not yet reviewed.
+
+![C021: Two rules for electric charges give the distance of the charges beside a flip, with nothing fitted](C021-two-rules-place-the-charges.svg)
