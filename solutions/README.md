@@ -243,3 +243,9 @@ The fourteen formulas that carry the story of the higher solutions, in order of 
 Solution 4 at D 4. A flip begins on the light cone and runs in to the center along a straight line of slope 1 over the root of 3, not fitted. A center of steady speed would be a straight line, too. It is bent, since it slows down during a wait, and no formula for that is known.
 
 ![S040: One collapse on the map of size and field: the flip is a straight line, the center bends](S040-collapse-on-size-and-field.svg)
+
+## S041 Four of our formulas, and what they look like
+
+1: gravity in an exact flip, 1/n in a wait and 1/n squared in its middle, n = D - 2 (Kol 2005, exact). 2: the size of the passage factor of a wave of frequency w is coth(pi w) and of the part thrown back 1/sinh(pi w), the same at every D, from the Gamma functions of CORE_FORMULAS.md. 3: the step of the ladder, derived with assumptions. 4: the growth of a small change at a center of steady speed, by hand.
+
+![S041: Four of our formulas, and what they look like](S041-four-formulas-and-their-shapes.svg)
