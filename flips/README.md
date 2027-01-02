@@ -531,3 +531,9 @@ A center of constant rate 1.42 with Kol's exact reversal on its light cone, D 4,
 Start, end and solved course for solution 4 at D 4. The start is a center of constant rate with the exact reversals, half period 7.756 from a closed form. The one demand is that no wave is left that is not smooth on the past light cone, at eight powers. End: 7.507, solved 7.506. From 2 to 6 after the reversal the rate is within 3 percent of the solved one, near the next reversal 6 to 7 percent high, right after the last one up to 35 percent low. One machine so far. The measure can read solution 4 at D 4 and 3.5 only: elsewhere the solved course itself leaves more than the bar.
 
 ![F088: The search began with a steady center and found the slow fall by itself](F088-search-finds-the-slow-fall.svg)
+
+## F089 The flip at the light cone depends on the slow fall in the middle of the wait, not on the flip at the center
+
+The center's rate is changed by small bumps at all places of the half period and the change is carried outward. Shares of the squared sensitivity, solution 4, D 4: the reversal seen on the past light cone takes 0.07 percent from the center's own reversal, 86 from the fall, 14 from the climb. Solution 5: 0.03, 90, 10. Ripples of frequency w reach the cone weakened as w^(-(D-2)/2), so the cone keeps the course in detail. The center's reading is its length and rate shortly after its reversal. Linear maps.
+
+![F089: The flip at the light cone depends on the slow fall in the middle of the wait, not on the flip at the center](F089-what-each-flip-depends-on.svg)
