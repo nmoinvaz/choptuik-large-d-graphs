@@ -162,6 +162,12 @@ In four dimensions an echo of solutions 2 to 6 is two flips, which take 3.91 to 
 
 ## P027 One number p runs through everything
 
-At D 4 p = period/(2w), w = 2 arcoth sqrt(D - 1), gives the echo 2 ln(2 + sqrt3) p, the size 0.641 exp(-1.93 p) of the part that ends a wait, the strength p^2 of the centrifugal wall, and the power \|x\|^p that a solution must beat at the light cone. That p is sqrt2 times the solution's number is a conjecture from five values: the periods are 3.2, 1.3, 0.7, 0.3 and 0.2 percent above it, and slopes from 1.408 to 1.42 fit as well.
+At D 4 p = period/(2w), w = 2 arcoth sqrt(D - 1), gives the echo 2 ln(2 + sqrt3) p, the size 0.641 exp(-1.93 p) of the part that ends a wait, the strength p^2 of the centrifugal wall, and the power \|x\|^p that a solution must beat at the light cone (exponent: C. Ecker et al., arXiv:2602.10185). The line 1.40 k + 0.10 is a fit to the neighboring dimensions, not derived. An earlier version had p = sqrt2 k, which the test in P028 refutes.
 
 ![P027: One number p runs through everything](P027-one-number-runs-through-everything.svg)
+
+## P028 sqrt2 is only a point on the way
+
+Nothing happens at D 4 where the growth of p passes sqrt2. From the dimensions beside it, with D 4 left out, p = 1.40 k + 0.10 is expected (slopes 1.397 to 1.402, offsets 0.09 to 0.11); p = sqrt2 k needs 1.414 and 0. A planted sqrt2 law would have been recognized.
+
+![P028: sqrt2 is only a point on the way](P028-sqrt-two-is-a-point-on-the-way.svg)

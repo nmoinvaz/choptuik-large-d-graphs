@@ -142,11 +142,11 @@ What is steady between two flips is the rate of the field and the strength of gr
 
 ![F023: Between two flips the field keeps moving, and it is gravity that stands still](F023-field-moves-gravity-stands-still.svg)
 
-## F024 The simple rule for the dip of gravity holds below about 5.4 dimensions and fails above
+## F024 The simple rule for the dip of gravity holds below about 5.4 dimensions; above, higher solutions reach it only slowly
 
-The exact flip is what higher solutions approach below about D 5.4. Above, their flip is another one: the dip goes deeper than the rule, and a higher solution comes only a little closer.
+The exact flip is what higher solutions approach. Below about D 5.4 they are within 0.1 percent of it. Above they come closer more slowly: at D 6 solution 6 misses by 0.44 of what solution 5 does, at D 7 by 0.62. Corrected 2027-01-02: the title and text had said that the rule fails above.
 
-![F024: The simple rule for the dip of gravity holds below about 5.4 dimensions and fails above](F024-gravity-dip-rule-fails-above-five.svg)
+![F024: The simple rule for the dip of gravity holds below about 5.4 dimensions; above, higher solutions reach it only slowly](F024-gravity-dip-rule-fails-above-five.svg)
 
 ## F025 A flip starts at the light cone and runs inward to the center, just where the exact solution puts it
 
@@ -189,3 +189,9 @@ While the field waits, 2m/r^(D-3) on the light cone is 1/(D - 2), exact for the 
 In the exact static solution that a wait comes close to, distances from the center are stretched by sqrt((D - 2)/(D - 3)), so a cut through the center is a cone with the slope 1/sqrt(D - 3), and clocks run in proportion to the radius. Toward D = 3 the cone becomes vertical. The small round core at the tip is drawn by hand.
 
 ![F031: Space during a wait is a cone. Toward three dimensions it turns into a wall](F031-space-during-a-wait.svg)
+
+## F032 One oscilloscope wave in every solution: the edges stay, only the flat tops get longer
+
+The rate of the field on the light cone is a square wave with rounded edges. The rounded edges are alike from solution 2 on; only the flat tops grow with the number p beside each trace. Solution 1 has no room for a flat top.
+
+![F032: One oscilloscope wave in every solution: the edges stay, only the flat tops get longer](F032-one-oscilloscope-wave-in-every-solution.svg)

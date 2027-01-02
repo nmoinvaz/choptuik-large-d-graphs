@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="822" viewBox="0 0 900 822" font-family="system-ui, sans-serif">
 <style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#2686bf"]{fill:#2686bf}[stroke="#2686bf"]{stroke:#2686bf}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec7627"]{fill:#d6671c}[stroke="#ec7627"]{stroke:#d6671c}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
 <rect width="900" height="822" fill="#fcfcfb"/>
-<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The simple rule for the dip of gravity holds below about 5.4 dimensions and fails above</text>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The simple rule for the dip of gravity holds below about 5.4 dimensions; above, higher solutions reach it only slowly</text>
 <text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">At each flip gravity on the light cone dips to 1/(D - 2)², by the exact flip. Each dot is one solved solution: how far its dip is from that value.</text>
 <circle cx="90" cy="92" r="7" fill="#ec7627" stroke="#fcfcfb" stroke-width="2"/>
 <text x="103.0" y="97.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="normal">solution 4</text>
@@ -101,6 +101,6 @@
 <circle cx="560.6" cy="599.7" r="7" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>D 5: 0.022 %</title></circle>
 <text x="16.0" y="810.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">flow_period track on stored solutions</text>
 <text x="16.0" y="794.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="794.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the line joins the dots of solution 5 only; why the rule fails above is not known</text>
+<text x="30.0" y="794.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the line joins the dots of solution 5 only; above 5.4 each higher solution comes closer, but by less</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d-graphs"><text x="884" y="810" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d-graphs</text></a>
 </svg>

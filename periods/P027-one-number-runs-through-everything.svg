@@ -13,9 +13,9 @@
 <text x="56.0" y="273.2" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">6</text>
 <line x1="64.0" y1="179.7" x2="434.0" y2="179.7" stroke="#e7e6e2" stroke-width="1"/>
 <text x="56.0" y="183.7" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">8</text>
-<line x1="64.0" y1="538.0" x2="434.0" y2="119.9" stroke="#0b0b0b" stroke-width="2.5"/>
-<text x="237.8" y="228.9" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">line: √2 × number</text>
-<text x="237.8" y="247.9" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">through zero, nothing fitted</text>
+<line x1="64.0" y1="533.5" x2="434.0" y2="119.6" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="237.8" y="228.9" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">line: 1.40 × number + 0.10</text>
+<text x="237.8" y="247.9" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">read from other dimensions</text>
 <circle cx="176.1" cy="407.1" r="10" fill="#3a59be" stroke="#fcfcfb" stroke-width="1.5"/>
 <text x="190.1" y="423.1" font-size="14" fill="#3a59be" text-anchor="start" font-weight="normal">2.92</text>
 <circle cx="232.2" cy="345.4" r="10" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
@@ -51,13 +51,13 @@
 <rect x="490" y="388" width="5" height="74" rx="2" fill="#eda100"/>
 <text x="510.0" y="403.0" font-size="14.5" fill="#eda100" text-anchor="start" font-weight="normal">How smooth a solution is at the light cone</text>
 <text x="510" y="434" font-size="25" font-weight="600" fill="#0b0b0b">smoother than (distance)<tspan dy="-9" font-size="17">p</tspan><tspan dy="9" font-size="1"> </tspan></text>
-<text x="510.0" y="456.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">derived</text>
+<text x="510.0" y="456.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">exponent: C. Ecker et al. 2026, arXiv:2602.10185; here in terms of p</text>
 <rect x="490" y="480" width="5" height="74" rx="2" fill="#e87ba4"/>
 <text x="510.0" y="495.0" font-size="14.5" fill="#e87ba4" text-anchor="start" font-weight="normal">And in our dimension</text>
-<text x="510" y="526" font-size="25" font-weight="600" fill="#0b0b0b">p ≈ √2 · number, so Δ ≈ 3.725 · number</text>
-<text x="510.0" y="548.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">a guess from the values: 3.2, 1.3, 0.7, 0.3, 0.2 % too short for solutions 2 to 6</text>
+<text x="510" y="526" font-size="25" font-weight="600" fill="#0b0b0b">p ≈ 1.40 · number + 0.10</text>
+<text x="510.0" y="548.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">so Δ ≈ 3.69 · number + 0.26; 0.8 % off at solution 2, under 0.1 % for 3 to 6</text>
 <text x="16.0" y="646.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">periods: flow_period.csv; p = (D − 2)Δ/(4w), w = 2 arcoth √(D − 1); sizes read from cone_waves.csv</text>
 <text x="16.0" y="630.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="630.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the last line is a conjecture: slopes from 1.408 to 1.42 fit the five points as well</text>
+<text x="30.0" y="630.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the last line is a fit to solutions 3 to 6 at D 3.5 to 5 without D 4, not derived</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="646" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>
