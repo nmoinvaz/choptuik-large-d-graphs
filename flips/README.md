@@ -417,3 +417,9 @@ The sum of the wave over a whole wait and the flip, nothing fitted, D 4: 0.99 to
 Size of the second swing of the center's slowing after a flip. It was forecast to vanish between D 5.3 and 6 in every solution, as the corner of the formula for the added wait would have it. That failed for solutions 4 and 5. The swing fades earlier where the wait is shorter, so the build-up to the next flip probably covers it. Solution 7 between D 5 and 5.8 would decide.
 
 ![F069: The ringing after a flip ends earlier in lower solutions, not at the corner of our formula](F069-where-the-ringing-ends.svg)
+
+## F070 How the center slows down during a wait, calculated from the dimension alone
+
+The speed is taken as coth of a straight line in time. Its slope, its place and the wait follow from two conditions for a smooth light cone, with nothing solved put in. Slope within 8 percent at D 4, the wait within 1.4 percent at D 4 to 5. Nearer to three dimensions it fails: at D 3.4 and 3.5 the waits come out 5 to 11 percent too long. First numbers, not reviewed. The last part before the next flip is not calculated.
+
+![F070: How the center slows down during a wait, calculated from the dimension alone](F070-slowing-from-the-dimension-alone.svg)
