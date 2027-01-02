@@ -201,3 +201,9 @@ The core's wave over the tails of the later reversals, with the loss at the reve
 The core's wave over the tails of the later reversals at the solutions, D 4 and 4.5. Orange takes the center as steady, blue adds the loss at the later reversals, green the change of the center's rate during a rest. Then the gain is 1.02 to 1.05 with no fitted number; at D 5 it is 1.11. The course of the center's rate is taken from the solved solutions, so this is no formula for the period.
 
 ![P033: The loop closes: calculated from the center, the returning wave has the right strength and direction](P033-the-loop-closes-at-one.svg)
+
+## P034 The calculated wave follows the measured one around the turn, closely only for longer waits
+
+The test that could have brought the closed loop down: at fields that are no solutions the calculated gain must not be 1. It is not, it follows the measured one round the turn, within 6 percent between solutions 3 and 4 and roughly between 2 and 3. Seven of 25 fields meet the bar set before, 10 percent and 0.05 of a turn.
+
+![P034: The calculated wave follows the measured one around the turn, closely only for longer waits](P034-calculated-wave-follows-measured.svg)
