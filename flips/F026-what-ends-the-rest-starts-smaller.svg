@@ -63,6 +63,6 @@
 <text x="738.0" y="362.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">next solution</text>
 <text x="16.0" y="620.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solid: cone_waves.csv, solved; dashed: carried back at the rate 2(√3 − 1) of Kol's exact solution</text>
 <text x="16.0" y="604.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
-<text x="30.0" y="604.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solved values below 1/250,000 are at the noise of the table and are not drawn</text>
+<text x="30.0" y="604.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">gaps: values below 1/250,000 are not drawn; a third, small wave counts there</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="924" y="620" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>
