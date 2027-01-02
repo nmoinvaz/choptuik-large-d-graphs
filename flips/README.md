@@ -483,3 +483,9 @@ The equation for the tail of a steady center is the same in the paper on light r
 Rate of the field at the center at D 4 over -ln of the time left, without any explanation in the picture. Solutions 3 to 6 have their least rate 1.52, 1.42, 1.37, 1.32 at 3.7, 5.2, 6.9, 8.6 after the flip, about 2 to 2.6 before the next one.
 
 ![F080: How fast the field at the center changes between two flips, for four solutions in four dimensions](F080-speed-between-two-flips.svg)
+
+## F081 Above D = 5 a second part opens inside the wait, and it grows while the wait shrinks
+
+Gold: the center is faster than sqrt(8/(10 - D)), so the tail of a steady center of that speed swings. Orange: it is slower. The slow part opens at D 6.51, 6.05, 5.75, 5.57, 5.42 for solutions 2 to 6. In solution 6 it lasts 2.6 of 6.2 at D 6 and 3.4 of 4.8 at D 7. Taking the tail of a steady center at each moment is an approximation.
+
+![F081: Above D = 5 a second part opens inside the wait, and it grows while the wait shrinks](F081-second-part-opens-above-five.svg)
