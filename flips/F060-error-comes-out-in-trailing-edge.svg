@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="708" viewBox="0 0 1120 708" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1120" height="708" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">An error hides before a flip and comes out after it, in the trailing edge</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solution 2 in four dimensions, pushed off its course by one growing error. Up or down: how much the speed of the center changes, against the change of the flip's size.</text>
+<rect x="621.8421052631579" y="132" width="408.2" height="430" fill="#e7e6e2" opacity="0.5"/>
+<text x="362.1" y="118.0" font-size="16" fill="#0b0b0b" text-anchor="middle" font-weight="normal">leading edge: hardly any change</text>
+<text x="832.1" y="118.0" font-size="16" fill="#0b0b0b" text-anchor="middle" font-weight="normal">trailing edge: up to 14 times</text>
+<text x="629.8" y="152.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">the flip</text>
+<line x1="90.0" y1="551.8" x2="1030.0" y2="551.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="556.8" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">−5</text>
+<line x1="90.0" y1="449.4" x2="1030.0" y2="449.4" stroke="#52514e" stroke-width="1.5"/>
+<text x="80.0" y="454.4" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0</text>
+<line x1="90.0" y1="347.0" x2="1030.0" y2="347.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="352.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">5</text>
+<line x1="90.0" y1="244.6" x2="1030.0" y2="244.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="249.6" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">10</text>
+<line x1="90.0" y1="142.2" x2="1030.0" y2="142.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="147.2" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">15</text>
+<line x1="621.8" y1="132.0" x2="621.8" y2="562.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="127.1" y="586.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">−4</text>
+<text x="250.8" y="586.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">−3</text>
+<text x="374.5" y="586.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">−2</text>
+<text x="498.2" y="586.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">−1</text>
+<text x="745.5" y="586.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">+1</text>
+<text x="869.2" y="586.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">+2</text>
+<text x="992.9" y="586.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">+3</text>
+<text x="560.0" y="612.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">time from the flip on the center's clock, in lengths of the flip</text>
+<polyline points="127.1,446.5 250.8,446.5 374.5,446.5 498.2,446.7" fill="none" stroke="#eb6834" stroke-width="3"/>
+<polyline points="745.5,456.1 869.2,472.3 992.9,535.6" fill="none" stroke="#eb6834" stroke-width="3"/>
+<circle cx="127.1" cy="446.5" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="250.8" cy="446.5" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="374.5" cy="446.5" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="498.2" cy="446.7" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="745.5" cy="456.1" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="869.2" cy="472.3" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="992.9" cy="535.6" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="127.1,459.8 250.8,460.4 374.5,461.1 498.2,460.6" fill="none" stroke="#2a78d6" stroke-width="3"/>
+<polyline points="745.5,418.9 869.2,356.0 992.9,154.5" fill="none" stroke="#2a78d6" stroke-width="3"/>
+<circle cx="127.1" cy="459.8" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="250.8" cy="460.4" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="374.5" cy="461.1" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="498.2" cy="460.6" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="745.5" cy="418.9" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="869.2" cy="356.0" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="992.9" cy="154.5" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="127.1,447.1 250.8,447.3 374.5,447.5 498.2,447.9" fill="none" stroke="#1baf7a" stroke-width="3"/>
+<polyline points="745.5,452.0 869.2,455.7 992.9,464.9" fill="none" stroke="#1baf7a" stroke-width="3"/>
+<circle cx="127.1" cy="447.1" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="250.8" cy="447.3" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="374.5" cy="447.5" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="498.2" cy="447.9" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="745.5" cy="452.0" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="869.2" cy="455.7" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="992.9" cy="464.9" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="90" cy="645" r="8" fill="#eb6834"/>
+<text x="106.0" y="650.0" font-size="16" fill="#eb6834" text-anchor="start" font-weight="normal">fastest growing error</text>
+<circle cx="340" cy="645" r="8" fill="#2a78d6"/>
+<text x="356.0" y="650.0" font-size="16" fill="#2a78d6" text-anchor="start" font-weight="normal">second</text>
+<circle cx="470" cy="645" r="8" fill="#1baf7a"/>
+<text x="486.0" y="650.0" font-size="16" fill="#1baf7a" text-anchor="start" font-weight="normal">third</text>
+<text x="16.0" y="696.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Data: solver/matter/rest_unequal.py</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="696" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

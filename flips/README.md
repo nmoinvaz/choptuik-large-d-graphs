@@ -288,7 +288,7 @@ The mass that the past light cone holds, 2m/r, around a flip at D 4. Solutions 4
 
 ## F048 With the center's own clock, every solution arrives at a flip alike and leaves it alike
 
-The rate of the field at the center in proper time, measured in the length of the flip itself, at D 4. Solutions 3 to 6 agree within 1 to 3 percent from 4 lengths before to 2 after the flip and within 6 percent at 4 after. So the flip is a full reset. The different speeds of F046 come from the time left until the end of the collapse, by which that speed is multiplied.
+The rate of the field at the center in proper time, measured in the length of the flip itself, at D 4. Solutions 3 to 6 agree within 1 to 3 percent from 4 lengths before to 2 after the flip and within 6 percent at 4 after. So within the family of solutions the flip is a full reset; a collapse that is off a solution carries its error on in the trailing edge (F060). The different speeds of F046 come from the time left until the end of the collapse, by which that speed is multiplied.
 
 ![F048: With the center's own clock, every solution arrives at a flip alike and leaves it alike](F048-own-clock-makes-flips-alike.svg)
 
@@ -357,3 +357,9 @@ An idea from the round table with a derived part: the space around the center am
 From one solution only the speed of the center in the first unit of time after a flip and in the last half unit before the next one is taken, and the start of its clock. The condition of the loop then gives the waits of the other solutions within 0.7 percent at D 4 and 0.2 percent at D 5, forecast before the runs. Good to about half a percent, since choices in the calculation matter. Not yet reviewed.
 
 ![F059: How one wait begins and ends is enough: the loop then gives the lengths of the others](F059-one-wait-gives-the-others.svg)
+
+## F060 An error hides before a flip and comes out after it, in the trailing edge
+
+Solution 2 at D 4, disturbed by one growing error at a time: the change of the center's speed, in the flip's own units, against the change of the flip's size. Before the flip it stays below 0.6, three lengths after it reaches 4 and 14. So the flip is a reset only for the solutions themselves (F048). Off a solution the trailing edge carries the error on. From a draft, not yet reviewed.
+
+![F060: An error hides before a flip and comes out after it, in the trailing edge](F060-error-comes-out-in-trailing-edge.svg)
