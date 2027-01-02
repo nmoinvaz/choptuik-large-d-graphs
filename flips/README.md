@@ -423,3 +423,9 @@ Size of the second swing of the center's slowing after a flip. It was forecast t
 The speed is taken as coth of a straight line in time. Its slope, its place and the wait follow from two conditions for a smooth light cone, with nothing solved put in. Slope within 8 percent at D 4, the wait within 1.4 percent at D 4 to 5. Nearer to three dimensions it fails: at D 3.4 and 3.5 the waits come out 4 to 11 percent too long. First numbers, not reviewed. The last part before the next flip is not calculated.
 
 ![F070: How the center slows down during a wait, calculated from the dimension alone](F070-slowing-from-the-dimension-alone.svg)
+
+## F071 During a wait the center never turns by more than one flip does
+
+The center's speed F is written as coth of an angle. Its growth during a wait, read from 15 to 60 percent of it and carried over the whole wait, stays below the angle w = 2 arcoth of the root of D - 1 of one exact flip, at all 404 solved points of solutions 2 to 11. The largest share grows with the solution: 80, 87, 91 and 95 percent for solutions 4 to 7. Seen in the numbers, not derived. That the share is the same at every D was forecast and is wrong.
+
+![F071: During a wait the center never turns by more than one flip does](F071-center-turns-less-than-one-flip.svg)
