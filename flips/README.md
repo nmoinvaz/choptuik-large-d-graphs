@@ -249,3 +249,9 @@ The second burst is built by gravity in the inner half, mostly by turning the wa
 Two of Kol's exact flips at the distance of solution 1's cross at 86 percent of full speed, and the solution turns back at 82. At the distance of solution 2 they cross at 99 percent, so there is room for a wait. No bound for a wait has to be chosen. D 4 only: at high D solution 1 turns back far below the crossing.
 
 ![F041: Why solution 1 has no wait: its two flips cross before full speed](F041-two-flips-cross-too-early.svg)
+
+## F042 The nuclear-decay idea fits our dimension and fails in the others
+
+Blue is the size of the small part that ends a rest, red what a wave would keep behind the wall, with nothing fitted. At D 4 they agree within a factor 1.8, but the factor from solution to solution agrees only near D 4.4. So the wall does not set the length of a rest.
+
+![F042: The nuclear-decay idea fits our dimension and fails in the others](F042-nuclear-decay-fits-only-here.svg)
