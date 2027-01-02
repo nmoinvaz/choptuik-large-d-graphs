@@ -460,11 +460,11 @@ The exact flip (Kol 2005) at D 4, seen at fixed size. During a wait all energy i
 
 ![F076: Why gravity drops to half in a flip: the field stops moving, and its slope holds only half the energy](F076-why-gravity-drops-to-half.svg)
 
-## F077 Toward three dimensions the center moves away from the wall, toward six it moves in
+## F077 Toward three dimensions the center moves away from the wall, above six it enters it
 
-Distance of the center from the light cone over the edge of the wall, m w0 sqrt(F^2 - 1), m^2 = 2 - n/4, w0 = 2 arcoth sqrt(D - 1), n = D - 2. With the mean rate all solutions 2 to 7 cross the edge at D 6.21 to 6.36, with the least rate at 6.40, 5.91, 5.61, 5.43, 5.27, 5.15. At low D the center is far outside. The edge F^2 = 1 + 1/(m w0)^2 is within 2 percent of the rate sqrt(8/(10 - D)) at which the tail of a steady center stops to oscillate, since w0 = 2 arcsinh(1/sqrt n).
+Distance of the center from the light cone over the edge of the wall. At the two flips it is m w0 sqrt(F^2 - 1), F the mean rate, m^2 = 2 - n/4, w0 = 2 arcoth sqrt(D - 1), n = D - 2, and in the middle of the wait larger by sqrt((D - 1)/(D - 2)). Solutions 2 to 7 cross the edge at D 6.21 to 6.36 and 6.51 to 6.62. So the center enters the wall at its flips first. At low D it is far outside. An earlier version showed the slowest moment with the formula for the flips, which was wrong.
 
-![F077: Toward three dimensions the center moves away from the wall, toward six it moves in](F077-center-against-the-wall.svg)
+![F077: Toward three dimensions the center moves away from the wall, above six it enters it](F077-center-against-the-wall.svg)
 
 ## F078 Our formula has a corner at D = 5.76, the solved steps run smoothly through it
 
@@ -477,3 +477,9 @@ The closed formula for the step takes the swinging and the non-swinging side of 
 The equation for the tail of a steady center is the same in the paper on light rings and in the formula for the step of the waits: its oscillation ends at F^2 = 8/(10 - D). Above that line a steady collapse has light rings without end, and the swing of the tail is part of the turn that each further solution adds, 56 percent of it at D 4. The speed F = 3/sqrt(D - 1) of very long waits meets the line at D 98/17, the corner of the step formula.
 
 ![F079: One boundary, two meanings: where the center's wave stops swinging, endless light rings stop, too](F079-light-rings-and-the-waits.svg)
+
+## F080 How fast the field at the center changes between two flips, for four solutions in four dimensions
+
+Rate of the field at the center at D 4 over -ln of the time left, without any explanation in the picture. Solutions 3 to 6 have their least rate 1.52, 1.42, 1.37, 1.32 at 3.7, 5.2, 6.9, 8.6 after the flip, about 2 to 2.6 before the next one.
+
+![F080: How fast the field at the center changes between two flips, for four solutions in four dimensions](F080-speed-between-two-flips.svg)
