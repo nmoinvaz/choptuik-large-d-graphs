@@ -357,3 +357,9 @@ Solution 1: (D - 3) e^(Delta/(2 gamma)) is 89 to 104 at 102 stored D from 3.0000
 Solution 1. Blue: growth of a small error per half period, e^(Delta/(2 gamma)), times D - 3. Orange: the same growth times the square of the distance of the pole beside the center's reversal from real time. If the sharpness of the reversal were the cause, orange would be flat. It changes by a factor of 3 between D 3.0002 and 4. Below D 3.01 both are nearly flat. The cause is open.
 
 ![G059: Why does an error grow like 1 ÷ (D − 3)? The sharpness of the flip at the center does not explain it](G059-sharpness-does-not-explain-growth.svg)
+
+## G060 The power stays within 3 % of 1 from D = 3.00001 to 5, and it is lowest where the echo is shortest
+
+Local power of 1/(D - 3) in the growth of a small error per half period, e^(Delta/(2 gamma)), of solution 1, read from stretches of three widths. It is 0.992 at the lowest D, 0.976 near 3.0013, 1.000 near 3.1 and 1.01 near 4. The period has its minimum at D 3.0011. So the constant falls from 101 to 89 and levels off. Whether the power is 1 in the limit is not shown.
+
+![G060: The power stays within 3 % of 1 from D = 3.00001 to 5, and it is lowest where the echo is shortest](G060-power-stays-close-to-one.svg)
