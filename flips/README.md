@@ -447,3 +447,9 @@ Miss of the formula for the added wait at 33 steps. With the slowing that the so
 Forecast for the wait of solution 7 at D 4, made before it is solved: 13.055 with a range of 0.02, a period of 26.11. Each method is corrected by its own misses at solutions 3 to 6, carried on in three ways. Uncorrected, a steady center gives 13.20 and a center that slows down 13.07; the derivation of the latter is not confirmed.
 
 ![F074: How long does solution 7 wait? Four of five ways of calculating point to 13.05](F074-forecasts-for-solution-seven.svg)
+
+## F075 The two edges of a flip: solved by a formula on the light cone, only in part at the center
+
+On the light cone both edges are those of an exact solution (Kol 2005), within 0.0006 for solution 4. The leading edge grows at 2(s - 1) = 1.46, the trailing one settles at 2(s + 1) = 5.46, s the root of D - 1. At the center both edges are the same in every solution from 4 on in the flip's own units, but there is no formula for the leading one, and for the trailing one only an unconfirmed calculation of the slowing.
+
+![F075: The two edges of a flip: solved by a formula on the light cone, only in part at the center](F075-two-edges-of-a-flip.svg)

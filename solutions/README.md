@@ -249,3 +249,15 @@ Solution 4 at D 4. A flip begins on the light cone and runs in to the center alo
 1: gravity in an exact flip, 1/n in a wait and 1/n squared in its middle, n = D - 2 (Kol 2005, exact). 2: the size of the passage factor of a wave of frequency w is coth(pi w) and of the part thrown back 1/sinh(pi w), the same at every D, from the Gamma functions of CORE_FORMULAS.md. 3: the step of the ladder, derived with assumptions. 4: the growth of a small change at a center of steady speed, by hand.
 
 ![S041: Four of our formulas, and what they look like](S041-four-formulas-and-their-shapes.svg)
+
+## S042 One wait as a landscape: how strong gravity is at every size and field
+
+Solution 4 at D 4. Strength of gravity 2m/r over the plane of size and field for one wait: one half in most of it, one quarter on the two straight edges, which are the exact flips of slope 1 over the root of 3, and zero at the center. One equation of Navarro (1998) describes the whole picture.
+
+![S042: One wait as a landscape: how strong gravity is at every size and field](S042-one-wait-as-a-landscape.svg)
+
+## S043 The condition at the light cone: only at certain waits do the two waves cancel
+
+What the wave of the center and the waves of all later flips leave over at the light cone, with their sizes made equal. Only where it is zero is the field smooth. That gives one wait for each solution from the dimension alone, 1.8 to 4.8 percent too long, since the center keeps one steady speed here. Derived with assumptions.
+
+![S043: The condition at the light cone: only at certain waits do the two waves cancel](S043-only-certain-waits-cancel.svg)
