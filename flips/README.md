@@ -459,3 +459,9 @@ On the light cone both edges are those of an exact solution (Kol 2005), within 0
 The exact flip (Kol 2005) at D 4, seen at fixed size. During a wait all energy is motion and 2m/r is one half. In the middle the field stands still in time, only its slope in space holds energy, half as much, and by Einstein's mass equation dm/dr = 4 pi r^2 times energy 2m/r is one quarter. In D dimensions the two values are 1/n and 1/n^2, n = D - 2.
 
 ![F076: Why gravity drops to half in a flip: the field stops moving, and its slope holds only half the energy](F076-why-gravity-drops-to-half.svg)
+
+## F077 Toward three dimensions the center moves away from the wall, toward six it moves in
+
+Distance of the center from the light cone over the edge of the wall, m w0 sqrt(F^2 - 1), m^2 = 2 - n/4, w0 = 2 arcoth sqrt(D - 1), n = D - 2. With the mean rate all solutions 2 to 7 cross the edge at D 6.21 to 6.36, with the least rate at 6.40, 5.91, 5.61, 5.43, 5.27, 5.15. At low D the center is far outside. The edge F^2 = 1 + 1/(m w0)^2 is within 2 percent of the rate sqrt(8/(10 - D)) at which the tail of a steady center stops to oscillate, since w0 = 2 arcsinh(1/sqrt n).
+
+![F077: Toward three dimensions the center moves away from the wall, toward six it moves in](F077-center-against-the-wall.svg)
