@@ -165,3 +165,9 @@ In four dimensions the last flip fades at the same speed in all solutions (rate 
 The part that grows until the field flips starts about 15 times smaller in each next solution at D 4 to 4.5, and less so at higher and lower D: the constancy is a flat top, not a law. At D 6 and 7 the factor climbs toward exp(16 arcoth(s)/(s + 1)), s = sqrt(D - 1), with nothing fitted: 10.7 of 10.8 and 7.4 of 7.5 from solution 6 to 7. From solution 2 to 3 it goes up again toward D 3. The derivation has a gap.
 
 ![F027: What ends a wait starts up to 15 times smaller in each next solution, most of all near four dimensions](F027-fifteen-times-smaller-near-four-dimensions.svg)
+
+## F028 What ends a wait is the small remainder of waves that nearly cancel
+
+The part that grows until the next flip is not there in its final size after the last flip. In four dimensions contributions up to 24 times larger come and nearly cancel, more so in higher solutions, and one unit of time after the light from the center's flip has arrived it is within 11 percent of its final size in solutions 3 to 6. Whether the light or a fixed share of the wait sets this moment is not separated. One dimension, one table.
+
+![F028: What ends a wait is the small remainder of waves that nearly cancel](F028-what-ends-a-wait-is-a-remainder.svg)
