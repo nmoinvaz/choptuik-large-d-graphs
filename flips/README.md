@@ -243,3 +243,9 @@ Every solution from 2 on loses its rest at some D, a higher one later. Where it 
 The second burst is built by gravity in the inner half, mostly by turning the wave that just left the center back to it. It is no light from the light cone. Only solutions 2 and 3 have it. Why not 1 and 4 is open.
 
 ![F040: Why the center bursts twice close to D = 3: gravity turns the wave back](F040-gravity-turns-the-wave-back.svg)
+
+## F041 Why solution 1 has no wait: its two flips cross before full speed
+
+Two of Kol's exact flips at the distance of solution 1's cross at 86 percent of full speed, and the solution turns back at 82. At the distance of solution 2 they cross at 99 percent, so there is room for a wait. No bound for a wait has to be chosen. D 4 only: at high D solution 1 turns back far below the crossing.
+
+![F041: Why solution 1 has no wait: its two flips cross before full speed](F041-two-flips-cross-too-early.svg)
