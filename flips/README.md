@@ -405,3 +405,9 @@ From solution 4 on the least rate of the field at the center during a rest chang
 The miss of the formula of F065 for each step of the ladder. At D 6 and 7 it shrinks with each solution to 0.4 and 0.5 percent, so the formula looks like the limit for long waits there. At D 4 and 3.4 it grows, so there it is no limit, and the slowing of the center is the likely reason. The two steps from 4 to 5 near D 3.4 were not in the table when the formula was tested.
 
 ![F067: In six and seven dimensions the steps close in on the formula, toward three they move away](F067-where-steps-close-in.svg)
+
+## F068 With the flip counted in, the loop comes back to 1 for solutions, and not for other fields
+
+The sum of the wave over a whole wait and the flip, nothing fitted, D 4: 0.99 to 1.03 for solutions 3 to 6, within 0.005 of a turn. Another way of adding up gives 0.93 to 1.02. For fields that are no solutions it gives the measured misfit in three of four cases, forecast before. So the test can fail, and the loop was missing the wave that the center sends while it reverses. It is a test and no forecast of a period.
+
+![F068: With the flip counted in, the loop comes back to 1 for solutions, and not for other fields](F068-loop-with-the-flip-counted-in.svg)
