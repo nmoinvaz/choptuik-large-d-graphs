@@ -399,3 +399,9 @@ The step of the wait from one solution to the next for a center of steady speed 
 From solution 4 on the least rate of the field at the center during a rest changes by 2.4 to 4.7 percent over the dimensions solved, while the rest shortens to about a third. The higher the solution, the lower and the flatter. For solutions 2 and 3 it changes by 6 percent or more. No formula is known, and it is not the speed 3/sqrt(D - 1) of the formula in F065.
 
 ![F066: Every solution has its own slowest speed of the center, and the dimension hardly changes it](F066-slowest-speed-belongs-to-solution.svg)
+
+## F067 In six and seven dimensions the steps close in on the formula, toward three they move away
+
+The miss of the formula of F065 for each step of the ladder. At D 6 and 7 it shrinks with each solution to 0.4 and 0.5 percent, so the formula looks like the limit for long waits there. At D 4 and 3.4 it grows, so there it is no limit, and the slowing of the center is the likely reason. The two steps from 4 to 5 near D 3.4 were not in the table when the formula was tested.
+
+![F067: In six and seven dimensions the steps close in on the formula, toward three they move away](F067-where-steps-close-in.svg)

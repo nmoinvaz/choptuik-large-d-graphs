@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1120" height="660" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">In six and seven dimensions the steps close in on the formula, toward three they move away</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">How far the formula for the added wait is off, one step of the ladder after the other. Zero would be a perfect hit.</text>
+<line x1="90.0" y1="542.0" x2="850.0" y2="542.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="547.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">−4 %</text>
+<line x1="90.0" y1="448.7" x2="850.0" y2="448.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="453.7" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">−2 %</text>
+<line x1="90.0" y1="355.3" x2="850.0" y2="355.3" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="80.0" y="360.3" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0 %</text>
+<line x1="90.0" y1="262.0" x2="850.0" y2="262.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="267.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">+2 %</text>
+<line x1="90.0" y1="168.7" x2="850.0" y2="168.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="173.7" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">+4 %</text>
+<text x="139.6" y="568.0" font-size="15" fill="#52514e" text-anchor="middle" font-weight="normal">2 to 3</text>
+<text x="304.8" y="568.0" font-size="15" fill="#52514e" text-anchor="middle" font-weight="normal">3 to 4</text>
+<text x="470.0" y="568.0" font-size="15" fill="#52514e" text-anchor="middle" font-weight="normal">4 to 5</text>
+<text x="635.2" y="568.0" font-size="15" fill="#52514e" text-anchor="middle" font-weight="normal">5 to 6</text>
+<text x="800.4" y="568.0" font-size="15" fill="#52514e" text-anchor="middle" font-weight="normal">6 to 7</text>
+<text x="470.0" y="596.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">step from one solution to the next</text>
+<polyline points="304.8,443.3 470.0,502.7" fill="none" stroke="#eb6834" stroke-width="3"/>
+<circle cx="304.8" cy="443.3" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="470.0" cy="502.7" r="8" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="139.6,335.7 304.8,409.3 470.0,396.8 635.2,430.4" fill="none" stroke="#eda100" stroke-width="3"/>
+<circle cx="139.6" cy="335.7" r="8" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="304.8" cy="409.3" r="8" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="470.0" cy="396.8" r="8" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="635.2" cy="430.4" r="8" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="139.6,316.7 304.8,325.3 470.0,364.5 635.2,381.0 800.4,377.2" fill="none" stroke="#1baf7a" stroke-width="3"/>
+<circle cx="139.6" cy="316.7" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="304.8" cy="325.3" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="470.0" cy="364.5" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="635.2" cy="381.0" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="800.4" cy="377.2" r="8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="139.6,160.1 304.8,232.2 470.0,284.3 635.2,316.5 800.4,335.7" fill="none" stroke="#2a78d6" stroke-width="3"/>
+<circle cx="139.6" cy="160.1" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="304.8" cy="232.2" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="470.0" cy="284.3" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="635.2" cy="316.5" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="800.4" cy="335.7" r="8" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="139.6,229.1 304.8,267.4 470.0,296.6 635.2,315.7 800.4,330.0" fill="none" stroke="#e87ba4" stroke-width="3"/>
+<circle cx="139.6" cy="229.1" r="8" fill="#e87ba4" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="304.8" cy="267.4" r="8" fill="#e87ba4" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="470.0" cy="296.6" r="8" fill="#e87ba4" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="635.2" cy="315.7" r="8" fill="#e87ba4" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="800.4" cy="330.0" r="8" fill="#e87ba4" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="900" cy="147" r="8" fill="#e87ba4"/>
+<text x="916.0" y="152.0" font-size="16" fill="#e87ba4" text-anchor="start" font-weight="normal">7 dimensions</text>
+<circle cx="900" cy="181" r="8" fill="#2a78d6"/>
+<text x="916.0" y="186.0" font-size="16" fill="#2a78d6" text-anchor="start" font-weight="normal">6 dimensions</text>
+<circle cx="900" cy="215" r="8" fill="#1baf7a"/>
+<text x="916.0" y="220.0" font-size="16" fill="#1baf7a" text-anchor="start" font-weight="normal">5 dimensions</text>
+<circle cx="900" cy="249" r="8" fill="#eda100"/>
+<text x="916.0" y="254.0" font-size="16" fill="#eda100" text-anchor="start" font-weight="normal">4 dimensions</text>
+<circle cx="900" cy="283" r="8" fill="#eb6834"/>
+<text x="916.0" y="288.0" font-size="16" fill="#eb6834" text-anchor="start" font-weight="normal">3.4 dimensions</text>
+<text x="16.0" y="648.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Data: hp/data/solutions_all_D.csv, solver/newmath/center_course_table.py, flow_period.py</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="648" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
