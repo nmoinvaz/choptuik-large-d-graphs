@@ -495,3 +495,9 @@ Gold: the center is faster than sqrt(8/(10 - D)), so the tail of a steady center
 Blue: the dimension at which the rate of the last climb before a reversal falls 7 percent below 2(sqrt(D - 1) - 1), from a fit of the whole course with four constants in three windows. Orange: where the least speed falls below sqrt(8/(10 - D)). The first comes before the second in solutions 3 to 6, and they move in opposite directions, so the slow part does not cause the change. The blue values depend on the window.
 
 ![F082: In solutions 3 to 6 the change near D = 5 comes first, and only then the slow part opens](F082-change-before-the-slow-part.svg)
+
+## F083 Where the ladder of waits begins: above D = 6 it moves up by half a step per dimension, from D = 5
+
+Half period h divided by the closed step, less the number k of the solution. From D 6 to 9 h = 8 arcoth(sqrt(D - 1))/(D - 2) (k + (D - 5)/2) meets 89 solved values of solutions 4 to 7 within 1.2 percent with nothing fitted. Fits of a straight line give the slope 0.52 to 0.53 and the zero at D 5.14 to 5.18, so 1/2 and 5 are rounded and the formula drifts. It was found by looking at solved values and is not derived. Below D 5.8 and above 9 it fails.
+
+![F083: Where the ladder of waits begins: above D = 6 it moves up by half a step per dimension, from D = 5](F083-where-the-ladder-begins.svg)
