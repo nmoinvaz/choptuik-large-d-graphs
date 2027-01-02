@@ -201,3 +201,9 @@ Size of the part that starts near the center, infinite D, with the error of fini
 Infinite D. ln of the factor of the far part in powers of alpha^2: the first order turns by ln(4/3) = 0.288 per unit of omega (three waves, derived before). The second order, read from held solves at omega 8, 12, 16 and 20, turns by 0.536; calculated before for five waves in resonance: 0.5525. Only the slopes are calculated.
 
 ![S033: The far arm is built from resonances, and the second one turns as fast as calculated](S033-far-arm-built-from-resonances.svg)
+
+## S034 The second resonance of the far arm, calculated in full: size and direction
+
+Infinite D. Second order in alpha^2 of ln of the factor of the far part, in the complex plane, frequency 8 to 28. The line is derived from resonances of three and five waves, nothing fitted; the rings come from the equations' own recursion. 24 and 28 were derived first: 28.3+17.9i and -40.1+15.6i against 28.0+17.8i and -40.9+14.5i.
+
+![S034: The second resonance of the far arm, calculated in full: size and direction](S034-second-resonance-in-full.svg)
