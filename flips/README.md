@@ -465,3 +465,9 @@ The exact flip (Kol 2005) at D 4, seen at fixed size. During a wait all energy i
 Distance of the center from the light cone over the edge of the wall, m w0 sqrt(F^2 - 1), m^2 = 2 - n/4, w0 = 2 arcoth sqrt(D - 1), n = D - 2. With the mean rate all solutions 2 to 7 cross the edge at D 6.21 to 6.36, with the least rate at 6.40, 5.91, 5.61, 5.43, 5.27, 5.15. At low D the center is far outside. The edge F^2 = 1 + 1/(m w0)^2 is within 2 percent of the rate sqrt(8/(10 - D)) at which the tail of a steady center stops to oscillate, since w0 = 2 arcsinh(1/sqrt n).
 
 ![F077: Toward three dimensions the center moves away from the wall, toward six it moves in](F077-center-against-the-wall.svg)
+
+## F078 Our formula has a corner at D = 5.76, the solved steps run smoothly through it
+
+The closed formula for the step takes the swinging and the non-swinging side of the center's wave separately, so it has a corner at D 98/17. The solved steps have none. The miss of the formula peaks within 0.02 of the corner for each pair of solutions and is lower for higher ones. That fits two waves that both count near the corner. The peak does not get narrower as fast as a simple estimate of that overlap says, so the idea is not confirmed.
+
+![F078: Our formula has a corner at D = 5.76, the solved steps run smoothly through it](F078-corner-only-in-the-formula.svg)
