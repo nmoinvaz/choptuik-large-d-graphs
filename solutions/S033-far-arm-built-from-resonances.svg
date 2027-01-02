@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="572" viewBox="0 0 900 572" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="900" height="572" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The far arm is built from resonances, and the second one turns as fast as calculated</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Infinite dimension, far outside. The far arm in powers of the wave's size: how far its first two parts have turned, against the frequency.</text>
+<line x1="80.0" y1="392.0" x2="610.0" y2="392.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="396.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0.5</text>
+<line x1="80.0" y1="292.0" x2="610.0" y2="292.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="296.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">1</text>
+<line x1="80.0" y1="192.0" x2="610.0" y2="192.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.0" y="196.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">1.5</text>
+<text x="150.7" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">8</text>
+<text x="292.0" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">12</text>
+<text x="433.3" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">16</text>
+<text x="574.7" y="472.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">20</text>
+<line x1="80.0" y1="452.0" x2="610.0" y2="452.0" stroke="#52514e" stroke-width="1"/>
+<text x="345.0" y="498.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">frequency</text>
+<text x="30" y="277.0" font-size="14" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 30 277.0)">angle, in turns</text>
+<line x1="87.1" y1="420.0" x2="602.9" y2="286.4" stroke="#2a78d6" stroke-width="2.4"/>
+<line x1="87.1" y1="389.5" x2="602.9" y2="132.7" stroke="#eb6834" stroke-width="2.4"/>
+<line x1="150.7" y1="354.6" x2="602.9" y2="237.4" stroke="#52514e" stroke-width="2.4" stroke-dasharray="5 5"/>
+<circle cx="80.0" cy="418.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="115.3" cy="409.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="150.7" cy="401.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="186.0" cy="393.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="221.3" cy="385.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="256.7" cy="377.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="292.0" cy="368.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="327.3" cy="360.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="362.7" cy="351.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="398.0" cy="342.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="433.3" cy="332.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="468.7" cy="322.2" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="504.0" cy="311.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="539.3" cy="301.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="574.7" cy="290.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<line x1="150.7" y1="359.9" x2="150.7" y2="351.0" stroke="#eb6834" stroke-width="2.4"/>
+<circle cx="150.7" cy="354.6" r="7.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<line x1="292.0" y1="287.0" x2="292.0" y2="282.2" stroke="#eb6834" stroke-width="2.4"/>
+<circle cx="292.0" cy="284.4" r="7.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<line x1="433.3" y1="223.2" x2="433.3" y2="221.1" stroke="#eb6834" stroke-width="2.4"/>
+<circle cx="433.3" cy="221.9" r="7.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<line x1="574.7" y1="148.2" x2="574.7" y2="142.4" stroke="#eb6834" stroke-width="2.4"/>
+<circle cx="574.7" cy="148.2" r="7.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="634.0" y="154.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">second part</text>
+<text x="634.0" y="175.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">dots: read from stored runs</text>
+<text x="634.0" y="196.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">line: slope calculated before,</text>
+<text x="634.0" y="217.0" font-size="14" fill="#eb6834" text-anchor="start" font-weight="normal">five waves in step</text>
+<text x="634.0" y="238.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<text x="634.0" y="259.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">dashed: if it turned only as</text>
+<text x="634.0" y="280.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">fast as the first part</text>
+<text x="634.0" y="301.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal"></text>
+<text x="634.0" y="322.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">first part</text>
+<text x="634.0" y="343.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">three waves in step, derived</text>
+<text x="16.0" y="560.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/inner_conv/data/ladder_law_fixed_unmixed.csv (second part), ladder_law_resonance.csv (first part)</text>
+<text x="16.0" y="544.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="544.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">only the slopes are calculated; the height of each line is fitted. Bars: four ways to fit the second part</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="560" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

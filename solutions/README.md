@@ -195,3 +195,9 @@ The center of each solution at infinite D is a curve; its steepest slope against
 Size of the part that starts near the center, infinite D, with the error of finite order taken out: 2.63 times the number of the solution within 3 percent from 8 to 50 (free power 1.01 +- 0.03). As read at finite order the power was 1.18. Found in the data, not derived. Solution 75 was forecast and then met within 1 percent; 100 is still a forecast.
 
 ![S032: The near arm grows in step with the number of the solution](S032-near-arm-grows-in-step.svg)
+
+## S033 The far arm is built from resonances, and the second one turns as fast as calculated
+
+Infinite D. ln of the factor of the far part in powers of alpha^2: the first order turns by ln(4/3) = 0.288 per unit of omega (three waves, derived before). The second order, read from held solves at omega 8, 12, 16 and 20, turns by 0.536; calculated before for five waves in resonance: 0.5525. Only the slopes are calculated.
+
+![S033: The far arm is built from resonances, and the second one turns as fast as calculated](S033-far-arm-built-from-resonances.svg)
