@@ -261,3 +261,9 @@ Blue is the size of the small part that ends a rest, red what a wave would keep 
 The rate of the field at the center is the wave times the clock there. In all 79 states with a second burst the clock makes 96 percent or more of the rise. In solution 1 the clock climbs on into the next reversal. The split holds for one choice of time. Why the clock climbs is open.
 
 ![F043: The second burst at the center is made by its clock, not by a stronger wave](F043-clock-makes-the-second-burst.svg)
+
+## F044 The center runs nearly the same course in every solution, only stretched to the length of the echo
+
+The rate of the field at the center between two reversals depends nearly on the share of half a period alone, at D 4. So the center changes more slowly in a longer echo. With the courses of two solutions carried on, the condition of the closed loop gives the next one: h of solutions 5 and 6 within 0.04 and 0.06 percent. Carrying on the step of h itself does it within 0.05 and 0.12 percent.
+
+![F044: The center runs nearly the same course in every solution, only stretched to the length of the echo](F044-center-runs-one-stretched-course.svg)
