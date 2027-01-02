@@ -381,3 +381,9 @@ Growth of a small error over half a period. Lines: integral over the solved half
 Local power of 1/(D - 3) in the growth of a small error per half period, between neighboring solved D. Solution 2: 3.21 near D 3.38, 2.96 at 3.25, 2.79 at 3.19, 2.62 at 3.14. Solution 3: 5.12 at 3.39, 4.54 at 3.25 (one grid at 3.2). Solution 1: 1.00 to 1.02. The guess that solution k has the power 2k - 1 is refuted for solutions 2 and 3. Solution 2's half period has its largest value, 4.561, near D 3.2, so below it only the rate goes on growing. At D 3.0975 two grids still differ by 25 percent in the growth; that point is left out.
 
 ![G063: Not 1, 3, 5, 7: the powers pass through these numbers and go on falling](G063-powers-pass-through-odd-numbers.svg)
+
+## G064 One formula for the growth of an error: what it leaves over is one number per dimension, for solutions 3 to 6
+
+Measured growth of the fastest mode over half a period h, ln G, less the integral of n/2 + sqrt(n (8 - n)(F^2 - 1))/2 over the half period, n = D - 2, F the solved rate of the center. The rate is the point where the two waves of a disturbance far from a center of constant rate meet, derived by hand. Left as it is, right with + (3/2) ln h, the weakening that belongs to such a point. For 29 points of solutions 3 to 6 from D 4.2 to 7 one cubic in D holds with rms 0.011, largest 0.031; the best power is 1.53. Eight changed formulas give rms 0.07 to 0.9. The remaining number, -2.94 at D 4.2 to -2.33 at 7, has no formula. Below D 4 the solutions part.
+
+![G064: One formula for the growth of an error: what it leaves over is one number per dimension, for solutions 3 to 6](G064-one-formula-for-the-growth.svg)
