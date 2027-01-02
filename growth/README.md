@@ -393,3 +393,9 @@ Measured growth of the fastest mode over half a period h, ln G, less the integra
 The number C(D) that the formula of G064 leaves over. Eight growth rates were forecast with C kept level above D 7 and then computed without knowledge of the forecast. Solution 7: ln G 32.322, 24.650, 19.789 at D 5, 6, 7 for 32.34, 24.67, 19.80. At D 8 solutions 4, 5, 6 give one number, -2.154, -2.157, -2.151, but 0.16 above the level line, at D 9 -1.85 and -1.79, 0.5 above. So one number per dimension holds to D 8 and how it goes on with D was forecast wrong.
 
 ![G065: Tested blind: solution 7 lands on the curve, and beyond seven dimensions the curve bends up](G065-growth-formula-tested-blind.svg)
+
+## G066 Near three dimensions an error of solution 1 grows in a burst, from six dimensions up almost evenly
+
+The growing mode of solution 1 is followed through half a period in 40 pieces. The pieces with the most gain that hold half of the logarithm of the growth take 0.20 of the half period at D 3.1, 0.25 at 3.5, 0.30 at 4, 0.45 at 6 and 0.47 at 10, in the largest-value norm; in the other norm 0.25 to 0.33 at low D. The rule growth = 100/(D - 3) holds for the whole only, no part of the half period carries it, and the speed at the center does not mark where the growth sits. Where the growth sits depends on the norm, the total does not.
+
+![G066: Near three dimensions an error of solution 1 grows in a burst, from six dimensions up almost evenly](G066-error-grows-in-a-burst.svg)
