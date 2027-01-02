@@ -303,3 +303,9 @@ The time from a flip to the end of the collapse, on the center's clock and in le
 Counted toward one common end, the speed of the center after a flip is the same course in every solution. Each solution leaves it at a time that grows by half the growth of its wait, at D 4 to 7. So the first part of a wait belongs to the flip before it and the rest to the one that follows. The curves at D 4 are good to about 4 percent.
 
 ![F050: After every flip all solutions run the same course, and leave it one by one](F050-one-course-after-every-flip.svg)
+
+## F051 What takes a solution off the common course builds up at nearly the same pace in every dimension
+
+The difference of a solution from the common course after a flip (F050) grows like C e^(2x - h), x the time and h half an echo, with one number C for all solutions of a dimension. Free slopes are 1.8 to 2.2 at D 5, 6 and 7 and 2.4 to 2.5 at D 4. The part of the field that grows on the light cone has another pace, 1.5 to 2.9. So something builds up, but seen from the center it is not that part at its own pace. No reason for the 2 is known.
+
+![F051: What takes a solution off the common course builds up at nearly the same pace in every dimension](F051-build-up-off-the-common-course.svg)
