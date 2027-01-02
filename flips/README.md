@@ -426,6 +426,6 @@ The speed is taken as coth of a straight line in time. Its slope, its place and 
 
 ## F071 During a wait the center never turns by more than one flip does
 
-The center's speed F is written as coth of an angle. Its growth during a wait, read from 15 to 60 percent of it and carried over the whole wait, stays below the angle w = 2 arcoth of the root of D - 1 of one exact flip, at all 404 solved points of solutions 2 to 11. The largest share grows with the solution: 80, 87, 91 and 95 percent for solutions 4 to 7. Seen in the numbers, not derived. That the share is the same at every D was forecast and is wrong.
+Withdrawn on the day it was made. The angle by which the center would turn in a whole wait was read from 15 to 60 percent of it. Read from 10 to 50 percent, 93 of 374 points lie above the angle of one flip, by up to 21 percent. The angle that the center really turns from 15 percent of a wait on is at most 0.47 of a flip's. So there is no bound of one flip, and no limit of one flip for high solutions. **Status: withdrawn: the bound depends on the part of the wait that is read.**
 
 ![F071: During a wait the center never turns by more than one flip does](F071-center-turns-less-than-one-flip.svg)
