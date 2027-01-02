@@ -363,3 +363,9 @@ Solution 1. Blue: growth of a small error per half period, e^(Delta/(2 gamma)), 
 Local power of 1/(D - 3) in the growth of a small error per half period, e^(Delta/(2 gamma)), of solution 1, read from stretches of three widths. It is 0.992 at the lowest D, 0.976 near 3.0013, 1.000 near 3.1 and 1.01 near 4. The period has its minimum at D 3.0011. So the constant falls from 101 to 89 and levels off. Whether the power is 1 in the limit is not shown.
 
 ![G060: The power stays within 3 % of 1 from D = 3.00001 to 5, and it is lowest where the echo is shortest](G060-power-stays-close-to-one.svg)
+
+## G061 The margin before a black hole is not the reason: near three dimensions it shrinks faster than errors grow
+
+Test of an idea for the rule growth = 100/(D - 3) in solution 1: an error counts against the margin to a horizon, 1 less the largest 2m/r^(D-3) inside the past light cone. Growth times margin is 51.6, 44.4, 35.2, 26.7, 18.0, 13.2, 10.7 at D 3.5, 3.2, 3.1, 3.05, 3.02, 3.01, 3.006, forecast 51 +- 4. Growth times (D - 3) stays at 98.7 to 101.1. The margin over D - 3 falls from 0.51 to 0.11. The idea is refuted. Margins from two programs and two grids. Below 3.006 the margin is not resolved.
+
+![G061: The margin before a black hole is not the reason: near three dimensions it shrinks faster than errors grow](G061-margin-is-not-the-reason.svg)

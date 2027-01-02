@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="604" viewBox="0 0 1120 604" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1120" height="604" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The margin before a black hole is not the reason: near three dimensions it shrinks faster than errors grow</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solution 1. If a margin is the reason, growth of an error times this margin stays at the same height.</text>
+<line x1="90.0" y1="492.0" x2="730.0" y2="492.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="497.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0 %</text>
+<line x1="90.0" y1="412.8" x2="730.0" y2="412.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="417.8" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">25 %</text>
+<line x1="90.0" y1="333.7" x2="730.0" y2="333.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="338.7" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">50 %</text>
+<line x1="90.0" y1="254.5" x2="730.0" y2="254.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="259.5" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">75 %</text>
+<line x1="90.0" y1="175.3" x2="730.0" y2="175.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="180.3" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">100 %</text>
+<text x="170.0" y="516.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">3.01</text>
+<text x="297.2" y="516.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">3.03</text>
+<text x="436.7" y="516.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">3.1</text>
+<text x="563.9" y="516.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">3.3</text>
+<text x="703.3" y="516.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">4</text>
+<text x="410.0" y="542.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">dimension D</text>
+<text x="90.0" y="102.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">growth × margin, against its value at D = 3.5</text>
+<polyline points="115.0,182.6 170.0,180.0 250.3,177.1 356.4,175.6 436.7,175.6 516.9,175.5 597.1,175.2 597.2,175.2 623.1,175.3 703.3,178.1" fill="none" stroke="#eb6834" stroke-width="2.5"/>
+<circle cx="115.0" cy="182.6" r="8" fill="#eb6834"/>
+<circle cx="170.0" cy="180.0" r="8" fill="#eb6834"/>
+<circle cx="250.3" cy="177.1" r="8" fill="#eb6834"/>
+<circle cx="356.4" cy="175.6" r="8" fill="#eb6834"/>
+<circle cx="436.7" cy="175.6" r="8" fill="#eb6834"/>
+<circle cx="516.9" cy="175.5" r="8" fill="#eb6834"/>
+<circle cx="597.1" cy="175.2" r="8" fill="#eb6834"/>
+<circle cx="597.2" cy="175.2" r="8" fill="#eb6834"/>
+<circle cx="623.1" cy="175.3" r="8" fill="#eb6834"/>
+<circle cx="703.3" cy="178.1" r="8" fill="#eb6834"/>
+<polyline points="115.0,426.5 170.0,410.8 250.3,381.6 356.4,328.2 436.7,276.0 516.9,219.5 597.1,179.3 597.2,179.2 623.1,175.3 703.3,204.8" fill="none" stroke="#2a78d6" stroke-width="2.5"/>
+<circle cx="115.0" cy="426.5" r="8" fill="#2a78d6"/>
+<circle cx="170.0" cy="410.8" r="8" fill="#2a78d6"/>
+<circle cx="250.3" cy="381.6" r="8" fill="#2a78d6"/>
+<circle cx="356.4" cy="328.2" r="8" fill="#2a78d6"/>
+<circle cx="436.7" cy="276.0" r="8" fill="#2a78d6"/>
+<circle cx="516.9" cy="219.5" r="8" fill="#2a78d6"/>
+<circle cx="597.1" cy="179.3" r="8" fill="#2a78d6"/>
+<circle cx="597.2" cy="179.2" r="8" fill="#2a78d6"/>
+<circle cx="623.1" cy="175.3" r="8" fill="#2a78d6"/>
+<circle cx="703.3" cy="204.8" r="8" fill="#2a78d6"/>
+<text x="760.0" y="173.3" font-size="16" fill="#eb6834" text-anchor="start" font-weight="normal">with the distance D − 3</text>
+<text x="760.0" y="193.3" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">stays flat: the rule holds</text>
+<text x="760.0" y="295.7" font-size="16" fill="#2a78d6" text-anchor="start" font-weight="normal">with the real margin</text>
+<text x="760.0" y="315.7" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">before a black hole forms:</text>
+<text x="760.0" y="333.7" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">falls to a fifth</text>
+<text x="16.0" y="592.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Margin: 1 less the largest 2m/r^(D−3) inside the light cone, two programs. Branch wip/i1326-lowgrow, growth_to_three_margin.csv</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="592" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
