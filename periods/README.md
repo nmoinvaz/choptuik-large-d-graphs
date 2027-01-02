@@ -153,3 +153,9 @@ The step from solution 6 to 7 was forecast as 1.9161 at D 6 and 1.3793 at D 7, a
 At D 6 and 7 the step of the period closes in on 16 arcoth sqrt(D - 1)/(D - 2), which is derived with a gap and has no fitted number: 0.4 to 0.5 percent below it from solution 6 to 7. At D 4 and 5 a formula with one guessed constant is met within 1.2 percent from solution 3 on.
 
 ![P025: From solution to solution the echo gets longer by an amount that settles near a formula](P025-step-settles-near-a-formula.svg)
+
+## P026 Why the solutions lie one above the other: the flips take the same time, only the waiting grows
+
+In four dimensions an echo of solutions 2 to 6 is two flips, which take 3.91 to 3.96 together, and two waits. Only the waits grow from solution to solution. Choptuik's solution never finishes a flip and never waits. A wait is the time in which the rate on the light cone is above 0.9 of its full value.
+
+![P026: Why the solutions lie one above the other: the flips take the same time, only the waiting grows](P026-flips-stay-waiting-grows.svg)
