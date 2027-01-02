@@ -238,11 +238,11 @@ Every solution from 2 on loses its rest at some D, a higher one later. Where it 
 
 ![F039: Higher solutions keep their wait up to higher dimensions](F039-where-each-wait-ends.svg)
 
-## F040 Why the center bursts twice close to D = 3: gravity turns the wave back
+## F040 What the wave of the second burst is made of: mostly what gravity turned back
 
-The second burst is built by gravity in the inner half, mostly by turning the wave that just left the center back to it. It is no light from the light cone. Only solutions 2 and 3 have it. Why not 1 and 4 is open.
+Gravity in the inner half builds the wave that reaches the center, mostly by turning the wave that just left back to it. It is no light from the light cone. This is what the wave is made of and not why there is a burst: solution 1 has nearly the same wave and no second burst, see F043.
 
-![F040: Why the center bursts twice close to D = 3: gravity turns the wave back](F040-gravity-turns-the-wave-back.svg)
+![F040: What the wave of the second burst is made of: mostly what gravity turned back](F040-gravity-turns-the-wave-back.svg)
 
 ## F041 Why solution 1 has no wait: its two flips cross before full speed
 
@@ -255,3 +255,9 @@ Two of Kol's exact flips at the distance of solution 1's cross at 86 percent of 
 Blue is the size of the small part that ends a rest, red what a wave would keep behind the wall, with nothing fitted. At D 4 they agree within a factor 1.8, but the factor from solution to solution agrees only near D 4.4. So the wall does not set the length of a rest.
 
 ![F042: The nuclear-decay idea fits our dimension and fails in the others](F042-nuclear-decay-fits-only-here.svg)
+
+## F043 The second burst at the center is made by its clock, not by a stronger wave
+
+The rate of the field at the center is the wave times the clock there. In all 79 states with a second burst the clock makes 96 percent or more of the rise. In solution 1 the clock climbs on into the next reversal. The split holds for one choice of time. Why the clock climbs is open.
+
+![F043: The second burst at the center is made by its clock, not by a stronger wave](F043-clock-makes-the-second-burst.svg)

@@ -195,3 +195,9 @@ The core's wave at the end of a rest over the tails of the later reversals. With
 The core's wave over the tails of the later reversals, with the loss at the reversals taken at each moment. At D 4 it is 0.74, 0.82, 0.87, 0.92 for solutions 3 to 6, its phase within 0.016 of a turn. But 1 is no limit: solution 6 passes it. So a part that depends on D and on the solution is missing in the calculation.
 
 ![P032: The center's wave comes back with 0.7 to 1.1 of the strength that a closed loop needs](P032-strength-of-the-closed-loop.svg)
+
+## P033 The loop closes: calculated from the center, the returning wave has the right strength and direction
+
+The core's wave over the tails of the later reversals at the solutions, D 4 and 4.5. Orange takes the center as steady, blue adds the loss at the later reversals, green the change of the center's rate during a rest. Then the gain is 1.02 to 1.05 with no fitted number; at D 5 it is 1.11. The course of the center's rate is taken from the solved solutions, so this is no formula for the period.
+
+![P033: The loop closes: calculated from the center, the returning wave has the right strength and direction](P033-the-loop-closes-at-one.svg)
