@@ -375,3 +375,9 @@ Test of an idea for the rule growth = 100/(D - 3) in solution 1: an error counts
 Growth of a small error over half a period. Lines: integral over the solved half period of the largest growing mode of a center of constant rate F, taken at the solved F(tau), less one number for each D set by solution 4. That number for solutions 4, 5, 6 is -5.84, -6.10, -6.30 at D 4 and -3.33, -3.47, -3.57 at D 7, in ln. One solution more adds 3 to 6 percent less than the integral says. At D 4.5 and 3.5, not used before, the number of solution 4 was forecast as -5.25 and -6.6 and is -5.24 and -6.42. With the mode of D 5 on the courses of D 4 it runs by 3.3, with the second mode by 1.6. Why the loss has its size is open.
 
 ![G062: How fast an error grows follows from the center: a steady center has its own growth, and it adds up along the wait](G062-growth-follows-from-the-center.svg)
+
+## G063 Not 1, 3, 5, 7: the powers pass through these numbers and go on falling
+
+Local power of 1/(D - 3) in the growth of a small error per half period, between neighboring solved D. Solution 2: 3.21 near D 3.38, 2.96 at 3.25, 2.79 at 3.19, 2.62 at 3.14. Solution 3: 5.12 at 3.39, 4.54 at 3.25 (one grid at 3.2). Solution 1: 1.00 to 1.02. The guess that solution k has the power 2k - 1 is refuted for solutions 2 and 3. Solution 2's half period has its largest value, 4.561, near D 3.2, so below it only the rate goes on growing. At D 3.0975 two grids still differ by 25 percent in the growth; that point is left out.
+
+![G063: Not 1, 3, 5, 7: the powers pass through these numbers and go on falling](G063-powers-pass-through-odd-numbers.svg)
