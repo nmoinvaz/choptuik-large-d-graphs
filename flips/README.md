@@ -225,3 +225,9 @@ The spike on the light cone follows the center's second burst by 0.006, 0.003 an
 In four dimensions two exact reversals need 0.5 more than the whole period of solution 1, so there is no room for a rest and the rate reaches 0.82 only. Closer to three dimensions, where 3 and more are missing, the rate rises again and passes 1. Above D 5.3 there is room, yet it does not rest: its reversal there is another one than Kol's.
 
 ![F037: Squeezed a little, solution 1 stays gentle. Squeezed hard, close to three dimensions, it gets intense](F037-squeezed-hard-gets-intense.svg)
+
+## F038 Our collapse in the words of an oscilloscope
+
+Reversal is edge, rest is flat top. Solution 1 makes runt pulses: its pulse width 1.72 is shorter than the rise time 1.97, so it turns at 82 percent of full speed. The time to leave a rest is ln(1/size)/1.464, the same equation as for a flip-flop that leaves its metastable point.
+
+![F038: Our collapse in the words of an oscilloscope](F038-collapse-in-oscilloscope-words.svg)
