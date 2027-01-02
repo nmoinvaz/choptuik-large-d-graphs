@@ -312,6 +312,6 @@ The difference of a solution from the common course after a flip (F050) grows li
 
 ## F052 When the next flip comes is settled as the wait begins, not on the way
 
-An idea from the round table, not a result: on its own clock a solution slides at one pace from early on, so the length of the wait can be read early. Against it: that clock counts to the solution's own end and so holds the length already. It fails for solution 3, in the last third, and at D 5 to 7. **Status: idea.**
+An idea from the round table, not a result: on its own clock a solution slides at one pace from early on, so the length of the wait can be read early. Against it: that clock counts to the solution's own end and so holds the length already. It fails for solution 3, in the last third, and at D 5 to 7.
 
 ![F052: When the next flip comes is settled as the wait begins, not on the way](F052-idea-settled-as-wait-begins.svg)
