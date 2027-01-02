@@ -170,4 +170,4 @@ The part that grows until the field flips starts about 15 times smaller in each 
 
 The part that grows until the next flip is not there in its final size after the last flip. In four dimensions contributions up to 24 times larger come and nearly cancel, more so in higher solutions, and one unit of time after the light from the center's flip has arrived it is within 11 percent of its final size in solutions 3 to 6. Whether the light or a fixed share of the wait sets this moment is not separated. One dimension, one table.
 
-![F028: What ends a wait is the small remainder of waves that nearly cancel](F028-what-ends-a-wait-is-a-remainder.svg)
+![F028: What ends a wait is the small remainder of waves that nearly cancel](F028-wait-ends-by-a-remainder.svg)
