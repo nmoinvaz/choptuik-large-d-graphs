@@ -435,3 +435,9 @@ Withdrawn on the day it was made. The angle by which the center would turn in a 
 Waits from the dimension alone, from two conditions for a smooth light cone. For solutions 4 to 6 the typical miss falls from 2.9 to 0.8 percent; on the seven of them that were never compared before, from 4.2 to 1.0. Choices made after values had been seen move the waits by up to 1.6 percent. The derivation is formal, a second program is at work. It holds from D 3.15 to 4.9 and does not give the rise before the next flip.
 
 ![F072: Letting the center slow down brings the calculated waits close to the true ones](F072-waits-with-a-slowing-center.svg)
+
+## F073 The slowing of the center explains why the steps drift away toward three dimensions
+
+Miss of the formula for the added wait at 33 steps. With the slowing that the solved centers have, which grows from solution to solution, the typical miss falls from 1.64 to 0.64 percent and the drift toward D 3 is gone. Read over three other parts of the wait it is 0.58 to 0.78. This gives the reason for F067 and is no forecast of steps, since the slowing is taken from solved solutions. A first version that held the slowing fixed missed its bar.
+
+![F073: The slowing of the center explains why the steps drift away toward three dimensions](F073-slowing-mends-the-steps.svg)
