@@ -192,7 +192,7 @@ The center of each solution at infinite D is a curve; its steepest slope against
 
 ## S032 The near arm grows in step with the number of the solution
 
-Size of the part that starts near the center, infinite D, with the error of finite order taken out: 2.63 times the number of the solution within 3 percent from 8 to 50 (free power 1.01 +- 0.03). As read at finite order the power was 1.18. Found in the data, not derived. Solution 75 was forecast and then met within 1 percent; 100 is still a forecast.
+Size of the part that starts near the center, infinite D, with the derived error of finite order taken out: 3.39 times the number of the solution within 3.5 percent from 8 to 100 (free power 1.01). Solutions 75 and 100 were forecast before they were read, 100 to 1.7 percent. Found in the data, not derived.
 
 ![S032: The near arm grows in step with the number of the solution](S032-near-arm-grows-in-step.svg)
 
