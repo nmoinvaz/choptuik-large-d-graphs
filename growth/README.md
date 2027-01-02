@@ -339,3 +339,9 @@ The half-turn rule, with its curves read from solutions 4 to 6 at the same D, gi
 Growth rate of the slowest pair of modes of a test field at D = infinity: 0.207 at solution 2, 0.0008 at 21, -0.0025 at 22, -0.0196 at 28. Forecasts written before hit within 0.0021. The solution's own rates are larger by exactly 2, so its count 2k - 1 stays.
 
 ![G056: From solution 22 on, the slowest mode of a weak extra field decays instead of growing](G056-slowest-mode-turns-to-decay.svg)
+
+## G057 Why solution 1 is easy to find: in one wait a small error grows 100 times, in solution 6 ten million billion times
+
+Growth of a small error over half a period, e^(rate x half period), with the rate of the fastest growing mode. At D 4 it is 10 to the 2.0, 4.8, 7.6, 10.5, 13.3 and 16.2 for solutions 1 to 6, about 700 times more with each solution. It falls with the dimension and rises below D 4, since the waits get shorter or longer while the rate hardly changes. In solution 6 at D 4 a rounding error in double precision grows to order one within one wait.
+
+![G057: Why solution 1 is easy to find: in one wait a small error grows 100 times, in solution 6 ten million billion times](G057-why-solution-one-is-easy.svg)
