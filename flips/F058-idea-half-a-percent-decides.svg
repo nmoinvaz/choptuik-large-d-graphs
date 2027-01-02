@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="692" viewBox="0 0 1120 692" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="1120" height="692" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Half a percent of the last flip decides when the next one comes: the space around the center amplifies it</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">D = 4. Left: the field at the moment of a flip. Right: how fast a small change grows at a center that moves at a steady speed.</text>
+<text x="86.0" y="112.0" font-size="17" fill="#0b0b0b" text-anchor="start" font-weight="normal">how far solutions 3 and 4 differ on the last flip</text>
+<rect x="86.0" y="128" width="361.3" height="400" fill="#2294a8" opacity="0.14"/>
+<line x1="86.0" y1="528.0" x2="516.0" y2="528.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="533.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">-2 %</text>
+<line x1="86.0" y1="428.0" x2="516.0" y2="428.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="433.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">-1 %</text>
+<line x1="86.0" y1="328.0" x2="516.0" y2="328.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="333.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0</text>
+<line x1="86.0" y1="228.0" x2="516.0" y2="228.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="233.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">+1 %</text>
+<line x1="86.0" y1="128.0" x2="516.0" y2="128.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="76.0" y="133.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">+2 %</text>
+<text x="129.0" y="552.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">0</text>
+<text x="215.0" y="552.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">1</text>
+<text x="301.0" y="552.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">2</text>
+<text x="387.0" y="552.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">3</text>
+<text x="473.0" y="552.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">4</text>
+<text x="301.0" y="578.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">distance from the center: ln(r / size of the flip)</text>
+<polyline points="86.0,319.9 87.1,320.1 88.2,320.2 89.2,320.4 90.3,320.6 91.4,320.7 92.5,320.9 93.5,321.1 94.6,321.3 95.7,321.5 96.8,321.7 97.8,321.8 98.9,322.0 100.0,322.2 101.0,322.4 102.1,322.6 103.2,322.8 104.3,323.0 105.3,323.2 106.4,323.4 107.5,323.7 108.6,323.9 109.7,324.1 110.7,324.3 111.8,324.5 112.9,324.6 114.0,324.8 115.0,325.0 116.1,325.2 117.2,325.4 118.2,325.6 119.3,325.7 120.4,325.9 121.5,326.1 122.6,326.2 123.6,326.4 124.7,326.5 125.8,326.6 126.9,326.7 127.9,326.9 129.0,326.9 130.1,327.0 131.2,327.1 132.2,327.2 133.3,327.2 134.4,327.3 135.4,327.3 136.5,327.3 137.6,327.3 138.7,327.3 139.8,327.2 140.8,327.2 141.9,327.1 143.0,327.0 144.1,326.9 145.1,326.8 146.2,326.6 147.3,326.4 148.4,326.2 149.4,326.0 150.5,325.8 151.6,325.5 152.7,325.2 153.7,324.9 154.8,324.6 155.9,324.2 157.0,323.8 158.0,323.4 159.1,322.9 160.2,322.4 161.2,322.0 162.3,321.4 163.4,320.9 164.5,320.3 165.6,319.7 166.6,319.0 167.7,318.4 168.8,317.7 169.9,317.0 170.9,316.2 172.0,315.5 173.1,314.7 174.2,313.9 175.2,313.1 176.3,312.2 177.4,311.4 178.4,310.5 179.5,309.6 180.6,308.8 181.7,307.9 182.8,307.0 183.8,306.1 184.9,305.2 186.0,304.3 187.1,303.4 188.1,302.5 189.2,301.7 190.3,300.9 191.3,300.0 192.4,299.3 193.5,298.6 194.6,297.9 195.7,297.2 196.7,296.6 197.8,296.1 198.9,295.5 200.0,295.2 201.0,294.8 202.1,294.4 203.2,294.5 204.2,293.9 205.3,294.2 206.4,294.3 207.5,294.3 208.6,294.6 209.6,295.0 210.7,295.4 211.8,295.9 212.8,296.6 213.9,297.3 215.0,298.2 216.1,299.1 217.2,300.2 218.2,301.4 219.3,302.7 220.4,304.0 221.5,305.5 222.5,307.1 223.6,308.7 224.7,310.5 225.8,312.3 226.8,314.2 227.9,316.2 229.0,318.2 230.1,320.4 231.1,322.5 232.2,324.7 233.3,327.0 234.3,329.2 235.4,331.6 236.5,333.9 237.6,336.2 238.7,338.6 239.7,340.9 240.8,343.3 241.9,345.6 243.0,347.9 244.0,350.2 245.1,352.5 246.2,354.7 247.2,356.9 248.3,359.1 249.4,361.1 250.5,363.2 251.6,365.2 252.6,367.1 253.7,368.9 254.8,370.7 255.8,372.4 256.9,374.0 258.0,375.5 259.1,377.0 260.1,378.4 261.2,379.7 262.3,380.9 263.4,382.0 264.5,383.0 265.5,384.0 266.6,384.8 267.7,385.6 268.8,386.2 269.8,386.8 270.9,387.3 272.0,387.7 273.1,388.0 274.1,388.2 275.2,388.4 276.3,388.4 277.4,388.4 278.4,388.3 279.5,388.1 280.6,387.8 281.6,387.4 282.7,386.9 283.8,386.4 284.9,385.8 286.0,385.1 287.0,384.4 288.1,383.6 289.2,382.7 290.2,381.7 291.3,380.7 292.4,379.6 293.5,378.5 294.6,377.3 295.6,376.1 296.7,374.7 297.8,373.4 298.9,372.0 299.9,370.5 301.0,369.0 302.1,367.4 303.2,365.8 304.2,364.2 305.3,362.5 306.4,360.8 307.4,359.0 308.5,357.3 309.6,355.5 310.7,353.7 311.8,351.9 312.8,350.0 313.9,348.0 315.0,346.1 316.1,344.2 317.1,342.3 318.2,340.3 319.3,338.4 320.4,336.4 321.4,334.5 322.5,332.5 323.6,330.5 324.7,328.6 325.7,326.6 326.8,324.7 327.9,322.7 328.9,320.8 330.0,318.9 331.1,317.0 332.2,315.1 333.2,313.3 334.3,311.5 335.4,309.7 336.5,307.9 337.6,306.2 338.6,304.5 339.7,302.8 340.8,301.2 341.9,299.6 342.9,298.1 344.0,296.6 345.1,295.1 346.2,293.7 347.2,292.4 348.3,291.1 349.4,289.8 350.4,288.7 351.5,287.5 352.6,286.5 353.7,285.5 354.8,284.5 355.8,283.7 356.9,282.9 358.0,282.1 359.1,281.4 360.1,280.9 361.2,280.3 362.3,279.9 363.4,279.5 364.4,279.2 365.5,279.0 366.6,278.8 367.7,278.7 368.7,278.7 369.8,278.8 370.9,279.0 371.9,279.2 373.0,279.5 374.1,279.9 375.2,280.3 376.2,280.9 377.3,281.5 378.4,282.2 379.5,282.9 380.6,283.7 381.6,284.6 382.7,285.6 383.8,286.6 384.9,287.7 385.9,288.9 387.0,290.1 388.1,291.4 389.2,292.7 390.2,294.1 391.3,295.6 392.4,297.1 393.4,298.6 394.5,300.2 395.6,301.8 396.7,303.5 397.8,305.2 398.8,306.9 399.9,308.7 401.0,310.5 402.1,312.3 403.1,314.1 404.2,316.0 405.3,317.8 406.4,319.7 407.4,321.6 408.5,323.5 409.6,325.3 410.7,327.2 411.7,329.1 412.8,331.0 413.9,332.8 414.9,334.7 416.0,336.5 417.1,338.3 418.2,340.1 419.2,341.8 420.3,343.6 421.4,345.3 422.5,347.0 423.6,348.6 424.6,350.3 425.7,351.9 426.8,353.5 427.9,355.0 428.9,356.6 430.0,358.1 431.1,359.6 432.2,361.0 433.2,362.5 434.3,363.9 435.4,365.4 436.4,366.8 437.5,368.2 438.6,369.6 439.7,371.1 440.8,372.6 441.8,374.1 442.9,375.6 444.0,377.2 445.1,378.8 446.1,380.5 447.2,382.3 448.3,384.1 449.4,386.1 450.4,388.2 451.5,390.4 452.6,392.8 453.7,395.3 454.7,398.0 455.8,400.9 456.9,404.1 457.9,407.4 459.0,411.1 460.1,415.0 461.2,419.3 462.2,423.8 463.3,428.8 464.4,434.1 465.5,439.9 466.6,446.1 467.6,452.8 468.7,460.0 469.8,467.7 470.9,476.1 471.9,485.0 473.0,494.6" fill="none" stroke="#0b0b0b" stroke-width="4" stroke-linejoin="round"/>
+<line x1="368.8" y1="128.0" x2="368.8" y2="528.0" stroke="#2a78d6" stroke-width="3"/>
+<text x="360.8" y="158.0" font-size="15" fill="#2a78d6" text-anchor="end" font-weight="normal">solution 3</text>
+<line x1="447.3" y1="128.0" x2="447.3" y2="528.0" stroke="#2294a8" stroke-width="3"/>
+<text x="439.3" y="158.0" font-size="15" fill="#2294a8" text-anchor="end" font-weight="normal">solution 4</text>
+<text x="360.8" y="178.0" font-size="14" fill="#2a78d6" text-anchor="end" font-weight="normal">reads to here</text>
+<text x="439.3" y="178.0" font-size="14" fill="#2294a8" text-anchor="end" font-weight="normal">to here</text>
+<text x="219.3" y="432.0" font-size="16" fill="#0b0b0b" text-anchor="middle" font-weight="normal">largest difference 0.6 %</text>
+<line x1="279.5" y1="416.0" x2="279.5" y2="394.0" stroke="#0b0b0b" stroke-width="2"/>
+<text x="92.9" y="470.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">Light from the shaded part reaches</text>
+<text x="92.9" y="489.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">the center before its next flip.</text>
+<text x="92.9" y="508.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">Nothing farther out can change it.</text>
+<text x="640.0" y="112.0" font-size="17" fill="#0b0b0b" text-anchor="start" font-weight="normal">how fast a small change grows, per unit of time</text>
+<line x1="640.0" y1="528.0" x2="1070.0" y2="528.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="630.0" y="533.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">1</text>
+<line x1="640.0" y1="428.0" x2="1070.0" y2="428.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="630.0" y="433.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">2</text>
+<line x1="640.0" y1="328.0" x2="1070.0" y2="328.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="630.0" y="333.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">3</text>
+<line x1="640.0" y1="228.0" x2="1070.0" y2="228.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="630.0" y="233.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">4</text>
+<line x1="640.0" y1="128.0" x2="1070.0" y2="128.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="630.0" y="133.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">5</text>
+<text x="693.8" y="552.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">2</text>
+<text x="801.2" y="552.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">3</text>
+<text x="908.8" y="552.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">4</text>
+<text x="1016.2" y="552.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">5</text>
+<text x="855.0" y="578.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">time since the small change, in ln(time left)</text>
+<polyline points="650.8,321.8 653.3,320.4 655.8,319.1 658.3,317.8 660.9,316.5 663.4,315.3 665.9,314.1 668.5,313.0 671.0,311.9 673.5,310.8 676.0,309.7 678.6,308.7 681.1,307.7 683.6,306.7 686.2,305.7 688.7,304.8 691.2,303.9 693.8,303.0 696.3,302.1 698.8,301.3 701.3,300.4 703.9,299.6 706.4,298.8 708.9,298.1 711.5,297.3 714.0,296.5 716.5,295.8 719.0,295.1 721.6,294.4 724.1,293.7 726.6,293.1 729.2,292.4 731.7,291.8 734.2,291.1 736.8,290.5 739.3,289.9 741.8,289.3 744.3,288.7 746.9,288.1 749.4,287.6 751.9,287.0 754.5,286.5 757.0,286.0 759.5,285.4 762.0,284.9 764.6,284.4 767.1,283.9 769.6,283.4 772.2,283.0 774.7,282.5 777.2,282.0 779.8,281.6 782.3,281.1 784.8,280.7 787.3,280.3 789.9,279.8 792.4,279.4 794.9,279.0 797.5,278.6 800.0,278.2 802.5,277.8 805.0,277.4 807.6,277.0 810.1,276.7 812.6,276.3 815.2,275.9 817.7,275.6 820.2,275.2 822.8,274.9 825.3,274.5 827.8,274.2 830.3,273.9 832.9,273.5 835.4,273.2 837.9,272.9 840.5,272.6 843.0,272.3 845.5,272.0 848.0,271.7 850.6,271.4 853.1,271.1 855.6,270.8 858.2,270.5 860.7,270.2 863.2,269.9 865.8,269.7 868.3,269.4 870.8,269.1 873.3,268.9 875.9,268.6 878.4,268.3 880.9,268.1 883.5,267.8 886.0,267.6 888.5,267.4 891.0,267.1 893.6,266.9 896.1,266.6 898.6,266.4 901.2,266.2 903.7,265.9 906.2,265.7 908.8,265.5 911.3,265.3 913.8,265.1 916.3,264.8 918.9,264.6 921.4,264.4 923.9,264.2 926.5,264.0 929.0,263.8 931.5,263.6 934.0,263.4 936.6,263.2 939.1,263.0 941.6,262.8 944.2,262.6 946.7,262.5 949.2,262.3 951.8,262.1" fill="none" stroke="#eb6834" stroke-width="3"/>
+<line x1="640" y1="428.0" x2="1070" y2="428.0" stroke="#eb6834" stroke-width="2" stroke-dasharray="3 7"/>
+<circle cx="653.4" cy="374.9" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="680.3" cy="334.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="707.2" cy="324.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="734.1" cy="311.7" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="760.9" cy="296.8" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="787.8" cy="284.2" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="814.7" cy="275.4" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="841.6" cy="268.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="868.4" cy="263.2" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="895.3" cy="258.9" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="922.2" cy="255.4" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="787.8" cy="200.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="814.7" cy="223.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="841.6" cy="238.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="868.4" cy="247.1" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="895.3" cy="250.1" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="922.2" cy="250.2" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="680.3" cy="210.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="707.2" cy="257.2" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="734.1" cy="311.8" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="760.9" cy="342.3" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="787.8" cy="335.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="814.7" cy="307.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="841.6" cy="285.5" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="868.4" cy="275.6" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="895.3" cy="269.4" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="922.2" cy="264.2" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="650.8,428.1 654.2,426.2 657.7,424.5 661.2,422.7 664.7,421.1 668.1,419.5 671.6,418.0 675.1,416.5 678.6,415.0 682.1,413.7 685.5,412.3 689.0,411.0 692.5,409.8 696.0,408.6 699.4,407.4 702.9,406.3 706.4,405.2 709.9,404.1 713.4,403.1 716.8,402.1 720.3,401.1 723.8,400.2 727.3,399.2 730.7,398.3 734.2,397.5 737.7,396.6 741.2,395.8 744.7,395.0 748.1,394.2 751.6,393.4 755.1,392.7 758.6,392.0 762.0,391.3 765.5,390.6 769.0,389.9 772.5,389.2 776.0,388.6 779.4,388.0 782.9,387.4 786.4,386.8 789.9,386.2 793.3,385.6 796.8,385.0 800.3,384.5 803.8,384.0 807.3,383.4 810.7,382.9 814.2,382.4 817.7,381.9 821.2,381.4 824.6,381.0 828.1,380.5 831.6,380.0 835.1,379.6 838.6,379.2 842.0,378.7 845.5,378.3 849.0,377.9 852.5,377.5 855.9,377.1 859.4,376.7 862.9,376.3 866.4,375.9 869.9,375.6 873.3,375.2 876.8,374.9 880.3,374.5 883.8,374.2 887.2,373.8 890.7,373.5 894.2,373.2 897.7,372.8 901.2,372.5 904.6,372.2 908.1,371.9 911.6,371.6 915.1,371.3 918.6,371.0 922.0,370.7 925.5,370.4 929.0,370.2 932.5,369.9 935.9,369.6 939.4,369.4 942.9,369.1 946.4,368.8 949.9,368.6 953.3,368.3 956.8,368.1 960.3,367.8 963.8,367.6 967.2,367.4 970.7,367.1 974.2,366.9 977.7,366.7 981.2,366.4 984.6,366.2 988.1,366.0 991.6,365.8 995.1,365.6 998.5,365.4 1002.0,365.2 1005.5,365.0 1009.0,364.8 1012.5,364.6 1015.9,364.4 1019.4,364.2 1022.9,364.0 1026.4,363.8 1029.8,363.6 1033.3,363.4 1036.8,363.2 1040.3,363.1 1043.8,362.9 1047.2,362.7 1050.7,362.5 1054.2,362.4 1057.7,362.2 1061.1,362.0 1064.6,361.9" fill="none" stroke="#1baf7a" stroke-width="3"/>
+<line x1="640" y1="478.0" x2="1070" y2="478.0" stroke="#1baf7a" stroke-width="2" stroke-dasharray="3 7"/>
+<circle cx="653.4" cy="502.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="680.3" cy="469.1" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="707.2" cy="396.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="734.1" cy="416.7" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="760.9" cy="399.4" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="787.8" cy="404.0" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="814.7" cy="390.1" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="841.6" cy="385.9" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="868.4" cy="379.2" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="895.3" cy="374.3" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="922.2" cy="370.2" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="949.1" cy="365.9" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="975.9" cy="362.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="1002.8" cy="360.0" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="1029.7" cy="357.6" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="653.4" cy="331.5" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="680.3" cy="371.2" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="707.2" cy="378.1" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="734.1" cy="392.0" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="760.9" cy="401.4" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="787.8" cy="404.1" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="814.7" cy="408.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="841.6" cy="407.7" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="868.4" cy="405.7" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="895.3" cy="397.7" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="922.2" cy="389.9" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="949.1" cy="382.2" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="975.9" cy="375.2" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="1002.8" cy="369.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="1029.7" cy="365.5" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="1056.6" cy="362.2" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="734.1" cy="455.7" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="760.9" cy="248.2" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="787.8" cy="239.6" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="814.7" cy="270.9" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="841.6" cy="285.3" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="868.4" cy="305.6" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="895.3" cy="317.4" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="922.2" cy="329.8" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="949.1" cy="341.1" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="975.9" cy="349.0" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="1002.8" cy="354.5" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="1029.7" cy="357.0" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<circle cx="1056.6" cy="357.5" r="5.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="1064.6" y="261.0" font-size="16" fill="#eb6834" text-anchor="end" font-weight="normal">speed F = 2</text>
+<text x="1064.6" y="348.0" font-size="16" fill="#1baf7a" text-anchor="end" font-weight="normal">F = 1.5</text>
+<text x="1064.6" y="421.0" font-size="13" fill="#eb6834" text-anchor="end" font-weight="normal">a pace equal to F = 2</text>
+<text x="1064.6" y="496.0" font-size="13" fill="#1baf7a" text-anchor="end" font-weight="normal">a pace equal to F = 1.5</text>
+<text x="640.0" y="612.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">dots: computed, three places of the change each</text>
+<text x="640.0" y="632.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">lines: n/2 + sqrt(n(8 - n)(F² - 1))/2 - 3/(2t), n = D - 2, by hand</text>
+<rect x="86" y="594" width="430" height="52" rx="6" fill="none" stroke="#c98500" stroke-width="2"/>
+<text x="98.0" y="614.0" font-size="15" fill="#c98500" text-anchor="start" font-weight="normal">Can turn out wrong: in the solutions a small change</text>
+<text x="98.0" y="634.0" font-size="15" fill="#c98500" text-anchor="start" font-weight="normal">grows at 3.5 (3.0 to 3.7) at D = 6 and at D = 7.</text>
+<text x="16.0" y="680.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Left: solved states of solutions 3 and 4, rate of the field along an outgoing light ray. Right: whole field equations, steady core with a pulse of 1e-8 (center_flow.py)</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="680" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>

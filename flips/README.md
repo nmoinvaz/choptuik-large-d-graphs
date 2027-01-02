@@ -306,7 +306,7 @@ Counted toward one common end, the speed of the center after a flip is the same 
 
 ## F051 What takes a solution off the common course builds up at nearly the same pace in every dimension
 
-The difference of a solution from the common course after a flip (F050) grows like C e^(2x - h), x the time and h half an echo, with one number C for all solutions of a dimension. Free slopes are 1.8 to 2.2 at D 5, 6 and 7 and 2.4 to 2.5 at D 4. The part of the field that grows on the light cone has another pace, 1.5 to 2.9. So something builds up, but seen from the center it is not that part at its own pace. A run of the whole field equations at D 4 finds the same pace, 2.4 to 2.7, in one growing shape. No reason for it is known.
+The difference of a solution from the common course after a flip (F050) grows like C e^(2x - h), x the time and h half an echo, with one number C for all solutions of a dimension. Free slopes are 1.8 to 2.2 at D 5, 6 and 7 and 2.4 to 2.5 at D 4. The part of the field that grows on the light cone has another pace, 1.5 to 2.9. So something builds up, but seen from the center it is not that part at its own pace. A run of the whole field equations at D 4 finds the same pace, 2.4 to 2.7, in one growing shape. A single small change grows faster, at the derived pace of F058; two solutions part more slowly, and why at this pace is open.
 
 ![F051: What takes a solution off the common course builds up at nearly the same pace in every dimension](F051-build-up-off-the-common-course.svg)
 
@@ -345,3 +345,9 @@ A test from the round table: the waits of neighboring solutions grow in nearly e
 The course after a flip and the course before one are common to all solutions and are read from solutions 4 and 5. The loop and the next condition of a smooth field on the light cone fix the middle and the length of the wait. So the waits of higher solutions come out within 0.2 percent, with nothing fitted to them. Equal steps come closer but explain nothing. First numbers, not yet reviewed; the two ends still come from solved solutions.
 
 ![F057: The length of the wait, calculated from a common start, a common end and two conditions](F057-wait-from-two-ends.svg)
+
+## F058 Half a percent of the last flip decides when the next one comes: the space around the center amplifies it
+
+An idea from the round table with a derived part: the space around the center amplifies every small field at the pace n/2 + sqrt(n(8 - n)(F^2 - 1))/2 - 3/(2t), n = D - 2, and the whole field equations meet it within 4 percent on a steady center. The center sees only the inner part of the last flip before the next one, and there solutions 3 and 4 differ by at most 0.6 percent. It does not say why the growing part is missing for just these waits.
+
+![F058: Half a percent of the last flip decides when the next one comes: the space around the center amplifies it](F058-idea-half-a-percent-decides.svg)
