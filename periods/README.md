@@ -225,3 +225,9 @@ The gain of the loop must not depend on the depth at which it is read, so a flat
 Solution 4, read from stored solutions at nine dimensions. The dip shifts to the right and rises evenly with D and crosses 1 near D 4.1. A shift of the start of the center's clock by 0.09 at D 3.5 down to -0.03 at D 5 would put every dip on 1.
 
 ![P037: The dip moves right and up as the dimension grows](P037-dip-moves-right-and-up.svg)
+
+## P038 One shift of the start mends the strength, but not the direction
+
+A shift of the start of the center's clock changes strength and timing together. The shift that puts the strength on 1 takes the miss of the arrow from 0.17 to 0.35 at D 3.5, 0.02 to 0.04 at D 4, 0.07 to 0.02 at D 4.5 and 0.21 to 0.11 at D 5. So one shift of the start is not the whole cause.
+
+![P038: One shift of the start mends the strength, but not the direction](P038-one-shift-is-not-enough.svg)

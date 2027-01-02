@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="646" viewBox="0 0 1120 646" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1120" height="646" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">One shift of the start mends the strength, but not the direction</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solution 4. Each arrow starts at the middle: its length is the strength of the center's wave, its direction the timing. The loop is closed when it lies on the white arrow.</text>
+<text x="50.0" y="137.0" font-size="19" fill="#0b0b0b" text-anchor="start" font-weight="normal">D = 3.5</text>
+<text x="125.0" y="137.0" font-size="15" fill="#52514e" text-anchor="start" font-weight="normal">miss 0.17 before, 0.35 after: worse</text>
+<path d="M50.0 287.0L435.0 287.0" stroke="#0b0b0b" stroke-width="3.5" fill="none"/><path d="M450.0 287.0L435.0 294.0L435.0 280.0Z" fill="#0b0b0b"/>
+<path d="M50.0 287.0L404.1 228.2" stroke="#eb6834" stroke-width="4.5" fill="none"/><path d="M418.9 225.7L405.3 235.1L403.0 221.3Z" fill="#eb6834"/>
+<path d="M50.0 287.0L411.9 155.7" stroke="#2a78d6" stroke-width="4.5" fill="none"/><path d="M426.0 150.6L414.3 162.3L409.5 149.1Z" fill="#2a78d6"/>
+<circle cx="50" cy="287" r="6" fill="#52514e"/>
+<text x="590.0" y="137.0" font-size="19" fill="#0b0b0b" text-anchor="start" font-weight="normal">D = 4</text>
+<text x="665.0" y="137.0" font-size="15" fill="#52514e" text-anchor="start" font-weight="normal">miss 0.02 before, 0.04 after: stays small</text>
+<path d="M590.0 287.0L975.0 287.0" stroke="#0b0b0b" stroke-width="3.5" fill="none"/><path d="M990.0 287.0L975.0 294.0L975.0 280.0Z" fill="#0b0b0b"/>
+<path d="M590.0 287.0L969.4 281.8" stroke="#eb6834" stroke-width="4.5" fill="none"/><path d="M984.4 281.5L969.5 288.8L969.3 274.8Z" fill="#eb6834"/>
+<path d="M590.0 287.0L974.7 272.0" stroke="#2a78d6" stroke-width="4.5" fill="none"/><path d="M989.7 271.4L975.0 279.0L974.4 265.0Z" fill="#2a78d6"/>
+<circle cx="590" cy="287" r="6" fill="#52514e"/>
+<text x="50.0" y="372.0" font-size="19" fill="#0b0b0b" text-anchor="start" font-weight="normal">D = 4.5</text>
+<text x="125.0" y="372.0" font-size="15" fill="#52514e" text-anchor="start" font-weight="normal">miss 0.07 before, 0.02 after: better</text>
+<path d="M50.0 522.0L435.0 522.0" stroke="#0b0b0b" stroke-width="3.5" fill="none"/><path d="M450.0 522.0L435.0 529.0L435.0 515.0Z" fill="#0b0b0b"/>
+<path d="M50.0 522.0L446.6 497.5" stroke="#eb6834" stroke-width="4.5" fill="none"/><path d="M461.6 496.6L447.1 504.5L446.2 490.6Z" fill="#eb6834"/>
+<path d="M50.0 522.0L434.9 514.0" stroke="#2a78d6" stroke-width="4.5" fill="none"/><path d="M449.9 513.7L435.1 521.0L434.8 507.0Z" fill="#2a78d6"/>
+<circle cx="50" cy="522" r="6" fill="#52514e"/>
+<text x="590.0" y="372.0" font-size="19" fill="#0b0b0b" text-anchor="start" font-weight="normal">D = 5</text>
+<text x="665.0" y="372.0" font-size="15" fill="#52514e" text-anchor="start" font-weight="normal">miss 0.21 before, 0.11 after: half is left</text>
+<path d="M590.0 522.0L975.0 522.0" stroke="#0b0b0b" stroke-width="3.5" fill="none"/><path d="M990.0 522.0L975.0 529.0L975.0 515.0Z" fill="#0b0b0b"/>
+<path d="M590.0 522.0L998.0 443.9" stroke="#eb6834" stroke-width="4.5" fill="none"/><path d="M1012.7 441.1L999.3 450.8L996.7 437.0Z" fill="#eb6834"/>
+<path d="M590.0 522.0L972.9 481.4" stroke="#2a78d6" stroke-width="4.5" fill="none"/><path d="M987.8 479.9L973.6 488.4L972.1 474.5Z" fill="#2a78d6"/>
+<circle cx="590" cy="522" r="6" fill="#52514e"/>
+<path d="M60 579h34" stroke="#0b0b0b" stroke-width="5"/>
+<text x="104.0" y="584.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="normal">closed loop</text>
+<path d="M290 579h34" stroke="#eb6834" stroke-width="5"/>
+<text x="334.0" y="584.0" font-size="16" fill="#eb6834" text-anchor="start" font-weight="normal">as calculated</text>
+<path d="M520 579h34" stroke="#2a78d6" stroke-width="5"/>
+<text x="564.0" y="584.0" font-size="16" fill="#2a78d6" text-anchor="start" font-weight="normal">after the shift of the start</text>
+<text x="16.0" y="634.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/story_oscillator.py, gain, on stored solutions; notes/STORY_OSCILLATOR.md</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="634" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
