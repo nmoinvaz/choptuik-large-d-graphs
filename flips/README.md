@@ -228,6 +228,12 @@ In four dimensions two exact reversals need 0.5 more than the whole period of so
 
 ## F038 Our collapse in the words of an oscilloscope
 
-Reversal is edge, rest is flat top. Solution 1 makes runt pulses: its pulse width 1.72 is shorter than the rise time 1.97, so it turns at 82 percent of full speed. The time to leave a rest is ln(1/size)/1.464, the same equation as for a flip-flop that leaves its metastable point.
+Reversal is edge, rest is flat top. Solution 1 makes runt pulses: they turn at 82 percent of full speed. Runt pulse is a word for the picture, no shared equation: by the 10 to 90 percent rule an edge takes 1.40, less than its pulse width 1.72. The time to leave a rest is ln(1/size)/1.464, the same equation as for a flip-flop that leaves its metastable point.
 
 ![F038: Our collapse in the words of an oscilloscope](F038-collapse-in-oscilloscope-words.svg)
+
+## F039 Higher solutions keep their wait up to higher dimensions
+
+Every solution from 2 on loses its rest at some D, a higher one later. Where it ends is not at one value of k/(D - 2): that value drifts from 0.23 for solution 3 to 0.27 for solution 10.
+
+![F039: Higher solutions keep their wait up to higher dimensions](F039-where-each-wait-ends.svg)
