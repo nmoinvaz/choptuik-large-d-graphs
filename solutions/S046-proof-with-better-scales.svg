@@ -36,6 +36,6 @@
 <text x="386.0" y="384.0" font-size="15" fill="#0b0b0b" text-anchor="end" font-weight="normal">own scale for each piece</text>
 <rect x="400" y="366" width="352.7" height="26" rx="4" fill="#1baf7a"/>
 <text x="760.7" y="384.0" font-size="15" fill="#1baf7a" text-anchor="start" font-weight="normal">0.096</text>
-<text x="16.0" y="536.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Top three: two programs agree. Bottom two: one each. Not refereed yet, and one error term is still left out. Branch wip/i1326-winding-proof</text>
+<text x="16.0" y="536.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Top three: two programs agree. Bottom two: one each. Refereed: right with conditions; with all known terms 0.04 to 0.21. Branch wip/i1326-winding-proof</text>
 <a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="536" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
 </svg>

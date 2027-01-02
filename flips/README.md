@@ -537,3 +537,9 @@ Start, end and solved course for solution 4 at D 4. The start is a center of con
 The center's rate is changed by small bumps at all places of the half period and the change is carried outward. Shares of the squared sensitivity, solution 4, D 4: the reversal seen on the past light cone takes 0.07 percent from the center's own reversal, 86 from the fall, 14 from the climb. Solution 5: 0.03, 90, 10. Ripples of frequency w reach the cone weakened as w^(-(D-2)/2), so the cone keeps the course in detail. The center's reading is its length and rate shortly after its reversal. Linear maps.
 
 ![F089: The flip at the light cone depends on the slow fall in the middle of the wait, not on the flip at the center](F089-what-each-flip-depends-on.svg)
+
+## F090 The loop closes only at the true wait, and the center alone tells it
+
+Fields of D 4 with a half period held near solution 4 by a push. Blue: gain of the loop, 1 - c/c_t, measured from the push. Orange: the sum over rest and reversal calculated from the center's motion alone, on the curve b - a = 6. They agree within 1.2 percent at all nine fields, on curve 5 within 3 to 5 percent. The sum is 1 at 7.508, solved 7.506. Two controls fail as they must. The forecast that the sum turns with h by 0.54 of a turn per unit was missed: it turns by 0.02.
+
+![F090: The loop closes only at the true wait, and the center alone tells it](F090-loop-closes-at-the-true-wait.svg)
