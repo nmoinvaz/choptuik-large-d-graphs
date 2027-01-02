@@ -321,3 +321,9 @@ An idea from the round table, not a result: on its own clock a solution slides a
 An idea from the round table, not a result: the boost is won back evenly and the loop has gain one. Two equations give the length of the wait and one number of the course, with three constants of a flip from one solved solution at each D. Against it: equal steps between the waits do as well, other slopes of the line do as well as the boost of a flip, and nothing says why it comes back evenly.
 
 ![F053: The next flip comes when the center has won back the boost that the last flip took, and its wave returns with gain one](F053-idea-boost-won-back.svg)
+
+## F054 A flip starts at the wall, and its way to the center takes the same share of every added wait
+
+When the wait gets longer from one solution to the next, the time that a flip needs from the past light cone to the center grows with it by a fixed share, 79 percent at D 4 (0.798, 0.796, 0.789) and 60 percent at D 5 (0.598, 0.593). The values themselves compare two clocks and hold a fixed offset of order one; the shares do not.
+
+![F054: A flip starts at the wall, and its way to the center takes the same share of every added wait](F054-delay-takes-a-fixed-share.svg)
