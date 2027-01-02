@@ -394,11 +394,11 @@ The step of the wait from one solution to the next for a center of steady speed 
 
 ![F065: How much longer the next solution waits: one formula from the dimension alone](F065-formula-for-the-added-wait.svg)
 
-## F066 Every solution has its own slowest speed of the center, and the dimension hardly changes it
+## F066 Up to nine dimensions every solution keeps its own slowest speed, near thirteen they nearly meet
 
-From solution 4 on the least rate of the field at the center during a rest changes by 2.4 to 4.7 percent over the dimensions solved, while the rest shortens to about a third. The higher the solution, the lower and the flatter. For solutions 2 and 3 it changes by 6 percent or more. No formula is known, and it is not the speed 3/sqrt(D - 1) of the formula in F065.
+From solution 4 on the least rate of the field at the center during a rest changes by 2.4 to 5.6 percent from D 3.3 to 9, while the rest shortens to about a third. Near D 13 they agree within 1 percent, and beyond it the higher solutions have the higher speed. Corrected on 2 January: the first version ended at D 9 and said that the dimension hardly changes it. No formula is known.
 
-![F066: Every solution has its own slowest speed of the center, and the dimension hardly changes it](F066-slowest-speed-belongs-to-solution.svg)
+![F066: Up to nine dimensions every solution keeps its own slowest speed, near thirteen they nearly meet](F066-slowest-speed-belongs-to-solution.svg)
 
 ## F067 In six and seven dimensions the steps close in on the formula, toward three they move away
 
@@ -411,3 +411,9 @@ The miss of the formula of F065 for each step of the ladder. At D 6 and 7 it shr
 The sum of the wave over a whole wait and the flip, nothing fitted, D 4: 0.99 to 1.03 for solutions 3 to 6, within 0.005 of a turn. Another way of adding up gives 0.93 to 1.02. For fields that are no solutions it gives the measured misfit in three of four cases, forecast before. So the test can fail, and the loop was missing the wave that the center sends while it reverses. It is a test and no forecast of a period.
 
 ![F068: With the flip counted in, the loop comes back to 1 for solutions, and not for other fields](F068-loop-with-the-flip-counted-in.svg)
+
+## F069 The ringing after a flip ends earlier in lower solutions, not at the corner of our formula
+
+Size of the second swing of the center's slowing after a flip. It was forecast to vanish between D 5.3 and 6 in every solution, as the corner of the formula for the added wait would have it. That failed for solutions 4 and 5. The swing fades earlier where the wait is shorter, so the build-up to the next flip probably covers it. Solution 7 between D 5 and 5.8 would decide.
+
+![F069: The ringing after a flip ends earlier in lower solutions, not at the corner of our formula](F069-where-the-ringing-ends.svg)
