@@ -195,3 +195,15 @@ In the exact static solution that a wait comes close to, distances from the cent
 The rate of the field on the light cone is a square wave with rounded edges. The rounded edges are alike from solution 2 on; only the flat tops grow with the number p beside each trace. Solution 1 has no room for a flat top.
 
 ![F032: One oscilloscope wave in every solution: the edges stay, only the flat tops get longer](F032-one-oscilloscope-wave.svg)
+
+## F033 Kol's exact flip holds almost down to three dimensions. Only there the end of the wait gets a dent
+
+Toward D 3 the flips of solution 3 stay close to Kol's exact solution and its waits shrink below D 3.1, so the echo gets shorter. The largest miss of the exact flip is 0.02 at D 3.01, 0.05 at 3.004 and 0.10 at 3.0017, where a dent forms at 0.79 of the half echo. The dent is the same on three grids.
+
+![F033: Kol's exact flip holds almost down to three dimensions. Only there the end of the wait gets a dent](F033-wait-gets-a-dent.svg)
+
+## F034 A black hole's gravity wall stands at one distance. Ours is spread evenly over every distance
+
+A black hole reaches the strength that holds light at one distance. The static solution, close to which our solutions wait, has the same strength 1/(D - 2) at every distance, half of it in four dimensions and all of it only at D 3.
+
+![F034: A black hole's gravity wall stands at one distance. Ours is spread evenly over every distance](F034-black-hole-wall-and-ours.svg)
