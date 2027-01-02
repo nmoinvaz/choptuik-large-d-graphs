@@ -514,8 +514,8 @@ Evolutions of a steady center, the exact incoming reversal and a share of the sl
 
 ![F085: On the edge between spreading out and a black hole, the rise before a flip always comes out the same](F085-rise-on-the-edge.svg)
 
-## F086 Six different starts end at a true solution, even the one half way between two
+## F086 Seven searches from six different starts end at a true solution, one of them without any solved input
 
-Search for the course of the center and the half period at D 4 from one demand, no wave that is not smooth on the past light cone at eight powers. Started at the calculated fall of solution 4, with h 3 percent long or short or a climb 20 percent too steep, it ends at h 7.481 to 7.485 on two machines, solved 7.506. Started half way it ends at 9.300, solved 9.344. The course itself is not fixed: least rate up to 20 percent off at solution 5, time left at a reversal 11 to 35 percent off. A start with a center of constant rate got stuck, in an older version of the program.
+Search for the course of the center and the half period at D 4 from one demand, no wave that is not smooth on the past light cone at eight powers. From the calculated fall of solution 4 (two machines), h 3 percent long or short, or a climb 20 percent too steep: h 7.481 to 7.485, solved 7.506. From a center of constant rate, closed form only: 7.507. From half way: 9.300, solved 9.344. The course is not fixed in general: least rate 20 percent off at solution 5, 3 percent in the green search; the time left at a reversal 11 to 35 percent off. Seven runs of an older version stalled with a zero of chi above the path and are not counted. The green search is not yet repeated on a second machine.
 
-![F086: Six different starts end at a true solution, even the one half way between two](F086-six-starts-end-at-solutions.svg)
+![F086: Seven searches from six different starts end at a true solution, one of them without any solved input](F086-six-starts-end-at-solutions.svg)
