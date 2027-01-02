@@ -159,3 +159,9 @@ The flip is a shell that runs inward. The exact flip gives its path with no fitt
 In four dimensions the last flip fades at the same speed in all solutions (rate 5.46), and a small part grows at the same speed (rate 1.46) until the field flips again. Only its size at the start differs: about 15 times smaller in each next solution. The dots on the left are calculated from the length of the rest; read from the solved curves alone they are 2.2e-3, 1.6e-4, 1.1e-5, 7.3e-7 and 4.9e-8, the same within 3 percent. The size and the length of the rest determine each other, so this is not yet the cause of the longer rest. In the gaps near the bottom a third, small wave is as large as both parts.
 
 ![F026: Why a higher solution rests longer: what ends the rest starts out smaller](F026-what-ends-the-rest-starts-smaller.svg)
+
+## F027 What ends a wait starts up to 15 times smaller in each next solution, most of all near four dimensions
+
+The part that grows until the field flips starts about 15 times smaller in each next solution at D 4 to 4.5, and less so at higher and lower D: the constancy is a flat top, not a law. At D 6 and 7 the factor climbs toward exp(16 arcoth(s)/(s + 1)), s = sqrt(D - 1), with nothing fitted: 10.7 of 10.8 and 7.4 of 7.5 from solution 6 to 7. From solution 2 to 3 it goes up again toward D 3. The derivation has a gap.
+
+![F027: What ends a wait starts up to 15 times smaller in each next solution, most of all near four dimensions](F027-fifteen-times-smaller-near-four-dimensions.svg)
