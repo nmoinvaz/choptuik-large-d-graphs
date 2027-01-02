@@ -496,8 +496,8 @@ Blue: the dimension at which the rate of the last climb before a reversal falls 
 
 ![F082: In solutions 3 to 6 the change near D = 5 comes first, and only then the slow part opens](F082-change-before-the-slow-part.svg)
 
-## F083 Where the ladder of waits begins: above D = 6 it moves up by half a step per dimension, from D = 5
+## F083 Where the ladder of waits begins: from D = 6 to 9 it rises by about half a step per dimension
 
-Half period h divided by the closed step, less the number k of the solution. From D 6 to 9 h = 8 arcoth(sqrt(D - 1))/(D - 2) (k + (D - 5)/2) meets 89 solved values of solutions 4 to 7 within 1.2 percent with nothing fitted. Fits of a straight line give the slope 0.52 to 0.53 and the zero at D 5.14 to 5.18, so 1/2 and 5 are rounded and the formula drifts. It was found by looking at solved values and is not derived. Below D 5.8 and above 9 it fails.
+Half period h divided by the closed step, less the number k of the solution. From D 6 to 9 h = 8 arcoth(sqrt(D - 1))/(D - 2) (k + (D - 5)/2) meets 89 solved values of solutions 4 to 7 within 1.2 percent with nothing fitted. Fits of a straight line give the slope 0.52 to 0.53 and the zero at D 5.14 to 5.18, so 1/2 and 5 are rounded and the formula drifts. It is a local match and no law: in solution 5 the rise per dimension, in half steps, is 1.05 from D 6 to 8, 1.17 at 10 to 12, 1.25 at 12 to 16 and 1.34 at 16 to 20, and no reason for 1/2 was found. Below D 5.8 it fails.
 
-![F083: Where the ladder of waits begins: above D = 6 it moves up by half a step per dimension, from D = 5](F083-where-the-ladder-begins.svg)
+![F083: Where the ladder of waits begins: from D = 6 to 9 it rises by about half a step per dimension](F083-where-the-ladder-begins.svg)
