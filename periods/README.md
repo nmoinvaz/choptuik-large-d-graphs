@@ -170,4 +170,4 @@ At D 4 p = period/(2w), w = 2 arcoth sqrt(D - 1), gives the echo 2 ln(2 + sqrt3)
 
 Nothing happens at D 4 where the growth of p passes sqrt2. From the dimensions beside it, with D 4 left out, p = 1.40 k + 0.10 is expected (slopes 1.397 to 1.402, offsets 0.09 to 0.11); p = sqrt2 k needs 1.414 and 0. A planted sqrt2 law would have been recognized.
 
-![P028: sqrt2 is only a point on the way](P028-sqrt-two-is-a-point-on-the-way.svg)
+![P028: sqrt2 is only a point on the way](P028-sqrt-two-only-a-point.svg)

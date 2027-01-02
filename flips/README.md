@@ -194,4 +194,4 @@ In the exact static solution that a wait comes close to, distances from the cent
 
 The rate of the field on the light cone is a square wave with rounded edges. The rounded edges are alike from solution 2 on; only the flat tops grow with the number p beside each trace. Solution 1 has no room for a flat top.
 
-![F032: One oscilloscope wave in every solution: the edges stay, only the flat tops get longer](F032-one-oscilloscope-wave-in-every-solution.svg)
+![F032: One oscilloscope wave in every solution: the edges stay, only the flat tops get longer](F032-one-oscilloscope-wave.svg)
