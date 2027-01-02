@@ -66,7 +66,7 @@ The misses of the rule for the echo period follow a smooth curve, as the energy 
 
 ## P011 How steep can a solution's curve get?
 
-The steepness of the echo period curves levels off at 1.5 in the calculated limit of high solutions, so no solution's curve should go vertical.
+In the calculated limit of high solutions the steepness of the echo period curves levels off at 1.5, so in that limit no curve goes vertical. This says nothing about single solutions near D 3, where Choptuik's solution rises far more steeply.
 
 ![P011: How steep can a solution's curve get?](P011-no-curve-goes-vertical.svg)
 
