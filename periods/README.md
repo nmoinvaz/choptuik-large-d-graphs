@@ -216,7 +216,7 @@ Calculated minus measured gain at the 20 fields between solutions 2 and 3, D 4. 
 
 ## P036 The loop nearly closes at D = 4 and 4.5, and misses by about a tenth at D = 5
 
-The gain of the loop must not depend on the depth at which it is read, so a flat stretch is the value to trust. The curves use a table of the center's course; read directly from the stored solution 4 the flat values are 0.99, 1.03 and 1.08 at D 4, 4.5 and 5 (P037). So at D 5 8 to 13 percent are missing.
+The gain of the loop must not depend on the depth at which it is read, so a flat stretch is the value to trust. The curves use a table of the center's course; read directly from the stored solution 4 the flat values are 0.99, 1.03 and 1.08 at D 4, 4.5 and 5 (P037). So at D 5 8 to 13 percent are missing. Most of this miss comes from the cut of the sum at 70 percent of the wait (P039).
 
 ![P036: The loop nearly closes at D = 4 and 4.5, and misses by about a tenth at D = 5](P036-eleven-percent-missing-in-five.svg)
 
@@ -231,3 +231,9 @@ Solution 4, read from stored solutions at nine dimensions. The dip shifts to the
 A shift of the start of the center's clock changes strength and timing together. The shift that puts the strength on 1 takes the miss of the arrow from 0.17 to 0.35 at D 3.5, 0.02 to 0.04 at D 4, 0.07 to 0.02 at D 4.5 and 0.21 to 0.11 at D 5. So one shift of the start is not the whole cause.
 
 ![P038: One shift of the start mends the strength, but not the direction](P038-one-shift-is-not-enough.svg)
+
+## P039 Where we cut decides most of the miss
+
+The cut at 70 percent of the wait was chosen at D 4. With another cut the miss at D 5 falls from 0.21 to 0.07 and at D 3.5 from 0.17 to 0.05. So most of the miss away from D 4 is the choice of the cut. The best cut follows no rule in D.
+
+![P039: Where we cut decides most of the miss](P039-the-cut-decides-the-miss.svg)

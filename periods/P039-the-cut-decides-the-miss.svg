@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="666" viewBox="0 0 1120 666" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1120" height="666" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Where we cut decides most of the miss</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solution 4. How far the loop's arrow is from closing, when the sum over the center's wave stops at different moments of the wait.</text>
+<line x1="80.0" y1="552.0" x2="840.0" y2="552.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="70.0" y="557.0" font-size="14" fill="#0b0b0b" text-anchor="end" font-weight="normal">0</text>
+<line x1="80.0" y1="460.3" x2="840.0" y2="460.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="465.3" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0.05</text>
+<line x1="80.0" y1="368.7" x2="840.0" y2="368.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="373.7" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0.1</text>
+<line x1="80.0" y1="277.0" x2="840.0" y2="277.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="282.0" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0.15</text>
+<line x1="80.0" y1="185.3" x2="840.0" y2="185.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="190.3" font-size="14" fill="#52514e" text-anchor="end" font-weight="normal">0.2</text>
+<path d="M525.5 112V552" stroke="#52514e" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="533.5" y="126.0" font-size="15" fill="#52514e" text-anchor="start" font-weight="normal">our cut so far</text>
+<text x="132.4" y="576.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">55 %</text>
+<text x="263.4" y="576.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">60 %</text>
+<text x="394.5" y="576.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">65 %</text>
+<text x="525.5" y="576.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">70 %</text>
+<text x="656.6" y="576.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">75 %</text>
+<text x="787.6" y="576.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">80 %</text>
+<text x="460.0" y="602.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">moment of the wait at which the sum stops</text>
+<polyline points="132.4,456.5 263.4,379.7 394.5,301.6 525.5,237.8 656.6,190.6 787.6,149.4" fill="none" stroke="#2a78d6" stroke-width="3"/>
+<circle cx="132.4" cy="456.5" r="11" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="263.4" cy="379.7" r="6" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="394.5" cy="301.6" r="6" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="525.5" cy="237.8" r="6" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.6" cy="190.6" r="6" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="787.6" cy="149.4" r="6" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<polyline points="132.4,325.9 263.4,423.1 394.5,505.2 525.5,515.9 656.6,469.5 787.6,424.4" fill="none" stroke="#1baf7a" stroke-width="3"/>
+<circle cx="132.4" cy="325.9" r="6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="263.4" cy="423.1" r="6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="394.5" cy="505.2" r="6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="525.5" cy="515.9" r="11" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.6" cy="469.5" r="6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="787.6" cy="424.4" r="6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<polyline points="132.4,382.6 263.4,473.0 394.5,478.7 525.5,423.3 656.6,380.2 787.6,350.1" fill="none" stroke="#eda100" stroke-width="3"/>
+<circle cx="132.4" cy="382.6" r="6" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="263.4" cy="473.0" r="6" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="394.5" cy="478.7" r="11" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="525.5" cy="423.3" r="6" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.6" cy="380.2" r="6" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="787.6" cy="350.1" r="6" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<polyline points="132.4,427.3 263.4,384.4 394.5,278.1 525.5,166.6 656.6,171.6 787.6,201.3" fill="none" stroke="#e87ba4" stroke-width="3"/>
+<circle cx="132.4" cy="427.3" r="11" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="263.4" cy="384.4" r="6" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="394.5" cy="278.1" r="6" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="525.5" cy="166.6" r="6" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="656.6" cy="171.6" r="6" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="787.6" cy="201.3" r="6" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"/>
+<text x="876.0" y="122.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="normal">least miss, and where</text>
+<circle cx="886" cy="153" r="11" fill="#2a78d6"/>
+<text x="906.0" y="158.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 3.5:  0.05 at 55 %</text>
+<circle cx="886" cy="189" r="11" fill="#1baf7a"/>
+<text x="906.0" y="194.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 4:  0.02 at 70 %</text>
+<circle cx="886" cy="225" r="11" fill="#eda100"/>
+<text x="906.0" y="230.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 4.5:  0.04 at 65 %</text>
+<circle cx="886" cy="261" r="11" fill="#e87ba4"/>
+<text x="906.0" y="266.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal" font-variant-numeric="tabular-nums">D = 5:  0.07 at 55 %</text>
+<text x="876.0" y="322.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">big dots: least miss</text>
+<text x="876.0" y="344.0" font-size="14" fill="#52514e" text-anchor="start" font-weight="normal">white line: closed loop</text>
+<text x="16.0" y="654.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solver/newmath/story_oscillator.py, gain, on stored solutions; notes/STORY_OSCILLATOR.md</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="654" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
