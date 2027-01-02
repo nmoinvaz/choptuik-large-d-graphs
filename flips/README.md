@@ -339,3 +339,9 @@ The same small push near the center at D 4, at ten moments of a wait, and the sh
 A test from the round table: the waits of neighboring solutions grow in nearly equal steps, so the last wait and the last step already give the next one within 0.4 percent. The field expert's two equations and the edges of a flip do no better. What the equations do is to calculate the step itself, within 0.8 percent at D 4.
 
 ![F056: Nearly equal steps make every rule for the waits look good](F056-equal-steps-flatter-every-rule.svg)
+
+## F057 The length of the wait, calculated from a common start, a common end and two conditions
+
+The course after a flip and the course before one are common to all solutions and are read from solutions 4 and 5. The loop and the next condition of a smooth field on the light cone fix the middle and the length of the wait. So the waits of higher solutions come out within 0.2 percent, with nothing fitted to them. Equal steps come closer but explain nothing. First numbers, not yet reviewed; the two ends still come from solved solutions.
+
+![F057: The length of the wait, calculated from a common start, a common end and two conditions](F057-wait-from-two-ends.svg)

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="532" viewBox="0 0 1120 532" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="1120" height="532" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">The length of the wait, calculated from a common start, a common end and two conditions</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Solutions 4 and 5 give how every wait starts and how it ends. The loop and a second condition on the light cone join the two. Then the waits of solutions 6 and 7 come out.</text>
+<line x1="150.0" y1="122.0" x2="150.0" y2="382.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="150.0" y="406.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">5</text>
+<line x1="278.6" y1="122.0" x2="278.6" y2="382.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="278.6" y="406.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">6</text>
+<line x1="407.1" y1="122.0" x2="407.1" y2="382.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="407.1" y="406.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">7</text>
+<line x1="535.7" y1="122.0" x2="535.7" y2="382.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="535.7" y="406.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">8</text>
+<line x1="664.3" y1="122.0" x2="664.3" y2="382.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="664.3" y="406.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">9</text>
+<line x1="792.9" y1="122.0" x2="792.9" y2="382.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="792.9" y="406.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">10</text>
+<line x1="921.4" y1="122.0" x2="921.4" y2="382.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="921.4" y="406.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">11</text>
+<line x1="1050.0" y1="122.0" x2="1050.0" y2="382.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="1050.0" y="406.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">12</text>
+<text x="600.0" y="434.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">length of a wait</text>
+<text x="40.0" y="203.0" font-size="18" fill="#0b0b0b" text-anchor="start" font-weight="normal">D = 4</text>
+<line x1="150.0" y1="197.0" x2="1050.0" y2="197.0" stroke="#52514e" stroke-width="1"/>
+<rect x="461.2" y="186" width="22" height="22" rx="4" fill="#52514e"/>
+<text x="472.2" y="173.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">solution 4</text>
+<rect x="697.5" y="186" width="22" height="22" rx="4" fill="#52514e"/>
+<text x="708.5" y="173.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">solution 5</text>
+<circle cx="946.6" cy="197" r="17" fill="none" stroke="#0b0b0b" stroke-width="3"/><circle cx="949.5" cy="197" r="9" fill="#84a83d"/>
+<text x="946.6" y="167.0" font-size="15" fill="#84a83d" text-anchor="middle" font-weight="normal">solution 6</text>
+<text x="946.6" y="239.0" font-size="15" fill="#eb6834" text-anchor="middle" font-weight="normal">off by 0.20 %</text>
+<text x="40.0" y="333.0" font-size="18" fill="#0b0b0b" text-anchor="start" font-weight="normal">D = 5</text>
+<line x1="150.0" y1="327.0" x2="1050.0" y2="327.0" stroke="#52514e" stroke-width="1"/>
+<rect x="214.2" y="316" width="22" height="22" rx="4" fill="#52514e"/>
+<text x="225.2" y="303.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">solution 4</text>
+<rect x="384.6" y="316" width="22" height="22" rx="4" fill="#52514e"/>
+<text x="395.6" y="303.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">solution 5</text>
+<circle cx="566.6" cy="327" r="17" fill="none" stroke="#0b0b0b" stroke-width="3"/><circle cx="568.7" cy="327" r="9" fill="#84a83d"/>
+<text x="566.6" y="297.0" font-size="15" fill="#84a83d" text-anchor="middle" font-weight="normal">solution 6</text>
+<text x="566.6" y="369.0" font-size="15" fill="#eb6834" text-anchor="middle" font-weight="normal">off by 0.20 %</text>
+<circle cx="737.3" cy="327" r="17" fill="none" stroke="#0b0b0b" stroke-width="3"/><circle cx="739.5" cy="327" r="9" fill="#eda100"/>
+<text x="737.3" y="297.0" font-size="15" fill="#eda100" text-anchor="middle" font-weight="normal">solution 7</text>
+<text x="737.3" y="369.0" font-size="15" fill="#eb6834" text-anchor="middle" font-weight="normal">off by 0.18 %</text>
+<rect x="60" y="458" width="20" height="20" rx="4" fill="#52514e"/>
+<text x="90.0" y="474.0" font-size="15" fill="#52514e" text-anchor="start" font-weight="normal">used: start and end of the wait</text>
+<circle cx="380" cy="469" r="12" fill="none" stroke="#0b0b0b" stroke-width="3"/>
+<text x="402.0" y="474.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">true length, not used</text>
+<circle cx="610" cy="469" r="8" fill="#84a83d"/>
+<text x="626.0" y="474.0" font-size="15" fill="#84a83d" text-anchor="start" font-weight="normal">calculated</text>
+<text x="16.0" y="520.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Equal steps from solutions 4 and 5 come closer still, 0.06 to 0.12 %, but explain nothing. Data: solver/newmath/solution_harmonics.csv, center_data_harmonics.csv</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="520" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
