@@ -225,3 +225,9 @@ Infinite D, frequency 7.96 held. ln of the size and the angle of the far part's 
 Infinite D. Frequencies from the balance of the near and the far part, read at solutions 8 to 100 and carried on in 30 ways. Half the spread reaches half a step to the next solution at 164. Solutions 110 and 125, solved on their own and not used, are met within 0.03 and 0.07 of a step. The period stays within 0.35 percent up to 2000, if no third part appears.
 
 ![S037: From the two arms we can calculate every solution up to about number 160](S037-how-far-two-arms-reach.svg)
+
+## S038 Calculated to solution one million: the higher the solution, the more exactly we know its period
+
+Infinite D. Echoing periods from the balance of the near and the far part; the worst case lets the sizes drift by 2 + 2 ln(omega) and the angle turn on. The error is largest near solution 300, 0.22 percent, and goes to zero above. The number of the solution stays uncertain: by 3 at 1000, by 66 at one million. A third part high up would make the periods 1 percent shorter.
+
+![S038: Calculated to solution one million: the higher the solution, the more exactly we know its period](S038-periods-to-one-million.svg)

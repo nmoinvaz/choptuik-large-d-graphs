@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="542" viewBox="0 0 900 542" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="900" height="542" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Calculated to solution one million: the higher the solution, the more exactly we know its period</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Infinite dimension. Left: the echoing period of every solution. Right: how far it can be off at worst, for all that the two arms may still do beyond 100.</text>
+<text x="72.0" y="106.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="normal">echoing period</text>
+<line x1="72.0" y1="158.7" x2="422.0" y2="158.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="162.7" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">1</text>
+<line x1="72.0" y1="265.9" x2="422.0" y2="265.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="269.9" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0.1</text>
+<line x1="72.0" y1="373.1" x2="422.0" y2="373.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="377.1" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0.01</text>
+<polyline fill="none" stroke="#0b0b0b" stroke-width="2.4" points="193.3,205.2 197.9,209.0 205.1,215.2 215.3,223.9 228.1,235.2 245.6,250.6 263.0,266.3 286.0,287.2 303.4,303.1 331.0,328.4 361.3,356.2 388.9,381.7 419.1,409.7"/>
+<circle cx="193.3" cy="205.1" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="190.1" cy="202.5" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="187.7" cy="200.5" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="186.4" cy="199.4" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="185.1" cy="198.3" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="183.6" cy="197.2" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="182.1" cy="195.9" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="180.5" cy="194.6" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="178.7" cy="193.2" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="176.9" cy="191.8" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="174.9" cy="190.2" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="172.7" cy="188.5" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="170.3" cy="186.6" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="169.8" cy="186.2" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="169.3" cy="185.8" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="168.7" cy="185.4" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="168.2" cy="185.0" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="167.6" cy="184.6" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="167.1" cy="184.1" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="166.5" cy="183.7" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="165.9" cy="183.2" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="165.3" cy="182.8" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="164.7" cy="182.3" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="164.0" cy="181.8" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="163.4" cy="181.3" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="162.7" cy="180.8" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="162.0" cy="180.3" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="161.3" cy="179.8" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="160.6" cy="179.3" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="159.8" cy="178.7" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="159.1" cy="178.1" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="158.3" cy="177.6" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="157.5" cy="176.9" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="156.6" cy="176.3" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="155.7" cy="175.7" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="154.8" cy="175.0" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="153.9" cy="174.4" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="152.9" cy="173.7" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="151.8" cy="172.9" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="150.8" cy="172.2" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="149.7" cy="171.4" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="148.5" cy="170.6" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="147.3" cy="169.7" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="146.0" cy="168.9" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="144.6" cy="167.9" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="143.2" cy="167.0" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="141.7" cy="166.0" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="140.0" cy="164.9" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="138.3" cy="163.8" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="136.4" cy="162.6" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="134.4" cy="161.3" r="3.4" fill="#c065a0" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="132.2" cy="160.0" r="6" fill="#e34948" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="129.9" cy="158.6" r="6" fill="#e7583e" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="127.2" cy="157.0" r="6" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="124.2" cy="155.3" r="6" fill="#ec841a" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="120.9" cy="153.5" r="6" fill="#eda100" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="117.0" cy="151.4" r="6" fill="#84a83d" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="112.4" cy="149.1" r="6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="106.8" cy="146.5" r="6" fill="#2294a8" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="99.6" cy="143.5" r="6" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="89.4" cy="140.0" r="6" fill="#3a59be" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="72.0" cy="135.6" r="6" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1"/>
+<text x="76.6" y="225.2" font-size="14" fill="#c065a0" text-anchor="start" font-weight="normal">dots: solved, 1 to 125</text>
+<text x="273.2" y="241.2" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">line: calculated</text>
+<text x="273.2" y="255.5" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="normal">from the two arms</text>
+<text x="516.0" y="106.0" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="normal">error of the period at worst, in percent</text>
+<line x1="516.0" y1="209.4" x2="866.0" y2="209.4" stroke="#e7e6e2" stroke-width="1"/>
+<line x1="516.0" y1="334.6" x2="866.0" y2="334.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="508.0" y="153.8" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0.3</text>
+<text x="508.0" y="213.4" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0.1</text>
+<text x="508.0" y="278.9" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0.03</text>
+<text x="508.0" y="338.6" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0.01</text>
+<text x="508.0" y="404.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0.003</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.4" points="637.3,199.9 641.9,178.6 649.1,167.3 659.3,167.2 672.1,176.5 689.6,194.2 707.0,213.8 730.0,240.7 747.4,261.3 775.0,293.9 805.3,329.2 832.9,360.8 863.1,394.8"/>
+<circle cx="637.3" cy="199.9" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="641.9" cy="178.6" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="649.1" cy="167.3" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="659.3" cy="167.2" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="672.1" cy="176.5" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="689.6" cy="194.2" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="707.0" cy="213.8" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="730.0" cy="240.7" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="747.4" cy="261.3" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="775.0" cy="293.9" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="805.3" cy="329.2" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="832.9" cy="360.8" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<circle cx="863.1" cy="394.8" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1"/>
+<line x1="72.0" y1="422.0" x2="422.0" y2="422.0" stroke="#52514e" stroke-width="1"/>
+<text x="247.0" y="468.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the solution</text>
+<text x="72.0" y="442.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">1</text>
+<text x="187.7" y="442.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">100</text>
+<text x="303.4" y="442.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">10 000</text>
+<text x="419.1" y="442.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">1 million</text>
+<line x1="516.0" y1="422.0" x2="866.0" y2="422.0" stroke="#52514e" stroke-width="1"/>
+<text x="691.0" y="468.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the solution</text>
+<text x="516.0" y="442.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">1</text>
+<text x="631.7" y="442.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">100</text>
+<text x="747.4" y="442.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">10 000</text>
+<text x="863.1" y="442.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">1 million</text>
+<text x="16.0" y="530.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">balance of ladder_law_tail.py with the near part of arms_apart.py; worst case: size off by 2 + 2 ln, angle turning on at 0.05 turns per unit</text>
+<text x="16.0" y="514.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="514.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">assumes two arms all the way. A third one high up would make the periods about 1 % shorter there</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="884" y="530" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
