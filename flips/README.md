@@ -237,3 +237,9 @@ The edges are alike in solutions 2 to 6, and only the flat top grows, by 1.8 to 
 Every solution from 2 on loses its rest at some D, a higher one later. Where it ends is not at one value of k/(D - 2): that value drifts from 0.23 for solution 3 to 0.27 for solution 10.
 
 ![F039: Higher solutions keep their wait up to higher dimensions](F039-where-each-wait-ends.svg)
+
+## F040 Why the center bursts twice close to D = 3: gravity turns the wave back
+
+The second burst is built by gravity in the inner half, mostly by turning the wave that just left the center back to it. It is no light from the light cone. Only solutions 2 and 3 have it. Why not 1 and 4 is open.
+
+![F040: Why the center bursts twice close to D = 3: gravity turns the wave back](F040-gravity-turns-the-wave-back.svg)
