@@ -219,3 +219,9 @@ The spike on the light cone follows the center's extra burst by 0.016, 0.006 and
 The spike on the light cone follows the center's second burst by 0.006, 0.003 and 0.002 of half a period. In solution 2 it falls into a flip, where the rate is small, so below about D 3.001 the field reverses three times in place of once. With solution 3 (F035) the same rule holds in two solutions.
 
 ![F036: Solution 2 has the second burst too. Closest to three dimensions its light makes the field flip, turn back and flip again](F036-burst-makes-three-flips.svg)
+
+## F037 Squeezed a little, solution 1 stays gentle. Squeezed hard, close to three dimensions, it gets intense
+
+In four dimensions two exact reversals need 0.5 more than the whole period of solution 1, so there is no room for a rest and the rate reaches 0.82 only. Closer to three dimensions, where 3 and more are missing, the rate rises again and passes 1. Above D 5.3 there is room, yet it does not rest: its reversal there is another one than Kol's.
+
+![F037: Squeezed a little, solution 1 stays gentle. Squeezed hard, close to three dimensions, it gets intense](F037-squeezed-hard-gets-intense.svg)
