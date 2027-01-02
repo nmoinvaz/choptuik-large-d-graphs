@@ -216,7 +216,7 @@ Infinite D, length of the part that starts near the center against 1.5 ln omega 
 
 ## S036 Followed from tiny waves, the far arm ends where solution 20 has it
 
-Infinite D, frequency 7.96 held. ln of the size and the angle of the far part's factor at eight shapes, none of them a solution. Extended to solution 20's shape: size -4.03 to -4.12, angle -0.59 to -0.65; read at the solution itself by another method: -4.145 and -0.666. The near part is below 1e-5 of it at all eight.
+Infinite D, frequency 7.96 held. ln of the size and the angle of the far part's factor at eight shapes, none of them a solution. Extended to solution 20's shape: size -4.03 to -4.12, angle -0.59 to -0.65; read at the solution itself by another method: -4.145 and -0.666. The near part is below 1e-5 of it at all eight. CORRECTION, 2 January 2027: the point at shape 0.87 was misread; read better it is -3.815 and -0.694. So the angle does not stall, and whether the arm ends at solution 20's angle is open again.
 
 ![S036: Followed from tiny waves, the far arm ends where solution 20 has it](S036-far-arm-ends-at-solution-20.svg)
 
