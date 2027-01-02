@@ -237,3 +237,9 @@ A shift of the start of the center's clock changes strength and timing together.
 The cut at 70 percent of the wait was chosen at D 4. With another cut the miss at D 5 falls from 0.21 to 0.07 and at D 3.5 from 0.17 to 0.05. So most of the miss away from D 4 is the choice of the cut. The best cut follows no rule in D.
 
 ![P039: Where we cut decides most of the miss](P039-the-cut-decides-the-miss.svg)
+
+## P040 The arrow walks to the closed loop and curls there, and at D = 5 it walks past
+
+Read at one fixed depth, 0.76, the sum over the center's wave stays near a closed loop from 60 to 90 percent of the wait: off by 0.01 to 0.12 at D 3.5 to 4.5, and by 0.10 to 0.27 at D 5. The depth was chosen after looking at the numbers.
+
+![P040: The arrow walks to the closed loop and curls there, and at D = 5 it walks past](P040-arrow-walks-to-closed-loop.svg)
