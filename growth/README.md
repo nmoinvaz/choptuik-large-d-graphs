@@ -369,3 +369,9 @@ Local power of 1/(D - 3) in the growth of a small error per half period, e^(Delt
 Test of an idea for the rule growth = 100/(D - 3) in solution 1: an error counts against the margin to a horizon, 1 less the largest 2m/r^(D-3) inside the past light cone. Growth times margin is 51.6, 44.4, 35.2, 26.7, 18.0, 13.2, 10.7 at D 3.5, 3.2, 3.1, 3.05, 3.02, 3.01, 3.006, forecast 51 +- 4. Growth times (D - 3) stays at 98.7 to 101.1. The margin over D - 3 falls from 0.51 to 0.11. The idea is refuted. Margins from two programs and two grids. Below 3.006 the margin is not resolved.
 
 ![G061: The margin before a black hole is not the reason: near three dimensions it shrinks faster than errors grow](G061-margin-is-not-the-reason.svg)
+
+## G062 How fast an error grows follows from the center: a steady center has its own growth, and it adds up along the wait
+
+Growth of a small error over half a period. Lines: integral over the solved half period of the largest growing mode of a center of constant rate F, taken at the solved F(tau), less one number for each D set by solution 4. That number for solutions 4, 5, 6 is -5.84, -6.10, -6.30 at D 4 and -3.33, -3.47, -3.57 at D 7, in ln. One solution more adds 3 to 6 percent less than the integral says. At D 4.5 and 3.5, not used before, the number of solution 4 was forecast as -5.25 and -6.6 and is -5.24 and -6.42. With the mode of D 5 on the courses of D 4 it runs by 3.3, with the second mode by 1.6. Why the loss has its size is open.
+
+![G062: How fast an error grows follows from the center: a steady center has its own growth, and it adds up along the wait](G062-growth-follows-from-the-center.svg)
