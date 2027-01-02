@@ -171,3 +171,9 @@ At D 4 p = period/(2w), w = 2 arcoth sqrt(D - 1), gives the echo 2 ln(2 + sqrt3)
 Nothing happens at D 4 where the growth of p passes sqrt2. From the dimensions beside it, with D 4 left out, p = 1.40 k + 0.10 is expected (slopes 1.397 to 1.402, offsets 0.09 to 0.11); p = sqrt2 k needs 1.414 and 0. A planted sqrt2 law would have been recognized.
 
 ![P028: sqrt2 is only a point on the way](P028-sqrt-two-only-a-point.svg)
+
+## P029 From one solution to the next the core's wave makes one full turn
+
+Each dot is a field at D 4 that is no solution. Its misfit on the light cone is the part of the tails of the later reversals (the ring) plus the core's wave (the arm from the ring to the dot). The arm makes one turn from solution 2 to 3. A solution sits where both parts cancel.
+
+![P029: From one solution to the next the core's wave makes one full turn](P029-one-full-turn-between-solutions.svg)
