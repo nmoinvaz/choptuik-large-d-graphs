@@ -183,3 +183,9 @@ A small wave between the center and the light cone obeys the equation of a parti
 While the field waits, 2m/r^(D-3) on the light cone is 1/(D - 2), exact for the static solution and met by solutions 3 to 5; 1 is a horizon. So toward D = 3 a wait comes to the edge of a black hole, 0.998 at D 3.0017, and at D = 3 there is none. Whether this bends the curves of the echo near D 3 is not shown.
 
 ![F030: At three dimensions stands a gravity wall: a waiting solution would sit on the edge of a black hole](F030-gravity-wall-at-three.svg)
+
+## F031 Space during a wait is a cone. Toward three dimensions it turns into a wall
+
+In the exact static solution that a wait comes close to, distances from the center are stretched by sqrt((D - 2)/(D - 3)), so a cut through the center is a cone with the slope 1/sqrt(D - 3), and clocks run in proportion to the radius. Toward D = 3 the cone becomes vertical. The small round core at the tip is drawn by hand.
+
+![F031: Space during a wait is a cone. Toward three dimensions it turns into a wall](F031-space-during-a-wait.svg)
