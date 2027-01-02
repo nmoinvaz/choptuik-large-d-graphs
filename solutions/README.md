@@ -267,3 +267,9 @@ What the wave of the center and the waves of all later flips leave over at the l
 Rise of the leading edge on the light cone 2(sqrt(D - 1) - 1), swing of a small wave in a wait sqrt(n(8 - n))/2 and its fading n/2, n = D - 2. Swing and rise are equal at D 4.83, swing and fading at 6, rise and fading at 10. The measured rise at the center follows the leading edge up to about there and falls behind above. Among 22 crossings of such quantities 12 lie at a difficult dimension where 8 were expected by chance, so a match alone proves nothing.
 
 ![S044: Three rates change places: the swing starts as the fastest and ends as the slowest](S044-three-rates-change-places.svg)
+
+## S045 With each solution, what tells a true one from a near miss gets 15 times smaller
+
+Size, at the start of a wait, of the part that grows until the next reversal, D 4: 2.3e-3, 1.6e-4, 1.1e-5, 7.3e-7, 4.9e-8 for solutions 2 to 6, from the solved period by a formula that meets the measured sizes within 3 percent. Carried on with the last step it falls below 1e-16 between solutions 13 and 14. There a calculation with 16 digits would take any length of the wait for a solution. Each solution more needs 1.2 digits more.
+
+![S045: With each solution, what tells a true one from a near miss gets 15 times smaller](S045-true-solution-or-near-miss.svg)
