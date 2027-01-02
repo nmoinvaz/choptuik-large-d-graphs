@@ -159,3 +159,9 @@ At D 6 and 7 the step of the period closes in on 16 arcoth sqrt(D - 1)/(D - 2), 
 In four dimensions an echo of solutions 2 to 6 is two flips, which take 3.91 to 3.96 together, and two waits. Only the waits grow from solution to solution. Choptuik's solution never finishes a flip and never waits. A wait is the time in which the rate on the light cone is above 0.9 of its full value.
 
 ![P026: Why the solutions lie one above the other: the flips take the same time, only the waiting grows](P026-flips-stay-waiting-grows.svg)
+
+## P027 One number p runs through everything
+
+At D 4 p = period/(2w), w = 2 arcoth sqrt(D - 1), gives the echo 2 ln(2 + sqrt3) p, the size 0.641 exp(-1.93 p) of the part that ends a wait, the strength p^2 of the centrifugal wall, and the power \|x\|^p that a solution must beat at the light cone. That p is sqrt2 times the solution's number is a conjecture from five values: the periods are 3.2, 1.3, 0.7, 0.3 and 0.2 percent above it, and slopes from 1.408 to 1.42 fit as well.
+
+![P027: One number p runs through everything](P027-one-number-runs-through-everything.svg)

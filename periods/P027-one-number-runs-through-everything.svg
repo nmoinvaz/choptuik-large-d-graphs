@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="658" viewBox="0 0 1120 658" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}[fill="#3a59be"]{fill:#4e6ed2}[stroke="#3a59be"]{stroke:#4e6ed2}[fill="#2a78d6"]{fill:#2a78d6}[stroke="#2a78d6"]{stroke:#2a78d6}[fill="#2294a8"]{fill:#2294a8}[stroke="#2294a8"]{stroke:#2294a8}[fill="#1baf7a"]{fill:#1baf7a}[stroke="#1baf7a"]{stroke:#1baf7a}[fill="#84a83d"]{fill:#6e9c3d}[stroke="#84a83d"]{stroke:#6e9c3d}[fill="#ec841a"]{fill:#ce7213}[stroke="#ec841a"]{stroke:#ce7213}[fill="#e7583e"]{fill:#e05237}[stroke="#e7583e"]{stroke:#e05237}[fill="#e34948"]{fill:#e34948}[stroke="#e34948"]{stroke:#e34948}}</style>
+<rect width="1120" height="658" fill="#fcfcfb"/>
+<text x="16.0" y="26.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">One number p runs through everything</text>
+<text x="16.0" y="42.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Left: p of solutions 2 to 6 in our four dimensions. Right: what p decides, and how well each line fits the solved solutions.</text>
+<line x1="64.0" y1="538.0" x2="434.0" y2="538.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="542.0" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">0</text>
+<line x1="64.0" y1="448.4" x2="434.0" y2="448.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="452.4" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">2</text>
+<line x1="64.0" y1="358.8" x2="434.0" y2="358.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="362.8" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">4</text>
+<line x1="64.0" y1="269.2" x2="434.0" y2="269.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="273.2" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">6</text>
+<line x1="64.0" y1="179.7" x2="434.0" y2="179.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="183.7" font-size="13" fill="#52514e" text-anchor="end" font-weight="normal">8</text>
+<line x1="64.0" y1="538.0" x2="434.0" y2="119.9" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="237.8" y="228.9" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="normal">line: √2 × number</text>
+<text x="237.8" y="247.9" font-size="13" fill="#52514e" text-anchor="middle" font-weight="normal">through zero, nothing fitted</text>
+<circle cx="176.1" cy="407.1" r="10" fill="#3a59be" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="190.1" y="423.1" font-size="14" fill="#3a59be" text-anchor="start" font-weight="normal">2.92</text>
+<circle cx="232.2" cy="345.4" r="10" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="246.2" y="361.4" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="normal">4.30</text>
+<circle cx="288.2" cy="282.7" r="10" fill="#2294a8" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="302.2" y="298.7" font-size="14" fill="#2294a8" text-anchor="start" font-weight="normal">5.70</text>
+<circle cx="344.3" cy="220.2" r="10" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="358.3" y="236.2" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="normal">7.10</text>
+<circle cx="400.4" cy="157.2" r="10" fill="#84a83d" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="414.4" y="173.2" font-size="14" fill="#84a83d" text-anchor="start" font-weight="normal">8.50</text>
+<text x="64.0" y="558.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">0</text>
+<text x="120.1" y="558.0" font-size="14" fill="#52514e" text-anchor="middle" font-weight="normal">1</text>
+<text x="176.1" y="558.0" font-size="14" fill="#3a59be" text-anchor="middle" font-weight="normal">2</text>
+<text x="232.2" y="558.0" font-size="14" fill="#2a78d6" text-anchor="middle" font-weight="normal">3</text>
+<text x="288.2" y="558.0" font-size="14" fill="#2294a8" text-anchor="middle" font-weight="normal">4</text>
+<text x="344.3" y="558.0" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="normal">5</text>
+<text x="400.4" y="558.0" font-size="14" fill="#84a83d" text-anchor="middle" font-weight="normal">6</text>
+<line x1="64.0" y1="538.0" x2="434.0" y2="538.0" stroke="#52514e" stroke-width="1"/>
+<text x="249.0" y="584.0" font-size="14" fill="#0b0b0b" text-anchor="middle" font-weight="normal">number of the solution</text>
+<text x="24" y="323.0" font-size="15" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 24 323.0)">p</text>
+<rect x="490" y="112" width="5" height="74" rx="2" fill="#2a78d6"/>
+<text x="510.0" y="127.0" font-size="14.5" fill="#2a78d6" text-anchor="start" font-weight="normal">Length of the echo</text>
+<text x="510" y="158" font-size="25" font-weight="600" fill="#0b0b0b">Δ = 2 ln(2 + √3) · p</text>
+<text x="510.0" y="180.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">exact as the waits grow; 0.9 % at solution 2, 0.02 % from 4 on</text>
+<rect x="490" y="204" width="5" height="74" rx="2" fill="#eb6834"/>
+<text x="510.0" y="219.0" font-size="14.5" fill="#eb6834" text-anchor="start" font-weight="normal">What ends a wait, its size at the start</text>
+<text x="510" y="250" font-size="25" font-weight="600" fill="#0b0b0b">0.641 · e<tspan dy="-9" font-size="17">−1.93 p</tspan><tspan dy="9" font-size="1"> </tspan></text>
+<text x="510.0" y="272.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">derived from Kol's solution; read from the solutions: 2 %, and 0.1 % at 5 and 6</text>
+<rect x="490" y="296" width="5" height="74" rx="2" fill="#1baf7a"/>
+<text x="510.0" y="311.0" font-size="14.5" fill="#1baf7a" text-anchor="start" font-weight="normal">The wall between center and light cone</text>
+<text x="510" y="342" font-size="25" font-weight="600" fill="#0b0b0b">height p<tspan dy="-9" font-size="17">2</tspan><tspan dy="9" font-size="1"> </tspan> / (distance)<tspan dy="-9" font-size="17">2</tspan><tspan dy="9" font-size="1"> </tspan></text>
+<text x="510.0" y="364.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">derived, with a gap</text>
+<rect x="490" y="388" width="5" height="74" rx="2" fill="#eda100"/>
+<text x="510.0" y="403.0" font-size="14.5" fill="#eda100" text-anchor="start" font-weight="normal">How smooth a solution is at the light cone</text>
+<text x="510" y="434" font-size="25" font-weight="600" fill="#0b0b0b">smoother than (distance)<tspan dy="-9" font-size="17">p</tspan><tspan dy="9" font-size="1"> </tspan></text>
+<text x="510.0" y="456.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">derived</text>
+<rect x="490" y="480" width="5" height="74" rx="2" fill="#e87ba4"/>
+<text x="510.0" y="495.0" font-size="14.5" fill="#e87ba4" text-anchor="start" font-weight="normal">And in our dimension</text>
+<text x="510" y="526" font-size="25" font-weight="600" fill="#0b0b0b">p ≈ √2 · number, so Δ ≈ 3.725 · number</text>
+<text x="510.0" y="548.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">a guess from the values: 3.2, 1.3, 0.7, 0.3, 0.2 % too short for solutions 2 to 6</text>
+<text x="16.0" y="646.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">periods: flow_period.csv; p = (D − 2)Δ/(4w), w = 2 arcoth √(D − 1); sizes read from cone_waves.csv</text>
+<text x="16.0" y="630.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="630.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">the last line is a conjecture: slopes from 1.408 to 1.42 fit the five points as well</text>
+<a href="https://github.com/nmoinvaz/choptuik-large-d"><text x="1104" y="646" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/choptuik-large-d</text></a>
+</svg>
