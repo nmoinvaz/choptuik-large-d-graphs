@@ -351,3 +351,9 @@ Growth of a small error over half a period, e^(rate x half period), with the rat
 Solution 1: (D - 3) e^(Delta/(2 gamma)) is 89 to 104 at 102 stored D from 3.00001 to 8, so gamma is nearly Delta/(2 ln(100/(D - 3))). It drifts to 89 at the lowest D and leaves the rule above D 8. Ecker, Ecker, Grumiller and Jechtl (arXiv:2602.10185) had noted that Delta/(2 gamma) grows without limit toward D = 3. Seen in stored values, not derived.
 
 ![G058: In solution 1 a small error grows 100 ÷ (D − 3) times from one flip to the next, almost down to three dimensions](G058-growth-goes-like-hundred-over-distance.svg)
+
+## G059 Why does an error grow like 1 ÷ (D − 3)? The sharpness of the flip at the center does not explain it
+
+Solution 1. Blue: growth of a small error per half period, e^(Delta/(2 gamma)), times D - 3. Orange: the same growth times the square of the distance of the pole beside the center's reversal from real time. If the sharpness of the reversal were the cause, orange would be flat. It changes by a factor of 3 between D 3.0002 and 4. Below D 3.01 both are nearly flat. The cause is open.
+
+![G059: Why does an error grow like 1 ÷ (D − 3)? The sharpness of the flip at the center does not explain it](G059-sharpness-does-not-explain-growth.svg)
