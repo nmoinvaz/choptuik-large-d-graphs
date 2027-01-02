@@ -420,7 +420,7 @@ Size of the second swing of the center's slowing after a flip. It was forecast t
 
 ## F070 How the center slows down during a wait, calculated from the dimension alone
 
-The speed is taken as coth of a straight line in time. Its slope, its place and the wait follow from two conditions for a smooth light cone, with nothing solved put in. Slope within 8 percent at D 4, the wait within 1.4 percent at D 4 to 5. Nearer to three dimensions it fails: at D 3.4 and 3.5 the waits come out 4 to 11 percent too long. First numbers, not reviewed. The last part before the next flip is not calculated.
+The speed is taken as coth of a straight line in time. Its slope, its place and the wait follow from two conditions for a smooth light cone, with nothing solved put in. Slope within 8 percent at D 4, the wait within 1.4 percent at D 4 to 5. This first version failed near D 3.4, since the sum began at the end of a table; F072 has the later one. Not reviewed. The last part before the next flip is not calculated.
 
 ![F070: How the center slows down during a wait, calculated from the dimension alone](F070-slowing-from-the-dimension-alone.svg)
 
@@ -429,3 +429,9 @@ The speed is taken as coth of a straight line in time. Its slope, its place and 
 Withdrawn on the day it was made. The angle by which the center would turn in a whole wait was read from 15 to 60 percent of it. Read from 10 to 50 percent, 93 of 374 points lie above the angle of one flip, by up to 21 percent. The angle that the center really turns from 15 percent of a wait on is at most 0.47 of a flip's. So there is no bound of one flip, and no limit of one flip for high solutions. **Status: withdrawn: the bound depends on the part of the wait that is read.**
 
 ![F071: During a wait the center never turns by more than one flip does](F071-center-turns-less-than-one-flip.svg)
+
+## F072 Letting the center slow down brings the calculated waits close to the true ones
+
+Waits from the dimension alone, from two conditions for a smooth light cone. For solutions 4 to 6 the typical miss falls from 2.9 to 0.8 percent; on the seven of them that were never compared before, from 4.2 to 1.0. Choices made after values had been seen move the waits by up to 1.6 percent. The derivation is formal, a second program is at work. It holds from D 3.15 to 4.9 and does not give the rise before the next flip.
+
+![F072: Letting the center slow down brings the calculated waits close to the true ones](F072-waits-with-a-slowing-center.svg)
